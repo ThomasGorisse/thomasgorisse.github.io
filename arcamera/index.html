@@ -7,12 +7,17 @@
   <title>3D AR Viewer — Free STL, OBJ &amp; GLB Real-Size Inspector &amp; AR Preview</title>
   <meta name="description" content="Drop any .stl, .obj, or .glb 3D model to inspect its exact bounding box in mm, cm, and inches next to a real-world scale reference — 100% in your browser, no upload. Open 1:1 in AR on Android and iOS.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#090B10" id="theme-color-meta">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="3D AR Viewer — Check STL, OBJ &amp; GLB Real-World Size in Browser &amp; AR">
   <meta property="og:description" content="Instant 100% client-side STL, OBJ and GLB bounding box checker with real-scale comparison and 1:1 AR placement on Android and iOS.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/">
-  <meta name="theme-color" content="#f8f9fc" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1117" media="(prefers-color-scheme: dark)">
+  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,149 +30,1570 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
   </script>
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#F7F9FC' : '#090B10');
+    })();
+  </script>
   <style>
     :root {
-      color-scheme: light dark;
-      --bg: #f8f9fc; --surface: #ffffff; --card: #eef1f7; --text: #12151c; --muted: #525d73;
-      --outline: #d7dde8; --primary: #005bc1; --primary-ink: #ffffff; --accent: #0ea5e9;
-      --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color-scheme: dark;
+      --bg:           #090B10;
+      --bg-elev:      #0E121B;
+      --surface:      #111520;
+      --surface-2:    #171D2C;
+      --surface-glass: rgba(15, 20, 32, 0.76);
+      --glass:        rgba(10, 14, 22, 0.80);
+      --text:         #F4F7FB;
+      --muted:        #99A7BC;
+      --faint:        #6E7C91;
+      --line:         rgba(255, 255, 255, 0.09);
+      --line-strong:  rgba(255, 255, 255, 0.18);
+      --primary:      #FB923C;
+      --primary-ink:  #090B10;
+      --amber:        #FBBF24;
+      --cyan:         #38BDF8;
+      --emerald:      #34D399;
+      --rose:         #FB7185;
+      --violet:       #A78BFA;
+      --cta-bg:       linear-gradient(135deg, #FBBF24 0%, #FB923C 55%, #F97316 100%);
+      --cta-ink:      #090B10;
+      --shadow-lg:    0 28px 70px rgba(0, 0, 0, 0.62);
+      --shadow-md:    0 16px 40px -12px rgba(0, 0, 0, 0.50);
+      --shadow-sm:    0 6px 20px rgba(0, 0, 0, 0.30);
+      --sans: ui-sans-serif, system-ui, -apple-system, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+      --wrap: 1140px;
+      --gutter: clamp(14px, 3.6vw, 36px);
+      --radius: 20px;
+
+      /* Dynamic Studio Relight state variables */
+      --mood-accent:  #34D399;
+      --mood-glow-a:  rgba(52, 211, 153, 0.22);
+      --mood-glow-b:  rgba(56, 189, 248, 0.18);
+      --mood-rim:     rgba(56, 189, 248, 0.42);
+      --mood-spot:    radial-gradient(62% 54% at 50% 10%, rgba(255, 255, 255, 0.10), transparent 72%);
+      --mood-filter:  brightness(1.00) contrast(1.02) saturate(1.02);
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #090b10; --surface: #111520; --card: #171d2c; --text: #f4f7fb; --muted: #99a7bc;
-        --outline: rgba(255,255,255,0.10); --primary: #fb923c; --primary-ink: #090b10; --accent: #38bdf8;
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg:           #F6F8FC;
+      --bg-elev:      #EDF1F7;
+      --surface:      #FFFFFF;
+      --surface-2:    #EFF3F9;
+      --surface-glass: rgba(255, 255, 255, 0.86);
+      --glass:        rgba(246, 248, 252, 0.88);
+      --text:         #0F172A;
+      --muted:        #475569;
+      --faint:        #64748B;
+      --line:         rgba(15, 23, 42, 0.09);
+      --line-strong:  rgba(15, 23, 42, 0.19);
+      --primary:      #EA580C;
+      --primary-ink:  #FFFFFF;
+      --amber:        #D97706;
+      --cyan:         #0284C7;
+      --emerald:      #059669;
+      --rose:         #E11D48;
+      --violet:       #7C3AED;
+      --cta-bg:       linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      --cta-ink:      #F8FAFC;
+      --shadow-lg:    0 24px 56px rgba(15, 23, 42, 0.14);
+      --shadow-md:    0 12px 30px -10px rgba(15, 23, 42, 0.11);
+      --shadow-sm:    0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+      position: relative;
+    }
+
+    .ambient {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(860px 520px at 12% -6%, rgba(251, 146, 60, 0.11), transparent 68%),
+        radial-gradient(760px 520px at 88% 8%, rgba(56, 189, 248, 0.11), transparent 68%),
+        radial-gradient(640px 440px at 50% 88%, rgba(52, 211, 153, 0.07), transparent 72%);
+    }
+    :root[data-theme="light"] .ambient {
+      background:
+        radial-gradient(860px 520px at 12% -6%, rgba(234, 88, 12, 0.06), transparent 68%),
+        radial-gradient(760px 520px at 88% 8%, rgba(2, 132, 199, 0.07), transparent 68%);
+    }
+
+    img, svg, video { display: block; max-width: 100%; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 8px; }
+    code { font-family: var(--mono); font-size: 0.88em; }
+
+    .skip {
+      position: absolute; left: 12px; top: -52px; z-index: 60;
+      padding: 8px 14px; background: var(--text); color: var(--bg);
+      border-radius: 8px; text-decoration: none; font-size: 0.875rem; font-weight: 600;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap {
+      max-width: var(--wrap);
+      margin: 0 auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Sticky Frosted Glass Top Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 62px;
+      padding-block: 8px;
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex-wrap: nowrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.26), rgba(56, 189, 248, 0.24));
+      border: 1px solid var(--line-strong);
+      font: 700 0.7rem/1 var(--mono);
+      color: var(--text);
+      flex: none;
+    }
+    .brand-sep { color: var(--faint); opacity: 0.6; font-size: 0.85rem; }
+    .brand-sub {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub:hover { color: var(--text); }
+    .top nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+    .top nav a {
+      padding: 6px 10px;
+      border-radius: 999px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+    .top nav a:hover { color: var(--text); background: var(--surface-2); }
+    .top-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--emerald) 12%, transparent);
+      border: 1px solid color-mix(in srgb, var(--emerald) 30%, transparent);
+      color: var(--emerald);
+      font: 700 0.72rem/1 var(--mono);
+      white-space: nowrap;
+    }
+    .top-pill i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 0 0 8px currentColor;
+    }
+    .theme-toggle {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-left: 2px;
+      flex: none;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .theme-toggle:hover { color: var(--text); border-color: var(--line-strong); background: var(--surface-2); }
+    .theme-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    :root[data-theme="dark"] .theme-toggle .sun { display: block; }
+    :root[data-theme="dark"] .theme-toggle .moon { display: none; }
+    :root[data-theme="light"] .theme-toggle .sun { display: none; }
+    :root[data-theme="light"] .theme-toggle .moon { display: block; }
+
+    @media (max-width: 720px) {
+      .top-pill, .brand-sep, .brand-sub { display: none; }
+      .brand-mark { display: none; }
+      .brand { font-size: 0.82rem; }
+      .top nav a { padding: 5px 7px; font-size: 0.74rem; }
+      .theme-toggle { width: 30px; height: 30px; }
+    }
+
+    /* Hero Head */
+    main { padding-block: clamp(22px, 3.6vw, 40px) 64px; }
+    .hero-head {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      font: 700 0.72rem/1.2 var(--mono);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    .eyebrow-pill i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+    }
+    .eyebrow-pill--warm {
+      color: var(--amber);
+      border-color: color-mix(in srgb, var(--amber) 34%, transparent);
+      background: color-mix(in srgb, var(--amber) 9%, var(--surface));
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.78rem, 1.15rem + 2.6vw, 2.95rem);
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      max-width: 24ch;
+      text-wrap: balance;
+    }
+    h1 .hl {
+      background: linear-gradient(95deg, var(--amber) 0%, var(--primary) 48%, var(--cyan) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    :root[data-theme="light"] h1 .hl {
+      background: linear-gradient(95deg, #C2410C 0%, #EA580C 48%, #0284C7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .sub {
+      color: var(--muted);
+      margin: 0;
+      max-width: 68ch;
+      font-size: clamp(0.95rem, 0.92rem + 0.16vw, 1.05rem);
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .btn--primary {
+      background: var(--cta-bg);
+      color: var(--cta-ink);
+      border: 0;
+      box-shadow: 0 10px 26px color-mix(in srgb, var(--primary) 26%, transparent);
+    }
+    .btn--primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px color-mix(in srgb, var(--primary) 36%, transparent);
+    }
+    .btn--secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--line-strong);
+    }
+    .btn--secondary:hover {
+      background: var(--surface-2);
+      border-color: var(--text);
+      transform: translateY(-1px);
+    }
+    .btn--ghost {
+      background: color-mix(in srgb, var(--cyan) 9%, transparent);
+      color: var(--text);
+      border: 1px solid color-mix(in srgb, var(--cyan) 28%, transparent);
+    }
+    .btn--ghost:hover {
+      background: color-mix(in srgb, var(--cyan) 16%, transparent);
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+     * 1. Flagship Live 3D Studio Stage + Interactive 5-Mood Studio Relight
+     * ===================================================================== */
+    .studio-shell {
+      position: relative;
+      border-radius: 26px;
+      padding: clamp(14px, 2.2vw, 22px);
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      isolation: isolate;
+    }
+    .studio-aura {
+      position: absolute;
+      inset: -12%;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(560px 360px at 22% 16%, var(--mood-glow-a), transparent 70%),
+        radial-gradient(520px 360px at 82% 76%, var(--mood-glow-b), transparent 72%);
+      transition: opacity 0.45s ease;
+      will-change: opacity;
+    }
+
+    .studio-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 880px) {
+      .studio-grid {
+        grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.76fr);
+        align-items: stretch;
       }
     }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 20px 16px 56px; }
-    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
-    .brand { font-weight: 800; font-size: 1.05rem; text-decoration: none; color: inherit; letter-spacing: -.01em; }
-    .badge { font-size: .78rem; font-weight: 600; color: var(--muted); background: var(--card); border: 1px solid var(--outline); padding: 5px 10px; border-radius: 999px; }
-    h1 { font-size: clamp(1.65rem, 4vw, 2.35rem); line-height: 1.15; letter-spacing: -.02em; margin: 0 0 8px; }
-    .sub { color: var(--muted); margin: 0 0 22px; max-width: 66ch; }
-    .grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
-    @media (min-width: 820px) { .grid { grid-template-columns: 1.1fr .9fr; align-items: start; } }
-    .panel { background: var(--surface); border: 1px solid var(--outline); border-radius: 20px; padding: 18px; }
-    .drop { display: block; border: 2px dashed var(--outline); background: var(--card); border-radius: 16px; padding: 24px 16px; text-align: center; cursor: pointer; transition: border-color .15s; }
+
+    /* Live Filament WebGL2 Viewport */
+    .stage-frame {
+      position: relative;
+      min-height: 360px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #080C14;
+      border: 1px solid color-mix(in srgb, var(--mood-rim) 72%, rgba(255,255,255,0.16));
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 0 0 1px rgba(255, 255, 255, 0.04),
+        0 20px 48px -18px rgba(0, 0, 0, 0.72),
+        0 0 42px -12px var(--mood-rim);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    @media (min-width: 640px) { .stage-frame { min-height: 430px; } }
+
+    .stage-iframe-wrap {
+      position: relative;
+      flex: 1;
+      min-height: 360px;
+      background: #080C14;
+      overflow: hidden;
+    }
+    @media (min-width: 640px) { .stage-iframe-wrap { min-height: 430px; } }
+
+    .stage-iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background: #080C14;
+      filter: var(--mood-filter);
+      transition: filter 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: filter;
+    }
+    .stage-light-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      background: var(--mood-spot);
+      box-shadow: inset 0 0 70px -12px var(--mood-rim);
+      mix-blend-mode: screen;
+      opacity: 0.78;
+      transition: opacity 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .stage-hud-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      pointer-events: none;
+    }
+    .hud-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(9, 12, 20, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #F1F5F9;
+      font: 600 0.73rem/1.1 var(--mono);
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      pointer-events: auto;
+    }
+    .hud-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex: none;
+      background: var(--mood-accent);
+      box-shadow: 0 0 10px var(--mood-accent);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+    .stage-hud-bottom {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      pointer-events: none;
+    }
+    .hud-link {
+      pointer-events: auto;
+      text-decoration: none;
+      color: #E2E8F0;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+    .hud-link:hover {
+      background: rgba(15, 23, 42, 0.92);
+      border-color: rgba(255, 255, 255, 0.38);
+    }
+
+    /* Right Card: Real AR Living Room Phone Capture */
+    .ar-phone-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #070A10;
+      border: 1px solid color-mix(in srgb, var(--mood-rim) 46%, rgba(255, 255, 255, 0.16));
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      min-height: 360px;
+      transition: border-color 0.35s ease;
+    }
+    @media (min-width: 640px) { .ar-phone-card { min-height: 430px; } }
+    .ar-video-box {
+      position: relative;
+      flex: 1;
+      min-height: 300px;
+      overflow: hidden;
+      background: #070A10;
+    }
+    .ar-video-box video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 36%;
+      transform: scale(1.14);
+      transform-origin: 48% 10%;
+      filter: var(--mood-filter);
+      transition: filter 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .ar-video-rim {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      box-shadow: inset 0 0 54px -10px var(--mood-rim);
+      opacity: 0.72;
+      transition: box-shadow 0.35s ease;
+    }
+    .ar-dock-preview {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      background: rgba(12, 16, 26, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
+    }
+    .dock-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font: 700 0.7rem/1 var(--mono);
+      color: #F8FAFC;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      white-space: nowrap;
+    }
+    .dock-pill--scale {
+      color: #34D399;
+      background: rgba(52, 211, 153, 0.15);
+      border-color: rgba(52, 211, 153, 0.36);
+    }
+    .dock-clip-btn {
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      background: rgba(255, 255, 255, 0.10);
+      color: #F8FAFC;
+      font: 700 0.7rem/1 var(--sans);
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .dock-clip-btn:hover { background: rgba(255, 255, 255, 0.20); border-color: rgba(255, 255, 255, 0.42); }
+    .ar-phone-foot {
+      padding: 10px 14px;
+      background: rgba(11, 15, 24, 0.94);
+      border-top: 1px solid rgba(255, 255, 255, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: #94A3B8;
+    }
+    .ar-phone-foot a {
+      color: #F8FAFC;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .ar-phone-foot a:hover { color: var(--amber); }
+
+    /* Interactive "Studio Relight" 5-Mood Switcher Dock */
+    .relight-dock {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: var(--surface-glass);
+      border: 1px solid var(--line-strong);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .relight-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .relight-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      letter-spacing: -0.01em;
+    }
+    .relight-tag {
+      font: 700 0.68rem/1 var(--mono);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--mood-accent) 16%, transparent);
+      color: var(--mood-accent);
+      border: 1px solid color-mix(in srgb, var(--mood-accent) 36%, transparent);
+      transition: color 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+    }
+    .relight-telemetry {
+      font: 600 0.75rem/1.3 var(--mono);
+      color: var(--muted);
+    }
+    .relight-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .mood-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      font: 700 0.83rem/1 var(--sans);
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .mood-chip:hover {
+      transform: translateY(-1px);
+      border-color: var(--text);
+    }
+    .mood-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex: none;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.16);
+    }
+    .mood-chip[aria-pressed="true"] {
+      border-color: var(--mood-accent);
+      background: color-mix(in srgb, var(--mood-accent) 16%, var(--surface));
+      box-shadow: 0 0 0 1px color-mix(in srgb, var(--mood-accent) 45%, transparent), 0 8px 20px -10px var(--mood-accent);
+    }
+    .relight-caption {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .relight-caption strong { color: var(--text); }
+
+    @media (max-width: 520px) {
+      .mood-chip { padding: 8px 11px; font-size: 0.78rem; gap: 6px; }
+    }
+
+    /* =====================================================================
+     * 2. "New in 3.7" Feature Highlights Strip (3 Glassmorphic Cards)
+     * ===================================================================== */
+    .section-block {
+      margin-bottom: 26px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 14px;
+    }
+    .section-eyebrow {
+      font: 700 0.72rem/1.2 var(--mono);
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin: 0 0 5px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.32rem, 1.04rem + 1.1vw, 1.78rem);
+      line-height: 1.15;
+      letter-spacing: -0.028em;
+    }
+    .section-note {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      max-width: 52ch;
+    }
+
+    .feat-grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 780px) {
+      .feat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .feat-card {
+      position: relative;
+      border-radius: var(--radius);
+      padding: 20px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.045) 0%, transparent 45%),
+        var(--surface);
+      border: 1px solid var(--line-strong);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow: hidden;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    :root[data-theme="light"] .feat-card {
+      background: var(--surface);
+    }
+    .feat-card:hover {
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, var(--cyan) 44%, var(--line-strong));
+      box-shadow: var(--shadow-md);
+    }
+    .feat-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .feat-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-2);
+      color: var(--cyan);
+      flex: none;
+    }
+    .feat-icon--emerald { color: var(--emerald); background: color-mix(in srgb, var(--emerald) 12%, var(--surface-2)); border-color: color-mix(in srgb, var(--emerald) 30%, transparent); }
+    .feat-icon--amber { color: var(--amber); background: color-mix(in srgb, var(--amber) 12%, var(--surface-2)); border-color: color-mix(in srgb, var(--amber) 30%, transparent); }
+    .feat-icon--cyan { color: var(--cyan); background: color-mix(in srgb, var(--cyan) 12%, var(--surface-2)); border-color: color-mix(in srgb, var(--cyan) 30%, transparent); }
+    .feat-icon svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .feat-badge {
+      font: 700 0.68rem/1 var(--mono);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .feat-card h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+    .feat-card p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.52;
+    }
+
+    /* =====================================================================
+     * 3. Interactive "Real Scale 1:1" Dimension Preview Card
+     * ===================================================================== */
+    .scale-card {
+      border-radius: 24px;
+      padding: clamp(16px, 2.4vw, 24px);
+      background:
+        radial-gradient(600px 260px at 88% 0%, rgba(56, 189, 248, 0.09), transparent 70%),
+        var(--surface);
+      border: 1px solid var(--line-strong);
+      box-shadow: var(--shadow-md);
+    }
+    .scale-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .scale-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .scale-mode-seg {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 3px;
+      max-width: 100%;
+    }
+    .scale-mode-seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: 700 0.78rem/1 var(--sans);
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease;
+      white-space: nowrap;
+    }
+    .scale-mode-seg button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+    .scale-mode-seg button[data-scale-mode="real"][aria-pressed="true"] {
+      background: color-mix(in srgb, var(--emerald) 18%, var(--surface));
+      color: var(--emerald);
+    }
+    .scale-mode-seg button[data-scale-mode="fake"][aria-pressed="true"] {
+      background: color-mix(in srgb, var(--rose) 16%, var(--surface));
+      color: var(--rose);
+    }
+
+    .scale-body {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 820px) {
+      .scale-body {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+        align-items: stretch;
+      }
+    }
+    .scale-stage {
+      position: relative;
+      border-radius: 18px;
+      background: #0A0E17;
+      border: 1px solid var(--line-strong);
+      padding: 14px;
+      overflow: hidden;
+      min-height: 235px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .scale-stage-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .scale-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font: 700 0.71rem/1.1 var(--mono);
+      letter-spacing: 0.03em;
+    }
+    .scale-status-pill.is-real {
+      background: rgba(52, 211, 153, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      color: #34D399;
+    }
+    .scale-status-pill.is-fake {
+      background: rgba(251, 113, 133, 0.16);
+      border: 1px solid rgba(251, 113, 133, 0.44);
+      color: #FB7185;
+    }
+    .scale-grid-label {
+      font: 600 0.72rem/1 var(--mono);
+      color: #94A3B8;
+    }
+    #scale-compare-svg {
+      width: 100%;
+      height: 176px;
+      display: block;
+    }
+    .scale-metrics {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      border-radius: 18px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+    }
+    .footprint-readout {
+      font: 800 clamp(1.18rem, 1.02rem + 0.7vw, 1.5rem)/1.2 var(--mono);
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .footprint-sub {
+      font: 600 0.8rem/1.3 var(--mono);
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .compare-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .compare-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .compare-list b { color: var(--text); }
+    .cmp-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-top: 6px;
+      flex: none;
+    }
+
+    /* =====================================================================
+     * 4. Local STL / OBJ / GLB Real-Size Inspector (Obsidian Studio Grade)
+     * ===================================================================== */
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 860px) {
+      .grid {
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+        align-items: start;
+      }
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 22px;
+      padding: clamp(15px, 2.2vw, 20px);
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+    .drop {
+      display: block;
+      border: 1.5px dashed var(--line-strong);
+      background:
+        radial-gradient(360px 140px at 50% 0%, color-mix(in srgb, var(--cyan) 9%, transparent), transparent 72%),
+        var(--surface-2);
+      border-radius: 16px;
+      padding: 22px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
     .drop:hover, .drop.drag { border-color: var(--primary); }
-    .drop strong { display: block; font-size: 1rem; margin-bottom: 4px; }
-    .drop span { font-size: .85rem; color: var(--muted); }
-    .samples { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
-    .chip { border: 1px solid var(--outline); background: var(--card); color: var(--text); font: inherit; font-size: .84rem; font-weight: 600; padding: 7px 12px; border-radius: 999px; cursor: pointer; }
-    .chip[aria-pressed="true"] { border-color: var(--primary); color: var(--primary); }
-    canvas { width: 100%; height: 280px; display: block; background: var(--card); border: 1px solid var(--outline); border-radius: 16px; cursor: grab; touch-action: none; }
-    canvas:active { cursor: grabbing; }
-    .unit-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
-    .seg { display: inline-flex; background: var(--card); border: 1px solid var(--outline); border-radius: 999px; padding: 3px; }
-    .seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: .82rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; cursor: pointer; }
-    .seg button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
-    .stat { background: var(--card); border: 1px solid var(--outline); border-radius: 14px; padding: 12px; }
-    .stat small { display: block; font-size: .75rem; color: var(--muted); font-weight: 600; }
-    .stat b { font-family: var(--mono); font-size: 1.08rem; }
-    .meta { font-size: .86rem; color: var(--muted); margin: 0 0 14px; }
-    .scale-ref { background: var(--card); border: 1px solid var(--outline); border-radius: 14px; padding: 12px; margin-bottom: 16px; }
+    .drop strong { display: block; font-size: 0.98rem; margin-bottom: 4px; }
+    .drop span { font-size: 0.84rem; color: var(--muted); }
+    .samples { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0; }
+    .chip {
+      border: 1px solid var(--line-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+    .chip:hover { border-color: var(--text); }
+    .chip[aria-pressed="true"] {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: color-mix(in srgb, var(--primary) 12%, var(--surface-2));
+    }
+    .canvas-stage {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      background: #0A0E17;
+    }
+    canvas#cv {
+      width: 100%;
+      height: 290px;
+      display: block;
+      background: radial-gradient(circle at 50% 42%, #131B2E 0%, #090C14 82%);
+      cursor: grab;
+      touch-action: none;
+    }
+    canvas#cv:active { cursor: grabbing; }
+    .canvas-hint {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(9, 11, 16, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #CBD5E1;
+      font: 600 0.7rem/1.1 var(--mono);
+      pointer-events: none;
+      backdrop-filter: blur(8px);
+    }
+
+    .unit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .seg {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 3px;
+      max-width: 100%;
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .seg button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .stat {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 10px;
+      min-width: 0;
+    }
+    .stat small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .stat b {
+      display: block;
+      font-family: var(--mono);
+      font-size: clamp(0.76rem, 0.68rem + 0.35vw, 0.96rem);
+      line-height: 1.25;
+      word-break: break-word;
+    }
+    .meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 0 0 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+    }
+    .scale-ref {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 16px;
+    }
     .scale-ref svg { width: 100%; height: 110px; display: block; }
     .ctas { display: grid; gap: 10px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: 999px; font: inherit; font-size: .95rem; font-weight: 700; text-decoration: none; text-align: center; }
-    .btn--primary { background: var(--primary); color: var(--primary-ink); }
-    .btn--secondary { background: var(--card); color: var(--text); border: 1px solid var(--outline); }
-    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--outline); display: flex; flex-wrap: wrap; gap: 16px; font-size: .85rem; color: var(--muted); }
-    footer a { color: inherit; }
+
+    /* Companion Tools Strip */
+    .tools-grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 640px) {
+      .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 960px) {
+      .tools-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .tool-link {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 16px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .tool-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+      background: var(--surface-2);
+    }
+    .tool-link span {
+      font: 700 0.68rem/1 var(--mono);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    .tool-link strong { font-size: 0.94rem; line-height: 1.25; }
+    .tool-link small { font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    footer a { color: inherit; text-decoration: none; }
+    footer a:hover { color: var(--text); text-decoration: underline; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
   </style>
-  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
 </head>
 <body>
-  <div class="wrap">
-    <header style="flex-wrap:wrap;">
-      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-        <a class="brand" href="/">← Thomas Gorisse</a>
-        <span style="color:var(--muted);opacity:.45">/</span>
-        <a class="brand" href="/arcamera/">3D AR Viewer</a>
+  <div class="ambient" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="top-bar">
+    <header class="wrap top">
+      <div class="brand-group">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">TG</span>
+          <span>← Thomas Gorisse</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <a class="brand-sub" href="/arcamera/">3D AR Viewer</a>
       </div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        <a class="badge" href="/arcamera/dragon/" style="text-decoration:none;">Living AR Dragon</a>
-        <a class="badge" href="/willitfit/" style="text-decoration:none;">Will It Fit</a>
-        <a class="badge" href="https://sceneview.github.io/" style="text-decoration:none;">SceneView</a>
-        <span class="badge">100% local · no upload</span>
-      </div>
+      <nav aria-label="Primary">
+        <a href="/arcamera/dragon/">AR Dragon</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.github.io/">SceneView</a>
+        <span class="top-pill"><i></i>ARMV 3.7 · 100% local</span>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        </button>
+      </nav>
     </header>
+  </div>
 
-    <h1>Check any STL, OBJ, or GLB at real size — and bring it to life in AR</h1>
-    <p class="sub">Drop a 3D file to inspect its exact bounding box, volume, and PLA print weight locally in your browser — or place animated 3D models at true 1:1 scale on your living room floor with 3D AR Viewer.</p>
-
-    <section class="panel" style="margin-bottom:18px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:center;background:radial-gradient(500px 300px at 15% 10%, rgba(251,146,60,0.08), transparent 70%), var(--surface);">
-      <div style="position:relative;border-radius:20px;overflow:hidden;background:#070a0f;border:1px solid var(--outline);aspect-ratio:9/15;max-height:420px;max-width:255px;margin:0 auto;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.45);">
-        <video src="/arcamera/dragon-hero.mp4" poster="/arcamera/dragon-poster.jpg" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;object-position:center 36%;transform:scale(1.16);transform-origin:48% 8%;display:block;"></video>
-        <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(9,11,16,0.78);border:1px solid rgba(255,255,255,0.16);color:#f1f5f9;font:600 0.72rem/1 var(--mono);backdrop-filter:blur(8px);">● ARCore + Filament · 1:1</div>
+  <main id="main" class="wrap">
+    <div class="hero-head">
+      <div class="eyebrow-row">
+        <span class="eyebrow-pill"><i></i>3D AR Viewer 3.7 · SceneView + Filament PBR</span>
+        <span class="eyebrow-pill eyebrow-pill--warm">100% Local Browser Inspector · No Upload</span>
       </div>
-      <div>
-        <span class="badge" style="display:inline-block;margin-bottom:10px">Spatial AR × 3D Geometry · SceneView</span>
-        <h2 style="margin:0 0 8px;font-size:1.45rem;line-height:1.18;letter-spacing:-0.02em">From static 3D mesh to living creature on your floor</h2>
-        <p style="margin:0 0 14px;color:var(--muted);font-size:.95rem">Anchor any 3D model at true 1:1 scale with real room lighting and cast ground shadows using open-source SceneView — or spin the interactive animated 3D source dragon in your browser.</p>
-        <div class="ctas">
-          <a class="btn btn--primary" href="/arcamera/dragon/">Watch AR Dragon + Interactive 3D Mesh →</a>
-          <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_dragon%26utm_medium%3Dhero%26utm_campaign%3Ddragon_showcase">Get 3D AR Viewer on Google Play</a>
-          <a class="btn btn--secondary" href="https://apps.apple.com/us/app/3d-ar-viewer-ai-model-maker/id6790808866">Get 3D AR Viewer on iOS (App Store)</a>
+      <h1>Check any STL, OBJ, or GLB at real size — and <span class="hl">bring it to life in AR</span></h1>
+      <p class="sub">Drop a 3D file to inspect its exact bounding box, volume, and PLA print weight locally in your browser — or anchor animated 3D models at true 1:1 scale on your living room floor with Studio Relight in 3D AR Viewer.</p>
+      <div class="hero-ctas">
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_dragon%26utm_medium%3Dhero%26utm_campaign%3Ddragon_showcase">Get 3D AR Viewer on Google Play</a>
+        <a class="btn btn--secondary" href="https://apps.apple.com/us/app/3d-ar-viewer-ai-model-maker/id6790808866">Get on iOS (App Store)</a>
+        <a class="btn btn--ghost" href="/arcamera/dragon/">Watch AR Dragon + Interactive 3D Mesh →</a>
+      </div>
+    </div>
+
+    <!-- 1. Flagship Live 3D Studio Stage + Interactive "Studio Relight" 5-Mood Switcher -->
+    <section class="studio-shell" id="studio-stage" aria-labelledby="relight-heading">
+      <div class="studio-aura" aria-hidden="true"></div>
+
+      <div class="studio-grid">
+        <!-- Live SceneView Filament WebGL2 Viewport -->
+        <div class="stage-frame">
+          <div class="stage-iframe-wrap">
+            <iframe
+              id="filament-embed"
+              class="stage-iframe"
+              src="https://sceneview.github.io/embed?model=https://sceneview.github.io/web-demo/models/animated_dragon.glb&amp;autorotate=true&amp;bg=0b0f18"
+              title="Interactive animated 3D dragon rendered live by SceneView WebGL2 on Google Filament"
+              allow="autoplay; xr-spatial-tracking"
+              allowfullscreen
+            ></iframe>
+            <div class="stage-light-overlay" aria-hidden="true"></div>
+
+            <div class="stage-hud-top">
+              <div class="hud-glass" id="relight-hud-pill">
+                <span class="hud-dot" aria-hidden="true"></span>
+                <span id="relight-hud-text">Real Room · 5400K ARCore HDR</span>
+              </div>
+              <div class="hud-glass">SceneView WebGL2 · Filament PBR</div>
+            </div>
+
+            <div class="stage-hud-bottom">
+              <span class="hud-glass">Drag to orbit 360° · Animated .GLB</span>
+              <a class="hud-glass hud-link" href="/arcamera/dragon/">Full AR Dragon Story →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real AR Living Room Capture Phone Card -->
+        <div class="ar-phone-card">
+          <div class="ar-video-box">
+            <video
+              id="ar-hero-video"
+              src="/arcamera/dragon-hero.mp4"
+              poster="/arcamera/dragon-poster.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+              aria-label="3D dragon anchored at true 1:1 scale on a living room floor in AR"
+            ></video>
+            <div class="ar-video-rim" aria-hidden="true"></div>
+
+            <div class="stage-hud-top">
+              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>ARCore + Filament · 1:1</span></span>
+            </div>
+
+            <!-- VisionOS-Style Frosted AR Studio Dock Preview -->
+            <div class="ar-dock-preview" aria-label="VisionOS-style frosted AR dock preview">
+              <span class="dock-pill dock-pill--scale">1:1 Real</span>
+              <span class="dock-pill" id="dock-mood-pill">Real Room</span>
+              <button type="button" class="dock-clip-btn" id="clip-switch-btn" aria-pressed="false" title="Switch between AR Hero Clip and Full Showcase Clip">Showcase Clip</button>
+            </div>
+          </div>
+          <div class="ar-phone-foot">
+            <span id="clip-status">Live AR floor anchor capture</span>
+            <a href="/arcamera/dragon/">Watch with audio →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Studio Relight 5-Mood Switcher -->
+      <div class="relight-dock">
+        <div class="relight-head">
+          <div class="relight-title">
+            <span id="relight-heading">Studio Relight</span>
+            <span class="relight-tag" id="relight-tag">ARMV 3.7 · 5-Mood IBL</span>
+          </div>
+          <span class="relight-telemetry" id="relight-telemetry">Key 5400K · Room IBL 1.0× · Ground Shadow Soft</span>
+        </div>
+
+        <div class="relight-chips" role="group" aria-label="Studio Relight lighting moods">
+          <button type="button" class="mood-chip" data-mood="real-room" aria-pressed="true">
+            <span class="mood-swatch" style="background:linear-gradient(135deg,#34D399,#38BDF8);"></span>
+            <span>Real Room</span>
+          </button>
+          <button type="button" class="mood-chip" data-mood="golden-hour" aria-pressed="false">
+            <span class="mood-swatch" style="background:linear-gradient(135deg,#FBBF24,#F97316);"></span>
+            <span>Golden Hour</span>
+          </button>
+          <button type="button" class="mood-chip" data-mood="gallery-spotlight" aria-pressed="false">
+            <span class="mood-swatch" style="background:linear-gradient(135deg,#F8FAFC,#94A3B8);"></span>
+            <span>Gallery Spotlight</span>
+          </button>
+          <button type="button" class="mood-chip" data-mood="neon-rim" aria-pressed="false">
+            <span class="mood-swatch" style="background:linear-gradient(135deg,#22D3EE,#E879F9);"></span>
+            <span>Neon Rim</span>
+          </button>
+          <button type="button" class="mood-chip" data-mood="soft-daylight" aria-pressed="false">
+            <span class="mood-swatch" style="background:linear-gradient(135deg,#93C5FD,#E0F2FE);"></span>
+            <span>Soft Daylight</span>
+          </button>
+        </div>
+
+        <p class="relight-caption" id="relight-caption">
+          <strong>Real Room:</strong> Matches your live ARCore Environmental HDR lighting so placed models blend seamlessly with your floor and room reflections.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. "New in 3.7" Feature Highlights Strip -->
+    <section class="section-block" aria-labelledby="new37-title">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">New in 3D AR Viewer 3.7</p>
+          <h2 id="new37-title">Built like a spatial studio in your pocket</h2>
+        </div>
+        <p class="section-note">Zero-friction real-scale placement, curated CC0 room assets, and instant frosted glass AR controls.</p>
+      </div>
+
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="feat-top">
+            <div class="feat-icon feat-icon--emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>
+            </div>
+            <span class="feat-badge">Poly Haven CC0</span>
+          </div>
+          <h3>50 Free 1:1 Room Models</h3>
+          <p>Drop 50 curated Poly Haven CC0 chairs, tables, lamps, plants, and decor at true real-world scale in your room — test proportion and style before creating or buying.</p>
+        </article>
+
+        <article class="feat-card">
+          <div class="feat-top">
+            <div class="feat-icon feat-icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="7" rx="3.5"/><circle cx="8" cy="16.5" r="1.2"/><circle cx="12" cy="16.5" r="1.2"/><circle cx="16" cy="16.5" r="1.2"/><path d="M12 4v5M9.5 6.5 12 4l2.5 2.5"/></svg>
+            </div>
+            <span class="feat-badge">Frosted Glass HUD</span>
+          </div>
+          <h3>VisionOS-Style Frosted AR Studio Dock</h3>
+          <p>Clean floating glass controls keep your camera unobstructed: 1-tap <code>1:1</code> real-scale lock badge, live 5-mood Studio Relight, and instant photo or video clip capture.</p>
+        </article>
+
+        <article class="feat-card">
+          <div class="feat-top">
+            <div class="feat-icon feat-icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+            </div>
+            <span class="feat-badge">Android &amp; iOS</span>
+          </div>
+          <h3>Text / Photo → 3D → AR in Seconds</h3>
+          <p>Turn a text prompt or single photo into a textured 3D mesh and anchor it 1:1 on your floor on Android &amp; iOS — plus upcoming <strong>Bring to Life ✨</strong> generative video animation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Interactive "Real Scale 1:1" Dimension Preview Card -->
+    <section class="section-block" aria-labelledby="realscale-title">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">True 1:1 Physical Measurement</p>
+          <h2 id="realscale-title">Real Scale 1:1 Footprint vs. Generic Fake-Scale Viewers</h2>
+        </div>
+        <p class="section-note">Compare exact ARCore / ARKit metric footprints (<code>W × D × H cm</code>) against uncalibrated pinch-to-zoom viewers.</p>
+      </div>
+
+      <div class="scale-card">
+        <div class="scale-controls">
+          <div class="scale-presets" role="group" aria-label="Real-scale 3D model presets">
+            <button type="button" class="chip" data-rs="armchair" aria-pressed="true">Accent Chair · 78×82×86 cm</button>
+            <button type="button" class="chip" data-rs="dragon" aria-pressed="false">AR Dragon · 120×145×110 cm</button>
+            <button type="button" class="chip" data-rs="table" aria-pressed="false">Coffee Table · 110×60×45 cm</button>
+            <button type="button" class="chip" data-rs="figurine" aria-pressed="false">Desk Print · 11×9.5×15 cm</button>
+          </div>
+
+          <div class="scale-mode-seg" role="group" aria-label="Scale verification mode">
+            <button type="button" data-scale-mode="real" aria-pressed="true">ARMV 1:1 Real Scale</button>
+            <button type="button" data-scale-mode="fake" aria-pressed="false">Generic Fake-Scale</button>
+          </div>
+        </div>
+
+        <div class="scale-body">
+          <div class="scale-stage">
+            <div class="scale-stage-top">
+              <span class="scale-status-pill is-real" id="rs-status-pill">● 1:1 LOCKED · ARCore Metric Floor</span>
+              <span class="scale-grid-label" id="rs-grid-label">200 cm floor reference grid · ±1.5 cm</span>
+            </div>
+            <svg id="scale-compare-svg" viewBox="0 0 540 190" role="img" aria-label="Interactive 1:1 real-world footprint comparison diagram"></svg>
+          </div>
+
+          <div class="scale-metrics" aria-live="polite">
+            <div>
+              <small style="font:700 0.72rem/1 var(--mono);text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);display:block;margin-bottom:5px;" id="rs-label">Measured W × D × H Footprint</small>
+              <div class="footprint-readout" id="rs-dims">78 × 82 × 86 cm</div>
+              <div class="footprint-sub" id="rs-imperial">30.7 × 32.3 × 33.9 in · Floor area 0.64 m²</div>
+            </div>
+
+            <ul class="compare-list" id="rs-bullets">
+              <li><span class="cmp-dot" style="background:var(--emerald);"></span><span><b>Locked 1:1 physical units:</b> Reads glTF meter bounds directly onto detected floor planes.</span></li>
+              <li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H laser check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded Filament shadows:</b> Real contact occlusion instead of floating sticker overlays.</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="grid">
-      <section class="panel">
-        <label class="drop" id="drop">
-          <input type="file" id="file" accept=".stl,.obj,.glb" hidden>
-          <strong>Drop an .stl, .obj, or .glb file here</strong>
-          <span>or tap to choose from your phone / computer — parsed locally in memory</span>
-        </label>
-        <div class="samples">
-          <button class="chip" type="button" data-sample="benchy" aria-pressed="true">Desk figurine (150 mm)</button>
-          <button class="chip" type="button" data-sample="mini" aria-pressed="false">Tabletop mini (38 mm)</button>
-          <button class="chip" type="button" data-sample="bracket" aria-pressed="false">Wall bracket (185 mm)</button>
-          <button class="chip" type="button" data-sample="vase" aria-pressed="false">Planter (240 mm)</button>
+    <!-- 4. 100% Local STL / OBJ / GLB Real-Size Inspector -->
+    <section class="section-block" id="inspector" aria-labelledby="inspector-title">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">100% Local Browser Tool · Zero Upload</p>
+          <h2 id="inspector-title">Inspect your own STL, OBJ, or GLB file right now</h2>
         </div>
-        <canvas id="cv" width="640" height="420" aria-label="Interactive 3D wireframe preview"></canvas>
-      </section>
+        <p class="section-note">Parsed privately in browser memory — check exact bounding box, volume, PLA weight, and build plate fit.</p>
+      </div>
 
-      <section class="panel" aria-live="polite">
-        <div class="unit-row">
-          <strong id="model-name">Desk figurine (sample)</strong>
-          <div class="seg" role="group" aria-label="File units">
-            <button type="button" data-u="mm" aria-pressed="true">mm</button>
-            <button type="button" data-u="cm" aria-pressed="false">cm</button>
-            <button type="button" data-u="m" aria-pressed="false">m</button>
+      <div class="grid">
+        <section class="panel">
+          <label class="drop" id="drop">
+            <input type="file" id="file" accept=".stl,.obj,.glb" hidden>
+            <strong>Drop an .stl, .obj, or .glb file here</strong>
+            <span>or tap to choose from your phone / computer — parsed locally in memory</span>
+          </label>
+          <div class="samples">
+            <button class="chip" type="button" data-sample="benchy" aria-pressed="true">Desk figurine (150 mm)</button>
+            <button class="chip" type="button" data-sample="mini" aria-pressed="false">Tabletop mini (38 mm)</button>
+            <button class="chip" type="button" data-sample="bracket" aria-pressed="false">Wall bracket (185 mm)</button>
+            <button class="chip" type="button" data-sample="vase" aria-pressed="false">Planter (240 mm)</button>
           </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat"><small>Width (X)</small><b id="sx">—</b></div>
-          <div class="stat"><small>Depth (Z)</small><b id="sz">—</b></div>
-          <div class="stat"><small>Height (Y)</small><b id="sy">—</b></div>
-        </div>
-        <div class="unit-row" style="margin-bottom:10px">
-          <span style="font-size:.82rem;color:var(--muted);font-weight:600">Build plate:</span>
-          <div class="seg" id="bed-seg" role="group" aria-label="Print bed size">
-            <button type="button" data-bed="180" aria-pressed="false">A1 Mini 180</button>
-            <button type="button" data-bed="220" aria-pressed="true">220 mm</button>
-            <button type="button" data-bed="256" aria-pressed="false">P1S/X1C 256</button>
+          <div class="canvas-stage">
+            <canvas id="cv" width="640" height="420" aria-label="Interactive 3D wireframe preview"></canvas>
+            <span class="canvas-hint">Drag to orbit · 3D wireframe bounds</span>
           </div>
-        </div>
-        <p class="meta" id="meta">Triangles: — · Est. PLA: — · Build plate: —</p>
+        </section>
 
-        <div class="scale-ref">
-          <svg id="ref-svg" viewBox="0 0 340 110" role="img" aria-label="Real-scale comparison against a 12 cm soda can"></svg>
-        </div>
+        <section class="panel" aria-live="polite">
+          <div class="unit-row">
+            <strong id="model-name">Desk figurine (sample)</strong>
+            <div class="seg" id="unit-seg" role="group" aria-label="File units">
+              <button type="button" data-u="mm" aria-pressed="true">mm</button>
+              <button type="button" data-u="cm" aria-pressed="false">cm</button>
+              <button type="button" data-u="m" aria-pressed="false">m</button>
+            </div>
+          </div>
 
-        <div class="ctas">
-          <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_stl%26utm_medium%3Dtool%26utm_campaign%3Dreal_size">Place 1:1 on your desk in AR (Android)</a>
-          <a class="btn btn--secondary" href="https://apps.apple.com/app/id6790808866">Get 3D AR Viewer on iOS (App Store)</a>
+          <div class="stats">
+            <div class="stat"><small>Width (X)</small><b id="sx">—</b></div>
+            <div class="stat"><small>Depth (Z)</small><b id="sz">—</b></div>
+            <div class="stat"><small>Height (Y)</small><b id="sy">—</b></div>
+          </div>
+
+          <div class="unit-row" style="margin-bottom:10px">
+            <span style="font-size:.82rem;color:var(--muted);font-weight:600">Build plate:</span>
+            <div class="seg" id="bed-seg" role="group" aria-label="Print bed size">
+              <button type="button" data-bed="180" aria-pressed="false">A1 Mini 180</button>
+              <button type="button" data-bed="220" aria-pressed="true">220 mm</button>
+              <button type="button" data-bed="256" aria-pressed="false">P1S/X1C 256</button>
+            </div>
+          </div>
+          <p class="meta" id="meta">Triangles: — · Est. PLA: — · Build plate: —</p>
+
+          <div class="scale-ref">
+            <svg id="ref-svg" viewBox="0 0 340 110" role="img" aria-label="Real-scale comparison against a 12 cm soda can"></svg>
+          </div>
+
+          <div class="ctas">
+            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_stl%26utm_medium%3Dtool%26utm_campaign%3Dreal_size">Place 1:1 on your desk in AR (Android)</a>
+            <a class="btn btn--secondary" href="https://apps.apple.com/app/id6790808866">Get 3D AR Viewer on iOS (App Store)</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Companion 3D & AR Tools -->
+    <section class="section-block" aria-labelledby="tools-title">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">More Free Browser 3D Tools</p>
+          <h2 id="tools-title">Inspect, convert, and check clearance before you print or buy</h2>
         </div>
-      </section>
-    </div>
+      </div>
+      <div class="tools-grid">
+        <a class="tool-link" href="/arcamera/dragon/">
+          <span>Spatial AR Showcase</span>
+          <strong>Living AR Dragon</strong>
+          <small>Watch a 1:1 floor-anchored AR dragon brought to life + spin the live Filament mesh.</small>
+        </a>
+        <a class="tool-link" href="/arcamera/glb-obj-stl-viewer/">
+          <span>Format Readiness</span>
+          <strong>GLB / STL / OBJ AR Checker</strong>
+          <small>Validate texture size, triangle budget, and AR compatibility locally in your browser.</small>
+        </a>
+        <a class="tool-link" href="/arcamera/3d-model-scale-converter/">
+          <span>Scale Math</span>
+          <strong>3D Model Scale Converter</strong>
+          <small>Convert miniature ratios (1:64, 28 mm, HO) and exact mm/inch scaling percentages.</small>
+        </a>
+        <a class="tool-link" href="/arcamera/stl-filament-calculator/">
+          <span>3D Printing</span>
+          <strong>STL Filament Calculator</strong>
+          <small>Estimate PLA, PETG, or resin mass, spool cost, and mesh volume from any local STL.</small>
+        </a>
+      </div>
+    </section>
 
     <footer>
       <a href="/arcamera/dragon/">Living AR Dragon Showcase</a>
@@ -175,13 +1601,304 @@
       <a href="/arcamera/3d-model-scale-converter/">3D Model Scale &amp; Miniature Converter</a>
       <a href="/arcamera/glb-obj-stl-viewer/">GLB / STL / OBJ AR Readiness Checker</a>
       <a href="/willitfit/">Will It Fit Calculator</a>
+      <a href="https://sceneview.github.io/">SceneView SDK</a>
       <a href="https://github.com/sceneview/sceneview">Built with SceneView (Apache 2.0)</a>
       <a href="/arcamera/privacy/">Privacy</a>
     </footer>
-  </div>
+  </main>
 
   <script>
   (function () {
+    /* ---------------------------------------------------------------------
+     * 0. Theme Toggle (Synced with thomasgorisse.github.io)
+     * --------------------------------------------------------------------- */
+    var root = document.documentElement;
+    var themeToggle = document.querySelector('.theme-toggle');
+    var themeMeta = document.getElementById('theme-color-meta');
+
+    function syncTheme() {
+      var dark = root.dataset.theme !== 'light';
+      if (themeToggle) {
+        themeToggle.setAttribute('aria-pressed', String(dark));
+        themeToggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+      }
+      if (themeMeta) {
+        themeMeta.setAttribute('content', dark ? '#090B10' : '#F7F9FC');
+      }
+    }
+    if (themeToggle) {
+      themeToggle.addEventListener('click', function () {
+        root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+        syncTheme();
+        draw3D();
+      });
+    }
+    syncTheme();
+
+    /* ---------------------------------------------------------------------
+     * 1. Interactive "Studio Relight" 5-Mood Switcher (ARMV 3.7 #381 + #382)
+     * --------------------------------------------------------------------- */
+    var MOODS = {
+      'real-room': {
+        label: 'Real Room',
+        hud: 'Real Room · 5400K ARCore HDR',
+        telemetry: 'Key 5400K · Room IBL 1.0× · Ground Shadow Soft',
+        caption: '<strong>Real Room:</strong> Matches your live ARCore Environmental HDR lighting so placed models blend seamlessly with your floor and room reflections.',
+        accent: '#34D399',
+        glowA: 'rgba(52, 211, 153, 0.22)',
+        glowB: 'rgba(56, 189, 248, 0.18)',
+        rim: 'rgba(56, 189, 248, 0.40)',
+        spot: 'radial-gradient(62% 54% at 50% 10%, rgba(255, 255, 255, 0.10), transparent 72%)',
+        filter: 'brightness(1.00) contrast(1.02) saturate(1.02)',
+        wireDark: '#7EB3FF',
+        wireLight: '#0EA5E9'
+      },
+      'golden-hour': {
+        label: 'Golden Hour',
+        hud: 'Golden Hour · 3200K Sunset Rim',
+        telemetry: 'Key 3200K Low Sun · Warm Fill 1.35× · Amber Rim',
+        caption: '<strong>Golden Hour:</strong> Low-angle 3200K sunset directional light with warm specular highlights and rich amber floor bounce.',
+        accent: '#FBBF24',
+        glowA: 'rgba(251, 191, 36, 0.30)',
+        glowB: 'rgba(249, 115, 22, 0.26)',
+        rim: 'rgba(251, 146, 60, 0.56)',
+        spot: 'radial-gradient(75% 65% at 14% 20%, rgba(251, 191, 36, 0.28), rgba(249, 115, 22, 0.10) 45%, transparent 74%)',
+        filter: 'brightness(1.05) contrast(1.07) saturate(1.24) sepia(0.16)',
+        wireDark: '#FBBF24',
+        wireLight: '#D97706'
+      },
+      'gallery-spotlight': {
+        label: 'Gallery Spotlight',
+        hud: 'Gallery Spotlight · 4400K Overhead',
+        telemetry: 'Zenith Spot 4400K · Ambient 0.45× · Deep Shadow',
+        caption: '<strong>Gallery Spotlight:</strong> High-contrast museum overhead cone that sculpts fine mesh normals and deepens contact shadows.',
+        accent: '#F8FAFC',
+        glowA: 'rgba(248, 250, 252, 0.20)',
+        glowB: 'rgba(148, 163, 184, 0.14)',
+        rim: 'rgba(226, 232, 240, 0.45)',
+        spot: 'radial-gradient(46% 78% at 50% 0%, rgba(255, 255, 255, 0.30), rgba(148, 163, 184, 0.06) 54%, transparent 76%)',
+        filter: 'brightness(0.95) contrast(1.19) saturate(0.92)',
+        wireDark: '#E2E8F0',
+        wireLight: '#334155'
+      },
+      'neon-rim': {
+        label: 'Neon Rim',
+        hud: 'Neon Rim · Cyan × Magenta Key',
+        telemetry: 'Dual Rim 190°/310° · Studio Dark · Specular Pop',
+        caption: '<strong>Neon Rim:</strong> Cyber dual-tone cyan and magenta edge lights that pop silhouettes and metallic roughness on dark scenes.',
+        accent: '#22D3EE',
+        glowA: 'rgba(34, 211, 238, 0.30)',
+        glowB: 'rgba(232, 121, 249, 0.28)',
+        rim: 'rgba(192, 132, 252, 0.62)',
+        spot: 'radial-gradient(60% 60% at 8% 30%, rgba(34, 211, 238, 0.26), transparent 62%), radial-gradient(60% 60% at 92% 72%, rgba(232, 121, 249, 0.26), transparent 62%)',
+        filter: 'brightness(1.03) contrast(1.12) saturate(1.36) hue-rotate(-8deg)',
+        wireDark: '#22D3EE',
+        wireLight: '#7C3AED'
+      },
+      'soft-daylight': {
+        label: 'Soft Daylight',
+        hud: 'Soft Daylight · 6500K Softbox',
+        telemetry: 'Diffused 6500K · Shadow Fill +0.4 EV · Clean Color',
+        caption: '<strong>Soft Daylight:</strong> Even 6500K overcast studio softbox for true-color furniture inspection without harsh shadows.',
+        accent: '#60A5FA',
+        glowA: 'rgba(96, 165, 250, 0.26)',
+        glowB: 'rgba(186, 230, 253, 0.22)',
+        rim: 'rgba(125, 211, 252, 0.50)',
+        spot: 'radial-gradient(85% 65% at 50% 18%, rgba(224, 242, 254, 0.26), transparent 72%)',
+        filter: 'brightness(1.09) contrast(0.97) saturate(1.04)',
+        wireDark: '#93C5FD',
+        wireLight: '#0284C7'
+      }
+    };
+
+    var activeMoodKey = 'real-room';
+    function applyMood(key) {
+      var m = MOODS[key] || MOODS['real-room'];
+      activeMoodKey = key;
+      root.style.setProperty('--mood-accent', m.accent);
+      root.style.setProperty('--mood-glow-a', m.glowA);
+      root.style.setProperty('--mood-glow-b', m.glowB);
+      root.style.setProperty('--mood-rim', m.rim);
+      root.style.setProperty('--mood-spot', m.spot);
+      root.style.setProperty('--mood-filter', m.filter);
+
+      var hudText = document.getElementById('relight-hud-text');
+      var telemetry = document.getElementById('relight-telemetry');
+      var caption = document.getElementById('relight-caption');
+      var dockMood = document.getElementById('dock-mood-pill');
+      if (hudText) hudText.textContent = m.hud;
+      if (telemetry) telemetry.textContent = m.telemetry;
+      if (caption) caption.innerHTML = m.caption;
+      if (dockMood) dockMood.textContent = m.label;
+
+      document.querySelectorAll('.mood-chip').forEach(function (btn) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.mood === key));
+      });
+      draw3D();
+    }
+
+    document.querySelectorAll('.mood-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () { applyMood(btn.dataset.mood); });
+    });
+
+    /* AR Video Clip Switcher (dragon-hero.mp4 <-> dragon-showcase.mp4) */
+    var arVideo = document.getElementById('ar-hero-video');
+    var clipBtn = document.getElementById('clip-switch-btn');
+    var clipStatus = document.getElementById('clip-status');
+    var usingShowcase = false;
+    if (clipBtn && arVideo) {
+      clipBtn.addEventListener('click', function () {
+        usingShowcase = !usingShowcase;
+        arVideo.src = usingShowcase ? '/arcamera/dragon-showcase.mp4' : '/arcamera/dragon-hero.mp4';
+        arVideo.play().catch(function () {});
+        clipBtn.setAttribute('aria-pressed', String(usingShowcase));
+        clipBtn.textContent = usingShowcase ? 'Hero Clip' : 'Showcase Clip';
+        if (clipStatus) {
+          clipStatus.textContent = usingShowcase ? 'Full AR living room showcase clip' : 'Live AR floor anchor capture';
+        }
+      });
+    }
+
+    /* ---------------------------------------------------------------------
+     * 2. Interactive "Real Scale 1:1" Dimension Preview Card
+     * --------------------------------------------------------------------- */
+    var REAL_PRESETS = {
+      armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.46 },
+      dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200, fakeFactor: 0.62 },
+      table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.38 },
+      figurine: { name: 'Desk Figurine Print', w: 11, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30, fakeFactor: 2.15 }
+    };
+    var rsPresetKey = 'armchair';
+    var rsMode = 'real';
+
+    function renderRealScaleCard() {
+      var p = REAL_PRESETS[rsPresetKey] || REAL_PRESETS.armchair;
+      var isReal = rsMode === 'real';
+      var dispW = isReal ? p.w : Math.round(p.w * p.fakeFactor);
+      var dispD = isReal ? p.d : Math.round(p.d * p.fakeFactor);
+      var dispH = isReal ? p.h : Math.round(p.h * p.fakeFactor);
+
+      var pill = document.getElementById('rs-status-pill');
+      var gridLabel = document.getElementById('rs-grid-label');
+      var rsLabel = document.getElementById('rs-label');
+      var rsDims = document.getElementById('rs-dims');
+      var rsImp = document.getElementById('rs-imperial');
+      var rsBullets = document.getElementById('rs-bullets');
+
+      if (pill) {
+        pill.className = 'scale-status-pill ' + (isReal ? 'is-real' : 'is-fake');
+        pill.textContent = isReal
+          ? '● 1:1 LOCKED · ARCore Metric Floor'
+          : '▲ UNCALIBRATED · ' + Math.round(p.fakeFactor * 100) + '% Pinch-Zoom Drift';
+      }
+      if (gridLabel) {
+        gridLabel.textContent = isReal
+          ? p.refLabel + ' · True metric ±1.5 cm'
+          : 'No floor plane lock · Arbitrary screen size';
+      }
+      if (rsLabel) {
+        rsLabel.textContent = isReal
+          ? p.name + ' — Verified W × D × H'
+          : p.name + ' — Generic Viewer Guess';
+      }
+      if (rsDims) {
+        rsDims.textContent = isReal
+          ? p.w + ' × ' + p.d + ' × ' + p.h + ' cm'
+          : '~' + dispW + ' × ' + dispD + ' × ' + dispH + ' cm?';
+        rsDims.style.color = isReal ? '' : 'var(--rose)';
+      }
+      if (rsImp) {
+        var wi = (dispW / 2.54).toFixed(1);
+        var di = (dispD / 2.54).toFixed(1);
+        var hi = (dispH / 2.54).toFixed(1);
+        var area = ((dispW * dispD) / 10000).toFixed(2);
+        rsImp.textContent = isReal
+          ? wi + ' × ' + di + ' × ' + hi + ' in · Floor footprint ' + area + ' m²'
+          : 'Off by ' + Math.abs(Math.round((p.fakeFactor - 1) * 100)) + '% — cannot verify rug, desk, or doorway fit';
+      }
+      if (rsBullets) {
+        rsBullets.innerHTML = isReal
+          ? '<li><span class="cmp-dot" style="background:var(--emerald);"></span><span><b>Locked 1:1 physical units:</b> Reads glTF meter bounds directly onto detected floor planes.</span></li>' +
+            '<li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H laser check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>' +
+            '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded Filament shadows:</b> Real contact occlusion instead of floating sticker overlays.</span></li>'
+          : '<li><span class="cmp-dot" style="background:var(--rose);"></span><span><b>Pinch-to-zoom scale drift:</b> Users accidentally resize models 40–200% off true size.</span></li>' +
+            '<li><span class="cmp-dot" style="background:var(--rose);"></span><span><b>No W × D × H footprint:</b> Cannot tell whether furniture actually fits your floor space.</span></li>' +
+            '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Floating sticker effect:</b> Missing calibrated plane shadows make distance unreadable.</span></li>';
+      }
+
+      /* Draw crisp SVG room-scale schematic */
+      var svg = document.getElementById('scale-compare-svg');
+      if (!svg) return;
+      var maxDim = Math.max(p.refCm, p.w, p.h, dispW, dispH, 1);
+      var floorY = 152;
+      var refPx = Math.min(440, Math.max(180, (p.refCm / maxDim) * 380));
+      var refX = 270 - refPx / 2;
+
+      var trueW = Math.max(26, (p.w / maxDim) * 380);
+      var trueH = Math.max(26, (p.h / maxDim) * 108);
+      var curW = Math.min(460, Math.max(24, (dispW / maxDim) * 380));
+      var curH = Math.min(118, Math.max(24, (dispH / maxDim) * 108));
+      var curX = 270 - curW / 2;
+      var floatOffset = isReal ? 0 : 14;
+      var curY = floorY - curH - floatOffset;
+
+      var strokeCol = isReal ? '#34D399' : '#FB7185';
+      var fillCol = isReal ? 'rgba(52,211,153,0.18)' : 'rgba(251,113,133,0.16)';
+      var ghostHtml = !isReal
+        ? '<rect x="' + (270 - trueW / 2) + '" y="' + (floorY - trueH) + '" width="' + trueW + '" height="' + trueH + '" rx="6" fill="none" stroke="rgba(52,211,153,0.55)" stroke-dasharray="5 4" stroke-width="1.5"/>' +
+          '<text x="270" y="' + (floorY - trueH - 5) + '" text-anchor="middle" fill="#34D399" font-size="10" font-family="ui-monospace,monospace">True 1:1 (' + p.w + '×' + p.h + ' cm)</text>'
+        : '';
+
+      svg.innerHTML =
+        '<defs>' +
+          '<linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="0">' +
+            '<stop offset="0%" stop-color="rgba(56,189,248,0.06)"/>' +
+            '<stop offset="50%" stop-color="rgba(56,189,248,0.22)"/>' +
+            '<stop offset="100%" stop-color="rgba(56,189,248,0.06)"/>' +
+          '</linearGradient>' +
+        '</defs>' +
+        '<rect x="' + refX + '" y="' + floorY + '" width="' + refPx + '" height="8" rx="4" fill="url(#floorGrad)" stroke="rgba(148,163,184,0.35)" stroke-width="1"/>' +
+        '<text x="270" y="177" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">Calibrated reference: ' + p.refLabel + '</text>' +
+        (isReal
+          ? '<ellipse cx="270" cy="' + (floorY + 2) + '" rx="' + (curW * 0.52) + '" ry="6" fill="rgba(0,0,0,0.58)"/>'
+          : '<ellipse cx="270" cy="' + (floorY + 2) + '" rx="' + (curW * 0.25) + '" ry="3" fill="rgba(251,113,133,0.18)"/>') +
+        ghostHtml +
+        '<rect x="' + curX + '" y="' + curY + '" width="' + curW + '" height="' + curH + '" rx="8" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
+        '<line x1="' + curX + '" y1="' + (curY - 10) + '" x2="' + (curX + curW) + '" y2="' + (curY - 10) + '" stroke="' + strokeCol + '" stroke-width="1.2" stroke-opacity="0.8"/>' +
+        '<text x="270" y="' + Math.max(15, curY - 15) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="11" font-weight="700" font-family="ui-monospace,monospace">' +
+          (isReal ? 'W ' + p.w + ' cm × D ' + p.d + ' cm' : 'Drifted ~' + dispW + ' cm wide (no scale lock)') +
+        '</text>' +
+        '<text x="' + Math.min(520, curX + curW + 10) + '" y="' + (curY + curH / 2 + 4) + '" fill="#E2E8F0" font-size="10.5" font-family="ui-monospace,monospace">' +
+          'H ' + dispH + ' cm' +
+        '</text>' +
+        '<text x="270" y="' + (curY + curH / 2 + 4) + '" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">' +
+          (isReal ? '1:1' : Math.round(p.fakeFactor * 100) + '%') +
+        '</text>';
+    }
+
+    document.querySelectorAll('[data-rs]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        rsPresetKey = btn.dataset.rs;
+        document.querySelectorAll('[data-rs]').forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        renderRealScaleCard();
+      });
+    });
+    document.querySelectorAll('[data-scale-mode]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        rsMode = btn.dataset.scaleMode;
+        document.querySelectorAll('[data-scale-mode]').forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        renderRealScaleCard();
+      });
+    });
+
+    /* ---------------------------------------------------------------------
+     * 3. Local STL / OBJ / GLB Real-Size Inspector (100% Client-Side)
+     * --------------------------------------------------------------------- */
     var fileUnit = 'mm';
     var bedMm = 220;
     var current = { name: '', rawMin: [0,0,0], rawMax: [110,150,95], tris: 0, rawVol: 0, exactVol: false, edges: [] };
@@ -270,7 +1987,7 @@
         }
       });
       fileUnit = (max[0] - min[0]) < 10 ? 'm' : 'mm';
-      return { name: name, rawMin: min, rawMax: max, tris: tris, edges: edges };
+      return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: 0, exactVol: false, edges: edges };
     }
 
     function parseGLB(buf, name) {
@@ -300,7 +2017,9 @@
 
     function updateInfo() {
       document.getElementById('model-name').textContent = current.name;
-      document.querySelectorAll('.seg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.u === fileUnit)); });
+      document.querySelectorAll('#unit-seg button[data-u]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.u === fileUnit));
+      });
       var dx = toMm(current.rawMax[0] - current.rawMin[0]);
       var dy = toMm(current.rawMax[1] - current.rawMin[1]);
       var dz = toMm(current.rawMax[2] - current.rawMin[2]);
@@ -318,7 +2037,7 @@
         'Triangles: ' + current.tris.toLocaleString() +
         ' · ' + (current.exactVol ? 'Mesh vol: ' + Math.round(volCm3) + ' cm³' : 'Est. vol: ~' + Math.round(volCm3) + ' cm³') +
         ' · Est. PLA (15% infill): ~' + plaGrams + ' g' +
-        ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits' : 'Needs scaling or splitting');
+        ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits ✓' : 'Needs scaling or splitting');
 
       var canMm = 122, maxH = Math.max(dy, canMm, 1);
       var canPx = Math.max(14, (canMm / maxH) * 76);
@@ -328,28 +2047,52 @@
         '<line x1="20" y1="92" x2="320" y2="92" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
         '<rect x="65" y="' + (92 - canPx) + '" width="34" height="' + canPx + '" rx="5" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-opacity=".5"/>' +
         '<text x="82" y="106" text-anchor="middle" fill="currentColor" font-size="10" opacity=".7">Soda can (122 mm)</text>' +
-        '<rect x="' + (225 - modW / 2) + '" y="' + (92 - modPx) + '" width="' + modW + '" height="' + modPx + '" rx="5" fill="rgba(14,165,233,.25)" stroke="#0ea5e9" stroke-width="2"/>' +
+        '<rect x="' + (225 - modW / 2) + '" y="' + (92 - modPx) + '" width="' + modW + '" height="' + modPx + '" rx="5" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="2"/>' +
         '<text x="225" y="106" text-anchor="middle" fill="currentColor" font-size="10" opacity=".85">Your model (' + Math.round(dy) + ' mm tall)</text>';
     }
 
     function draw3D() {
-      var cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+      var cv = document.getElementById('cv');
+      if (!cv) return;
+      var ctx = cv.getContext('2d');
       var w = cv.width, h = cv.height;
       ctx.clearRect(0, 0, w, h);
+
       var cx = (current.rawMin[0] + current.rawMax[0]) / 2;
       var cy = (current.rawMin[1] + current.rawMax[1]) / 2;
       var cz = (current.rawMin[2] + current.rawMax[2]) / 2;
       var span = Math.max(current.rawMax[0]-current.rawMin[0], current.rawMax[1]-current.rawMin[1], current.rawMax[2]-current.rawMin[2], 1e-4);
-      var sc = Math.min(w, h) * 0.56 / span;
+      var sc = Math.min(w, h) * 0.55 / span;
       var cyaw = Math.cos(yaw), syaw = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+
       function proj(p) {
         var x = p[0] - cx, y = p[1] - cy, z = p[2] - cz;
         var x1 = x * cyaw - z * syaw, z1 = x * syaw + z * cyaw;
         var y2 = y * cp - z1 * sp;
         return [w / 2 + x1 * sc, h / 2 - y2 * sc];
       }
-      ctx.strokeStyle = matchMedia('(prefers-color-scheme: dark)').matches ? '#7eb3ff' : '#005bc1';
-      ctx.lineWidth = 1.4;
+
+      /* Subtle studio floor grid */
+      var floorY = current.rawMin[1];
+      var gHalf = span * 0.72;
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      for (var gi = -3; gi <= 3; gi++) {
+        var off = (gi / 3) * gHalf;
+        var ga = proj([cx + off, floorY, cz - gHalf]);
+        var gb = proj([cx + off, floorY, cz + gHalf]);
+        ctx.moveTo(ga[0], ga[1]); ctx.lineTo(gb[0], gb[1]);
+        var gc = proj([cx - gHalf, floorY, cz + off]);
+        var gd = proj([cx + gHalf, floorY, cz + off]);
+        ctx.moveTo(gc[0], gc[1]); ctx.lineTo(gd[0], gd[1]);
+      }
+      ctx.stroke();
+
+      /* Wireframe tinted with active Studio Relight accent */
+      var mood = MOODS[activeMoodKey] || MOODS['real-room'];
+      ctx.strokeStyle = mood.wireDark;
+      ctx.lineWidth = 1.6;
       ctx.beginPath();
       current.edges.forEach(function (e) {
         var a = proj(e[0]), b = proj(e[1]);
@@ -361,7 +2104,9 @@
     function loadSample(key) {
       current = SAMPLES[key];
       fileUnit = 'mm';
-      document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.sample === key)); });
+      document.querySelectorAll('[data-sample]').forEach(function (c) {
+        c.setAttribute('aria-pressed', String(c.dataset.sample === key));
+      });
       updateInfo(); draw3D();
     }
 
@@ -375,7 +2120,7 @@
           else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
           else if (ext === 'glb') current = parseGLB(reader.result, f.name);
           else { alert('Supported formats: .stl, .obj, .glb'); return; }
-          document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+          document.querySelectorAll('[data-sample]').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
           updateInfo(); draw3D();
         } catch (err) { alert('Could not parse file: ' + err.message); }
       };
@@ -388,8 +2133,8 @@
     drop.ondragleave = function () { drop.classList.remove('drag'); };
     drop.ondrop = function (e) { e.preventDefault(); drop.classList.remove('drag'); handleFile(e.dataTransfer.files[0]); };
 
-    document.querySelectorAll('.chip').forEach(function (c) { c.onclick = function () { loadSample(c.dataset.sample); }; });
-    document.querySelectorAll('[data-u]').forEach(function (b) { b.onclick = function () { fileUnit = b.dataset.u; updateInfo(); }; });
+    document.querySelectorAll('[data-sample]').forEach(function (c) { c.onclick = function () { loadSample(c.dataset.sample); }; });
+    document.querySelectorAll('#unit-seg button[data-u]').forEach(function (b) { b.onclick = function () { fileUnit = b.dataset.u; updateInfo(); }; });
     document.querySelectorAll('#bed-seg button').forEach(function (b) {
       b.onclick = function () {
         bedMm = parseInt(b.dataset.bed, 10);
@@ -402,7 +2147,10 @@
     cv.onpointerdown = function (e) { dragging = true; lx = e.clientX; ly = e.clientY; cv.setPointerCapture(e.pointerId); };
     cv.onpointermove = function (e) { if (!dragging) return; yaw += (e.clientX - lx) * 0.01; pitch = Math.max(-1.2, Math.min(1.2, pitch + (e.clientY - ly) * 0.01)); lx = e.clientX; ly = e.clientY; draw3D(); };
     cv.onpointerup = function () { dragging = false; };
+    cv.onpointercancel = function () { dragging = false; };
 
+    applyMood('real-room');
+    renderRealScaleCard();
     loadSample('benchy');
   })();
   </script>
