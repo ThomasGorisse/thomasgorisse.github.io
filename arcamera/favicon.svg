@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <radialGradient id="armv-glow" cx="50%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0D0E12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="armv-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="armv-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#DDD6C7"/>
+    </linearGradient>
+    <linearGradient id="armv-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B8B2A6"/>
+      <stop offset="100%" stop-color="#78716C"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="#0D0E12"/>
+  <rect width="108" height="108" fill="url(#armv-glow)"/>
+  <!-- AR Viewfinder Corner Brackets inside r=33 safe zone -->
+  <g fill="none" stroke="#F59E0B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <path d="M27,37 V29 A3,3 0 0 1 30,26 H38"/>
+    <path d="M70,26 H78 A3,3 0 0 1 81,29 V37"/>
+    <path d="M81,71 V79 A3,3 0 0 1 78,82 H70"/>
+    <path d="M38,82 H30 A3,3 0 0 1 27,79 V71"/>
+  </g>
+  <!-- Centered Isometric Prism scaled cleanly inside viewfinder -->
+  <g transform="translate(54, 54) scale(0.72) translate(-54, -52.5)">
+    <polygon points="54,24.5 77,37.8 54,51.1 31,37.8" fill="url(#armv-top)"/>
+    <polygon points="29.7,40.3 52.7,53.6 52.7,80.2 29.7,66.9" fill="url(#armv-left)"/>
+    <polygon points="78.3,40.3 78.3,66.9 55.3,80.2 55.3,53.6" fill="url(#armv-right)"/>
+  </g>
+</svg>

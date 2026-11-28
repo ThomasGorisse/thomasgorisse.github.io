@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="wif-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="wif-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="wif-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <!-- Dieter Rams Warm Stone Paper -->
+  <rect width="108" height="108" fill="#F4F3EF"/>
+  <!-- Architectural Clearance Portal / Doorway Archway -->
+  <path d="M29,82 V33 A6,6 0 0 1 35,27 H73 A6,6 0 0 1 79,33 V82" fill="none" stroke="#141517" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Calibrated floor threshold line -->
+  <line x1="24" y1="82" x2="84" y2="82" stroke="#141517" stroke-width="2.4" stroke-linecap="round" opacity="0.28"/>
+  <!-- Precision Vermilion Isometric Prism clearing inside the portal -->
+  <g transform="translate(54, 58) scale(0.64) translate(-54, -52.5)">
+    <polygon points="54,24.5 77,37.8 54,51.1 31,37.8" fill="url(#wif-top)"/>
+    <polygon points="29.7,40.3 52.7,53.6 52.7,80.2 29.7,66.9" fill="url(#wif-left)"/>
+    <polygon points="78.3,40.3 78.3,66.9 55.3,80.2 55.3,53.6" fill="url(#wif-right)"/>
+  </g>
+</svg>
