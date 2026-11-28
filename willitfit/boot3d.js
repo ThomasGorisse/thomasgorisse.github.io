@@ -1,0 +1,1802 @@
+/* ============================================================================
+ * Will It Fit — Live Interactive 3D Car Boot & Doorway Simulator
+ * Pure HTML5 Canvas 3D engine · 60fps · Zero external dependencies
+ * ============================================================================ */
+(function () {
+  'use strict';
+
+  var PKG = 'com.gorisse.thomas.willitfit';
+  var CM_PER_IN = 2.54;
+
+  // 20 popular real-world vehicles (cm)
+  // ow: opening width, oh: opening height, lUp: seats-up length, lDown: seats-down length,
+  // w: interior width (between arches), h: interior ceiling height
+  var CARS = [
+    { id: 'modely',      name: 'Tesla Model Y',        cat: 'SUV',    body: 'suv',    ow: 109, oh: 74, lUp: 108, lDown: 192, w: 105, h: 78 },
+    { id: 'p308sw',      name: 'Peugeot 308 SW',       cat: 'Estate', body: 'wagon',  ow: 105, oh: 72, lUp: 106, lDown: 185, w: 104, h: 77 },
+    { id: 'p2008',       name: 'Peugeot 2008',         cat: 'SUV',    body: 'suv',    ow: 101, oh: 73, lUp: 78,  lDown: 152, w: 100, h: 78 },
+    { id: 'p3008',       name: 'Peugeot 3008',         cat: 'SUV',    body: 'suv',    ow: 106, oh: 76, lUp: 91,  lDown: 172, w: 105, h: 80 },
+    { id: 'clio',        name: 'Renault Clio',         cat: 'Hatch',  body: 'hatch',  ow: 96,  oh: 67, lUp: 72,  lDown: 142, w: 98,  h: 70 },
+    { id: 'captur',      name: 'Renault Captur',       cat: 'SUV',    body: 'suv',    ow: 100, oh: 71, lUp: 79,  lDown: 151, w: 99,  h: 76 },
+    { id: 'kangoo',      name: 'Renault Kangoo',       cat: 'Van',    body: 'van',    ow: 118, oh: 112, lUp: 103, lDown: 188, w: 119, h: 115 },
+    { id: 'golf',        name: 'VW Golf',              cat: 'Hatch',  body: 'hatch',  ow: 102, oh: 71, lUp: 80,  lDown: 158, w: 100, h: 74 },
+    { id: 'tiguan',      name: 'VW Tiguan',            cat: 'SUV',    body: 'suv',    ow: 108, oh: 78, lUp: 94,  lDown: 176, w: 105, h: 82 },
+    { id: 'model3',      name: 'Tesla Model 3',        cat: 'Sedan',  body: 'sedan',  ow: 96,  oh: 48, lUp: 105, lDown: 182, w: 100, h: 52 },
+    { id: 'duster',      name: 'Dacia Duster',         cat: 'SUV',    body: 'suv',    ow: 103, oh: 76, lUp: 86,  lDown: 165, w: 100, h: 80 },
+    { id: 'yaris',       name: 'Toyota Yaris',         cat: 'Hatch',  body: 'hatch',  ow: 94,  oh: 65, lUp: 66,  lDown: 136, w: 95,  h: 68 },
+    { id: 'rav4',        name: 'Toyota RAV4',          cat: 'SUV',    body: 'suv',    ow: 110, oh: 79, lUp: 102, lDown: 180, w: 108, h: 84 },
+    { id: 'berlingo',    name: 'Citroën Berlingo',     cat: 'Van',    body: 'van',    ow: 119, oh: 114, lUp: 100, lDown: 188, w: 120, h: 117 },
+    { id: 'x1',          name: 'BMW X1',               cat: 'SUV',    body: 'suv',    ow: 104, oh: 74, lUp: 88,  lDown: 168, w: 102, h: 77 },
+    { id: 'octavia',     name: 'Skoda Octavia Combi',  cat: 'Estate', body: 'wagon',  ow: 107, oh: 75, lUp: 108, lDown: 190, w: 101, h: 80 },
+    { id: 'f150',        name: 'Ford F-150',           cat: 'Pickup', body: 'pickup', ow: 154, oh: 120, lUp: 168, lDown: 215, w: 128, h: 120 },
+    { id: 'crv',         name: 'Honda CR-V',           cat: 'SUV',    body: 'suv',    ow: 112, oh: 82, lUp: 98,  lDown: 184, w: 107, h: 86 },
+    { id: 'tucson',      name: 'Hyundai Tucson',       cat: 'SUV',    body: 'suv',    ow: 107, oh: 77, lUp: 92,  lDown: 174, w: 104, h: 80 },
+    { id: 'van6m3',      name: 'Small Rental Van 6 m³',cat: 'Van',    body: 'van',    ow: 142, oh: 138, lUp: 245, lDown: 255, w: 162, h: 140 }
+  ];
+
+  // Doorway presets for 3D Doorway mode
+  var DOORS = [
+    { id: 'std80',  name: 'Standard Interior (80×200)', w: 80,  h: 200 },
+    { id: 'narrow', name: 'Narrow Interior (72×200)',   w: 72,  h: 200 },
+    { id: 'entry',  name: 'Front Entry Door (90×205)',  w: 90,  h: 205 },
+    { id: 'double', name: 'Double Door (140×210)',      w: 140, h: 210 }
+  ];
+
+  // Quick 1-click item presets
+  var ITEMS = [
+    { id: 'tv65',     name: 'Sony 65" TV Box',        dimsLabel: '158×96×19 cm', w: 158, d: 19, h: 96,  kind: 'box' },
+    { id: 'billy',    name: 'IKEA BILLY',             dimsLabel: '206×30×13 cm', w: 206, d: 30, h: 13,  kind: 'flatpack' },
+    { id: 'kallax',   name: 'IKEA KALLAX 4×4',        dimsLabel: '150×41×28 cm', w: 150, d: 41, h: 28,  kind: 'flatpack' },
+    { id: 'washer',   name: 'Washing Machine',        dimsLabel: '60×60×85 cm',  w: 60,  d: 60, h: 85,  kind: 'appliance' },
+    { id: 'sofa3',    name: '3-Seat Sofa',            dimsLabel: '220×90×85 cm', w: 220, d: 90, h: 85,  kind: 'sofa' },
+    { id: 'mattress', name: 'Mattress 160×200 rolled',dimsLabel: '165×42×42 cm', w: 165, d: 42, h: 42,  kind: 'roll' }
+  ];
+
+  var CARRIES = [
+    { id: 'UPRIGHT',              label: 'upright',                   upright: true,  across: 'w', up: 'h', along: 'd' },
+    { id: 'UPRIGHT_SIDEWAYS',     label: 'upright, turned sideways',  upright: true,  across: 'd', up: 'h', along: 'w' },
+    { id: 'ON_ITS_SIDE',          label: 'on its side',               upright: false, across: 'h', up: 'w', along: 'd' },
+    { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'on its side, lengthwise',   upright: false, across: 'd', up: 'w', along: 'h' },
+    { id: 'ON_ITS_BACK',          label: 'flat on its back',          upright: false, across: 'w', up: 'd', along: 'h' },
+    { id: 'ON_ITS_BACK_SIDEWAYS', label: 'flat, lengthwise',          upright: false, across: 'h', up: 'd', along: 'w' }
+  ];
+
+  // Simulator state
+  var state = {
+    mode: 'boot',          // 'boot' | 'door'
+    unit: /en-US/i.test(navigator.language || '') ? 'in' : 'cm',
+    carId: 'modely',
+    doorId: 'std80',
+    door: { w: 80, h: 200 },
+    seatsDown: true,
+    itemId: 'tv65',
+    itemName: 'Sony 65" TV Box',
+    itemKind: 'box',
+    obj: { w: 158, d: 19, h: 96 },
+    tailgateOpen: true,
+    loadedIn: true,
+    manualCarryIdx: null,  // null = auto optimal
+    verdict: null
+  };
+
+  // Animated values for butter-smooth 60fps transitions
+  var anim = {
+    yaw: -0.62,
+    targetYaw: -0.62,
+    pitch: 0.34,
+    targetPitch: 0.34,
+    dist: 485,
+    targetDist: 485,
+    velYaw: 0,
+    velPitch: 0,
+    seatFold: 1,         // 0 = up, 1 = down
+    tailgate: 1,         // 0 = closed, 1 = open
+    slide: 1,            // 0 = pulled out behind, 1 = slid inside
+    curL: 192,
+    curW: 105,
+    curH: 78,
+    curOW: 109,
+    curOH: 74,
+    curBoxX: 96,
+    curBoxY: 19,
+    curBoxZ: 158,
+    curBoxAngle: 0,
+    time: 0
+  };
+
+  // DOM handles
+  var canvas, ctx;
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var cw = 640, ch = 420;
+  var dragging = false, lastX = 0, lastY = 0;
+
+  // Helpers
+  function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function getCar() {
+    for (var i = 0; i < CARS.length; i++) if (CARS[i].id === state.carId) return CARS[i];
+    return CARS[0];
+  }
+  function toDisp(cm) {
+    var v = state.unit === 'in' ? cm / CM_PER_IN : cm;
+    return Math.round(v * 10) / 10;
+  }
+  function fmtUnit(cm) {
+    var v = Math.abs(state.unit === 'in' ? cm / CM_PER_IN : cm);
+    var r = v === 0 ? 0 : Math.max(0.1, Math.round(v * 10) / 10);
+    return r + ' ' + state.unit;
+  }
+  function fmtShort(cm) {
+    var v = Math.abs(state.unit === 'in' ? cm / CM_PER_IN : cm);
+    return (Math.round(v * 10) / 10) + state.unit;
+  }
+
+  // =========================================================================
+  // Fit Verdict Engine (Boot + Diagonal Check + Doorway)
+  // =========================================================================
+  function evalBootOrientation(o, car, seatsDown, carry, ord) {
+    var activeL = seatsDown ? car.lDown : car.lUp;
+    var across = o[carry.across];
+    var up = o[carry.up];
+    var along = o[carry.along];
+
+    var gOW = car.ow - across;
+    var gOH = car.oh - up;
+    var gW  = car.w - across;
+    var gH  = car.h - up;
+    var gL  = activeL - along;
+
+    var gaps = [
+      { key: 'length', label: 'boot length', gap: gL },
+      { key: 'width',  label: 'boot width',  gap: Math.min(gOW, gW) },
+      { key: 'height', label: 'boot height', gap: Math.min(gOH, gH) }
+    ];
+    gaps.sort(function (a, b) { return a.gap - b.gap; });
+    var minGap = gaps[0].gap;
+    var fitsStraight = minGap >= 0;
+
+    // Check 2D floor diagonal if height fits and straight fails on length
+    var diagonal = false;
+    var diagDeg = 0;
+    var diagMargin = minGap;
+    if (!fitsStraight && Math.min(gOH, gH) >= 0) {
+      var bestDiag = -Infinity;
+      var bestAngle = 0;
+      for (var deg = 3; deg <= 45; deg += 1) {
+        var rad = deg * Math.PI / 180;
+        var s = Math.sin(rad), c = Math.cos(rad);
+        var projW = across * c + along * s;
+        var projL = across * s + along * c;
+        // Must clear interior width, opening width (when loading at slight angle), and length
+        var m = Math.min(car.w - projW, car.ow - across, activeL - projL, car.oh - up, car.h - up);
+        if (m > bestDiag) { bestDiag = m; bestAngle = deg; }
+      }
+      if (bestDiag >= 0) {
+        diagonal = true;
+        diagDeg = bestAngle;
+        diagMargin = bestDiag;
+      }
+    }
+
+    var fits = fitsStraight || diagonal;
+    var margin = diagonal ? diagMargin : minGap;
+    var shortfall = Math.min(gL, 0) + Math.min(Math.min(gOW, gW), 0) + Math.min(Math.min(gOH, gH), 0);
+
+    return {
+      fits: fits,
+      fitsStraight: fitsStraight,
+      diagonal: diagonal,
+      diagDeg: diagDeg,
+      carry: carry,
+      ord: ord,
+      across: across,
+      up: up,
+      along: along,
+      margin: margin,
+      limitKey: gaps[0].key,
+      limitLabel: gaps[0].label,
+      gOW: gOW, gOH: gOH, gW: gW, gH: gH, gL: gL,
+      shortfall: shortfall,
+      activeL: activeL
+    };
+  }
+
+  function evaluateBoot(o, car, seatsDown) {
+    var all = CARRIES.map(function (c, i) { return evalBootOrientation(o, car, seatsDown, c, i); });
+    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
+      return finalizeBootVerdict(all[state.manualCarryIdx], o, car, seatsDown);
+    }
+    var straightOk = all.filter(function (x) { return x.fitsStraight; });
+    if (straightOk.length) {
+      straightOk.sort(function (a, b) {
+        return (b.margin - a.margin) || (Number(b.carry.upright) - Number(a.carry.upright)) || (a.ord - b.ord);
+      });
+      return finalizeBootVerdict(straightOk[0], o, car, seatsDown);
+    }
+    var diagOk = all.filter(function (x) { return x.diagonal; });
+    if (diagOk.length) {
+      diagOk.sort(function (a, b) { return (b.margin - a.margin) || (a.ord - b.ord); });
+      return finalizeBootVerdict(diagOk[0], o, car, seatsDown);
+    }
+    all.sort(function (a, b) { return (b.shortfall - a.shortfall) || (b.margin - a.margin) || (a.ord - b.ord); });
+    return finalizeBootVerdict(all[0], o, car, seatsDown);
+  }
+
+  function finalizeBootVerdict(best, o, car, seatsDown) {
+    var status = 'no';
+    if (best.fits) {
+      status = (best.diagonal || best.margin < 5) ? 'tight' : 'ok';
+    }
+
+    // Check if folding seats would rescue a Seats-Up failure
+    var canFixByFolding = false;
+    var seatsDownMargin = 0;
+    if (!best.fits && !seatsDown) {
+      var altAll = CARRIES.map(function (c, i) { return evalBootOrientation(o, car, true, c, i); });
+      var altOk = altAll.filter(function (x) { return x.fits; });
+      if (altOk.length) {
+        altOk.sort(function (a, b) { return b.margin - a.margin; });
+        canFixByFolding = true;
+        seatsDownMargin = altOk[0].margin;
+      }
+    }
+
+    var isPickup = car.body === 'pickup';
+    var seatPhrase = isPickup
+      ? (seatsDown ? 'with tailgate down' : 'with tailgate closed')
+      : (seatsDown ? 'with seats down' : 'with seats up');
+
+    var title, detail, tip;
+    if (status === 'ok') {
+      title = '✅ Fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' to spare';
+      detail = 'Best fit: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' boot)';
+      tip = 'Drag the 3D view to inspect tailgate clearance, or scan your real trunk in Android AR.';
+    } else if (status === 'tight') {
+      if (best.diagonal) {
+        title = '⚠️ Tight diagonal fit (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
+        detail = 'Requires angling ' + Math.round(best.diagDeg) + '° across the floor (' + best.carry.label + ')';
+        tip = 'Measure wheel arches and trim lip carefully — diagonal fits leave very little margin.';
+      } else {
+        title = '⚠️ Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' to spare';
+        detail = 'Load ' + best.carry.label + ' · tightest spot: ' + best.limitLabel;
+        tip = 'Under 5 cm clearance! Double-check boot lip trim, hinges, and headrests before pickup.';
+      }
+    } else {
+      var over = fmtUnit(best.margin);
+      if (best.limitKey === 'length') {
+        title = '❌ Too long by ' + over + ' — ' + (canFixByFolding ? 'try folding rear seats' : 'try roof rack or rental van');
+      } else if (best.limitKey === 'width') {
+        title = '❌ Too wide by ' + over + ' — won’t clear ' + (best.gOW < best.gW ? 'tailgate opening' : 'wheel arches');
+      } else {
+        title = '❌ Too tall by ' + over + ' — hits ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
+      }
+      detail = 'Closest orientation: ' + best.carry.label + ' · red zone shows exact collision protrusion';
+      tip = canFixByFolding
+        ? 'Good news: folding the rear seats gives ' + fmtUnit(seatsDownMargin) + ' to spare!'
+        : 'Tip: try the Small Rental Van 6 m³ preset or check if packaging can be removed safely.';
+    }
+
+    best.status = status;
+    best.title = title;
+    best.detail = detail;
+    best.tip = tip;
+    best.canFixByFolding = canFixByFolding;
+    best.seatsDownMargin = seatsDownMargin;
+    return best;
+  }
+
+  function evaluateDoor(o, door) {
+    var all = CARRIES.map(function (c, i) {
+      var across = o[c.across], up = o[c.up], along = o[c.along];
+      var gW = door.w - across;
+      var gH = door.h - up;
+      var margin = Math.min(gW, gH);
+      var limitKey = gW <= gH ? 'width' : 'height';
+      return {
+        fits: margin >= 0,
+        fitsStraight: margin >= 0,
+        diagonal: false,
+        diagDeg: 0,
+        carry: c,
+        ord: i,
+        across: across,
+        up: up,
+        along: along,
+        margin: margin,
+        gW: gW, gH: gH, gL: 999, gOW: gW, gOH: gH,
+        limitKey: limitKey,
+        limitLabel: limitKey === 'width' ? 'door width' : 'door height',
+        shortfall: Math.min(gW, 0) + Math.min(gH, 0),
+        activeL: 180
+      };
+    });
+
+    var best;
+    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
+      best = all[state.manualCarryIdx];
+    } else {
+      var ok = all.filter(function (x) { return x.fits; });
+      if (ok.length) {
+        ok.sort(function (a, b) {
+          return (Number(b.carry.upright) - Number(a.carry.upright)) || (b.margin - a.margin) || (a.ord - b.ord);
+        });
+        best = ok[0];
+      } else {
+        all.sort(function (a, b) { return (b.shortfall - a.shortfall) || (b.margin - a.margin) || (a.ord - b.ord); });
+        best = all[0];
+      }
+    }
+
+    var status = !best.fits ? 'no' : (best.margin < 5 ? 'tight' : 'ok');
+    if (status === 'ok') {
+      best.title = '✅ Clears doorway — ' + fmtUnit(best.margin) + ' to spare';
+      best.detail = 'Carry ' + best.carry.label + ' (' + fmtShort(best.across) + ' wide × ' + fmtShort(best.up) + ' tall)';
+      best.tip = 'Remember to account for door handle projection (~6 cm) when carrying through.';
+    } else if (status === 'tight') {
+      best.title = '⚠️ Tight doorway clearance — ' + fmtUnit(best.margin) + ' to spare';
+      best.detail = 'Carry ' + best.carry.label + ' · tightest side: ' + best.limitLabel;
+      best.tip = 'Remove door stop or hinge pin if needed, and protect jambs with blankets.';
+    } else {
+      var over = fmtUnit(best.margin);
+      best.title = '❌ Too ' + (best.limitKey === 'width' ? 'wide' : 'tall') + ' by ' + over + ' for this doorway';
+      best.detail = 'Closest orientation: ' + best.carry.label + ' · red zone highlights frame collision';
+      best.tip = 'Tip: removing sofa legs or feet often saves 10–15 cm and lets you hook it around the frame.';
+    }
+    best.status = status;
+    best.canFixByFolding = false;
+    return best;
+  }
+
+  // =========================================================================
+  // 3D Math & Projection Engine
+  // =========================================================================
+  var cam = {
+    cx: 0, cy: 0, cz: 0,
+    rx: 1, ry: 0, rz: 0,
+    ux: 0, uy: 1, uz: 0,
+    fx: 0, fy: 0, fz: -1,
+    focal: 600,
+    tx: 0, ty: 38, tz: -65
+  };
+
+  function updateCamera() {
+    var targetZ = state.mode === 'boot' ? -anim.curL * 0.42 : 0;
+    var targetY = state.mode === 'boot' ? anim.curH * 0.42 : state.door.h * 0.44;
+    cam.tx = 0;
+    cam.ty = targetY;
+    cam.tz = targetZ;
+
+    var cp = Math.cos(anim.pitch), sp = Math.sin(anim.pitch);
+    var cy = Math.cos(anim.yaw), sy = Math.sin(anim.yaw);
+
+    // Camera eye position orbiting target
+    cam.cx = cam.tx + anim.dist * cp * sy;
+    cam.cy = cam.ty + anim.dist * sp;
+    cam.cz = cam.tz + anim.dist * cp * cy;
+
+    // Forward vector (camera -> target)
+    var fx = cam.tx - cam.cx, fy = cam.ty - cam.cy, fz = cam.tz - cam.cz;
+    var fl = Math.hypot(fx, fy, fz) || 1;
+    cam.fx = fx / fl; cam.fy = fy / fl; cam.fz = fz / fl;
+
+    // Right vector = normalize(forward x worldUp(0,1,0))
+    var rx = -cam.fz, ry = 0, rz = cam.fx;
+    var rl = Math.hypot(rx, rz) || 1;
+    cam.rx = rx / rl; cam.ry = 0; cam.rz = rz / rl;
+
+    // Camera Up = right x forward
+    cam.ux = cam.ry * cam.fz - cam.rz * cam.fy;
+    cam.uy = cam.rz * cam.fx - cam.rx * cam.fz;
+    cam.uz = cam.rx * cam.fy - cam.ry * cam.fx;
+
+    cam.focal = Math.min(cw, ch) * 1.18;
+  }
+
+  function project(x, y, z) {
+    var dx = x - cam.cx, dy = y - cam.cy, dz = z - cam.cz;
+    var vz = dx * cam.fx + dy * cam.fy + dz * cam.fz;
+    if (vz < 15) vz = 15;
+    var vx = dx * cam.rx + dy * cam.ry + dz * cam.rz;
+    var vy = dx * cam.ux + dy * cam.uy + dz * cam.uz;
+    var s = cam.focal / vz;
+    return { x: cw * 0.5 + vx * s, y: ch * 0.52 - vy * s, z: vz, s: s };
+  }
+
+  function drawLine3D(a, b, stroke, width, dash) {
+    var pa = project(a[0], a[1], a[2]);
+    var pb = project(b[0], b[1], b[2]);
+    ctx.beginPath();
+    if (dash) ctx.setLineDash(dash);
+    ctx.moveTo(pa.x, pa.y);
+    ctx.lineTo(pb.x, pb.y);
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = width || 1.2;
+    ctx.stroke();
+    if (dash) ctx.setLineDash([]);
+  }
+
+  function drawPoly3D(pts, fill, stroke, lineWidth) {
+    var proj = [];
+    for (var i = 0; i < pts.length; i++) {
+      proj.push(project(pts[i][0], pts[i][1], pts[i][2]));
+    }
+    ctx.beginPath();
+    ctx.moveTo(proj[0].x, proj[0].y);
+    for (var j = 1; j < proj.length; j++) ctx.lineTo(proj[j].x, proj[j].y);
+    ctx.closePath();
+    if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+    if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lineWidth || 1; ctx.stroke(); }
+  }
+
+  // Transform point by rotation around Y axis (centered at cx, cz)
+  function rotY(x, y, z, angle, cx, cz) {
+    if (!angle) return [x, y, z];
+    var c = Math.cos(angle), s = Math.sin(angle);
+    var dx = x - cx, dz = z - cz;
+    return [cx + dx * c + dz * s, y, cz - dx * s + dz * c];
+  }
+
+  // Render a solid Lambert-shaded 3D box with depth-sorted faces
+  function drawShadedBox(x0, x1, y0, y1, z0, z1, opts) {
+    opts = opts || {};
+    var angle = opts.angleY || 0;
+    var cx = (x0 + x1) * 0.5, cz = (z0 + z1) * 0.5;
+    var corners = [
+      [x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], // front (-z) 0..3
+      [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]  // rear (+z)  4..7
+    ].map(function (p) { return rotY(p[0], p[1], p[2], angle, cx, cz); });
+
+    var faces = [
+      { idx: [4, 5, 6, 7], n: [0, 0, 1],  tag: 'rear' },
+      { idx: [1, 0, 3, 2], n: [0, 0, -1], tag: 'front' },
+      { idx: [3, 7, 6, 2], n: [0, 1, 0],  tag: 'top' },
+      { idx: [0, 1, 5, 4], n: [0, -1, 0], tag: 'bottom' },
+      { idx: [5, 1, 2, 6], n: [1, 0, 0],  tag: 'right' },
+      { idx: [0, 4, 7, 3], n: [-1, 0, 0], tag: 'left' }
+    ];
+
+    var light = [0.42, 0.78, 0.46];
+    var ll = Math.hypot(light[0], light[1], light[2]);
+    light[0] /= ll; light[1] /= ll; light[2] /= ll;
+
+    var baseRGB = opts.rgb || [186, 142, 98];
+    var alpha = opts.alpha !== undefined ? opts.alpha : 0.94;
+    var edgeColor = opts.edge || 'rgba(255,255,255,0.28)';
+    var lineW = opts.lineWidth || 1.25;
+
+    var renderList = [];
+    for (var i = 0; i < faces.length; i++) {
+      var f = faces[i];
+      var pts = f.idx.map(function (k) { return corners[k]; });
+      var mx = (pts[0][0] + pts[1][0] + pts[2][0] + pts[3][0]) * 0.25;
+      var my = (pts[0][1] + pts[1][1] + pts[2][1] + pts[3][1]) * 0.25;
+      var mz = (pts[0][2] + pts[1][2] + pts[2][2] + pts[3][2]) * 0.25;
+
+      // Rotate normal by Y angle
+      var nx = f.n[0], ny = f.n[1], nz = f.n[2];
+      if (angle) {
+        var ca = Math.cos(angle), sa = Math.sin(angle);
+        var rnx = nx * ca + nz * sa;
+        var rnz = -nx * sa + nz * ca;
+        nx = rnx; nz = rnz;
+      }
+
+      // Backface culling (skip if facing away from camera, unless translucent)
+      var vx = cam.cx - mx, vy = cam.cy - my, vz = cam.cz - mz;
+      var dotCam = nx * vx + ny * vy + nz * vz;
+      if (!opts.doubleSided && dotCam <= 0) continue;
+
+      var depth = (mx - cam.cx) * cam.fx + (my - cam.cy) * cam.fy + (mz - cam.cz) * cam.fz;
+      var ndl = Math.max(0, nx * light[0] + ny * light[1] + nz * light[2]);
+      var shade = 0.48 + 0.52 * ndl + (ny > 0.5 ? 0.1 : 0);
+
+      renderList.push({
+        pts: pts,
+        depth: depth,
+        shade: shade,
+        tag: f.tag
+      });
+    }
+
+    renderList.sort(function (a, b) { return b.depth - a.depth; });
+
+    for (var j = 0; j < renderList.length; j++) {
+      var item = renderList[j];
+      var r = Math.min(255, Math.round(baseRGB[0] * item.shade));
+      var g = Math.min(255, Math.round(baseRGB[1] * item.shade));
+      var b = Math.min(255, Math.round(baseRGB[2] * item.shade));
+      drawPoly3D(item.pts, 'rgba(' + r + ',' + g + ',' + b + ',' + alpha + ')', edgeColor, lineW);
+
+      // Subtle packing tape strip on top face of cargo box
+      if (opts.tape && item.tag === 'top') {
+        var t0 = lerpPt(item.pts[0], item.pts[1], 0.44);
+        var t1 = lerpPt(item.pts[0], item.pts[1], 0.56);
+        var t2 = lerpPt(item.pts[3], item.pts[2], 0.56);
+        var t3 = lerpPt(item.pts[3], item.pts[2], 0.44);
+        drawPoly3D([t0, t1, t2, t3], 'rgba(255,255,255,0.16)', null, 0);
+      }
+      // Subtle hatch stripes on collision/protrusion box
+      if (opts.hazard) {
+        for (var s = 1; s <= 3; s++) {
+          var frac = s / 4;
+          var pA = lerpPt(item.pts[0], item.pts[1], frac);
+          var pB = lerpPt(item.pts[3], item.pts[2], frac);
+          drawLine3D(pA, pB, 'rgba(255, 220, 220, 0.32)', 1);
+        }
+      }
+    }
+  }
+
+  function lerpPt(a, b, t) {
+    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+  }
+
+  function drawWireBox(x0, x1, y0, y1, z0, z1, stroke, lineW, dash) {
+    var c = [
+      [x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0],
+      [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]
+    ];
+    var edges = [
+      [0,1],[1,2],[2,3],[3,0],
+      [4,5],[5,6],[6,7],[7,4],
+      [0,4],[1,5],[2,6],[3,7]
+    ];
+    for (var i = 0; i < edges.length; i++) {
+      drawLine3D(c[edges[i][0]], c[edges[i][1]], stroke, lineW, dash);
+    }
+  }
+
+  // Draw floating pill label at 3D point
+  function drawCallout3D(x, y, z, text, bg, fg, border) {
+    var p = project(x, y, z);
+    ctx.save();
+    ctx.font = '700 11px system-ui, -apple-system, sans-serif';
+    var tw = ctx.measureText(text).width;
+    var padX = 8, h = 21, w = tw + padX * 2;
+    var bx = clamp(p.x - w / 2, 8, cw - w - 8);
+    var by = clamp(p.y - h / 2, 8, ch - h - 8);
+
+    ctx.beginPath();
+    roundRect(ctx, bx, by, w, h, 999);
+    ctx.fillStyle = bg || 'rgba(12, 18, 28, 0.86)';
+    ctx.fill();
+    if (border) {
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+    }
+    ctx.fillStyle = fg || '#f1f5f9';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(text, bx + w / 2, by + h / 2 + 0.5);
+    ctx.restore();
+  }
+
+  function roundRect(c, x, y, w, h, r) {
+    r = Math.min(r, w / 2, h / 2);
+    c.moveTo(x + r, y);
+    c.arcTo(x + w, y, x + w, y + h, r);
+    c.arcTo(x + w, y + h, x, y + h, r);
+    c.arcTo(x, y + h, x, y, r);
+    c.arcTo(x, y, x + w, y, r);
+    c.closePath();
+  }
+
+  // =========================================================================
+  // Scene Renderers: Floor Grid, Car Boot 3D, Doorway 3D
+  // =========================================================================
+  function getStatusPalette(status) {
+    if (status === 'ok') {
+      return {
+        glow: 'rgba(16, 185, 129, 0.22)',
+        wire: 'rgba(52, 211, 153, 0.85)',
+        wireSoft: 'rgba(52, 211, 153, 0.22)',
+        floor: 'rgba(16, 185, 129, 0.11)',
+        boxRGB: [56, 189, 138],
+        boxEdge: 'rgba(167, 243, 208, 0.85)',
+        badgeBg: 'rgba(6, 78, 59, 0.92)',
+        badgeFg: '#6ee7b7',
+        badgeBorder: 'rgba(52, 211, 153, 0.65)'
+      };
+    }
+    if (status === 'tight') {
+      return {
+        glow: 'rgba(245, 158, 11, 0.22)',
+        wire: 'rgba(251, 191, 36, 0.88)',
+        wireSoft: 'rgba(251, 191, 36, 0.22)',
+        floor: 'rgba(245, 158, 11, 0.11)',
+        boxRGB: [224, 156, 52],
+        boxEdge: 'rgba(254, 240, 138, 0.88)',
+        badgeBg: 'rgba(120, 53, 15, 0.92)',
+        badgeFg: '#fde68a',
+        badgeBorder: 'rgba(251, 191, 36, 0.65)'
+      };
+    }
+    return {
+      glow: 'rgba(239, 68, 68, 0.24)',
+      wire: 'rgba(248, 113, 113, 0.85)',
+      wireSoft: 'rgba(248, 113, 113, 0.20)',
+      floor: 'rgba(239, 68, 68, 0.09)',
+      boxRGB: [158, 134, 112],
+      boxEdge: 'rgba(254, 202, 202, 0.72)',
+      badgeBg: 'rgba(127, 29, 29, 0.94)',
+      badgeFg: '#fecaca',
+      badgeBorder: 'rgba(248, 113, 113, 0.75)'
+    };
+  }
+
+  function drawStudioBackground(pal) {
+    var grad = ctx.createLinearGradient(0, 0, 0, ch);
+    grad.addColorStop(0, '#0a0f18');
+    grad.addColorStop(0.55, '#0f1724');
+    grad.addColorStop(1, '#090d14');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, cw, ch);
+
+    // Subtle verdict radial ambient glow
+    var rg = ctx.createRadialGradient(cw * 0.5, ch * 0.48, 12, cw * 0.5, ch * 0.48, Math.max(cw, ch) * 0.58);
+    rg.addColorStop(0, pal.glow);
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rg;
+    ctx.fillRect(0, 0, cw, ch);
+  }
+
+  function drawFloorGrid(groundY, extent, step) {
+    ctx.save();
+    for (var x = -extent; x <= extent; x += step) {
+      var fade = 1 - Math.abs(x) / (extent + step);
+      var a = (x === 0 ? 0.18 : 0.08) * fade;
+      drawLine3D([x, groundY, -extent], [x, groundY, extent], 'rgba(148, 163, 184, ' + a.toFixed(3) + ')', x === 0 ? 1.2 : 1);
+    }
+    for (var z = -extent; z <= extent; z += step) {
+      var fadeZ = 1 - Math.abs(z) / (extent + step);
+      var az = (z === 0 ? 0.22 : 0.08) * fadeZ;
+      drawLine3D([-extent, groundY, z], [extent, groundY, z], 'rgba(148, 163, 184, ' + az.toFixed(3) + ')', z === 0 ? 1.4 : 1);
+    }
+    ctx.restore();
+  }
+
+  function drawWheel(xSide, groundY, zCenter, radius, width) {
+    var segs = 12;
+    var outer = [], inner = [];
+    var xOut = xSide > 0 ? xSide + width * 0.5 : xSide - width * 0.5;
+    var xIn  = xSide > 0 ? xSide - width * 0.5 : xSide + width * 0.5;
+    for (var i = 0; i < segs; i++) {
+      var a = (i / segs) * Math.PI * 2;
+      var cy = groundY + radius + Math.sin(a) * radius;
+      var cz = zCenter + Math.cos(a) * radius;
+      outer.push([xOut, cy, cz]);
+      inner.push([xIn, cy, cz]);
+    }
+    drawPoly3D(inner, 'rgba(15, 23, 36, 0.72)', 'rgba(100, 116, 139, 0.3)', 1);
+    drawPoly3D(outer, 'rgba(18, 25, 38, 0.88)', 'rgba(148, 163, 184, 0.45)', 1.2);
+    // Rim highlight
+    var rim = [];
+    for (var j = 0; j < segs; j++) {
+      var a2 = (j / segs) * Math.PI * 2;
+      rim.push([xOut + (xSide > 0 ? 0.6 : -0.6), groundY + radius + Math.sin(a2) * radius * 0.55, zCenter + Math.cos(a2) * radius * 0.55]);
+    }
+    drawPoly3D(rim, 'rgba(51, 65, 85, 0.75)', 'rgba(203, 213, 225, 0.5)', 1);
+  }
+
+  function drawCarSilhouette(car, groundY, W, H, Ldown, pal) {
+    var bodyW = Math.max(W + 34, 146);
+    var hw = bodyW * 0.5;
+    var roofW = hw * (car.body === 'van' ? 0.94 : 0.82);
+    var zRear = 14;
+    var zFrontCab = -Ldown - (car.body === 'van' ? 70 : 95);
+    var zHood = zFrontCab - (car.body === 'van' ? 48 : 88);
+    var sillY = -6;
+    var beltY = Math.max(H * 0.44, 34);
+    var roofY = H + 12;
+    var hoodY = car.body === 'van' ? beltY + 12 : beltY - 2;
+    var wheelR = car.body === 'pickup' ? 38 : (car.body === 'suv' || car.body === 'van' ? 34 : 30);
+
+    // Soft ground shadow under chassis
+    drawPoly3D(
+      [[-hw * 1.06, groundY + 0.5, zRear + 12], [hw * 1.06, groundY + 0.5, zRear + 12],
+       [hw * 1.06, groundY + 0.5, zHood - 12], [-hw * 1.06, groundY + 0.5, zHood - 12]],
+      'rgba(0, 0, 0, 0.46)', null, 0
+    );
+
+    // 4 wheels
+    var rearAxleZ = -Math.min(58, Ldown * 0.34);
+    var frontAxleZ = zHood + 44;
+    drawWheel(-hw + 4, groundY, rearAxleZ, wheelR, 18);
+    drawWheel(hw - 4, groundY, rearAxleZ, wheelR, 18);
+    drawWheel(-hw + 4, groundY, frontAxleZ, wheelR, 18);
+    drawWheel(hw - 4, groundY, frontAxleZ, wheelR, 18);
+
+    var glassFill = 'rgba(30, 41, 59, 0.24)';
+    var bodyFill  = 'rgba(30, 41, 59, 0.34)';
+    var contour   = 'rgba(148, 163, 184, 0.34)';
+    var brightEdge = 'rgba(203, 213, 225, 0.48)';
+
+    // Rear bumper
+    drawPoly3D(
+      [[-hw, sillY - 24, zRear], [hw, sillY - 24, zRear], [hw, sillY, zRear], [-hw, sillY, zRear]],
+      'rgba(24, 33, 47, 0.65)', contour, 1.2
+    );
+
+    // Side panels (left and right)
+    [-1, 1].forEach(function (side) {
+      var x = side * hw;
+      var rx = side * roofW;
+      // Lower body flank
+      drawPoly3D(
+        [[x, sillY - 22, zRear], [x, sillY - 22, zHood], [x, beltY, zHood], [x, beltY, zRear]],
+        bodyFill, contour, 1
+      );
+
+      if (car.body === 'pickup') {
+        // Pickup cab only in front of bed (-Ldown)
+        var cabRearZ = -car.lUp - 8;
+        drawPoly3D(
+          [[x, beltY, cabRearZ], [x, beltY, zFrontCab], [rx, roofY, zFrontCab + 32], [rx, roofY, cabRearZ + 6]],
+          glassFill, contour, 1.1
+        );
+      } else {
+        // Greenhouse (windows + C/D pillar)
+        var roofRearZ = car.body === 'sedan' ? -Ldown * 0.56 : (car.body === 'van' ? 2 : -18);
+        var windshieldTopZ = zFrontCab + (car.body === 'van' ? 20 : 48);
+        drawPoly3D(
+          [[x, beltY, zRear - 4], [x, beltY, zFrontCab], [rx, roofY, windshieldTopZ], [rx, roofY, roofRearZ]],
+          glassFill, contour, 1.1
+        );
+      }
+    });
+
+    // Hood & Front fascia
+    drawPoly3D(
+      [[-hw, beltY, zFrontCab], [hw, beltY, zFrontCab], [hw * 0.94, hoodY, zHood], [-hw * 0.94, hoodY, zHood]],
+      'rgba(30, 41, 59, 0.42)', contour, 1.1
+    );
+
+    // Roofline & Windshield
+    var roofRearZ2 = car.body === 'pickup' ? -car.lUp - 2 : (car.body === 'sedan' ? -Ldown * 0.56 : (car.body === 'van' ? 2 : -18));
+    var windTopZ = zFrontCab + (car.body === 'van' ? 20 : 48);
+    drawPoly3D(
+      [[-roofW, roofY, windTopZ], [roofW, roofY, windTopZ], [hw * 0.94, beltY, zFrontCab], [-hw * 0.94, beltY, zFrontCab]],
+      'rgba(56, 189, 248, 0.08)', brightEdge, 1.1
+    );
+    drawPoly3D(
+      [[-roofW, roofY, roofRearZ2], [roofW, roofY, roofRearZ2], [roofW, roofY, windTopZ], [-roofW, roofY, windTopZ]],
+      'rgba(30, 41, 59, 0.30)', contour, 1.1
+    );
+
+    // Glowing LED Taillights (left & right)
+    [-1, 1].forEach(function (side) {
+      var xOut = side * (hw - 3);
+      var xIn  = side * (hw - 24);
+      var tlPts = [
+        [xIn, beltY - 12, zRear + 1], [xOut, beltY - 12, zRear + 1],
+        [xOut, beltY - 3, zRear + 1], [xIn, beltY - 3, zRear + 1]
+      ];
+      drawPoly3D(tlPts, 'rgba(239, 68, 68, 0.72)', 'rgba(252, 165, 165, 0.9)', 1);
+    });
+
+    // Animated Tailgate!
+    var openFrac = anim.tailgate;
+    var owHalf = anim.curOW * 0.5 + 5;
+    if (car.body === 'pickup') {
+      // Pickup drop-down tailgate hinged at bottom (y=0, z=0)
+      var gateH = 54;
+      var ang = openFrac * (Math.PI * 0.5); // 0 = vertical up, 90deg = flat horizontal out
+      var tipY = Math.cos(ang) * gateH;
+      var tipZ = Math.sin(ang) * gateH;
+      drawPoly3D(
+        [[-owHalf, 0, 2], [owHalf, 0, 2], [owHalf, tipY, 2 + tipZ], [-owHalf, tipY, 2 + tipZ]],
+        'rgba(30, 41, 59, 0.65)', brightEdge, 1.5
+      );
+    } else if (car.body === 'van') {
+      // Double van barn doors swinging out left & right
+      var doorAng = openFrac * 2.05; // ~118 deg open
+      var panelW = owHalf;
+      [-1, 1].forEach(function (side) {
+        var hx = side * owHalf;
+        var dx = -side * Math.cos(doorAng) * panelW;
+        var dz = Math.sin(doorAng) * panelW;
+        drawPoly3D(
+          [[hx, 0, 2], [hx + dx, 0, 2 + dz], [hx + dx, anim.curOH + 4, 2 + dz], [hx, anim.curOH + 4, 2]],
+          'rgba(30, 41, 59, 0.45)', brightEdge, 1.3
+        );
+      });
+    } else {
+      // Hatchback / SUV / Wagon / Sedan liftgate hinged at top (y = curOH + 6, z = 0)
+      var hingeY = anim.curOH + 6;
+      var hingeZ = car.body === 'sedan' ? -6 : -4;
+      var gateLen = anim.curOH + 6;
+      var liftAng = openFrac * 1.66; // ~95 deg open upward cleanly above roofline
+      var tipZ2 = hingeZ + Math.sin(liftAng) * gateLen;
+      var tipY2 = hingeY - Math.cos(liftAng) * gateLen;
+
+      // Tailgate panel
+      drawPoly3D(
+        [[-owHalf, hingeY, hingeZ], [owHalf, hingeY, hingeZ], [owHalf * 0.96, tipY2, tipZ2], [-owHalf * 0.96, tipY2, tipZ2]],
+        'rgba(30, 41, 59, 0.44)', brightEdge, 1.4
+      );
+      // Rear window glass inside tailgate
+      if (car.body !== 'sedan') {
+        var g0 = lerpPt([-owHalf * 0.84, hingeY, hingeZ], [-owHalf * 0.84, tipY2, tipZ2], 0.12);
+        var g1 = lerpPt([owHalf * 0.84, hingeY, hingeZ],  [owHalf * 0.84, tipY2, tipZ2],  0.12);
+        var g2 = lerpPt([owHalf * 0.84, hingeY, hingeZ],  [owHalf * 0.84, tipY2, tipZ2],  0.56);
+        var g3 = lerpPt([-owHalf * 0.84, hingeY, hingeZ], [-owHalf * 0.84, tipY2, tipZ2], 0.56);
+        drawPoly3D([g0, g1, g2, g3], 'rgba(56, 189, 248, 0.14)', 'rgba(148, 163, 184, 0.4)', 1);
+      }
+      // Hydraulic struts when opening
+      if (openFrac > 0.08) {
+        [-1, 1].forEach(function (side) {
+          var anchorCar = [side * (owHalf - 4), hingeY * 0.62, 0];
+          var anchorGate = lerpPt([side * (owHalf - 4), hingeY, hingeZ], [side * (owHalf - 4), tipY2, tipZ2], 0.46);
+          drawLine3D(anchorCar, anchorGate, 'rgba(148, 163, 184, 0.72)', 2);
+        });
+      }
+    }
+  }
+
+  function drawRearSeatBackrest(car, W, H, seatFold) {
+    if (car.body === 'pickup' || car.id === 'van6m3') return;
+    var hw = W * 0.48;
+    var zHinge = -car.lUp;
+    var backH = Math.min(H * 0.84, 62);
+    // seatFold = 0 -> upright (angle = 0.18 rad leaning slightly back)
+    // seatFold = 1 -> folded flat forward (angle = -1.48 rad)
+    var ang = lerp(0.14, -1.48, seatFold);
+    var topY = Math.max(5, Math.cos(ang) * backH);
+    var topZ = zHinge + Math.sin(ang) * backH;
+
+    // Backrest cushion slab
+    var thick = 10;
+    var ptsFront = [
+      [-hw, 0, zHinge], [hw, 0, zHinge],
+      [hw, topY, topZ], [-hw, topY, topZ]
+    ];
+    var ptsBack = [
+      [-hw, 0, zHinge - thick], [hw, 0, zHinge - thick],
+      [hw, topY, topZ - thick], [-hw, topY, topZ - thick]
+    ];
+
+    var seatFill = seatFold > 0.5 ? 'rgba(51, 65, 85, 0.55)' : 'rgba(71, 85, 105, 0.75)';
+    var seatStroke = seatFold > 0.5 ? 'rgba(148, 163, 184, 0.42)' : 'rgba(203, 213, 225, 0.72)';
+
+    drawPoly3D(ptsBack, 'rgba(30, 41, 59, 0.65)', seatStroke, 1);
+    drawPoly3D(ptsFront, seatFill, seatStroke, 1.3);
+    // Top rim of backrest
+    drawPoly3D([ptsFront[3], ptsFront[2], ptsBack[2], ptsBack[3]], 'rgba(100, 116, 139, 0.6)', seatStroke, 1);
+
+    // 60/40 split seam
+    var splitX = -hw * 0.2;
+    drawLine3D([splitX, 0, zHinge + 0.5], [splitX, topY, topZ + 0.5], 'rgba(15, 23, 42, 0.75)', 1.4);
+
+    // Two headrests on top when seats are upright/folding
+    if (seatFold < 0.85) {
+      [-hw * 0.56, hw * 0.56].forEach(function (hx) {
+        var hrW = 11, hrH = 14;
+        var hy1 = topY + Math.cos(ang) * hrH;
+        var hz1 = topZ + Math.sin(ang) * hrH;
+        drawPoly3D(
+          [[hx - hrW, topY, topZ], [hx + hrW, topY, topZ], [hx + hrW, hy1, hz1], [hx - hrW, hy1, hz1]],
+          'rgba(51, 65, 85, 0.85)', 'rgba(148, 163, 184, 0.65)', 1.1
+        );
+      });
+    }
+  }
+
+  function renderBootScene() {
+    var car = getCar();
+    var v = state.verdict;
+    var pal = getStatusPalette(v.status);
+
+    var W = anim.curW;
+    var H = anim.curH;
+    var L = anim.curL;
+    var OW = anim.curOW;
+    var OH = anim.curOH;
+    var groundY = -56;
+
+    drawStudioBackground(pal);
+    drawFloorGrid(groundY, 340, 40);
+
+    // 1. Car body silhouette
+    drawCarSilhouette(car, groundY, W, H, car.lDown, pal);
+
+    // 2. Illuminated Trunk Floor & Glowing Wireframe Volume
+    var hw = W * 0.5;
+    drawPoly3D([[-hw, 0, 0], [hw, 0, 0], [hw, 0, -L], [-hw, 0, -L]], pal.floor, pal.wire, 1.5);
+    // Subtle cargo mat lines inside boot
+    for (var gz = -20; gz > -L; gz -= 20) {
+      drawLine3D([-hw + 2, 0.3, gz], [hw - 2, 0.3, gz], pal.wireSoft, 1);
+    }
+
+    // Glowing trunk usable volume wireframe
+    drawWireBox(-hw, hw, 0, H, -L, 0, pal.wire, 1.4, [5, 4]);
+
+    // Rear Opening Aperture Frame (z = 0) with bright corner brackets
+    var how = OW * 0.5;
+    drawLine3D([-how, 0, 0.5], [how, 0, 0.5], pal.wire, 2.2);
+    drawLine3D([-how, OH, 0.5], [how, OH, 0.5], pal.wire, 2.2);
+    drawLine3D([-how, 0, 0.5], [-how, OH, 0.5], pal.wire, 2.2);
+    drawLine3D([how, 0, 0.5], [how, OH, 0.5], pal.wire, 2.2);
+
+    // 3. Animated Rear Seat Backrest
+    drawRearSeatBackrest(car, W, H, anim.seatFold);
+
+    // 4. Cargo Box sliding smoothly in/out
+    var bx = anim.curBoxX;
+    var by = anim.curBoxY;
+    var bz = anim.curBoxZ;
+    var slideOffset = (1 - anim.slide) * (bz * 0.72 + 55);
+    var boxZMin = -L + 2 + slideOffset;
+    var boxZMax = boxZMin + bz;
+    var boxXMin = -bx * 0.5;
+    var boxXMax = bx * 0.5;
+    var boxYMin = 0.8;
+    var boxYMax = boxYMin + by;
+    var diagRad = anim.curBoxAngle * Math.PI / 180;
+
+    // If diagonal fit, center inside boot along Z
+    if (Math.abs(diagRad) > 0.01) {
+      var centerZ = -L * 0.5 + slideOffset;
+      boxZMin = centerZ - bz * 0.5;
+      boxZMax = centerZ + bz * 0.5;
+    }
+
+    // Solid shaded 3D cargo box
+    drawShadedBox(boxXMin, boxXMax, boxYMin, boxYMax, boxZMin, boxZMax, {
+      rgb: pal.boxRGB,
+      alpha: 0.9,
+      edge: pal.boxEdge,
+      lineWidth: 1.5,
+      tape: true,
+      angleY: diagRad
+    });
+
+    // 5. RED COLLISION / PROTRUSION HIGHLIGHT when it won't fit (and slid in)
+    if (v.status === 'no' && anim.slide > 0.65) {
+      var pulse = 0.55 + 0.35 * Math.sin(anim.time * 5.2);
+      var redRGB = [239, 68, 68];
+      var redEdge = 'rgba(254, 202, 202, ' + (0.65 + pulse * 0.3).toFixed(2) + ')';
+
+      // Rear length protrusion (z > 0)
+      if (boxZMax > 0.5) {
+        drawShadedBox(boxXMin - 0.5, boxXMax + 0.5, boxYMin, boxYMax + 0.5, 0, boxZMax + 0.5, {
+          rgb: redRGB, alpha: 0.72 * pulse + 0.2, edge: redEdge, lineWidth: 2, hazard: true
+        });
+        // Glowing red collision plane at tailgate aperture
+        drawPoly3D(
+          [[Math.max(-how, boxXMin), 0, 0.8], [Math.min(how, boxXMax), 0, 0.8],
+           [Math.min(how, boxXMax), Math.min(OH, boxYMax), 0.8], [Math.max(-how, boxXMin), Math.min(OH, boxYMax), 0.8]],
+          'rgba(239, 68, 68, ' + (0.28 * pulse).toFixed(2) + ')', 'rgba(248, 113, 113, 0.95)', 2.4
+        );
+        drawCallout3D(0, boxYMax + 14, boxZMax * 0.5, '+' + fmtUnit(boxZMax) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+      }
+
+      // Width protrusion (left & right beyond min(ow, w))
+      var limHalfW = Math.min(OW, W) * 0.5;
+      if (boxXMax > limHalfW + 0.4) {
+        drawShadedBox(limHalfW, boxXMax + 0.5, boxYMin, boxYMax, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.75 * pulse + 0.15, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawShadedBox(boxXMin - 0.5, -limHalfW, boxYMin, boxYMax, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.75 * pulse + 0.15, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawCallout3D(boxXMax + 14, boxYMax * 0.5, (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(bx - Math.min(OW, W)) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+      }
+
+      // Height protrusion (above min(oh, h))
+      var limH = Math.min(OH, H);
+      if (boxYMax > limH + 0.4) {
+        drawShadedBox(boxXMin, boxXMax, limH, boxYMax + 0.5, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.75 * pulse + 0.15, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawCallout3D(0, boxYMax + 14, (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(by - limH) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+      }
+    }
+
+    // 6. Clean 3D Dimension Callouts
+    // Boot usable length along side floor
+    var dimX = hw + 18;
+    drawLine3D([dimX, 0, 0], [dimX, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
+    drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], 'rgba(148, 163, 184, 0.55)', 1.2);
+    drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
+    drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+
+    // Opening width badge at top of rear frame
+    drawCallout3D(0, OH + 14, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), 'rgba(15, 23, 42, 0.82)', '#cbd5e1', 'rgba(148, 163, 184, 0.38)');
+
+    // Cargo box label
+    if (v.status !== 'no' || anim.slide <= 0.65) {
+      var labelY = boxYMax + 12;
+      drawCallout3D(0, labelY, (boxZMin + boxZMax) * 0.5,
+        fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
+        pal.badgeBg, pal.badgeFg, pal.badgeBorder);
+    }
+  }
+
+  function renderDoorScene() {
+    var v = state.verdict;
+    var pal = getStatusPalette(v.status);
+    var dw = state.door.w;
+    var dh = state.door.h;
+    var hdw = dw * 0.5;
+    var wallW = Math.max(dw + 150, 250);
+    var wallH = dh + 48;
+    var wallT = 16;
+
+    drawStudioBackground(pal);
+    drawFloorGrid(0, 320, 40);
+
+    // 1. 3D Wall with Doorway Cutout (Left, Right, Lintel)
+    var wallRGB = [78, 92, 114];
+    drawShadedBox(-wallW * 0.5, -hdw, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
+    drawShadedBox(hdw, wallW * 0.5, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
+    drawShadedBox(-hdw, hdw, dh, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
+
+    // Glowing doorway clearance aperture frame
+    drawLine3D([-hdw, 0, wallT * 0.55], [hdw, 0, wallT * 0.55], pal.wire, 2);
+    drawLine3D([-hdw, dh, wallT * 0.55], [hdw, dh, wallT * 0.55], pal.wire, 2.4);
+    drawLine3D([-hdw, 0, wallT * 0.55], [-hdw, dh, wallT * 0.55], pal.wire, 2.4);
+    drawLine3D([hdw, 0, wallT * 0.55], [hdw, dh, wallT * 0.55], pal.wire, 2.4);
+
+    // Hinged door leaf swinging open into the room (-z)
+    var openAng = anim.tailgate * 1.48; // ~85 deg open
+    var hx = -hdw;
+    var hz = -wallT * 0.5;
+    var dx = Math.cos(openAng) * dw;
+    var dz = -Math.sin(openAng) * dw;
+    drawPoly3D(
+      [[hx, 0, hz], [hx + dx, 0, hz + dz], [hx + dx, dh - 2, hz + dz], [hx, dh - 2, hz]],
+      'rgba(51, 65, 85, 0.52)', 'rgba(203, 213, 225, 0.58)', 1.4
+    );
+    // Door handle dot
+    var hPos = lerpPt([hx, dh * 0.48, hz], [hx + dx, dh * 0.48, hz + dz], 0.88);
+    drawLine3D(hPos, [hPos[0], hPos[1], hPos[2] + 6], '#f8fafc', 3);
+
+    // 2. Cargo Box passing through doorway
+    var bx = anim.curBoxX;
+    var by = anim.curBoxY;
+    var bz = anim.curBoxZ;
+    // Slide from front (+z) cleanly through z=0 threshold
+    var centerZ = lerp(bz * 0.65 + 48, 0, anim.slide);
+    var boxXMin = -bx * 0.5, boxXMax = bx * 0.5;
+    var boxYMin = 0.8, boxYMax = boxYMin + by;
+    var boxZMin = centerZ - bz * 0.5, boxZMax = centerZ + bz * 0.5;
+
+    drawShadedBox(boxXMin, boxXMax, boxYMin, boxYMax, boxZMin, boxZMax, {
+      rgb: pal.boxRGB, alpha: 0.9, edge: pal.boxEdge, lineWidth: 1.5, tape: true
+    });
+
+    // 3. Red collision highlight if box exceeds doorway width or height
+    if (v.status === 'no' && anim.slide > 0.6) {
+      var pulse = 0.55 + 0.35 * Math.sin(anim.time * 5.2);
+      var redRGB = [239, 68, 68];
+      var redEdge = 'rgba(254, 202, 202, 0.9)';
+      if (bx > dw + 0.3) {
+        drawShadedBox(hdw, boxXMax + 0.5, boxYMin, boxYMax, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawShadedBox(boxXMin - 0.5, -hdw, boxYMin, boxYMax, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawCallout3D(boxXMax + 18, Math.min(by * 0.5, dh * 0.6), 0, '+' + fmtUnit(bx - dw) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+      }
+      if (by > dh + 0.3) {
+        drawShadedBox(boxXMin, boxXMax, dh, boxYMax + 0.5, boxZMin, boxZMax, {
+          rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
+        });
+        drawCallout3D(0, boxYMax + 14, 0, '+' + fmtUnit(by - dh) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+      }
+    }
+
+    // 4. Dimension Callouts
+    drawCallout3D(0, dh + 18, wallT * 0.6, 'Door ' + fmtShort(dw) + ' × ' + fmtShort(dh), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+    drawCallout3D(0, boxYMax + 12, boxZMax,
+      fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
+      pal.badgeBg, pal.badgeFg, pal.badgeBorder);
+  }
+
+  // =========================================================================
+  // Animation Loop (60fps smooth spring lerp)
+  // =========================================================================
+  var lastTs = 0;
+  function tick(ts) {
+    var dt = lastTs ? Math.min((ts - lastTs) / 1000, 0.05) : 0.016;
+    lastTs = ts;
+    anim.time += dt;
+
+    var k = 1 - Math.exp(-9.5 * dt);
+    var kSlow = 1 - Math.exp(-6.5 * dt);
+
+    // Inertial orbit damping
+    if (!dragging) {
+      anim.targetYaw += anim.velYaw;
+      anim.targetPitch = clamp(anim.targetPitch + anim.velPitch, 0.06, 1.38);
+      anim.velYaw *= Math.pow(0.88, dt * 60);
+      anim.velPitch *= Math.pow(0.88, dt * 60);
+    }
+
+    anim.yaw = lerp(anim.yaw, anim.targetYaw, k);
+    anim.pitch = lerp(anim.pitch, anim.targetPitch, k);
+    anim.dist = lerp(anim.dist, anim.targetDist, k);
+
+    anim.seatFold = lerp(anim.seatFold, state.seatsDown ? 1 : 0, kSlow);
+    anim.tailgate = lerp(anim.tailgate, state.tailgateOpen ? 1 : 0, kSlow);
+    anim.slide = lerp(anim.slide, state.loadedIn ? 1 : 0, kSlow);
+
+    var car = getCar();
+    var targetL = lerp(car.lUp, car.lDown, anim.seatFold);
+    anim.curL = lerp(anim.curL, targetL, k);
+    anim.curW = lerp(anim.curW, car.w, k);
+    anim.curH = lerp(anim.curH, car.h, k);
+    anim.curOW = lerp(anim.curOW, car.ow, k);
+    anim.curOH = lerp(anim.curOH, car.oh, k);
+
+    if (state.verdict) {
+      anim.curBoxX = lerp(anim.curBoxX, state.verdict.across, k);
+      anim.curBoxY = lerp(anim.curBoxY, state.verdict.up, k);
+      anim.curBoxZ = lerp(anim.curBoxZ, state.verdict.along, k);
+      anim.curBoxAngle = lerp(anim.curBoxAngle, state.verdict.diagonal ? state.verdict.diagDeg : 0, k);
+    }
+
+    if (ctx) {
+      updateCamera();
+      if (state.mode === 'boot') renderBootScene();
+      else renderDoorScene();
+    }
+
+    window.requestAnimationFrame(tick);
+  }
+
+  // =========================================================================
+  // Verdict PNG Card Generator (1200×675 crisp shareable card)
+  // =========================================================================
+  function exportVerdictPNG() {
+    var out = document.createElement('canvas');
+    out.width = 1200;
+    out.height = 675;
+    var c = out.getContext('2d');
+    var v = state.verdict;
+    var car = getCar();
+
+    // Background
+    var bg = c.createLinearGradient(0, 0, 1200, 675);
+    bg.addColorStop(0, '#090e17');
+    bg.addColorStop(1, '#121c2b');
+    c.fillStyle = bg;
+    c.fillRect(0, 0, 1200, 675);
+
+    var accent = v.status === 'ok' ? '#10b981' : (v.status === 'tight' ? '#f59e0b' : '#ef4444');
+    var accentSoft = v.status === 'ok' ? 'rgba(16,185,129,0.22)' : (v.status === 'tight' ? 'rgba(245,158,11,0.22)' : 'rgba(239,68,68,0.24)');
+
+    var rg = c.createRadialGradient(900, 180, 20, 900, 180, 520);
+    rg.addColorStop(0, accentSoft);
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = rg;
+    c.fillRect(0, 0, 1200, 675);
+
+    // Header bar
+    c.fillStyle = '#f8fafc';
+    c.font = '800 28px system-ui, -apple-system, sans-serif';
+    c.fillText('Will It Fit? · 3D Simulator', 48, 62);
+
+    // Right brand pill
+    c.save();
+    c.beginPath();
+    roundRect(c, 898, 30, 254, 42, 999);
+    c.fillStyle = 'rgba(255,255,255,0.08)';
+    c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.18)';
+    c.lineWidth = 1.5;
+    c.stroke();
+    c.fillStyle = '#e2e8f0';
+    c.font = '700 17px system-ui, -apple-system, sans-serif';
+    c.textAlign = 'center';
+    c.fillText('willitfit · Android AR', 1025, 57);
+    c.restore();
+
+    // Framed live 3D canvas snapshot on left
+    var snapX = 48, snapY = 98, snapW = 680, snapH = 472;
+    c.save();
+    c.beginPath();
+    roundRect(c, snapX, snapY, snapW, snapH, 24);
+    c.clip();
+    // Cover-fit live canvas into snapshot rect
+    var srcAspect = canvas.width / canvas.height;
+    var dstAspect = snapW / snapH;
+    var sx = 0, sy = 0, sw = canvas.width, sh = canvas.height;
+    if (srcAspect > dstAspect) {
+      sw = canvas.height * dstAspect;
+      sx = (canvas.width - sw) * 0.5;
+    } else {
+      sh = canvas.width / dstAspect;
+      sy = (canvas.height - sh) * 0.5;
+    }
+    c.drawImage(canvas, sx, sy, sw, sh, snapX, snapY, snapW, snapH);
+    c.restore();
+
+    c.save();
+    c.beginPath();
+    roundRect(c, snapX, snapY, snapW, snapH, 24);
+    c.strokeStyle = accent;
+    c.lineWidth = 2.5;
+    c.stroke();
+    c.restore();
+
+    // Right verdict panel
+    var rx = 762, rw = 390;
+
+    // Status pill
+    var badgeTxt = v.status === 'ok' ? 'FITS CLEANLY' : (v.status === 'tight' ? 'TIGHT FIT' : "WON'T FIT");
+    c.save();
+    c.beginPath();
+    roundRect(c, rx, 102, 186, 40, 999);
+    c.fillStyle = accentSoft;
+    c.fill();
+    c.strokeStyle = accent;
+    c.lineWidth = 2;
+    c.stroke();
+    c.fillStyle = accent;
+    c.font = '800 16px system-ui, -apple-system, sans-serif';
+    c.textAlign = 'center';
+    c.fillText(badgeTxt, rx + 93, 128);
+    c.restore();
+
+    // Headline verdict (word-wrapped)
+    c.fillStyle = '#ffffff';
+    c.font = '800 30px system-ui, -apple-system, sans-serif';
+    var cleanTitle = v.title.replace(/^[^\w\s]+\s*/, '');
+    var yCur = drawWrappedText(c, cleanTitle, rx, 186, rw, 38);
+
+    // Spec summary card
+    yCur += 18;
+    c.save();
+    c.beginPath();
+    roundRect(c, rx, yCur, rw, 232, 20);
+    c.fillStyle = 'rgba(255,255,255,0.05)';
+    c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.12)';
+    c.lineWidth = 1.5;
+    c.stroke();
+    c.restore();
+
+    var sy1 = yCur + 34;
+    var spaceTitle = state.mode === 'boot'
+      ? car.name + ' (' + (state.seatsDown ? (car.body === 'pickup' ? 'Tailgate down' : 'Seats down') : (car.body === 'pickup' ? 'Tailgate closed' : 'Seats up')) + ')'
+      : 'Doorway (' + fmtShort(state.door.w) + ' × ' + fmtShort(state.door.h) + ')';
+    var spaceDims = state.mode === 'boot'
+      ? 'Boot ' + fmtShort(state.seatsDown ? car.lDown : car.lUp) + ' L × ' + fmtShort(car.w) + ' W × ' + fmtShort(car.h) + ' H'
+      : 'Clear opening: ' + fmtShort(state.door.w) + ' wide × ' + fmtShort(state.door.h) + ' tall';
+
+    drawSpecRow(c, rx + 22, sy1, 'SPACE / VEHICLE', spaceTitle, spaceDims);
+    drawSpecRow(c, rx + 22, sy1 + 80, 'ITEM DIMENSIONS', state.itemName,
+      fmtShort(state.obj.w) + ' × ' + fmtShort(state.obj.d) + ' × ' + fmtShort(state.obj.h));
+    drawSpecRow(c, rx + 22, sy1 + 160, 'ORIENTATION', v.carry.label,
+      v.fits ? (fmtUnit(v.margin) + ' to spare') : (fmtUnit(v.margin) + ' over ' + v.limitLabel));
+
+    // Footer bar
+    c.fillStyle = '#94a3b8';
+    c.font = '600 18px system-ui, -apple-system, sans-serif';
+    c.fillText('Simulate in 3D or scan your real room & car in Android AR (Free)', 48, 626);
+    c.fillStyle = '#f8fafc';
+    c.textAlign = 'right';
+    c.fillText('thomasgorisse.github.io/willitfit', 1152, 626);
+    c.textAlign = 'left';
+
+    var slug = (state.mode === 'boot' ? car.id : 'door') + '-' + (state.itemId || 'custom');
+    var filename = 'willitfit-verdict-' + slug + '.png';
+
+    var btn = document.getElementById('sim-png-btn');
+    var orig = btn ? btn.textContent : '';
+
+    out.toBlob(function (blob) {
+      if (!blob) return;
+      // Trigger clean download
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+
+      if (btn) {
+        btn.textContent = '✓ Verdict PNG saved!';
+        setTimeout(function () { btn.textContent = orig; }, 2200);
+      }
+    }, 'image/png');
+  }
+
+  function drawWrappedText(c, text, x, y, maxW, lineH) {
+    var words = text.split(' ');
+    var line = '';
+    for (var i = 0; i < words.length; i++) {
+      var test = line ? line + ' ' + words[i] : words[i];
+      if (c.measureText(test).width > maxW && line) {
+        c.fillText(line, x, y);
+        line = words[i];
+        y += lineH;
+      } else {
+        line = test;
+      }
+    }
+    if (line) { c.fillText(line, x, y); y += lineH; }
+    return y;
+  }
+
+  function drawSpecRow(c, x, y, label, main, sub) {
+    c.fillStyle = '#64748b';
+    c.font = '700 12px system-ui, -apple-system, sans-serif';
+    c.fillText(label, x, y);
+    c.fillStyle = '#f1f5f9';
+    c.font = '700 18px system-ui, -apple-system, sans-serif';
+    c.fillText(main, x, y + 23);
+    c.fillStyle = '#94a3b8';
+    c.font = '500 14px system-ui, -apple-system, sans-serif';
+    c.fillText(sub, x, y + 43);
+  }
+
+  // =========================================================================
+  // UI Binding & Synchronization
+  // =========================================================================
+  function updateUI() {
+    var car = getCar();
+    state.verdict = state.mode === 'boot'
+      ? evaluateBoot(state.obj, car, state.seatsDown)
+      : evaluateDoor(state.obj, state.door);
+
+    var v = state.verdict;
+
+    // Auto camera distance for large vans / pickups / doorways
+    if (state.mode === 'boot') {
+      var refSpan = Math.max(car.lDown, car.h * 2.1, 165);
+      if (!dragging) anim.targetDist = clamp(refSpan * 2.55, 430, 620);
+    } else {
+      if (!dragging) anim.targetDist = 520;
+    }
+
+    // Verdict banner
+    var banner = document.getElementById('sim-verdict');
+    if (banner) {
+      banner.className = 'sim-verdict sim-verdict--' + v.status;
+      document.getElementById('sim-v-title').textContent = v.title;
+      document.getElementById('sim-v-detail').textContent = v.detail;
+      document.getElementById('sim-v-tip').textContent = v.tip;
+
+      var foldFixBtn = document.getElementById('sim-fold-fix');
+      if (foldFixBtn) {
+        foldFixBtn.style.display = v.canFixByFolding ? 'inline-flex' : 'none';
+      }
+    }
+
+    // Canvas HUD badges
+    var hudSpace = document.getElementById('sim-hud-space');
+    if (hudSpace) {
+      if (state.mode === 'boot') {
+        var activeL = state.seatsDown ? car.lDown : car.lUp;
+        hudSpace.textContent = car.name + ' · ' + fmtShort(activeL) + ' L × ' + fmtShort(car.w) + ' W × ' + fmtShort(car.h) + ' H';
+      } else {
+        hudSpace.textContent = 'Doorway · ' + fmtShort(state.door.w) + ' W × ' + fmtShort(state.door.h) + ' H';
+      }
+    }
+
+    // Mode visibility
+    var bootCtrls = document.getElementById('sim-boot-controls');
+    var doorCtrls = document.getElementById('sim-door-controls');
+    if (bootCtrls) bootCtrls.style.display = state.mode === 'boot' ? '' : 'none';
+    if (doorCtrls) doorCtrls.style.display = state.mode === 'door' ? '' : 'none';
+
+    // Update mode tabs
+    document.querySelectorAll('[data-sim-mode]').forEach(function (btn) {
+      btn.setAttribute('aria-selected', String(btn.dataset.simMode === state.mode));
+    });
+
+    // Update seats toggle
+    var btnUp = document.getElementById('sim-seats-up');
+    var btnDown = document.getElementById('sim-seats-down');
+    if (btnUp && btnDown) {
+      btnUp.setAttribute('aria-pressed', String(!state.seatsDown));
+      btnDown.setAttribute('aria-pressed', String(state.seatsDown));
+      btnUp.textContent = car.body === 'pickup' ? 'Tailgate Closed' : 'Seats Up';
+      btnDown.textContent = car.body === 'pickup' ? 'Tailgate Down' : 'Seats Down';
+    }
+
+    // Update car specs readout
+    var carSpec = document.getElementById('sim-car-spec');
+    if (carSpec) {
+      carSpec.innerHTML =
+        '<span>Opening <strong>' + fmtShort(car.ow) + ' × ' + fmtShort(car.oh) + '</strong></span>' +
+        '<span>Seats up <strong>' + fmtShort(car.lUp) + '</strong></span>' +
+        '<span>Seats down <strong>' + fmtShort(car.lDown) + '</strong></span>' +
+        '<span>Interior <strong>' + fmtShort(car.w) + ' × ' + fmtShort(car.h) + '</strong></span>';
+    }
+
+    // Update item preset chips
+    document.querySelectorAll('[data-sim-item]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.simItem === state.itemId));
+    });
+
+    // Update sliders & readouts
+    syncSliders();
+
+    // Update Play Store CTA link with live measurements
+    var playBtn = document.getElementById('sim-play-cta');
+    if (playBtn) {
+      var q = 'o=' + [state.obj.w, state.obj.d, state.obj.h].map(Math.round).join('x') +
+        (state.mode === 'boot'
+          ? '&boot=' + [car.ow, car.oh, state.seatsDown ? car.lDown : car.lUp, car.w, car.h].join('x')
+          : '&door=' + [state.door.w, state.door.h].join('x')) +
+        (state.unit === 'in' ? '&u=in' : '');
+      var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
+        '&referrer=' + encodeURIComponent('utm_source=web_sim3d&utm_medium=cta&' + q);
+      playBtn.href = /Android/i.test(navigator.userAgent)
+        ? 'intent://thomasgorisse.github.io/willitfit/check/?' + q + '#Intent;scheme=https;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
+        : playUrl;
+    }
+
+    // Update action button labels
+    var tgBtn = document.getElementById('sim-toggle-gate');
+    if (tgBtn) {
+      tgBtn.textContent = state.mode === 'boot'
+        ? (state.tailgateOpen ? 'Close Tailgate' : 'Open Tailgate')
+        : (state.tailgateOpen ? 'Close Door' : 'Open Door');
+    }
+    var slideBtn = document.getElementById('sim-toggle-slide');
+    if (slideBtn) {
+      slideBtn.textContent = state.loadedIn ? 'Pull Out' : 'Load In';
+    }
+  }
+
+  function syncSliders() {
+    var map = [
+      { key: 'w', slider: 'sim-sl-w', val: 'sim-val-w' },
+      { key: 'd', slider: 'sim-sl-d', val: 'sim-val-d' },
+      { key: 'h', slider: 'sim-sl-h', val: 'sim-val-h' }
+    ];
+    map.forEach(function (m) {
+      var sl = document.getElementById(m.slider);
+      var vl = document.getElementById(m.val);
+      if (sl) sl.value = Math.round(state.obj[m.key]);
+      if (vl) vl.textContent = fmtShort(state.obj[m.key]);
+    });
+
+    var dwSl = document.getElementById('sim-sl-dw');
+    var dhSl = document.getElementById('sim-sl-dh');
+    if (dwSl) dwSl.value = Math.round(state.door.w);
+    if (dhSl) dhSl.value = Math.round(state.door.h);
+    var dwVal = document.getElementById('sim-val-dw');
+    var dhVal = document.getElementById('sim-val-dh');
+    if (dwVal) dwVal.textContent = fmtShort(state.door.w);
+    if (dhVal) dhVal.textContent = fmtShort(state.door.h);
+
+    // Sync unit toggle pills inside simulator
+    var bCm = document.getElementById('sim-u-cm');
+    var bIn = document.getElementById('sim-u-in');
+    if (bCm) bCm.setAttribute('aria-pressed', String(state.unit === 'cm'));
+    if (bIn) bIn.setAttribute('aria-pressed', String(state.unit === 'in'));
+  }
+
+  function setUnit(u, propagate) {
+    if (u !== 'cm' && u !== 'in') return;
+    state.unit = u;
+    updateUI();
+    // Sync header unit buttons if present
+    if (propagate) {
+      var target = document.getElementById(u === 'cm' ? 'u-cm' : 'u-in');
+      if (target && target.getAttribute('aria-pressed') !== 'true') {
+        target.click();
+      }
+    }
+  }
+
+  function resizeCanvas() {
+    if (!canvas) return;
+    var rect = canvas.parentElement.getBoundingClientRect();
+    cw = Math.max(280, Math.floor(rect.width));
+    ch = Math.max(300, Math.floor(rect.height));
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(cw * dpr);
+    canvas.height = Math.floor(ch * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function initPointerControls() {
+    canvas.addEventListener('pointerdown', function (e) {
+      dragging = true;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      anim.velYaw = 0;
+      anim.velPitch = 0;
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      var dx = e.clientX - lastX;
+      var dy = e.clientY - lastY;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      anim.targetYaw -= dx * 0.0085;
+      anim.targetPitch = clamp(anim.targetPitch + dy * 0.0065, 0.06, 1.38);
+      anim.velYaw = -dx * 0.0022;
+      anim.velPitch = dy * 0.0016;
+    });
+    var endDrag = function () { dragging = false; };
+    canvas.addEventListener('pointerup', endDrag);
+    canvas.addEventListener('pointercancel', endDrag);
+
+    canvas.addEventListener('wheel', function (e) {
+      e.preventDefault();
+      anim.targetDist = clamp(anim.targetDist + e.deltaY * 0.45, 240, 740);
+    }, { passive: false });
+  }
+
+  function populateControls() {
+    // Populate 20-car select dropdown
+    var sel = document.getElementById('sim-car-select');
+    if (sel) {
+      sel.innerHTML = '';
+      CARS.forEach(function (car) {
+        var opt = document.createElement('option');
+        opt.value = car.id;
+        opt.textContent = car.name + ' (' + car.cat + ' · ' + car.lUp + '–' + car.lDown + ' cm)';
+        if (car.id === state.carId) opt.selected = true;
+        sel.appendChild(opt);
+      });
+      sel.addEventListener('change', function () {
+        state.carId = sel.value;
+        state.manualCarryIdx = null;
+        // Brief celebratory tailgate animation bounce
+        anim.tailgate = Math.min(anim.tailgate, 0.55);
+        state.tailgateOpen = true;
+        updateUI();
+      });
+    }
+
+    // Popular quick car pills (top 6 popular quick-switchers right under dropdown)
+    var quickCars = document.getElementById('sim-car-quick');
+    if (quickCars) {
+      var featured = ['modely', 'golf', 'p3008', 'clio', 'rav4', 'van6m3'];
+      quickCars.innerHTML = '';
+      featured.forEach(function (id) {
+        var car = CARS.find(function (c) { return c.id === id; });
+        if (!car) return;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'sim-pill';
+        b.textContent = car.name.replace('Small Rental ', '');
+        b.dataset.quickCar = car.id;
+        b.onclick = function () {
+          state.carId = car.id;
+          if (sel) sel.value = car.id;
+          state.manualCarryIdx = null;
+          state.tailgateOpen = true;
+          updateUI();
+          syncQuickCars();
+        };
+        quickCars.appendChild(b);
+      });
+      syncQuickCars();
+    }
+
+    function syncQuickCars() {
+      document.querySelectorAll('[data-quick-car]').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.quickCar === state.carId));
+      });
+    }
+    if (sel) sel.addEventListener('change', syncQuickCars);
+
+    // Door presets
+    var doorPresets = document.getElementById('sim-door-presets');
+    if (doorPresets) {
+      doorPresets.innerHTML = '';
+      DOORS.forEach(function (d) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'sim-pill';
+        b.textContent = d.name;
+        b.dataset.doorPreset = d.id;
+        b.setAttribute('aria-pressed', String(d.id === state.doorId));
+        b.onclick = function () {
+          state.doorId = d.id;
+          state.door = { w: d.w, h: d.h };
+          state.manualCarryIdx = null;
+          document.querySelectorAll('[data-door-preset]').forEach(function (el) {
+            el.setAttribute('aria-pressed', String(el.dataset.doorPreset === d.id));
+          });
+          updateUI();
+        };
+        doorPresets.appendChild(b);
+      });
+    }
+
+    // Quick item preset pills
+    var itemWrap = document.getElementById('sim-item-presets');
+    if (itemWrap) {
+      itemWrap.innerHTML = '';
+      ITEMS.forEach(function (it) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'sim-item-pill';
+        b.dataset.simItem = it.id;
+        b.setAttribute('aria-pressed', String(it.id === state.itemId));
+        b.innerHTML = '<span>' + it.name + '</span><small>' + it.dimsLabel + '</small>';
+        b.onclick = function () {
+          state.itemId = it.id;
+          state.itemName = it.name;
+          state.itemKind = it.kind;
+          state.obj = { w: it.w, d: it.d, h: it.h };
+          state.manualCarryIdx = null;
+          state.loadedIn = true;
+          updateUI();
+        };
+        itemWrap.appendChild(b);
+      });
+    }
+
+    // Live W / D / H sliders
+    [['w', 'sim-sl-w'], ['d', 'sim-sl-d'], ['h', 'sim-sl-h']].forEach(function (pair) {
+      var sl = document.getElementById(pair[1]);
+      if (!sl) return;
+      sl.addEventListener('input', function () {
+        state.obj[pair[0]] = Number(sl.value);
+        state.itemId = null;
+        state.itemName = 'Custom Item';
+        state.manualCarryIdx = null;
+        updateUI();
+      });
+    });
+
+    // Door sliders
+    [['w', 'sim-sl-dw'], ['h', 'sim-sl-dh']].forEach(function (pair) {
+      var sl = document.getElementById(pair[1]);
+      if (!sl) return;
+      sl.addEventListener('input', function () {
+        state.door[pair[0]] = Number(sl.value);
+        state.doorId = null;
+        state.manualCarryIdx = null;
+        document.querySelectorAll('[data-door-preset]').forEach(function (el) {
+          el.setAttribute('aria-pressed', 'false');
+        });
+        updateUI();
+      });
+    });
+
+    // Mode tabs (Car Boot 3D vs Doorway 3D)
+    document.querySelectorAll('[data-sim-mode]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.mode = btn.dataset.simMode;
+        state.manualCarryIdx = null;
+        state.tailgateOpen = true;
+        state.loadedIn = true;
+        anim.targetYaw = state.mode === 'boot' ? -0.62 : 0.42;
+        anim.targetPitch = state.mode === 'boot' ? 0.34 : 0.24;
+        updateUI();
+      });
+    });
+
+    // Seats Up / Down toggle
+    var btnUp = document.getElementById('sim-seats-up');
+    var btnDown = document.getElementById('sim-seats-down');
+    if (btnUp) btnUp.addEventListener('click', function () {
+      state.seatsDown = false;
+      state.manualCarryIdx = null;
+      updateUI();
+    });
+    if (btnDown) btnDown.addEventListener('click', function () {
+      state.seatsDown = true;
+      state.manualCarryIdx = null;
+      updateUI();
+    });
+
+    // One-click "Fold Rear Seats" fix inside red verdict banner
+    var foldFix = document.getElementById('sim-fold-fix');
+    if (foldFix) foldFix.addEventListener('click', function () {
+      state.seatsDown = true;
+      state.manualCarryIdx = null;
+      updateUI();
+    });
+
+    // Camera preset buttons
+    document.querySelectorAll('[data-cam-view]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var v = btn.dataset.camView;
+        if (v === 'iso')  { anim.targetYaw = state.mode === 'boot' ? -0.62 : 0.45; anim.targetPitch = 0.34; }
+        if (v === 'rear') { anim.targetYaw = 0.0; anim.targetPitch = 0.14; }
+        if (v === 'side') { anim.targetYaw = -1.52; anim.targetPitch = 0.18; }
+        if (v === 'top')  { anim.targetYaw = -0.02; anim.targetPitch = 1.32; }
+      });
+    });
+
+    // Tailgate / Door Open & Slide In/Out & Rotate Cargo
+    var tgBtn = document.getElementById('sim-toggle-gate');
+    if (tgBtn) tgBtn.addEventListener('click', function () {
+      state.tailgateOpen = !state.tailgateOpen;
+      updateUI();
+    });
+    var slideBtn = document.getElementById('sim-toggle-slide');
+    if (slideBtn) slideBtn.addEventListener('click', function () {
+      state.loadedIn = !state.loadedIn;
+      updateUI();
+    });
+    var rotBtn = document.getElementById('sim-rotate-box');
+    if (rotBtn) rotBtn.addEventListener('click', function () {
+      if (state.manualCarryIdx === null) {
+        state.manualCarryIdx = (state.verdict.ord + 1) % CARRIES.length;
+      } else {
+        state.manualCarryIdx = (state.manualCarryIdx + 1) % CARRIES.length;
+      }
+      updateUI();
+    });
+
+    // PNG Share Verdict Card button
+    var pngBtn = document.getElementById('sim-png-btn');
+    if (pngBtn) pngBtn.addEventListener('click', exportVerdictPNG);
+
+    // Simulator cm / in toggle
+    var bCm = document.getElementById('sim-u-cm');
+    var bIn = document.getElementById('sim-u-in');
+    if (bCm) bCm.addEventListener('click', function () { setUnit('cm', true); });
+    if (bIn) bIn.addEventListener('click', function () { setUnit('in', true); });
+
+    // Listen to global header unit toggle clicks too
+    var gCm = document.getElementById('u-cm');
+    var gIn = document.getElementById('u-in');
+    if (gCm) gCm.addEventListener('click', function () { setUnit('cm', false); });
+    if (gIn) gIn.addEventListener('click', function () { setUnit('in', false); });
+
+    // URL query param deep-link support (?car=golf&item=tv65&mode=door&u=in)
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('u') === 'in' || params.get('u') === 'cm') state.unit = params.get('u');
+    if (params.get('mode') === 'door' || params.get('space') === 'door') state.mode = 'door';
+    var qCar = params.get('car');
+    if (qCar && CARS.some(function (c) { return c.id === qCar; })) {
+      state.carId = qCar;
+      if (sel) sel.value = qCar;
+      syncQuickCars();
+    }
+    var qItem = params.get('item');
+    if (qItem) {
+      var found = ITEMS.find(function (it) { return it.id === qItem; });
+      if (found) {
+        state.itemId = found.id;
+        state.itemName = found.name;
+        state.itemKind = found.kind;
+        state.obj = { w: found.w, d: found.d, h: found.h };
+      }
+    }
+  }
+
+  function init() {
+    canvas = document.getElementById('boot3d-canvas');
+    if (!canvas) return;
+    ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    populateControls();
+    updateUI();
+    resizeCanvas();
+    initPointerControls();
+
+    // Start with immediate crisp dimensions (no initial jump)
+    var car = getCar();
+    anim.curL = state.seatsDown ? car.lDown : car.lUp;
+    anim.curW = car.w;
+    anim.curH = car.h;
+    anim.curOW = car.ow;
+    anim.curOH = car.oh;
+    if (state.verdict) {
+      anim.curBoxX = state.verdict.across;
+      anim.curBoxY = state.verdict.up;
+      anim.curBoxZ = state.verdict.along;
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    window.requestAnimationFrame(tick);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
