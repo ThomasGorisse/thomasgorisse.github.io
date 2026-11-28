@@ -994,19 +994,21 @@
     }
 
     // 6. Clean 3D Dimension Callouts
-    // Boot usable length along side floor
+    // Boot usable length along side floor (hide on narrow viewports to prevent overlap with cargo pill)
     var dimX = hw + 18;
     drawLine3D([dimX, 0, 0], [dimX, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
     drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], 'rgba(148, 163, 184, 0.55)', 1.2);
     drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
-    drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+    if (canvasW >= 420) {
+      drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+    }
 
     // Opening width badge at top of rear frame
-    drawCallout3D(0, OH + 14, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), 'rgba(15, 23, 42, 0.82)', '#cbd5e1', 'rgba(148, 163, 184, 0.38)');
+    drawCallout3D(0, OH + 16, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), 'rgba(15, 23, 42, 0.82)', '#cbd5e1', 'rgba(148, 163, 184, 0.38)');
 
     // Cargo box label
     if (v.status !== 'no' || anim.slide <= 0.65) {
-      var labelY = boxYMax + 12;
+      var labelY = boxYMax + 10;
       drawCallout3D(0, labelY, (boxZMin + boxZMax) * 0.5,
         fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
         pal.badgeBg, pal.badgeFg, pal.badgeBorder);
@@ -1374,9 +1376,12 @@
     if (hudSpace) {
       if (state.mode === 'boot') {
         var activeL = state.seatsDown ? car.lDown : car.lUp;
-        hudSpace.textContent = car.name + ' · ' + fmtShort(activeL) + ' L × ' + fmtShort(car.w) + ' W × ' + fmtShort(car.h) + ' H';
+        var dimsStr = state.unit === 'in'
+          ? (activeL / 2.54).toFixed(0) + '×' + (car.w / 2.54).toFixed(0) + '×' + (car.h / 2.54).toFixed(0) + ' in'
+          : activeL + '×' + car.w + '×' + car.h + ' cm';
+        hudSpace.textContent = car.name + ' · ' + dimsStr;
       } else {
-        hudSpace.textContent = 'Doorway · ' + fmtShort(state.door.w) + ' W × ' + fmtShort(state.door.h) + ' H';
+        hudSpace.textContent = 'Doorway · ' + fmtShort(state.door.w) + ' × ' + fmtShort(state.door.h);
       }
     }
 
