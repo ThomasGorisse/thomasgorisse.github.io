@@ -66,6 +66,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -76,6 +77,8 @@
 
     <h1>Will a 55″, 65″, 75″, or 85″ TV box fit in my car?</h1>
     <p class="sub">Pick your TV box size below for an instant seats-down verdict across popular hatchbacks and SUVs. Want to check your exact car trunk with your phone camera? Launch the free offline AR ruler.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="tv65" data-default-car="modely" data-default-seats="down" data-utm-medium="tv_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for TV Boxes"></section>
 
     <div class="panel">
       <strong>1. Pick TV box size (typical retail carton):</strong>
@@ -144,5 +147,6 @@
     render();
   })();
   </script>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>

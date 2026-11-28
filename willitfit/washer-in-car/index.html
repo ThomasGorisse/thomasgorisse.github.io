@@ -93,6 +93,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -103,6 +104,8 @@
 
     <h1>Will a washing machine or dryer fit in my car?</h1>
     <p class="sub">Pick your washer or dryer size and transport position below for an instant cargo verdict across 9 popular cars with rear seats folded. Moving it into your laundry room too? Check the <a href="/willitfit/will-a-washing-machine-fit-through-the-door/" style="color:inherit;font-weight:600">washing-machine-through-doorway checker</a>.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="washer" data-default-car="modely" data-default-seats="down" data-utm-medium="washer_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Washing Machines"></section>
 
     <div class="panel">
       <strong>1. Pick washing machine or dryer type:</strong>
@@ -215,5 +218,6 @@
     render();
   })();
   </script>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>

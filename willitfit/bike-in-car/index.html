@@ -91,6 +91,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -101,6 +102,8 @@
 
     <h1>Will a bicycle or e-bike fit in my car trunk?</h1>
     <p class="sub">Pick your bike type below and toggle whether you leave both wheels on or pop the front wheel off for an instant cargo verdict across 9 common cars with rear seats folded.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="bike" data-default-name="Adult Bike" data-default-w="175" data-default-d="65" data-default-h="105" data-default-car="modely" data-default-seats="down" data-utm-medium="bike_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Bicycles"></section>
 
     <div class="panel">
       <strong>1. Pick bicycle type (medium/large frame):</strong>
@@ -214,5 +217,6 @@
     render();
   })();
   </script>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>

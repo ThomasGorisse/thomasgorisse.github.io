@@ -82,6 +82,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -92,6 +93,8 @@
 
     <h1>Will a Twin, Full, Queen, or King mattress fit in my car?</h1>
     <p class="sub">Pick your mattress size and construction below for an instant cargo-bay verdict across 9 common cars with rear seats folded. Moving a bed indoors too? Check the <a href="/willitfit/will-my-bed-fit-through-the-door/" style="color:inherit;font-weight:600">bed-through-doorway checker</a>.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="mattress" data-default-car="modely" data-default-seats="down" data-utm-medium="mattress_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Mattresses"></section>
 
     <div class="panel">
       <strong>1. Pick mattress size (US &amp; EU):</strong>
@@ -195,5 +198,6 @@
     render();
   })();
   </script>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>

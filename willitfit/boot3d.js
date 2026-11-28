@@ -42,7 +42,7 @@
     { id: 'double', name: 'Double Door (140×210)',      w: 140, h: 210 }
   ];
 
-  // Quick 1-click item presets
+  // Quick 1-click item presets (core 6 shown on /willitfit/index.html)
   var ITEMS = [
     { id: 'tv65',     name: 'Sony 65" TV Box',        dimsLabel: '158×96×19 cm', w: 158, d: 19, h: 96,  kind: 'box' },
     { id: 'billy',    name: 'IKEA BILLY',             dimsLabel: '206×30×13 cm', w: 206, d: 30, h: 13,  kind: 'flatpack' },
@@ -51,6 +51,36 @@
     { id: 'sofa3',    name: '3-Seat Sofa',            dimsLabel: '220×90×85 cm', w: 220, d: 90, h: 85,  kind: 'sofa' },
     { id: 'mattress', name: 'Mattress 160×200 rolled',dimsLabel: '165×42×42 cm', w: 165, d: 42, h: 42,  kind: 'roll' }
   ];
+
+  // Extended presets for satellite SEO landing pages & deep links
+  var EXTRA_ITEMS = [
+    { id: 'fridge',   name: 'Fridge',                 dimsLabel: '60×65×185 cm',  w: 60,  d: 65, h: 185, kind: 'appliance' },
+    { id: 'stroller', name: 'Folded Stroller',        dimsLabel: '85×58×35 cm',   w: 85,  d: 58, h: 35,  kind: 'box' },
+    { id: 'bike',     name: 'Adult Bike',             dimsLabel: '175×65×105 cm', w: 175, d: 65, h: 105, kind: 'box' }
+  ];
+
+  var ITEM_ALIASES = {
+    tv65box: 'tv65',
+    bed160: 'mattress'
+  };
+
+  var activeItems = ITEMS.slice();
+
+  function findItemPreset(id) {
+    if (!id) return null;
+    var key = ITEM_ALIASES[id] || id;
+    var all = ITEMS.concat(EXTRA_ITEMS);
+    for (var i = 0; i < all.length; i++) if (all[i].id === key) return all[i];
+    return null;
+  }
+
+  function ensureActiveItem(item) {
+    if (!item) return;
+    var exists = activeItems.some(function (it) { return it.id === item.id; });
+    if (!exists) {
+      activeItems = [item].concat(ITEMS.slice(0, 5));
+    }
+  }
 
   var CARRIES = [
     { id: 'UPRIGHT',              label: 'upright',                   upright: true,  across: 'w', up: 'h', along: 'd' },
@@ -76,6 +106,7 @@
     tailgateOpen: true,
     loadedIn: true,
     manualCarryIdx: null,  // null = auto optimal
+    utmMedium: 'cta',
     verdict: null
   };
 
@@ -999,7 +1030,7 @@
     drawLine3D([dimX, 0, 0], [dimX, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
     drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], 'rgba(148, 163, 184, 0.55)', 1.2);
     drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
-    if (canvasW >= 420) {
+    if (cw >= 420) {
       drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
     }
 
@@ -1433,7 +1464,7 @@
           : '&door=' + [state.door.w, state.door.h].join('x')) +
         (state.unit === 'in' ? '&u=in' : '');
       var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
-        '&referrer=' + encodeURIComponent('utm_source=web_sim3d&utm_medium=cta&' + q);
+        '&referrer=' + encodeURIComponent('utm_source=web_sim3d&utm_medium=' + (state.utmMedium || 'cta') + '&' + q);
       playBtn.href = /Android/i.test(navigator.userAgent)
         ? 'intent://thomasgorisse.github.io/willitfit/check/?' + q + '#Intent;scheme=https;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
         : playUrl;
@@ -1618,7 +1649,7 @@
     var itemWrap = document.getElementById('sim-item-presets');
     if (itemWrap) {
       itemWrap.innerHTML = '';
-      ITEMS.forEach(function (it) {
+      activeItems.forEach(function (it) {
         var b = document.createElement('button');
         b.type = 'button';
         b.className = 'sim-item-pill';
@@ -1759,20 +1790,217 @@
       if (sel) sel.value = qCar;
       syncQuickCars();
     }
-    var qItem = params.get('item');
+    var qItem = params.get('item') || params.get('preset');
     if (qItem) {
-      var found = ITEMS.find(function (it) { return it.id === qItem; });
+      var found = findItemPreset(qItem);
       if (found) {
+        var hadBefore = activeItems.some(function (it) { return it.id === found.id; });
+        ensureActiveItem(found);
         state.itemId = found.id;
         state.itemName = found.name;
         state.itemKind = found.kind;
         state.obj = { w: found.w, d: found.d, h: found.h };
+        if (!hadBefore && itemWrap) {
+          itemWrap.innerHTML = '';
+          activeItems.forEach(function (it) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'sim-item-pill';
+            b.dataset.simItem = it.id;
+            b.setAttribute('aria-pressed', String(it.id === state.itemId));
+            b.innerHTML = '<span>' + it.name + '</span><small>' + it.dimsLabel + '</small>';
+            b.onclick = function () {
+              state.itemId = it.id;
+              state.itemName = it.name;
+              state.itemKind = it.kind;
+              state.obj = { w: it.w, d: it.d, h: it.h };
+              state.manualCarryIdx = null;
+              state.loadedIn = true;
+              updateUI();
+            };
+            itemWrap.appendChild(b);
+          });
+        }
       }
     }
   }
 
+  function applyConfigFromDataset(el) {
+    if (!el || !el.dataset) return;
+    var ds = el.dataset;
+
+    if (ds.utmMedium) state.utmMedium = ds.utmMedium;
+
+    if (ds.defaultMode === 'door' || ds.defaultMode === 'boot') {
+      state.mode = ds.defaultMode;
+    }
+
+    if (ds.defaultCar && CARS.some(function (c) { return c.id === ds.defaultCar; })) {
+      state.carId = ds.defaultCar;
+    }
+
+    if (ds.defaultSeats === 'up' || ds.defaultSeats === 'false') {
+      state.seatsDown = false;
+    } else if (ds.defaultSeats === 'down' || ds.defaultSeats === 'true') {
+      state.seatsDown = true;
+    }
+
+    var preset = ds.defaultPreset ? findItemPreset(ds.defaultPreset) : null;
+    if (preset) {
+      state.itemId = preset.id;
+      state.itemName = preset.name;
+      state.itemKind = preset.kind;
+      state.obj = { w: preset.w, d: preset.d, h: preset.h };
+      ensureActiveItem(preset);
+    }
+
+    var dw = parseFloat(ds.defaultW);
+    var dd = parseFloat(ds.defaultD);
+    var dh = parseFloat(ds.defaultH);
+    var hasCustomDims = (isFinite(dw) && dw > 0) || (isFinite(dd) && dd > 0) || (isFinite(dh) && dh > 0);
+    if (hasCustomDims || ds.defaultName) {
+      if (isFinite(dw) && dw > 0) state.obj.w = dw;
+      if (isFinite(dd) && dd > 0) state.obj.d = dd;
+      if (isFinite(dh) && dh > 0) state.obj.h = dh;
+      if (ds.defaultName) state.itemName = ds.defaultName;
+
+      var matched = preset &&
+        preset.w === state.obj.w &&
+        preset.d === state.obj.d &&
+        preset.h === state.obj.h &&
+        (!ds.defaultName || preset.name === ds.defaultName);
+
+      if (!matched) {
+        var customId = ds.defaultPreset || 'page_item';
+        var customItem = {
+          id: customId,
+          name: state.itemName || 'Custom Item',
+          dimsLabel: Math.round(state.obj.w) + '×' + Math.round(state.obj.d) + '×' + Math.round(state.obj.h) + ' cm',
+          w: state.obj.w,
+          d: state.obj.d,
+          h: state.obj.h,
+          kind: preset ? preset.kind : 'box'
+        };
+        state.itemId = customItem.id;
+        state.itemKind = customItem.kind;
+        activeItems = [customItem].concat(ITEMS.filter(function (it) { return it.id !== customId; }).slice(0, 5));
+      }
+    }
+  }
+
+  function mountSimulator(mountEl) {
+    if (!mountEl || document.getElementById('boot3d-canvas')) return;
+    mountEl.innerHTML =
+      '<div class="sim-topbar">' +
+        '<div class="sim-topbar-left">' +
+          '<span class="sim-live-badge">Live 3D Simulator · 60fps</span>' +
+          '<div class="sim-mode-tabs" role="tablist" aria-label="3D Simulator Mode">' +
+            '<button type="button" class="sim-mode-tab" role="tab" data-sim-mode="boot" aria-selected="true">Car Boot 3D</button>' +
+            '<button type="button" class="sim-mode-tab" role="tab" data-sim-mode="door" aria-selected="false">Doorway 3D</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="unit-toggle" role="group" aria-label="Simulator units">' +
+          '<button type="button" id="sim-u-cm" aria-pressed="true">cm</button>' +
+          '<button type="button" id="sim-u-in" aria-pressed="false">in</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="sim-layout">' +
+        '<div class="sim-viewport-col">' +
+          '<div class="sim-stage">' +
+            '<canvas id="boot3d-canvas" aria-label="Interactive 3D car boot and doorway fit simulator"></canvas>' +
+            '<div class="sim-hud-top">' +
+              '<div class="sim-hud-pill" id="sim-hud-space">Loading 3D boot…</div>' +
+              '<div class="sim-cam-group" role="group" aria-label="Camera angles">' +
+                '<button type="button" class="sim-cam-btn" data-cam-view="iso">3/4</button>' +
+                '<button type="button" class="sim-cam-btn" data-cam-view="rear">Rear</button>' +
+                '<button type="button" class="sim-cam-btn" data-cam-view="side">Side</button>' +
+                '<button type="button" class="sim-cam-btn" data-cam-view="top">Top</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="sim-hud-bottom">' +
+              '<span class="sim-drag-hint">Drag 360° · Scroll to zoom</span>' +
+              '<div class="sim-stage-actions">' +
+                '<button type="button" class="sim-stage-btn" id="sim-toggle-gate">Close Tailgate</button>' +
+                '<button type="button" class="sim-stage-btn" id="sim-toggle-slide">Pull Out</button>' +
+                '<button type="button" class="sim-stage-btn" id="sim-rotate-box">Rotate 90°</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="sim-verdict sim-verdict--ok" id="sim-verdict" aria-live="polite">' +
+            '<div class="sim-verdict-row">' +
+              '<div>' +
+                '<p class="sim-v-title" id="sim-v-title">Checking 3D fit…</p>' +
+                '<p class="sim-v-detail" id="sim-v-detail"></p>' +
+              '</div>' +
+              '<button type="button" class="sim-fold-fix" id="sim-fold-fix">Fold Rear Seats ↓</button>' +
+            '</div>' +
+            '<p class="sim-v-tip" id="sim-v-tip"></p>' +
+          '</div>' +
+          '<div class="sim-cta-row">' +
+            '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">📸 Share Verdict Card (PNG)</button>' +
+            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d">Measure your exact boot in Android AR (free)</a>' +
+          '</div>' +
+        '</div>' +
+        '<div class="sim-controls-col">' +
+          '<div class="sim-group" id="sim-boot-controls">' +
+            '<p class="sim-label"><span>1. Vehicle (20 Popular Cars)</span><span>Rear Seats</span></p>' +
+            '<select id="sim-car-select" class="sim-select" aria-label="Choose car model"></select>' +
+            '<div class="sim-pills" id="sim-car-quick" aria-label="Quick car presets"></div>' +
+            '<div class="sim-seat-toggle" role="group" aria-label="Rear seat position">' +
+              '<button type="button" class="sim-seat-btn" id="sim-seats-up" aria-pressed="false">Seats Up</button>' +
+              '<button type="button" class="sim-seat-btn" id="sim-seats-down" aria-pressed="true">Seats Down</button>' +
+            '</div>' +
+            '<div class="sim-spec-strip" id="sim-car-spec"></div>' +
+          '</div>' +
+          '<div class="sim-group" id="sim-door-controls" style="display:none;">' +
+            '<p class="sim-label"><span>1. Doorway Opening</span></p>' +
+            '<div class="sim-pills" id="sim-door-presets"></div>' +
+            '<div class="sim-sliders">' +
+              '<div class="sim-slider-row">' +
+                '<div class="sim-slider-head"><span>Door Width</span><span class="sim-slider-val" id="sim-val-dw">80cm</span></div>' +
+                '<input type="range" class="sim-range" id="sim-sl-dw" min="55" max="180" value="80" aria-label="Door width in cm">' +
+              '</div>' +
+              '<div class="sim-slider-row">' +
+                '<div class="sim-slider-head"><span>Door Height</span><span class="sim-slider-val" id="sim-val-dh">200cm</span></div>' +
+                '<input type="range" class="sim-range" id="sim-sl-dh" min="170" max="245" value="200" aria-label="Door height in cm">' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="sim-group">' +
+            '<p class="sim-label"><span>2. Cargo Item Presets</span><span>1-Click</span></p>' +
+            '<div class="sim-item-grid" id="sim-item-presets"></div>' +
+            '<div class="sim-sliders">' +
+              '<div class="sim-slider-row">' +
+                '<div class="sim-slider-head"><span>Length / Width</span><span class="sim-slider-val" id="sim-val-w">158cm</span></div>' +
+                '<input type="range" class="sim-range" id="sim-sl-w" min="20" max="260" value="158" aria-label="Item width in cm">' +
+              '</div>' +
+              '<div class="sim-slider-row">' +
+                '<div class="sim-slider-head"><span>Depth / Thickness</span><span class="sim-slider-val" id="sim-val-d">19cm</span></div>' +
+                '<input type="range" class="sim-range" id="sim-sl-d" min="8" max="160" value="19" aria-label="Item depth in cm">' +
+              '</div>' +
+              '<div class="sim-slider-row">' +
+                '<div class="sim-slider-head"><span>Height</span><span class="sim-slider-val" id="sim-val-h">96cm</span></div>' +
+                '<input type="range" class="sim-range" id="sim-sl-h" min="10" max="220" value="96" aria-label="Item height in cm">' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+  }
+
   function init() {
+    var mountEl = document.getElementById('boot3d-mount') || document.querySelector('[data-boot3d-mount]');
     canvas = document.getElementById('boot3d-canvas');
+    var cfgEl = mountEl || (canvas && canvas.closest ? canvas.closest('.sim-shell') : null) || canvas;
+
+    if (!canvas && mountEl) {
+      applyConfigFromDataset(cfgEl);
+      mountSimulator(mountEl);
+      canvas = document.getElementById('boot3d-canvas');
+    } else if (canvas) {
+      applyConfigFromDataset(cfgEl);
+    }
+
     if (!canvas) return;
     ctx = canvas.getContext('2d');
     if (!ctx) return;
@@ -1784,6 +2012,7 @@
 
     // Start with immediate crisp dimensions (no initial jump)
     var car = getCar();
+    anim.seatFold = state.seatsDown ? 1 : 0;
     anim.curL = state.seatsDown ? car.lDown : car.lUp;
     anim.curW = car.w;
     anim.curH = car.h;
@@ -1793,7 +2022,39 @@
       anim.curBoxX = state.verdict.across;
       anim.curBoxY = state.verdict.up;
       anim.curBoxZ = state.verdict.along;
+      anim.curBoxAngle = state.verdict.diagonal ? state.verdict.diagDeg : 0;
     }
+
+    window.WillItFitSim = {
+      setItem: function (opts) {
+        if (!opts) return;
+        if (isFinite(opts.w) && opts.w > 0) state.obj.w = opts.w;
+        if (isFinite(opts.d) && opts.d > 0) state.obj.d = opts.d;
+        if (isFinite(opts.h) && opts.h > 0) state.obj.h = opts.h;
+        if (opts.name) state.itemName = opts.name;
+        state.itemId = opts.id || null;
+        state.manualCarryIdx = null;
+        state.loadedIn = true;
+        updateUI();
+      },
+      setCar: function (carId) {
+        if (!carId || !CARS.some(function (c) { return c.id === carId; })) return;
+        state.carId = carId;
+        var sel = document.getElementById('sim-car-select');
+        if (sel) sel.value = carId;
+        document.querySelectorAll('[data-quick-car]').forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.dataset.quickCar === carId));
+        });
+        state.manualCarryIdx = null;
+        state.tailgateOpen = true;
+        updateUI();
+      },
+      setSeatsDown: function (down) {
+        state.seatsDown = !!down;
+        state.manualCarryIdx = null;
+        updateUI();
+      }
+    };
 
     window.addEventListener('resize', resizeCanvas);
     window.requestAnimationFrame(tick);

@@ -59,6 +59,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -69,6 +70,8 @@
 
     <h1>Will IKEA boxes fit in my car or through my door?</h1>
     <p class="sub">Before skipping delivery at the IKEA warehouse, check the longest flat-pack carton against your trunk length, opening width, and hallway turn.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="billy" data-default-car="modely" data-default-seats="down" data-utm-medium="ikea_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for IKEA Flat-Pack Boxes"></section>
 
     <div class="panel">
       <table>
@@ -95,5 +98,6 @@
       <a href="/willitfit/privacy/">Privacy</a>
     </footer>
   </div>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>

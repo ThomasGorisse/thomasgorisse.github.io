@@ -91,6 +91,7 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
 </head>
 <body>
   <div class="wrap">
@@ -101,6 +102,8 @@
 
     <h1>Will a stroller or pushchair fit in my car boot?</h1>
     <p class="sub">Pick your folded stroller size below and toggle between normal daily driving (rear seats up for a car seat) and seats folded to check 9 popular cars instantly.</p>
+
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="stroller" data-default-name="Folded Stroller" data-default-w="85" data-default-d="58" data-default-h="35" data-default-car="modely" data-default-seats="up" data-utm-medium="stroller_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Folded Strollers"></section>
 
     <div class="panel">
       <strong>1. Pick folded stroller / pushchair size:</strong>
@@ -231,5 +234,6 @@
     render();
   })();
   </script>
+  <script src="/willitfit/boot3d.js" defer></script>
 </body>
 </html>
