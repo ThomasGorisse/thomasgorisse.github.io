@@ -112,6 +112,7 @@
       }
     }
     *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
     html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       margin: 0;
@@ -771,6 +772,15 @@
     .chip[aria-pressed="true"] { background: var(--teal-soft); border-color: var(--teal); color: var(--teal); font-weight: 700; }
     .fields { display: grid; gap: 10px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 18px; }
     .fields--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .shared-item-banner { font-size: .85rem; overflow-wrap: anywhere; color: var(--teal); }
+    .shared-item-fields { padding: 12px; border: 1px solid var(--outline-strong); border-radius: 12px; background: var(--card); }
+    .shared-item-fields input { font-weight: 700; }
+    .seller-block { margin-bottom: 24px; }
+    .seller-block h2 { font-size: 1.1rem; margin: 0 0 8px; }
+    .seller-block .hint { margin: 8px 0 12px; }
+    .seller-block .seller-name { margin-bottom: 12px; }
+    .seller-block textarea { box-sizing: border-box; width: 100%; min-height: 96px; padding: 10px; border: 1px solid var(--outline); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; font-size: .85rem; resize: vertical; }
+    .seller-block button:disabled { opacity: .55; cursor: default; }
     .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
     .field label { font-size: .78rem; color: var(--muted); font-weight: 600; }
     .input-wrap { display: flex; align-items: center; background: var(--card); border: 1px solid var(--outline); border-radius: 12px; padding: 0 10px; }
@@ -944,6 +954,28 @@
       </div>
     </section>
 
+    <section class="panel seller-block" aria-labelledby="seller-title">
+      <h2 id="seller-title">Selling it? Share a fit-check link</h2>
+      <p class="hint">Enter the item size for your listing. Buyers choose their own car or measure their doorway. Only the item name and size go in the link.</p>
+      <form id="seller-form">
+        <div class="field seller-name"><label for="seller-name">Item name (optional, 60 characters)</label><div class="input-wrap"><input id="seller-name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Bookshelf"></div></div>
+        <div class="fields">
+          <div class="field"><label for="seller-w">Width</label><div class="input-wrap"><input id="seller-w" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+          <div class="field"><label for="seller-d">Depth</label><div class="input-wrap"><input id="seller-d" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+          <div class="field"><label for="seller-h">Height</label><div class="input-wrap"><input id="seller-h" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+        </div>
+        <div id="seller-result" hidden>
+          <label class="hint" for="seller-line">Ready to paste in your listing</label>
+          <textarea id="seller-line" readonly></textarea>
+        </div>
+        <div class="ctas">
+          <button class="btn btn--secondary" type="submit" id="seller-copy" disabled>Copy listing text</button>
+          <button class="btn btn--secondary" type="button" id="seller-share" hidden disabled>Share…</button>
+        </div>
+        <p class="hint" id="seller-status" role="status">Enter all three sizes (1–1000 cm each, or equivalent in inches).</p>
+      </form>
+    </section>
+
     <!-- =================================================================== -->
     <!-- ANDROID REAL 3D FILAMENT + AR TAPE MEASURE SHOWCASE                 -->
     <!-- =================================================================== -->
@@ -975,7 +1007,8 @@
       <section class="panel" aria-label="Dimensions">
         <p class="section-label">1. Pick a preset or enter object size</p>
         <div class="chips" id="presets"></div>
-        <div class="fields">
+        <p class="shared-item-banner" id="shared-item-banner" hidden></p>
+        <div class="fields" id="object-fields">
           <div class="field"><label for="ow">Width</label><div class="input-wrap"><input id="ow" type="number" inputmode="decimal" step="any" min="1" max="1000"><span class="u-lbl">cm</span></div></div>
           <div class="field"><label for="od">Depth</label><div class="input-wrap"><input id="od" type="number" inputmode="decimal" step="any" min="1" max="1000"><span class="u-lbl">cm</span></div></div>
           <div class="field"><label for="oh">Height</label><div class="input-wrap"><input id="oh" type="number" inputmode="decimal" step="any" min="1" max="1000"><span class="u-lbl">cm</span></div></div>
@@ -1041,11 +1074,14 @@
     </footer>
   </div>
 
+  <script src="/willitfit/shared-item.js"></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script>
   (function () {
     var PKG = 'com.gorisse.thomas.willitfit';
     var CM_PER_IN = 2.54;
+    var sharedLinks = window.WillItFitSharedItem;
+    var sharedItem = null;
     var PRESETS = [
       { id: 'sofa3', name: 'Sofa, 3 seats', w: 220, d: 95, h: 85 },
       { id: 'sofa2', name: 'Sofa, 2 seats', w: 170, d: 90, h: 85 },
@@ -1205,6 +1241,7 @@
         btn.textContent = p.name;
         btn.setAttribute('aria-pressed', String(state.presetId === p.id));
         btn.onclick = function () {
+          sharedItem = null;
           state.presetId = p.id;
           state.obj = { w: p.w, d: p.d, h: p.h };
           syncInputs();
@@ -1221,6 +1258,14 @@
       document.querySelectorAll('.u-lbl').forEach(function (s) { s.textContent = state.unit; });
       renderPresets();
       renderSpaceFields();
+      renderSharedItem();
+    }
+
+    function renderSharedItem() {
+      var banner = document.getElementById('shared-item-banner');
+      banner.hidden = !sharedItem;
+      banner.textContent = sharedItem ? sharedLinks.bannerText(sharedItem, state.unit) + '. You can edit these sizes.' : '';
+      document.getElementById('object-fields').classList.toggle('shared-item-fields', !!sharedItem);
     }
 
     function renderSpaceFields() {
@@ -1318,6 +1363,7 @@
     }
 
     function update() {
+      renderSharedItem();
       var v = state.space === 'door' ? checkDoor(state.obj, state.door)
             : state.space === 'hall' ? checkHall(state.obj, state.hall)
             : state.space === 'lift' ? checkLift(state.obj, state.lift)
@@ -1352,6 +1398,7 @@
         var cm = fromDisp(e.target.value);
         if (!isFinite(cm)) return;
         state.presetId = null;
+        sharedItem = null;
         state.obj[key] = cm;
         renderPresets();
         update();
@@ -1367,14 +1414,82 @@
       };
     });
 
+    var sellerUnit = state.unit;
+    var sellerCm = { w: null, d: null, h: null };
+    var sellerUrl = null;
+    var sellerStatus = document.getElementById('seller-status');
+    var sellerLine = document.getElementById('seller-line');
+    var sellerShare = document.getElementById('seller-share');
+
+    function updateSeller(readInputs) {
+      if (readInputs !== false) {
+        ['w', 'd', 'h'].forEach(function (key) {
+          if (readInputs && readInputs.target && readInputs.target.id !== 'seller-' + key) return;
+          var n = sharedLinks.toCm(document.getElementById('seller-' + key).value, sellerUnit);
+          sellerCm[key] = Number.isFinite(n) ? n : null;
+        });
+      }
+      sellerUrl = sharedLinks.buildLink(sellerCm, document.getElementById('seller-name').value, 'cm');
+      document.getElementById('seller-result').hidden = !sellerUrl;
+      sellerLine.value = sellerUrl ? 'Will it fit your car? Check here: ' + sellerUrl : '';
+      document.getElementById('seller-copy').disabled = !sellerUrl;
+      sellerShare.disabled = !sellerUrl;
+      sellerStatus.textContent = sellerUrl ? 'Ready to copy or share.' : 'Enter all three sizes (1–1000 cm each, or equivalent in inches).';
+    }
+
+    function syncSellerUnit() {
+      if (sellerUnit === state.unit) return;
+      sellerUnit = state.unit;
+      ['w', 'd', 'h'].forEach(function (key) {
+        var input = document.getElementById('seller-' + key);
+        if (sellerCm[key] !== null) {
+          // Retain enough precision for a cm-to-the-tenth link on repeated toggles.
+          input.value = Number((sellerCm[key] / (sellerUnit === 'in' ? CM_PER_IN : 1)).toFixed(8));
+        } else input.value = '';
+      });
+      updateSeller(false);
+    }
+
+    document.getElementById('seller-form').addEventListener('input', updateSeller);
+    document.getElementById('seller-name').addEventListener('change', function (e) {
+      e.target.value = sharedLinks.sanitiseName(e.target.value);
+      updateSeller(false);
+    });
+    document.getElementById('seller-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!sellerUrl) return;
+      var text = sellerLine.value;
+      function manualCopy() {
+        sellerLine.focus(); sellerLine.select();
+        sellerStatus.textContent = 'Select and copy the listing text above.';
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          sellerStatus.textContent = 'Listing text copied!';
+        }).catch(manualCopy);
+      } else manualCopy();
+    });
+    sellerShare.hidden = typeof navigator.share !== 'function';
+    sellerShare.addEventListener('click', function () {
+      if (!sellerUrl) return;
+      // The ready-to-paste text already includes the URL; avoid duplicating it in share targets.
+      navigator.share({ text: sellerLine.value }).then(function () {
+        sellerStatus.textContent = 'Listing text shared.';
+      }).catch(function (error) {
+        if (error.name !== 'AbortError') sellerStatus.textContent = 'Sharing unavailable. Copy the listing text above.';
+      });
+    });
+
     document.getElementById('u-cm').onclick = function () {
       state.unit = 'cm';
+      syncSellerUnit();
       document.getElementById('u-cm').setAttribute('aria-pressed', 'true');
       document.getElementById('u-in').setAttribute('aria-pressed', 'false');
       syncInputs(); update();
     };
     document.getElementById('u-in').onclick = function () {
       state.unit = 'in';
+      syncSellerUnit();
       document.getElementById('u-in').setAttribute('aria-pressed', 'true');
       document.getElementById('u-cm').setAttribute('aria-pressed', 'false');
       syncInputs(); update();
@@ -1404,6 +1519,8 @@
       }
       var pr = PRESETS.find(function (p) { return p.id === params.get('preset'); });
       if (pr) { state.presetId = pr.id; state.obj = { w: pr.w, d: pr.d, h: pr.h }; }
+      sharedItem = sharedLinks.parseItem(params);
+      if (sharedItem) { state.presetId = null; state.obj = sharedItem.obj; }
       var cr = CARS.find(function (c) { return c.id === params.get('car'); });
       if (cr) { state.carId = cr.id; state.boot = { ow: cr.ow, oh: cr.oh, l: cr.l, w: cr.w, h: cr.h }; }
       document.getElementById('u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
@@ -1411,6 +1528,8 @@
     })();
 
     syncInputs();
+    syncSellerUnit();
+    updateSeller();
     update();
   })();
   </script>

@@ -697,3 +697,16 @@
     display: none;
   }
 }
+
+/* Shared seller sizes stay editable, with a pre-filled visual treatment. */
+.sim-shell .shared-item-banner {
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+  color: var(--sim-teal);
+}
+.sim-shell .shared-item-fields {
+  padding: 12px;
+  border: 1px solid var(--outline, #d5d0c8);
+  border-radius: 12px;
+  background: var(--card, #f7f5ef);
+}

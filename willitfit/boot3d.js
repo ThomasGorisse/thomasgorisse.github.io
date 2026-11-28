@@ -7,6 +7,8 @@
 
   var PKG = 'com.gorisse.thomas.willitfit';
   var CM_PER_IN = 2.54;
+  var sharedLinks = window.WillItFitSharedItem;
+  var sharedItem = null;
 
   // 20 popular real-world vehicles (cm)
   // ow: opening width, oh: opening height, lUp: seats-up length, lDown: seats-down length,
@@ -1373,6 +1375,13 @@
   // UI Binding & Synchronization
   // =========================================================================
   function updateUI() {
+    var sharedBanner = document.getElementById('sim-shared-item');
+    if (sharedBanner) {
+      sharedBanner.hidden = !sharedItem;
+      sharedBanner.textContent = sharedItem ? sharedLinks.bannerText(sharedItem, state.unit) + '. You can edit these sizes.' : '';
+      var itemSliders = document.getElementById('sim-sl-w').closest('.sim-sliders');
+      if (itemSliders) itemSliders.classList.toggle('shared-item-fields', !!sharedItem);
+    }
     var car = getCar();
     state.verdict = state.mode === 'boot'
       ? evaluateBoot(state.obj, car, state.seatsDown)
@@ -1492,7 +1501,13 @@
     map.forEach(function (m) {
       var sl = document.getElementById(m.slider);
       var vl = document.getElementById(m.val);
-      if (sl) sl.value = Math.round(state.obj[m.key]);
+      if (sl) {
+        // Seller items can use the full SharedCheck range, including tenths of a cm.
+        sl.min = Math.min(Number(sl.min), state.obj[m.key]);
+        sl.max = Math.max(Number(sl.max), state.obj[m.key]);
+        sl.step = 'any';
+        sl.value = state.obj[m.key];
+      }
       if (vl) vl.textContent = fmtShort(state.obj[m.key]);
     });
 
@@ -1648,6 +1663,11 @@
     // Quick item preset pills
     var itemWrap = document.getElementById('sim-item-presets');
     if (itemWrap) {
+      var sharedBanner = document.createElement('p');
+      sharedBanner.id = 'sim-shared-item';
+      sharedBanner.className = 'shared-item-banner';
+      sharedBanner.hidden = true;
+      itemWrap.parentElement.insertBefore(sharedBanner, itemWrap);
       itemWrap.innerHTML = '';
       activeItems.forEach(function (it) {
         var b = document.createElement('button');
@@ -1657,6 +1677,7 @@
         b.setAttribute('aria-pressed', String(it.id === state.itemId));
         b.innerHTML = '<span>' + it.name + '</span><small>' + it.dimsLabel + '</small>';
         b.onclick = function () {
+          sharedItem = null;
           state.itemId = it.id;
           state.itemName = it.name;
           state.itemKind = it.kind;
@@ -1674,6 +1695,7 @@
       var sl = document.getElementById(pair[1]);
       if (!sl) return;
       sl.addEventListener('input', function () {
+        sharedItem = null;
         state.obj[pair[0]] = Number(sl.value);
         state.itemId = null;
         state.itemName = 'Custom Item';
@@ -1810,6 +1832,7 @@
             b.setAttribute('aria-pressed', String(it.id === state.itemId));
             b.innerHTML = '<span>' + it.name + '</span><small>' + it.dimsLabel + '</small>';
             b.onclick = function () {
+              sharedItem = null;
               state.itemId = it.id;
               state.itemName = it.name;
               state.itemKind = it.kind;
@@ -1822,6 +1845,14 @@
           });
         }
       }
+    }
+    // Explicit custom sizes take precedence over item/preset without fixing the buyer's space.
+    sharedItem = sharedLinks.parseItem(params);
+    if (sharedItem) {
+      state.itemId = null;
+      state.itemName = 'Custom Item';
+      state.itemKind = 'box';
+      state.obj = { w: sharedItem.obj.w, d: sharedItem.obj.d, h: sharedItem.obj.h };
     }
   }
 
@@ -2028,6 +2059,7 @@
     window.WillItFitSim = {
       setItem: function (opts) {
         if (!opts) return;
+        sharedItem = null;
         if (isFinite(opts.w) && opts.w > 0) state.obj.w = opts.w;
         if (isFinite(opts.d) && opts.d > 0) state.obj.d = opts.d;
         if (isFinite(opts.h) && opts.h > 0) state.obj.h = opts.h;
