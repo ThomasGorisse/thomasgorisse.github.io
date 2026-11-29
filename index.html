@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-brand="sceneview">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,8 +10,8 @@
   <link rel="canonical" href="https://thomasgorisse.github.io/">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#090B10" id="theme-color-meta">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/assets/eco/icons/sceneview.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/eco/icons/sceneview.png">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Thomas Gorisse · Spatial Ecosystem">
@@ -23,205 +23,273 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@thomas_gorisse">
-  <meta name="twitter:creator" content="@thomas_gorisse">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-2026-11.png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Thomas Gorisse",
-    "jobTitle": "Creator of SceneView, 3D AR Viewer & Will It Fit",
-    "description": "Open-source 3D & AR SDK (SceneView) and standalone consumer 3D/AR apps engineered with Filament, ARCore, RealityKit, and multi-agent AI.",
     "url": "https://thomasgorisse.github.io/",
-    "image": "https://thomasgorisse.github.io/assets/avatar.webp",
-    "address": { "@type": "PostalAddress", "addressLocality": "Nantes", "addressCountry": "FR" },
     "sameAs": [
       "https://github.com/ThomasGorisse",
-      "https://www.linkedin.com/in/thomas-gorisse/",
-      "https://x.com/thomas_gorisse",
-      "https://www.youtube.com/@thomasgorisse"
-    ]
+      "https://github.com/sceneview/sceneview",
+      "https://sceneview.dev/"
+    ],
+    "knowsAbout": ["SceneView", "3D Graphics", "Augmented Reality", "ARCore", "Filament", "Jetpack Compose", "SwiftUI", "WebGL2"]
   }
   </script>
 
+  <script src="https://sceneview.github.io/js/filament/filament.js" defer></script>
+  <script src="https://sceneview.github.io/js/sceneview.js?v=4.76.0" defer></script>
+  <script src="https://sceneview.github.io/assets/hero-fit.js" defer></script>
+
   <style>
     @font-face {
-      font-family: "InterVariable";
-      src: url("/assets/eco/InterVariable.woff2") format("woff2");
-      font-weight: 100 900;
+      font-family: 'InterVariable';
       font-style: normal;
+      font-weight: 100 900;
       font-display: swap;
+      src: url('/assets/eco/InterVariable.woff2') format('woff2');
     }
-
-    *, *::before, *::after { box-sizing: border-box; }
 
     :root {
-      --bg: #090B10;
-      --fg: #F4F6FA;
-      --muted: rgba(244, 246, 250, 0.66);
-      --faint: rgba(244, 246, 250, 0.48);
-      --surface: #111520;
-      --surface-soft: rgba(17, 21, 32, 0.72);
-      --border: rgba(255, 255, 255, 0.10);
-      --accent: #3B82F6;
-      --accent-fg: #FFFFFF;
-      --emerald: #34D399;
-      --nav-bg: rgba(9, 11, 16, 0.80);
-      --hud-bg: rgba(16, 18, 26, 0.76);
-      --stage-g1: #131B2E;
-      --stage-g2: #090B10;
-      --sans: "InterVariable", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
-      --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
-      --wrap: 1280px;
+      --bg: #090b10;
+      --bg-elevated: rgba(15, 20, 31, 0.72);
+      --bg-card: rgba(18, 24, 38, 0.78);
+      --ink: #f8fafc;
+      --ink-muted: #94a3b8;
+      --ink-soft: #64748b;
+      --line: rgba(148, 163, 184, 0.16);
+      --line-strong: rgba(148, 163, 184, 0.28);
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent-ink: #ffffff;
+      --accent-tint: rgba(59, 130, 246, 0.16);
+      --accent-glow: rgba(59, 130, 246, 0.28);
+      --stage-bg: radial-gradient(ellipse 80% 70% at 52% 48%, rgba(59, 130, 246, 0.18), rgba(11, 15, 24, 0.92) 72%, #07090e 100%);
+      --dock-bg: rgba(11, 15, 24, 0.78);
+      --font-sans: 'InterVariable', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+      --max-w: 1380px;
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-stage: 0 36px 96px -24px rgba(0, 0, 0, 0.72), 0 0 0 1px var(--line);
     }
 
+    html[data-brand="armv"] {
+      --bg: #0d0e12;
+      --bg-elevated: rgba(21, 23, 30, 0.76);
+      --bg-card: rgba(24, 27, 36, 0.82);
+      --ink: #fafaf9;
+      --ink-muted: #a1a1aa;
+      --ink-soft: #71717a;
+      --line: rgba(255, 255, 255, 0.11);
+      --line-strong: rgba(245, 158, 11, 0.36);
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --accent-ink: #140e02;
+      --accent-tint: rgba(245, 158, 11, 0.16);
+      --accent-glow: rgba(245, 158, 11, 0.24);
+      --stage-bg: radial-gradient(ellipse 80% 70% at 52% 48%, rgba(245, 158, 11, 0.14), rgba(16, 18, 24, 0.95) 74%, #0b0c10 100%);
+      --dock-bg: rgba(18, 20, 26, 0.82);
+    }
+
+    html[data-brand="willitfit"] {
+      --bg: #f4f3ef;
+      --bg-elevated: rgba(255, 255, 255, 0.86);
+      --bg-card: #ffffff;
+      --ink: #111214;
+      --ink-muted: #57534e;
+      --ink-soft: #78716c;
+      --line: rgba(17, 18, 20, 0.1);
+      --line-strong: rgba(234, 88, 12, 0.34);
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-ink: #ffffff;
+      --accent-tint: rgba(234, 88, 12, 0.12);
+      --accent-glow: rgba(234, 88, 12, 0.18);
+      --stage-bg: #ebe8df;
+      --dock-bg: rgba(255, 255, 255, 0.88);
+      --shadow-stage: 0 32px 72px -24px rgba(17, 18, 20, 0.16), 0 0 0 1px var(--line);
+    }
+
+    * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
-      min-height: 100%;
       background: var(--bg);
-      color: var(--fg);
-      font-family: var(--sans);
+      color: var(--ink);
+      font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+
+    body {
+      position: relative;
       overflow-x: hidden;
-      transition: background-color 420ms cubic-bezier(.2,.8,.2,1), color 420ms cubic-bezier(.2,.8,.2,1);
+      min-height: 100vh;
     }
 
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .ambient-glow {
+      position: fixed;
+      inset: -25vh -15vw auto;
+      height: 75vh;
+      background: radial-gradient(ellipse 58% 54% at 68% 34%, var(--accent-glow), transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+      transition: background 0.45s ease;
+    }
 
-    .container {
-      width: 100%;
-      max-width: var(--wrap);
+    .shell {
+      position: relative;
+      z-index: 1;
+      max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 clamp(18px, 4vw, 40px);
+      padding: 0 clamp(18px, 3vw, 40px);
     }
 
-    /* TOP ARCHITECTURAL HEADER + BELOVED RIGHT-ALIGNED SWITCHER */
+    /* ── Header + Top-Right Multi-Product Switcher ── */
     .masthead {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: var(--nav-bg);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
-      transition: background-color 420ms cubic-bezier(.2,.8,.2,1), border-color 420ms cubic-bezier(.2,.8,.2,1);
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
     }
 
-    .nav-inner {
-      min-height: 72px;
+    .masthead-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-top: 10px;
-      padding-bottom: 10px;
+      min-height: 72px;
+      flex-wrap: wrap;
+      padding: 10px 0;
     }
 
     .brand-lockup {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 12px;
-      flex-shrink: 0;
-      min-height: 44px;
+      text-decoration: none;
+      color: var(--ink);
+      min-width: 0;
     }
 
     .brand-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
       object-fit: cover;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--border);
-      transition: transform 250ms ease;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
     }
 
-    .brand-name {
-      font-size: 0.95rem;
-      font-weight: 650;
-      letter-spacing: -0.02em;
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
       line-height: 1.15;
     }
 
-    .brand-tag {
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      font-family: var(--mono);
-      margin-top: 2px;
+    .brand-name {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
     }
 
-    .nav-right {
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .nav-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
+      flex-wrap: wrap;
       margin-left: auto;
     }
 
-    .switcher {
+    .eco-switcher {
       display: inline-flex;
       align-items: center;
+      gap: 4px;
       padding: 4px;
       border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      gap: 2px;
-      transition: background-color 420ms cubic-bezier(.2,.8,.2,1), border-color 420ms cubic-bezier(.2,.8,.2,1);
+      background: var(--bg-elevated);
+      border: 1px solid var(--line-strong);
+      max-width: 100%;
     }
 
-    .brand-btn {
-      min-height: 36px;
+    .eco-tab {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
       padding: 7px 14px;
       border-radius: 999px;
-      font-size: 0.8125rem;
-      font-weight: 560;
-      color: var(--muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
       white-space: nowrap;
-      transition: background-color 260ms ease, color 260ms ease, transform 180ms ease;
+      transition: background 0.2s ease, color 0.2s ease;
     }
 
-    .brand-btn:hover { color: var(--fg); }
-
-    .brand-btn[aria-selected="true"] {
-      background: var(--accent);
-      color: var(--accent-fg);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    .eco-tab img {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      object-fit: cover;
     }
 
-    .nav-cta {
-      min-height: 40px;
-      padding: 0 18px;
-      border-radius: 999px;
+    .eco-tab:hover { color: var(--ink); }
+
+    .eco-tab[aria-selected="true"] {
       background: var(--accent);
-      color: var(--accent-fg);
-      font-size: 0.8125rem;
-      font-weight: 600;
+      color: var(--accent-ink);
+    }
+
+    .header-cta {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 650;
       white-space: nowrap;
-      transition: transform 180ms ease, background-color 300ms ease;
+      transition: background 0.2s ease, transform 0.2s ease;
     }
 
-    .nav-cta:hover { transform: translateY(-1px); }
+    .header-cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
 
-    /* HERO GRID */
+    /* ── Hero Grid (Asymmetric Studio Stage ~62%) ── */
     .hero {
-      padding: clamp(28px, 4vw, 56px) 0 clamp(40px, 5vw, 68px);
-    }
-
-    .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-      gap: clamp(24px, 4vw, 52px);
+      grid-template-columns: minmax(320px, 0.84fr) minmax(0, 1.36fr);
       align-items: center;
+      gap: clamp(24px, 4vw, 56px);
+      padding: clamp(28px, 4.5vw, 52px) 0 clamp(32px, 5vw, 56px);
     }
 
-    .hero-grid > *,
-    .code-panel > *,
-    .brand-grid > * {
+    .hero-copy {
       min-width: 0;
     }
 
@@ -229,135 +297,151 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 18px;
+      margin: 0 0 14px;
     }
 
-    .hero-title {
-      margin: 0 0 20px;
-      font-size: clamp(2.65rem, 4.9vw, 4.35rem);
-      font-weight: 680;
-      letter-spacing: -0.045em;
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(40px, 4.8vw, 66px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
       line-height: 0.98;
     }
 
-    .hero-sub {
-      margin: 0 0 28px;
-      font-size: clamp(1rem, 1.35vw, 1.15rem);
-      line-height: 1.62;
-      color: var(--muted);
+    .hero-desc {
+      margin: 0 0 26px;
+      font-size: clamp(16px, 1.3vw, 19px);
+      line-height: 1.55;
+      color: var(--ink-muted);
       max-width: 46ch;
     }
 
-    .cta-row {
+    .hero-ctas {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 34px;
+      margin-bottom: 28px;
     }
 
     .btn-primary {
-      min-height: 48px;
-      padding: 0 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
       border-radius: 999px;
       background: var(--accent);
-      color: var(--accent-fg);
-      font-size: 0.9375rem;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
-      transition: transform 180ms ease, background-color 300ms ease;
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 650;
+      transition: background 0.2s ease, transform 0.2s ease;
     }
 
-    .btn-primary:hover { transform: translateY(-1px); }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
 
     .btn-secondary {
-      min-height: 48px;
-      padding: 0 22px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--fg);
-      font-size: 0.9375rem;
-      font-weight: 560;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      transition: border-color 220ms ease, background-color 300ms ease;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--line-strong);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .btn-secondary:hover { border-color: var(--accent); }
+    .btn-secondary:hover { border-color: var(--accent); transform: translateY(-1px); }
 
-    .metrics-rail {
+    .hero-metrics {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+      gap: 16px;
       padding-top: 22px;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--line);
     }
 
     .metric-val {
-      font-family: var(--mono);
-      font-size: 1.25rem;
-      font-weight: 650;
+      display: block;
+      font-size: 20px;
+      font-weight: 750;
       letter-spacing: -0.02em;
     }
 
     .metric-lbl {
-      font-size: 0.78rem;
-      color: var(--faint);
-      margin-top: 3px;
-    }
-
-    /* FULL-BLEED 3D STAGE */
-    .stage-frame {
-      position: relative;
-      height: clamp(420px, 58vh, 590px);
-      border-radius: 26px;
-      border: 1px solid var(--border);
-      background: radial-gradient(circle at 50% 42%, var(--stage-g1), var(--stage-g2) 78%);
-      overflow: hidden;
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.34);
-      transition: border-color 420ms ease, background 420ms ease;
-    }
-
-    #spatial-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
       display: block;
-      cursor: grab;
-      touch-action: none;
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-top: 2px;
     }
 
-    #spatial-canvas:active { cursor: grabbing; }
+    /* ── Interactive Hero Stage (Real Filament WebGL2 / Real AR Video / Live Boot3D) ── */
+    .stage-wrap {
+      position: relative;
+      min-width: 0;
+      height: clamp(460px, 64vh, 660px);
+      border-radius: var(--radius-xl);
+      background: var(--stage-bg);
+      box-shadow: var(--shadow-stage);
+      overflow: hidden;
+    }
 
-    #dragon-media {
+    .stage-pane {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
-      display: none;
-      background: #0D0E12;
     }
 
-    #dragon-media video,
-    #dragon-media iframe {
+    .stage-pane[hidden] {
+      display: none !important;
+    }
+
+    #sv-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: grab;
+    }
+    #sv-canvas:active { cursor: grabbing; }
+
+    #ar-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      background: #0d0e12;
+    }
+
+    #wif-iframe {
       width: 100%;
       height: 100%;
       border: 0;
-      object-fit: cover;
       display: block;
+      background: #ebe8df;
     }
 
-    .stage-hud {
+    .stage-hud-top {
       position: absolute;
       top: 16px;
       left: 16px;
@@ -370,136 +454,153 @@
       z-index: 6;
     }
 
-    .hud-pill {
-      pointer-events: auto;
-      font-family: var(--mono);
-      font-size: 0.6875rem;
-      letter-spacing: 0.06em;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--hud-bg);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      white-space: nowrap;
-    }
-
-    .floating-dock-wrap {
-      position: absolute;
-      bottom: 16px;
-      left: 16px;
-      right: 16px;
-      display: flex;
-      justify-content: center;
-      z-index: 6;
-      pointer-events: none;
-    }
-
-    .floating-dock {
-      pointer-events: auto;
+    .hud-chip {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
-      padding: 5px;
+      gap: 7px;
+      padding: 6px 12px;
       border-radius: 999px;
-      background: var(--hud-bg);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
-      max-width: 100%;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--dock-bg);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .stage-status {
+      position: absolute;
+      inset: auto 0 86px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .stage-dock {
+      position: absolute;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      max-width: calc(100% - 20px);
+      padding: 5px 7px;
+      border-radius: 999px;
+      background: var(--dock-bg);
+      border: 1px solid var(--line-strong);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      z-index: 8;
       overflow-x: auto;
+      scrollbar-width: none;
     }
-
-    .dock-btn {
-      min-height: 36px;
-      padding: 0 14px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 560;
-      color: var(--muted);
-      white-space: nowrap;
-      transition: background-color 220ms ease, color 220ms ease;
-    }
-
-    .dock-btn[aria-pressed="true"] {
-      background: var(--accent);
-      color: var(--accent-fg);
-    }
+    .stage-dock::-webkit-scrollbar { display: none; }
 
     .dock-sep {
       width: 1px;
       height: 16px;
-      background: var(--border);
+      background: var(--line);
       margin: 0 2px;
       flex-shrink: 0;
     }
 
-    /* SECTION 2: THREE SIGNATURES + SYNCHRONIZED SPEC */
-    .system-section {
-      padding: 56px 0 72px;
-      border-top: 1px solid var(--border);
-      transition: border-color 420ms ease;
+    .dock-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.16s ease, color 0.16s ease;
     }
 
+    .dock-btn:hover { color: var(--ink); }
+
+    .dock-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* ── Below the fold Showcase ── */
     .section-head {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: flex-end;
+      justify-content: space-between;
       gap: 20px;
-      margin-bottom: 34px;
+      padding: 24px 0 24px;
+      border-top: 1px solid var(--line);
     }
 
     .section-kicker {
-      font-family: var(--mono);
-      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 650;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--faint);
-      margin-bottom: 8px;
+      color: var(--accent);
+      margin: 0 0 8px;
     }
 
     .section-title {
       margin: 0;
-      font-size: clamp(1.75rem, 3vw, 2.5rem);
-      font-weight: 660;
-      letter-spacing: -0.035em;
+      font-size: clamp(24px, 2.8vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
       line-height: 1.08;
     }
 
-    .section-desc {
+    .section-sub {
       margin: 0;
       max-width: 44ch;
-      font-size: 0.92rem;
-      line-height: 1.6;
-      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink-muted);
     }
 
-    .brand-grid {
+    .product-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
+      gap: 18px;
       margin-bottom: 28px;
     }
 
-    .brand-card {
+    .product-card {
       text-align: left;
-      padding: 24px;
-      border-radius: 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+      color: var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      cursor: pointer;
       display: flex;
       flex-direction: column;
       gap: 14px;
-      transition: border-color 260ms ease, transform 200ms ease, background-color 420ms ease;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .brand-card:hover { transform: translateY(-2px); }
+    .product-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
 
-    .brand-card[data-active="true"] {
+    .product-card[aria-current="true"] {
       border-color: var(--accent);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+      box-shadow: 0 0 0 1px var(--accent) inset;
     }
 
     .card-top {
@@ -509,712 +610,680 @@
       gap: 12px;
     }
 
-    .card-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
+    .card-top img {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
       object-fit: cover;
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
     }
 
-    .card-index {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--faint);
+    .card-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-tint);
+      color: var(--accent);
     }
 
-    .card-title {
-      font-size: 1.15rem;
-      font-weight: 650;
+    .product-card h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 750;
       letter-spacing: -0.02em;
     }
 
-    .card-copy {
-      font-size: 0.875rem;
-      line-height: 1.55;
-      color: var(--muted);
+    .product-card p {
       margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+      flex: 1 1 auto;
     }
 
-    .card-foot {
-      margin-top: auto;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
+    .card-links {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      color: var(--muted);
+      gap: 14px;
+      font-size: 13px;
+      font-weight: 650;
     }
 
-    .card-foot a {
+    .card-links a {
       color: var(--accent);
-      font-weight: 600;
-      padding: 4px 0;
+      text-decoration: none;
     }
+    .card-links a:hover { text-decoration: underline; }
 
-    /* SYNCHRONIZED ARCHITECTURE CODE PANEL */
-    .code-panel {
-      border-radius: 22px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: clamp(20px, 3vw, 34px);
+    /* ── Studio Split (Quick Tools + Live Code) ── */
+    .studio-split {
       display: grid;
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-      gap: 28px;
-      align-items: center;
-      transition: background-color 420ms ease, border-color 420ms ease;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: 18px;
+      padding-bottom: 56px;
     }
 
-    .code-box {
-      border-radius: 14px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 18px;
-      overflow-x: auto;
+    .tools-card, .code-card {
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      min-width: 0;
     }
 
-    .code-head {
+    .tools-card h3, .code-card h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+    }
+
+    .tools-card p, .code-card p {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .tool-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .tool-link {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--faint);
-      padding-bottom: 10px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid var(--border);
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease;
     }
 
-    pre {
+    .tool-link:hover {
+      border-color: var(--accent);
+      background: var(--accent-tint);
+    }
+
+    .tool-link small {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+
+    pre.code-block {
       margin: 0;
-      font-family: var(--mono);
-      font-size: 0.8125rem;
-      line-height: 1.62;
-      white-space: pre;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: #07090e;
+      color: #e2e8f0;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.6;
+      overflow-x: auto;
+      border: 1px solid rgba(148, 163, 184, 0.16);
     }
 
-    /* FOOTER */
     footer {
-      border-top: 1px solid var(--border);
-      padding: 30px 0 42px;
-    }
-
-    .footer-inner {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 40px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .creator-row {
-      display: flex;
       align-items: center;
       gap: 12px;
+      font-size: 13px;
+      color: var(--ink-soft);
     }
 
-    .avatar {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid var(--border);
-    }
-
-    .creator-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .creator-meta strong { color: var(--fg); font-weight: 600; }
-
-    .social-links {
+    footer nav {
       display: flex;
       flex-wrap: wrap;
       gap: 18px;
-      font-size: 0.85rem;
-      color: var(--muted);
     }
 
-    .social-links a {
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
+    footer a {
+      color: var(--ink-muted);
+      text-decoration: none;
     }
+    footer a:hover { color: var(--ink); }
 
-    .social-links a:hover { color: var(--accent); }
-
-    /* MOBILE */
-    @media (max-width: 920px) {
-      .hero-grid, .code-panel { grid-template-columns: 1fr; }
-      .brand-grid { grid-template-columns: 1fr; }
-      .nav-cta { display: none; }
+    @media (max-width: 1020px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .stage-wrap {
+        height: 480px;
+      }
+      .product-grid, .studio-split {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 640px) {
-      .nav-inner { flex-wrap: wrap; gap: 10px; }
-      .nav-right { width: 100%; justify-content: flex-start; margin-left: 0; }
-      .switcher { width: 100%; justify-content: space-between; overflow: hidden; }
-      .brand-btn { flex: 1; text-align: center; padding: 8px 6px; min-height: 44px; font-size: 0.74rem; }
-      .hero { padding-top: 20px; }
-      .stage-frame { height: 380px; border-radius: 20px; }
-      .stage-hud { top: 10px; left: 10px; right: 10px; gap: 6px; }
-      .hud-pill { font-size: 0.6rem; padding: 5px 8px; overflow: hidden; text-overflow: ellipsis; max-width: 48%; }
-      .floating-dock-wrap { bottom: 10px; left: 8px; right: 8px; }
-      .floating-dock { padding: 4px; gap: 3px; flex-wrap: wrap; justify-content: center; border-radius: 18px; }
+      .masthead-inner {
+        padding: 10px 0;
+      }
+      .nav-actions {
+        width: 100%;
+        justify-content: space-between;
+        margin-left: 0;
+      }
+      .eco-switcher {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .eco-tab {
+        flex: 1 1 0;
+        justify-content: center;
+        padding: 7px 8px;
+        font-size: 12px;
+      }
+      .header-cta {
+        display: none;
+      }
+      .stage-wrap {
+        height: 410px;
+        border-radius: 22px;
+      }
+      .stage-dock {
+        border-radius: 18px;
+        padding: 6px;
+        gap: 4px;
+        bottom: 10px;
+      }
+      .dock-btn {
+        font-size: 11px;
+        padding: 5px 8px;
+      }
       .dock-sep { display: none; }
-      .dock-btn { min-height: 36px; padding: 0 10px; font-size: 0.7rem; }
-      .metrics-rail { gap: 8px; }
-      .metric-val { font-size: 0.95rem; }
-      .metric-lbl { font-size: 0.7rem; }
     }
   </style>
 </head>
 <body>
+  <div class="ambient-glow" aria-hidden="true"></div>
 
   <header class="masthead">
-    <div class="container nav-inner">
-      <a class="brand-lockup" href="#top" id="brand-home">
-        <img id="brand-icon" class="brand-icon" src="/assets/eco/icons/sceneview.png" alt="SceneView" width="36" height="36">
-        <div>
-          <div id="brand-name" class="brand-name">SceneView</div>
-          <div id="brand-tag" class="brand-tag">Spatial SDK</div>
-        </div>
+    <div class="shell masthead-inner">
+      <a class="brand-lockup" href="/">
+        <img class="brand-icon" id="brand-icon" src="/assets/eco/icons/sceneview.png" width="38" height="38" alt="">
+        <span class="brand-meta">
+          <span class="brand-name" id="brand-name">SceneView</span>
+          <span class="brand-sub" id="brand-sub">Spatial SDK</span>
+        </span>
       </a>
 
-      <div class="nav-right">
-        <nav class="switcher" role="tablist" aria-label="Ecosystem Product Switcher">
-          <button class="brand-btn" data-brand="sceneview" role="tab" aria-selected="true">SceneView</button>
-          <button class="brand-btn" data-brand="armv" role="tab" aria-selected="false">3D AR Viewer</button>
-          <button class="brand-btn" data-brand="willitfit" role="tab" aria-selected="false">Will It Fit</button>
-          <!-- Ready to enable once Shopify review clears: <button class="brand-btn" data-brand="shopify" role="tab" aria-selected="false">Shopify 3D</button> -->
-        </nav>
-        <a id="nav-cta" class="nav-cta" href="https://sceneview.dev/">Open site →</a>
+      <div class="nav-actions">
+        <div class="eco-switcher" role="tablist" aria-label="Spatial products">
+          <button type="button" class="eco-tab" role="tab" data-switch="sceneview" aria-selected="true">
+            <img src="/assets/eco/icons/sceneview.png" width="16" height="16" alt="">SceneView
+          </button>
+          <button type="button" class="eco-tab" role="tab" data-switch="armv" aria-selected="false">
+            <img src="/assets/eco/icons/armv.png" width="16" height="16" alt="">3D AR Viewer
+          </button>
+          <button type="button" class="eco-tab" role="tab" data-switch="willitfit" aria-selected="false">
+            <img src="/assets/eco/icons/willitfit.png" width="16" height="16" alt="">Will It Fit
+          </button>
+          <!-- <button type="button" class="eco-tab" role="tab" data-switch="shopify" aria-selected="false">Shopify 3D</button> -->
+        </div>
+        <a class="header-cta" id="header-cta" href="https://sceneview.dev/">sceneview.dev &rarr;</a>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div id="hero-eyebrow" class="eyebrow">DECLARATIVE 3D &amp; AR · COMPOSE NATIVE</div>
-          <h1 id="hero-title" class="hero-title">Spatial 3D.<br>Native everywhere.</h1>
-          <p id="hero-sub" class="hero-sub">Real-time Filament PBR rendering and ARCore depth occlusion written like Jetpack Compose UI. One engine across Android, WebGL2, and Desktop.</p>
+  <main class="shell">
+    <section class="hero" aria-label="Featured spatial product">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span id="hero-eyebrow">DECLARATIVE 3D &amp; AR · COMPOSE NATIVE</span></p>
+        <h1 id="hero-title">Spatial 3D.<br>Native everywhere.</h1>
+        <p class="hero-desc" id="hero-desc">Real-time Filament PBR rendering and ARCore depth occlusion written like Jetpack Compose UI. One engine across Android, WebGL2, and Desktop.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" id="hero-cta-1" href="https://sceneview.dev/">Launch SceneView</a>
+          <a class="btn-secondary" id="hero-cta-2" href="https://sceneview.dev/playground.html">Open 3D Playground</a>
+        </div>
+        <div class="hero-metrics">
+          <div><span class="metric-val" id="m1-v">60 fps</span><span class="metric-lbl" id="m1-l">Filament PBR</span></div>
+          <div><span class="metric-val" id="m2-v">1,400+</span><span class="metric-lbl" id="m2-l">GitHub Stars</span></div>
+          <div><span class="metric-val" id="m3-v">Apache 2.0</span><span class="metric-lbl" id="m3-l">Open Source SDK</span></div>
+        </div>
+      </div>
 
-          <div class="cta-row">
-            <a id="cta-primary" class="btn-primary" href="https://sceneview.dev/">Launch SceneView</a>
-            <a id="cta-secondary" class="btn-secondary" href="https://sceneview.dev/playground.html">3D Playground</a>
-          </div>
+      <div class="stage-wrap" id="hero-stage-wrap">
+        <div class="stage-hud-top">
+          <span class="hud-chip" id="hud-left">FILAMENT PBR · DRAG TO ORBIT</span>
+          <span class="hud-chip" id="hud-right">ANIMATED DRAGON · 4.77</span>
+        </div>
 
-          <div class="metrics-rail">
-            <div>
-              <div id="m1-val" class="metric-val">60 fps</div>
-              <div id="m1-lbl" class="metric-lbl">Filament PBR</div>
-            </div>
-            <div>
-              <div id="m2-val" class="metric-val">1,400+</div>
-              <div id="m2-lbl" class="metric-lbl">GitHub Stars</div>
-            </div>
-            <div>
-              <div id="m3-val" class="metric-val">Apache 2.0</div>
-              <div id="m3-lbl" class="metric-lbl">Open Source SDK</div>
-            </div>
+        <!-- Pane A: Real WebGL2 Filament Engine (SceneView & 3D AR Viewer GLB mode) -->
+        <div class="stage-pane" id="pane-webgl">
+          <canvas id="sv-canvas" aria-label="Interactive animated 3D model in Filament WebGL2"></canvas>
+          <div class="stage-status" id="sv-status" role="status">Loading Filament WebGL2 scene…</div>
+          <div class="stage-dock" id="sv-dock">
+            <button type="button" class="dock-btn" data-model="dragon" aria-pressed="true">Dragon</button>
+            <button type="button" class="dock-btn" data-model="rover" aria-pressed="false">Rover</button>
+            <button type="button" class="dock-btn" data-model="mavic" aria-pressed="false">Mavic 3</button>
+            <button type="button" class="dock-btn" data-model="vespa" aria-pressed="false">Vespa</button>
+            <button type="button" class="dock-btn" data-model="canon" aria-pressed="false">Canon EOS</button>
+            <span class="dock-sep" aria-hidden="true"></span>
+            <button type="button" class="dock-btn" data-env="neutral" aria-pressed="true">Neutral</button>
+            <button type="button" class="dock-btn" data-env="studio" aria-pressed="false">Studio</button>
+            <button type="button" class="dock-btn" data-env="circuit" aria-pressed="false">Circuit</button>
+            <button type="button" class="dock-btn" data-env="daylight" aria-pressed="false">Daylight</button>
+            <span class="dock-sep" aria-hidden="true"></span>
+            <button type="button" class="dock-btn" id="sv-motion" aria-pressed="false">Pause</button>
           </div>
         </div>
 
-        <div class="stage-frame" id="stage-frame">
-          <canvas id="spatial-canvas" aria-label="Interactive 3D spatial preview. Drag to rotate."></canvas>
-
-          <div id="dragon-media" aria-hidden="true">
-            <video id="dragon-video" src="/arcamera/dragon-hero.mp4" poster="/arcamera/dragon-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
-            <iframe id="dragon-iframe" title="Interactive 3D Dragon on Filament WebGL2" loading="lazy"></iframe>
+        <!-- Pane B: Real Autoplay Looping AR Dragon Video (3D AR Viewer default + GLB toggle) -->
+        <div class="stage-pane" id="pane-armv" hidden>
+          <video id="ar-video" src="/arcamera/dragon-hero.mp4" poster="/arcamera/dragon-poster.jpg" autoplay muted loop playsinline aria-label="1:1 AR Dragon video on real hardwood floor"></video>
+          <div class="stage-dock">
+            <button type="button" class="dock-btn" id="ar-mode-video" aria-pressed="true">1:1 AR Dragon Video</button>
+            <button type="button" class="dock-btn" id="ar-mode-glb" aria-pressed="false">Interactive 3D Dragon GLB</button>
           </div>
+        </div>
 
-          <div class="stage-hud">
-            <span id="hud-left" class="hud-pill">STUDIO PBR · DRAG TO ORBIT</span>
-            <span id="hud-right" class="hud-pill">v4.77 · FILAMENT + ARCORE</span>
-          </div>
-
-          <div class="floating-dock-wrap">
-            <div id="floating-dock" class="floating-dock" role="toolbar" aria-label="3D Stage Controls">
-              <button class="dock-btn" data-mode="pbr" aria-pressed="true">Studio PBR</button>
-              <button class="dock-btn" data-mode="wire" aria-pressed="false">Mesh Wire</button>
-              <button class="dock-btn" data-mode="ar" aria-pressed="false">AR Depth</button>
-              <button class="dock-btn" data-mode="live" aria-pressed="false" id="dock-live-btn">Live 3D GLB</button>
-              <span class="dock-sep" aria-hidden="true"></span>
-              <button class="dock-btn" id="btn-spin" aria-pressed="true">Orbit</button>
-            </div>
-          </div>
+        <!-- Pane C: Live Embedded 3D Car Boot Simulator (Will It Fit) -->
+        <div class="stage-pane" id="pane-wif" hidden>
+          <iframe id="wif-iframe" title="Interactive 3D Car Boot Simulator" loading="lazy"></iframe>
         </div>
       </div>
     </section>
 
-    <section class="system-section" id="ecosystem">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">One Family · Three Signatures</div>
-            <h2 class="section-title">Same spatial craft. Built for real rooms.</h2>
-          </div>
-          <p class="section-desc">Switch between products above or below to test each visual universe live: from developer-first Obsidian &amp; Cobalt to AR Studio Amber and Dieter Rams daylight stone.</p>
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">SPATIAL ECOSYSTEM · THREE SIGNATURES</p>
+        <h2 class="section-title">One 3D engine. Real-world craft.</h2>
+      </div>
+      <p class="section-sub">Built in Paris by Thomas Gorisse — open-source graphics tooling for mobile engineers, 3D creators, and everyday fit checks.</p>
+    </div>
+
+    <section class="product-grid" aria-label="Products">
+      <button type="button" class="product-card" data-switch="sceneview" aria-current="true">
+        <div class="card-top">
+          <img src="/assets/eco/icons/sceneview.png" width="48" height="48" alt="">
+          <span class="card-badge">Obsidian + Cobalt</span>
         </div>
-
-        <div class="brand-grid">
-          <div class="brand-card" data-brand="sceneview" data-active="true" role="button" tabindex="0">
-            <div class="card-top">
-              <img class="card-icon" src="/assets/eco/icons/sceneview.png" alt="" width="46" height="46">
-              <span class="card-index">01 · OSS SDK</span>
-            </div>
-            <div class="card-title">SceneView</div>
-            <p class="card-copy">Architectural Obsidian + Cobalt. Declarative Jetpack Compose 3D &amp; AR powered by Filament and ARCore.</p>
-            <div class="card-foot">
-              <span>Android · WebGL2 · Desktop</span>
-              <a href="https://sceneview.dev/">sceneview.dev →</a>
-            </div>
-          </div>
-
-          <div class="brand-card" data-brand="armv" data-active="false" role="button" tabindex="0">
-            <div class="card-top">
-              <img class="card-icon" src="/assets/eco/icons/armv.png" alt="" width="46" height="46">
-              <span class="card-index">02 · 3D Studio</span>
-            </div>
-            <div class="card-title">3D AR Viewer</div>
-            <p class="card-copy">Smoked Charcoal + Studio Amber. Text or photo to true-scale 3D, Studio Relight moods, and 5s Bring to Life clips.</p>
-            <div class="card-foot">
-              <span>Android · iOS · STL/3MF/GLB</span>
-              <a href="/arcamera/">/arcamera/ →</a>
-            </div>
-          </div>
-
-          <div class="brand-card" data-brand="willitfit" data-active="false" role="button" tabindex="0">
-            <div class="card-top">
-              <img class="card-icon" src="/assets/eco/icons/willitfit.png" alt="" width="46" height="46">
-              <span class="card-index">03 · Fit Utility</span>
-            </div>
-            <div class="card-title">Will It Fit</div>
-            <p class="card-copy">Dieter Rams Warm Stone + Vermilion. Daylight 3D car boot &amp; doorway simulator with 20 measured cars and AR check.</p>
-            <div class="card-foot">
-              <span>20 Cars · Doorways · AR</span>
-              <a href="/willitfit/">/willitfit/ →</a>
-            </div>
-          </div>
+        <h3>SceneView SDK</h3>
+        <p>Declarative 3D &amp; AR for Jetpack Compose, SwiftUI, and WebGL2 powered by Filament and ARCore.</p>
+        <div class="card-links">
+          <a href="https://sceneview.dev/">sceneview.dev &rarr;</a>
+          <a href="https://sceneview.dev/docs.html">Docs &rarr;</a>
         </div>
+      </button>
 
-        <div class="code-panel">
-          <div>
-            <div class="section-kicker" id="panel-kicker">Architecture · Zero Patchwork</div>
-            <h3 class="section-title" id="panel-title" style="font-size:1.55rem;margin-bottom:10px;">Code that reads like UI. Rendering that feels physical.</h3>
-            <p class="section-desc" id="panel-desc">Switch between Studio PBR, Mesh Wire, AR Depth, and Live 3D GLB inside the hero dock above to inspect the live scene and Kotlin spec together.</p>
-          </div>
-          <div class="code-box">
-            <div class="code-head">
-              <span id="code-file">MainScene.kt</span>
-              <span>Live Sync</span>
-            </div>
-            <pre id="code-content"></pre>
-          </div>
+      <button type="button" class="product-card" data-switch="armv" aria-current="false">
+        <div class="card-top">
+          <img src="/assets/eco/icons/armv.png" width="48" height="48" alt="">
+          <span class="card-badge">Charcoal + Amber</span>
         </div>
+        <h3>3D AR Viewer</h3>
+        <p>Turn photos or text into true-scale 3D models, inspect STL/3MF/GLB prints, and Bring them to Life in AR video.</p>
+        <div class="card-links">
+          <a href="/arcamera/">Web Studio &rarr;</a>
+          <a href="/arcamera/stl-filament-calculator/">STL Calculator &rarr;</a>
+        </div>
+      </button>
+
+      <button type="button" class="product-card" data-switch="willitfit" aria-current="false">
+        <div class="card-top">
+          <img src="/assets/eco/icons/willitfit.png" width="48" height="48" alt="">
+          <span class="card-badge">Warm Stone + Vermilion</span>
+        </div>
+        <h3>Will It Fit?</h3>
+        <p>Check 20 measured car boots, narrow doorways, and 90-degree hallway turns in calibrated 3D &amp; Android AR.</p>
+        <div class="card-links">
+          <a href="/willitfit/">3D Boot Simulator &rarr;</a>
+          <a href="/willitfit/tv-in-car/">TV &amp; Sofa Checks &rarr;</a>
+        </div>
+      </button>
+    </section>
+
+    <section class="studio-split" aria-label="Live tools and code">
+      <div class="tools-card">
+        <h3>Browser-native 3D &amp; AR tools</h3>
+        <p>Free instant utilities running directly in your browser — no login, no server upload.</p>
+        <div class="tool-list">
+          <a class="tool-link" href="/arcamera/"><span>3D Model Studio &amp; STL / 3MF / GLB Inspector</span><small>/arcamera/</small></a>
+          <a class="tool-link" href="/arcamera/stl-filament-calculator/"><span>3D Print Filament Weight &amp; Build-Plate Check</span><small>/stl-filament-calculator/</small></a>
+          <a class="tool-link" href="/willitfit/"><span>3D Car Boot &amp; Doorway Clearance Simulator (20 Cars)</span><small>/willitfit/</small></a>
+          <a class="tool-link" href="https://sceneview.dev/playground.html"><span>SceneView WebGL2 PBR Playground &amp; Relight</span><small>sceneview.dev</small></a>
+        </div>
+      </div>
+
+      <div class="code-card">
+        <h3 id="code-title">Compose Native · 14 lines to PBR 3D</h3>
+        <p id="code-sub">Shared state between Android Filament, ARCore depth, and WebGL2.</p>
+        <pre class="code-block" id="code-pre"><code>@Composable
+fun ProductShowcase(modifier: Modifier = Modifier) {
+    val engine = rememberEngine()
+    val modelLoader = rememberModelLoader(engine)
+
+    Scene(
+        modifier = modifier.fillMaxSize(),
+        engine = engine,
+        modelLoader = modelLoader,
+        environment = rememberEnvironment(engine, "studio_showroom.ktx"),
+        childNodes = listOf(
+            rememberModelNode(modelLoader, "animated_dragon.glb")
+        )
+    )
+}</code></pre>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <div class="creator-row">
-        <img class="avatar" src="/assets/avatar.webp" alt="Thomas Gorisse" width="38" height="38">
-        <div class="creator-meta">
-          <strong>Thomas Gorisse</strong> · Nantes, France · Creator of SceneView, 3D AR Viewer &amp; Will It Fit
-        </div>
-      </div>
-      <div class="social-links">
-        <a href="https://sceneview.dev/">SceneView</a>
-        <a href="/arcamera/">3D AR Viewer</a>
-        <a href="/willitfit/">Will It Fit</a>
-        <a href="https://github.com/ThomasGorisse">GitHub</a>
-        <a href="https://www.linkedin.com/in/thomas-gorisse/">LinkedIn</a>
-        <a href="https://x.com/thomas_gorisse">X</a>
-        <a href="https://www.youtube.com/@thomasgorisse">YouTube</a>
-      </div>
-    </div>
+  <footer class="shell">
+    <span>&copy; 2026 Thomas Gorisse · Built with SceneView</span>
+    <nav aria-label="Footer navigation">
+      <a href="https://sceneview.dev/">SceneView</a>
+      <a href="/arcamera/">3D AR Viewer</a>
+      <a href="/willitfit/">Will It Fit</a>
+      <a href="https://github.com/ThomasGorisse">GitHub</a>
+    </nav>
   </footer>
 
   <script>
-    (function () {
-      'use strict';
+  (() => {
+    const MODELS = {
+      dragon: { url: 'https://sceneview.github.io/web-demo/models/animated_dragon.glb', label: 'ANIMATED DRAGON · 4.77', scale: 0.64 },
+      rover:  { url: 'https://sceneview.github.io/web-demo/models/perseverance_rover.glb', label: 'MARS ROVER · PBR', scale: 0.88 },
+      mavic:  { url: 'https://sceneview.github.io/web-demo/models/dji_mavic_3_v2.glb', label: 'DJI MAVIC 3 · PBR', scale: 0.86 },
+      vespa:  { url: 'https://sceneview.github.io/web-demo/models/vespa_et3.glb', label: 'VESPA ET3 · PBR', scale: 0.86 },
+      canon:  { url: 'https://sceneview.github.io/web-demo/models/canon_eos_rp_v2.glb', label: 'CANON EOS RP · PBR', scale: 0.86 }
+    };
+    const ENVS = {
+      neutral:  'https://sceneview.github.io/environments/neutral_ibl.ktx',
+      studio:   'https://sceneview.github.io/environments/studio_showroom_dark_ibl.ktx',
+      circuit:  'https://sceneview.github.io/environments/circuit_ibl.ktx',
+      daylight: 'https://sceneview.github.io/environments/studio_showroom_light_ibl.ktx'
+    };
 
-      const BRANDS = {
-        sceneview: {
-          name: 'SceneView',
-          tag: 'Spatial SDK',
-          icon: '/assets/eco/icons/sceneview.png',
-          navCta: 'sceneview.dev →',
-          navHref: 'https://sceneview.dev/',
-          eyebrow: 'DECLARATIVE 3D & AR · COMPOSE NATIVE',
-          title: 'Spatial 3D.<br>Native everywhere.',
-          sub: 'Real-time Filament PBR rendering and ARCore depth occlusion written like Jetpack Compose UI. One engine across Android, WebGL2, and Desktop.',
-          cta1: 'Launch SceneView',
-          href1: 'https://sceneview.dev/',
-          cta2: 'Open 3D Playground',
-          href2: 'https://sceneview.dev/playground.html',
-          metrics: [['60 fps', 'Filament PBR'], ['1,400+', 'GitHub Stars'], ['Apache 2.0', 'Open Source SDK']],
-          hudRight: 'v4.77 · FILAMENT + ARCORE',
-          liveLabel: 'Live Dragon GLB',
-          file: 'MainScene.kt',
-          panelTitle: 'Code that reads like UI. Rendering that feels physical.',
-          panelDesc: 'Switch between Studio PBR, Mesh Wire, AR Depth, and Live Dragon GLB directly in the hero dock above.',
-          shape: 'torus',
-          vars: {
-            '--bg': '#090B10', '--fg': '#F4F6FA', '--muted': 'rgba(244,246,250,0.68)', '--faint': 'rgba(244,246,250,0.48)',
-            '--surface': '#111520', '--border': 'rgba(255,255,255,0.10)', '--accent': '#3B82F6', '--accent-fg': '#FFFFFF',
-            '--nav-bg': 'rgba(9,11,16,0.82)', '--hud-bg': 'rgba(16,18,26,0.78)', '--stage-g1': '#152038', '--stage-g2': '#090B10'
-          },
-          wire: 'rgba(96,165,250,0.88)', face: [59, 130, 246], grid: 'rgba(148,163,184,0.13)', light: false,
-          code: (m) => `ARScene(\n  modifier = Modifier.fillMaxSize(),\n  engine = rememberEngine(),\n  depthMode = ${m === 'ar' ? 'Config.DepthMode.AUTOMATIC' : 'Config.DepthMode.DISABLED'},\n  wireframe = ${m === 'wire'},\n) {\n  ModelNode(\n    modelInstance = rememberModel("animated_dragon.glb"),\n    scaleToUnits = 1.0f,\n    autoAnimate = true\n  )\n}`
-        },
-        armv: {
-          name: '3D AR Viewer',
-          tag: 'Spatial Studio',
-          icon: '/assets/eco/icons/armv.png',
-          navCta: 'Open Studio →',
-          navHref: '/arcamera/',
-          eyebrow: 'TEXT OR PHOTO TO TRUE 1:1 AR',
-          title: 'Make anything.<br>Bring it to life at 1:1.',
-          sub: 'Turn any STL, 3MF, GLB, photo, or prompt into true-scale 3D. Inspect print dimensions, relight in Studio PBR, or animate a 5s AR dragon clip.',
-          cta1: 'Explore 3D AR Viewer',
-          href1: '/arcamera/',
-          cta2: 'Google Play & iOS',
-          href2: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
-          metrics: [['1:1 Scale', 'True Room Size'], ['5s Clip', 'Bring to Life'], ['STL · 3MF', 'Browser Inspector']],
-          hudRight: '181 × 82 × 71 cm · 1:1 AR',
-          liveLabel: '1:1 AR Dragon Video',
-          file: 'BringToLife.kt',
-          panelTitle: 'Charcoal & Studio Amber built around your 3D object.',
-          panelDesc: 'Watch the real AR Dragon captured on a living room floor or orbit the live 3D procedural sculpture right inside this stage.',
-          shape: 'monolith',
-          vars: {
-            '--bg': '#0D0E12', '--fg': '#F7F3EC', '--muted': 'rgba(247,243,236,0.70)', '--faint': 'rgba(247,243,236,0.48)',
-            '--surface': '#15171F', '--border': 'rgba(255,235,205,0.11)', '--accent': '#F59E0B', '--accent-fg': '#140E02',
-            '--nav-bg': 'rgba(13,14,18,0.84)', '--hud-bg': 'rgba(20,21,28,0.78)', '--stage-g1': '#261B0D', '--stage-g2': '#0D0E12'
-          },
-          wire: 'rgba(251,191,36,0.9)', face: [245, 158, 11], grid: 'rgba(251,191,36,0.13)', light: false,
-          code: (m) => `ArStudioDock(\n  scaleBadge = RealScale(181.cm, 82.cm, 71.cm),\n  renderMode = "${m}",\n  lightingMood = LightingMood.GoldenHour,\n  onBringToLife = { captureGroundedFrame().animate() }\n)`
-        },
-        willitfit: {
-          name: 'Will It Fit',
-          tag: 'Precision Utility',
-          icon: '/assets/eco/icons/willitfit.png',
-          navCta: 'Test 3D Boot →',
-          navHref: '/willitfit/',
-          eyebrow: 'DIETER RAMS DAYLIGHT CLARITY',
-          title: 'Know it fits.<br>Before you lift.',
-          sub: 'Check 20 measured car boots, narrow doorways, and 90-degree hallway turns in calibrated 3D — engineered for sunny IKEA parking lots.',
-          cta1: 'Launch 3D Simulator',
-          href1: '/willitfit/',
-          cta2: 'TV & Sofa Presets',
-          href2: '/willitfit/tv-in-car/',
-          metrics: [['20 Cars', 'Measured Boots'], ['±1 cm', 'Clearance Math'], ['Instant', 'Seller Share Link']],
-          hudRight: '308 SW · +8 CM SPARE',
-          liveLabel: '3D Clearance Rig',
-          file: 'BootClearance.swift',
-          panelTitle: 'Crisp warm paper contrast with unmistakable pass/fail physics.',
-          panelDesc: 'Built on a shared Kotlin + Swift clearance engine with 20 real European & US car boots.',
-          shape: 'cargo',
-          vars: {
-            '--bg': '#F4F3EF', '--fg': '#171614', '--muted': 'rgba(23,22,20,0.68)', '--faint': 'rgba(23,22,20,0.50)',
-            '--surface': '#FFFFFF', '--border': 'rgba(23,22,20,0.11)', '--accent': '#EA580C', '--accent-fg': '#FFFFFF',
-            '--nav-bg': 'rgba(244,243,239,0.86)', '--hud-bg': 'rgba(255,255,255,0.84)', '--stage-g1': '#FFFFFF', '--stage-g2': '#E6E2D8'
-          },
-          wire: 'rgba(234,88,12,0.9)', face: [234, 88, 12], grid: 'rgba(23,22,20,0.10)', light: true,
-          code: (m) => `BootClearance.evaluate(\n  vehicle: .peugeot308SW(seatsDown: true),\n  item: Dimensions(length: 158, width: 96, height: 19),\n  viewMode: .${m === 'wire' ? 'wireframe' : m === 'ar' ? 'arRoom' : 'solid3D'}\n) // -> Verdict.fits(spareCm: 8)`
-        }
-      };
-
-      let activeBrand = 'sceneview';
-      let mode = 'pbr';
-      let autoSpin = true;
-      let rotY = 0.65, rotX = 0.36;
-      let dragging = false, lx = 0, ly = 0;
-
-      const canvas = document.getElementById('spatial-canvas');
-      const ctx = canvas.getContext('2d');
-      const dragonMedia = document.getElementById('dragon-media');
-      const dragonVideo = document.getElementById('dragon-video');
-      const dragonIframe = document.getElementById('dragon-iframe');
-
-      function resize() {
-        const r = canvas.parentElement.getBoundingClientRect();
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        canvas.width = Math.max(1, Math.floor(r.width * dpr));
-        canvas.height = Math.max(1, Math.floor(r.height * dpr));
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const BRANDS = {
+      sceneview: {
+        theme: '#090b10',
+        icon: '/assets/eco/icons/sceneview.png',
+        name: 'SceneView',
+        sub: 'Spatial SDK',
+        headerCta: ['sceneview.dev →', 'https://sceneview.dev/'],
+        eyebrow: 'DECLARATIVE 3D & AR · COMPOSE NATIVE',
+        title: 'Spatial 3D.<br>Native everywhere.',
+        desc: 'Real-time Filament PBR rendering and ARCore depth occlusion written like Jetpack Compose UI. One engine across Android, WebGL2, and Desktop.',
+        cta1: ['Launch SceneView', 'https://sceneview.dev/'],
+        cta2: ['Open 3D Playground', 'https://sceneview.dev/playground.html'],
+        metrics: [['60 fps', 'Filament PBR'], ['1,400+', 'GitHub Stars'], ['Apache 2.0', 'Open Source SDK']],
+        hudLeft: 'FILAMENT PBR · DRAG TO ORBIT',
+        hudRight: 'ANIMATED DRAGON · 4.77',
+        codeTitle: 'Compose Native · 14 lines to PBR 3D',
+        codeSub: 'Shared state between Android Filament, ARCore depth, and WebGL2.',
+        code: `@Composable\nfun ProductShowcase(modifier: Modifier = Modifier) {\n    val engine = rememberEngine()\n    val modelLoader = rememberModelLoader(engine)\n\n    Scene(\n        modifier = modifier.fillMaxSize(),\n        engine = engine,\n        modelLoader = modelLoader,\n        environment = rememberEnvironment(engine, "studio_showroom.ktx"),\n        childNodes = listOf(\n            rememberModelNode(modelLoader, "animated_dragon.glb")\n        )\n    )\n}`
+      },
+      armv: {
+        theme: '#0d0e12',
+        icon: '/assets/eco/icons/armv.png',
+        name: '3D AR Viewer',
+        sub: 'Spatial Studio',
+        headerCta: ['Open Studio →', '/arcamera/'],
+        eyebrow: 'PHOTO & TEXT TO TRUE 1:1 AR',
+        title: 'Make anything.<br>Bring it to life.',
+        desc: 'Turn any STL, 3MF, GLB, photo, or text prompt into true-scale 3D. Relight in Studio PBR or animate a 5-second 1:1 AR clip on your room floor.',
+        cta1: ['Open 3D AR Studio', '/arcamera/'],
+        cta2: ['Watch Dragon AR', '/arcamera/dragon/'],
+        metrics: [['1:1 Scale', 'True Room AR'], ['5s Clip', 'Bring to Life'], ['STL · 3MF', 'Instant Inspector']],
+        hudLeft: 'REAL AR CAPTURE · BRING TO LIFE',
+        hudRight: '1:1 SCALE DRAGON · STUDIO AMBER',
+        codeTitle: 'Inspect GLB, STL & 3MF · Bring to Life in AR',
+        codeSub: 'Zero login required to inspect prints or preview models in true scale.',
+        code: `// Load local print file or generate 3D from photo/text\nval model = armvStudio.loadModel("dragon_1to1.glb")\n\n// Place at calibrated 1:1 scale on ARCore floor plane\narScene.placeAtRealScale(model, anchor)\n\n// Animate a 5-second Bring to Life video keeping room shadows\nval clipUrl = bringToLife.renderClip(frameCapture, preset = "roar_wings")`
+      },
+      willitfit: {
+        theme: '#f4f3ef',
+        icon: '/assets/eco/icons/willitfit.png',
+        name: 'Will It Fit?',
+        sub: 'Precision Utility',
+        headerCta: ['Full 3D Simulator →', '/willitfit/'],
+        eyebrow: 'DIETER RAMS DAYLIGHT PRECISION',
+        title: 'Know it fits.<br>Before you lift.',
+        desc: 'Check 20 measured car boots, narrow doorways, elevators, and 90-degree hallway turns in calibrated 3D — engineered for sunny IKEA parking lots.',
+        cta1: ['Open Full 3D Simulator', '/willitfit/'],
+        cta2: ['TV & Sofa Presets', '/willitfit/tv-in-car/'],
+        metrics: [['20 Cars', 'Measured Boots'], ['±1 cm', 'Clearance Math'], ['Instant', 'Seller Share Link']],
+        hudLeft: 'LIVE 3D CAR BOOT ENGINE',
+        hudRight: 'INTERACTIVE CLEARANCE · CM / IN',
+        codeTitle: 'Seller Fit-Check Links · Zero Guessing',
+        codeSub: 'Paste exact dimensions into any marketplace listing so buyers test their own car.',
+        code: `// Shareable buyer fit-check link (client-side only)\nhttps://thomasgorisse.github.io/willitfit/?o=158x19x96&name=65-inch-TV\n\n// Clearance engine checks 20 car boots + rotation angles\nval result = FitEngine.checkBoot(\n    vehicle = Cars.TESLA_MODEL_Y, // 192 x 105 x 78 cm seats down\n    itemCm  = Box(158, 19, 96)\n) // -> Fits straight in (+34 cm spare)`
       }
-      window.addEventListener('resize', resize);
-      resize();
+    };
 
-      canvas.addEventListener('pointerdown', (e) => {
-        dragging = true; lx = e.clientX; ly = e.clientY;
-        canvas.setPointerCapture(e.pointerId);
-      });
-      canvas.addEventListener('pointermove', (e) => {
-        if (!dragging) return;
-        rotY += (e.clientX - lx) * 0.0085;
-        rotX = Math.max(-0.85, Math.min(1.05, rotX + (e.clientY - ly) * 0.0075));
-        lx = e.clientX; ly = e.clientY;
-      });
-      canvas.addEventListener('pointerup', () => dragging = false);
+    const html = document.documentElement;
+    const themeMeta = document.getElementById('theme-color-meta');
+    const brandIcon = document.getElementById('brand-icon');
+    const brandName = document.getElementById('brand-name');
+    const brandSub = document.getElementById('brand-sub');
+    const headerCta = document.getElementById('header-cta');
+    const heroEyebrow = document.getElementById('hero-eyebrow');
+    const heroTitle = document.getElementById('hero-title');
+    const heroDesc = document.getElementById('hero-desc');
+    const cta1 = document.getElementById('hero-cta-1');
+    const cta2 = document.getElementById('hero-cta-2');
+    const hudLeft = document.getElementById('hud-left');
+    const hudRight = document.getElementById('hud-right');
+    const codeTitle = document.getElementById('code-title');
+    const codeSub = document.getElementById('code-sub');
+    const codePre = document.getElementById('code-pre');
+    const paneWebgl = document.getElementById('pane-webgl');
+    const paneArmv = document.getElementById('pane-armv');
+    const paneWif = document.getElementById('pane-wif');
+    const arVideo = document.getElementById('ar-video');
+    const wifIframe = document.getElementById('wif-iframe');
+    const canvas = document.getElementById('sv-canvas');
+    const svStatus = document.getElementById('sv-status');
+    const motionBtn = document.getElementById('sv-motion');
+    const arBtnVideo = document.getElementById('ar-mode-video');
+    const arBtnGlb = document.getElementById('ar-mode-glb');
 
-      function project(x, y, z, w, h) {
-        const cy = Math.cos(rotY), sy = Math.sin(rotY);
-        const cx = Math.cos(rotX), sx = Math.sin(rotX);
-        const x1 = x * cy - z * sy;
-        const z1 = x * sy + z * cy;
-        const y2 = y * cx - z1 * sx;
-        const z2 = y * sx + z1 * cx;
-        const dist = 4.6;
-        const f = Math.min(w, h) * 0.92 / (dist + z2);
-        return { x: w * 0.5 + x1 * f, y: h * 0.49 + y2 * f, z: z2 };
-      }
+    let currentBrand = 'sceneview';
+    let armvShowGlb = false;
+    let viewer = null;
+    let dragonBounds = null;
+    let currentModelKey = 'dragon';
+    let currentEnvKey = 'neutral';
+    let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let wifLoaded = false;
 
-      function buildMesh(shape) {
-        const verts = [], faces = [];
-        const addBox = (cx, cy, cz, sx, sy, sz, tint = 1.0) => {
-          const b = verts.length;
-          const hx = sx/2, hy = sy/2, hz = sz/2;
-          [[-hx,-hy,-hz],[hx,-hy,-hz],[hx,hy,-hz],[-hx,hy,-hz],[-hx,-hy,hz],[hx,-hy,hz],[hx,hy,hz],[-hx,hy,hz]]
-            .forEach(p => verts.push([p[0]+cx, p[1]+cy, p[2]+cz]));
-          [[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[1,2,6,5],[0,3,7,4]]
-            .forEach(q => faces.push({ q: q.map(i => b + i), tint }));
-        };
-
-        if (shape === 'torus') {
-          // Sculpted trefoil / spatial ring complex
-          const segU = 34, segV = 12, R = 1.02, r = 0.32;
-          for (let i = 0; i < segU; i++) {
-            const u = (i / segU) * Math.PI * 2;
-            const wave = Math.sin(u * 3) * 0.18;
-            for (let j = 0; j < segV; j++) {
-              const v = (j / segV) * Math.PI * 2;
-              const x = (R + (r + wave * 0.2) * Math.cos(v)) * Math.cos(u);
-              const y = r * Math.sin(v) + wave - 0.1;
-              const z = (R + (r + wave * 0.2) * Math.cos(v)) * Math.sin(u);
-              verts.push([x, y, z]);
-            }
-          }
-          for (let i = 0; i < segU; i++) {
-            const ni = (i + 1) % segU;
-            for (let j = 0; j < segV; j++) {
-              const nj = (j + 1) % segV;
-              faces.push({ q: [i*segV+j, ni*segV+j, ni*segV+nj, i*segV+nj], tint: 1.05 });
-            }
-          }
-          addBox(0, -0.1, 0, 0.42, 0.42, 0.42, 1.35);
-        } else if (shape === 'monolith') {
-          addBox(0, 0.56, 0, 2.0, 0.14, 1.35, 0.72);
-          addBox(0, -0.14, 0, 0.88, 1.28, 0.88, 1.05);
-          addBox(0.76, 0.1, 0.34, 0.38, 0.74, 0.38, 1.28);
-          addBox(-0.78, 0.26, -0.25, 0.44, 0.44, 0.44, 0.92);
+    function applyFraming(key) {
+      if (!viewer || !canvas.clientWidth || !canvas.clientHeight) return;
+      const ratio = canvas.clientWidth / canvas.clientHeight;
+      if (key === 'dragon' && dragonBounds && window.SVHeroFit) {
+        const fit = SVHeroFit.fit(dragonBounds, ratio);
+        const rad = Math.max(0.5, fit.radius * MODELS.dragon.scale);
+        viewer.setCameraOrbit({ ...fit, radius: rad, angle: 0.54 });
+        viewer.setOrbitLimits({ minHeight: fit.height, maxHeight: fit.height, minRadius: rad * 0.58, maxRadius: rad * 1.48 });
+      } else {
+        const scale = (MODELS[key] || MODELS.rover).scale;
+        const box = viewer._assetBox ? viewer._assetBox(viewer._asset) : null;
+        if (box && window.SVHeroFit) {
+          const fit = SVHeroFit.fit(box, ratio);
+          const rad = Math.max(0.5, fit.radius * scale);
+          viewer.setCameraOrbit({ ...fit, radius: rad, angle: 0.56 });
+          viewer.setOrbitLimits({ minHeight: fit.height, maxHeight: fit.height, minRadius: rad * 0.55, maxRadius: rad * 1.65 });
         } else {
-          // Car trunk clearance wireframe/solid parcel rig
-          addBox(0, 0.46, 0, 1.64, 0.08, 2.1, 0.65);
-          addBox(0, 0.08, -0.04, 1.18, 0.62, 1.56, 1.15);
-          addBox(-0.79, -0.02, 0, 0.05, 0.96, 2.1, 0.52);
-          addBox(0.79, -0.02, 0, 0.05, 0.96, 2.1, 0.52);
-        }
-        return { verts, faces };
-      }
-
-      let mesh = buildMesh('torus');
-
-      function draw() {
-        const b = BRANDS[activeBrand];
-        const r = canvas.parentElement.getBoundingClientRect();
-        const w = r.width, h = r.height;
-
-        if (mode !== 'live' && w > 0 && h > 0) {
-          if (autoSpin && !dragging) rotY += 0.0045;
-          ctx.clearRect(0, 0, w, h);
-
-          // Floor calibration grid
-          ctx.strokeStyle = b.grid;
-          ctx.lineWidth = 1;
-          const floorY = 0.78;
-          for (let g = -2.8; g <= 2.8; g += 0.56) {
-            const p1 = project(g, floorY, -2.8, w, h), p2 = project(g, floorY, 2.8, w, h);
-            ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
-            const p3 = project(-2.8, floorY, g, w, h), p4 = project(2.8, floorY, g, w, h);
-            ctx.beginPath(); ctx.moveTo(p3.x, p3.y); ctx.lineTo(p4.x, p4.y); ctx.stroke();
-          }
-
-          if (mode === 'ar') {
-            ctx.strokeStyle = b.wire;
-            ctx.lineWidth = 1.6;
-            ctx.setLineDash([6, 5]);
-            ctx.beginPath();
-            for (let i = 0; i <= 48; i++) {
-              const a = (i / 48) * Math.PI * 2;
-              const p = project(Math.cos(a) * 1.5, floorY, Math.sin(a) * 1.5, w, h);
-              if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
-            }
-            ctx.stroke();
-            ctx.setLineDash([]);
-          }
-
-          const proj = mesh.verts.map(v => project(v[0], v[1], v[2], w, h));
-          const cy = Math.cos(rotY), sy = Math.sin(rotY);
-
-          const sorted = mesh.faces.map(f => {
-            const pts = f.q.map(i => proj[i]);
-            const avgZ = pts.reduce((s, p) => s + p.z, 0) / pts.length;
-            const v0 = mesh.verts[f.q[0]], v1 = mesh.verts[f.q[1]], v2 = mesh.verts[f.q[2]];
-            const ux = v1[0]-v0[0], uy = v1[1]-v0[1], uz = v1[2]-v0[2];
-            const vx = v2[0]-v0[0], vy = v2[1]-v0[1], vz = v2[2]-v0[2];
-            let nx = uy*vz - uz*vy, ny = uz*vx - ux*vz, nz = ux*vy - uy*vx;
-            const len = Math.hypot(nx, ny, nz) || 1;
-            nx /= len; ny /= len; nz /= len;
-            const rnx = nx * cy - nz * sy, rnz = nx * sy + nz * cy;
-            const light = Math.max(0.24, Math.min(1.08, 0.56 + rnx * 0.36 - ny * 0.44 - rnz * 0.24));
-            return { pts, avgZ, light, tint: f.tint };
-          }).sort((x, y) => y.avgZ - x.avgZ);
-
-          for (const f of sorted) {
-            ctx.beginPath();
-            f.pts.forEach((p, idx) => idx === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
-            ctx.closePath();
-            if (mode === 'wire') {
-              ctx.fillStyle = b.light ? 'rgba(255,255,255,0.14)' : 'rgba(255,255,255,0.03)';
-              ctx.fill();
-              ctx.strokeStyle = b.wire;
-              ctx.lineWidth = 1.15;
-              ctx.stroke();
-            } else {
-              const [rr, gg, bb] = b.face;
-              const k = f.light * f.tint;
-              const a = mode === 'ar' ? 0.80 : 0.94;
-              ctx.fillStyle = `rgba(${Math.min(255, Math.round(rr*k+20))},${Math.min(255, Math.round(gg*k+20))},${Math.min(255, Math.round(bb*k+26))},${a})`;
-              ctx.fill();
-              ctx.strokeStyle = b.light ? 'rgba(15,23,42,0.12)' : 'rgba(255,255,255,0.13)';
-              ctx.lineWidth = 0.7;
-              ctx.stroke();
-            }
-          }
-        }
-
-        requestAnimationFrame(draw);
-      }
-
-      function updateMediaVisibility() {
-        const isLive = mode === 'live';
-        if (!isLive) {
-          canvas.style.display = 'block';
-          dragonMedia.style.display = 'none';
-          return;
-        }
-        if (activeBrand === 'armv') {
-          canvas.style.display = 'none';
-          dragonMedia.style.display = 'block';
-          dragonIframe.style.display = 'none';
-          dragonVideo.style.display = 'block';
-          dragonVideo.play().catch(() => {});
-        } else if (activeBrand === 'sceneview') {
-          canvas.style.display = 'none';
-          dragonMedia.style.display = 'block';
-          dragonVideo.style.display = 'none';
-          dragonIframe.style.display = 'block';
-          if (!dragonIframe.getAttribute('src')) dragonIframe.src = '/arcamera/viewer/?autorotate=true';
-        } else {
-          canvas.style.display = 'block';
-          dragonMedia.style.display = 'none';
+          viewer.setCameraOrbit({ target: [0, 0.12, 0], radius: 1.9, height: 0.55, fov: 36, angle: 0.56 });
         }
       }
+    }
 
-      function applyBrand(key) {
-        activeBrand = key;
-        const b = BRANDS[key];
-        mesh = buildMesh(b.shape);
+    async function loadWebglModel(key) {
+      currentModelKey = key;
+      const entry = MODELS[key] || MODELS.dragon;
+      hudRight.textContent = entry.label;
+      document.querySelectorAll('#sv-dock [data-model]').forEach(b => {
+        b.setAttribute('aria-pressed', String(b.dataset.model === key));
+      });
+      if (!viewer) return;
+      svStatus.hidden = false;
+      svStatus.textContent = 'Loading 3D asset…';
+      try {
+        await viewer.loadModel(entry.url);
+        applyFraming(key);
+        if (!paused && viewer.playAnimation) viewer.playAnimation(0, true);
+        await viewer.whenReady();
+        svStatus.hidden = true;
+      } catch (e) {
+        svStatus.textContent = '3D model unavailable in this browser.';
+      }
+    }
 
-        for (const [prop, val] of Object.entries(b.vars)) {
-          document.documentElement.style.setProperty(prop, val);
-        }
-        document.getElementById('theme-color-meta').setAttribute('content', b.vars['--bg']);
-        document.getElementById('brand-icon').src = b.icon;
-        document.getElementById('brand-name').textContent = b.name;
-        document.getElementById('brand-tag').textContent = b.tag;
-        document.getElementById('nav-cta').textContent = b.navCta;
-        document.getElementById('nav-cta').href = b.navHref;
-
-        document.querySelectorAll('.brand-btn').forEach(btn => {
-          btn.setAttribute('aria-selected', String(btn.dataset.brand === key));
+    async function initWebgl() {
+      if (!window.SceneView || !canvas) {
+        setTimeout(initWebgl, 120);
+        return;
+      }
+      try {
+        const r = await fetch('https://sceneview.github.io/assets/dragon-bounds.json');
+        if (r.ok) dragonBounds = await r.json();
+        viewer = await SceneView.create(canvas, {
+          transparent: true,
+          fov: 32,
+          autoRotate: !paused,
+          iblUrl: ENVS.neutral,
+          iblIntensity: 34000,
+          lightIntensity: 92000,
+          renderMode: 'onDemand',
+          initTimeoutMs: 25000
         });
-        document.querySelectorAll('.brand-card').forEach(card => {
-          card.dataset.active = String(card.dataset.brand === key);
-        });
+        await loadWebglModel('dragon');
+        new ResizeObserver(() => applyFraming(currentModelKey)).observe(canvas);
+        document.getElementById('sv-canvas').parentElement.addEventListener('wheel', e => e.stopPropagation(), { capture: true, passive: true });
+      } catch (err) {
+        svStatus.textContent = 'WebGL2 scene ready on desktop GPU browsers.';
+      }
+    }
 
-        document.getElementById('hero-eyebrow').textContent = b.eyebrow;
-        document.getElementById('hero-title').innerHTML = b.title;
-        document.getElementById('hero-sub').textContent = b.sub;
-        const c1 = document.getElementById('cta-primary');
-        c1.textContent = b.cta1; c1.href = b.href1;
-        const c2 = document.getElementById('cta-secondary');
-        c2.textContent = b.cta2; c2.href = b.href2;
+    function syncStagePanes() {
+      const showWebgl = currentBrand === 'sceneview' || (currentBrand === 'armv' && armvShowGlb);
+      const showArmvVideo = currentBrand === 'armv' && !armvShowGlb;
+      const showWif = currentBrand === 'willitfit';
 
-        b.metrics.forEach((m, i) => {
-          document.getElementById(`m${i+1}-val`).textContent = m[0];
-          document.getElementById(`m${i+1}-lbl`).textContent = m[1];
-        });
+      paneWebgl.hidden = !showWebgl;
+      paneArmv.hidden = !showArmvVideo;
+      paneWif.hidden = !showWif;
+      document.querySelector('.stage-hud-top').style.display = showWif ? 'none' : 'flex';
 
-        document.getElementById('hud-right').textContent = b.hudRight;
-        document.getElementById('dock-live-btn').textContent = b.liveLabel;
-        document.getElementById('panel-title').textContent = b.panelTitle;
-        document.getElementById('panel-desc').textContent = b.panelDesc;
-        document.getElementById('code-file').textContent = b.file;
-
-        syncMode();
+      if (showArmvVideo) {
+        arVideo.play().catch(() => {});
+      } else {
+        arVideo.pause();
       }
 
-      function syncMode() {
-        const b = BRANDS[activeBrand];
-        document.querySelectorAll('.dock-btn[data-mode]').forEach(btn => {
-          btn.setAttribute('aria-pressed', String(btn.dataset.mode === mode));
-        });
-        const labels = {
-          pbr: 'STUDIO PBR · DRAG TO ORBIT',
-          wire: 'MESH WIREFRAME · CAD VIEW',
-          ar: 'AR DEPTH OCCLUSION · LIVE',
-          live: activeBrand === 'armv' ? 'REAL AR DRAGON · 1:1 FLOOR' : activeBrand === 'sceneview' ? 'FILAMENT WEBGL2 · ANIMATED DRAGON' : '3D CLEARANCE RIG · LIVE'
-        };
-        document.getElementById('hud-left').textContent = labels[mode];
-        document.getElementById('code-content').textContent = b.code(mode);
-        updateMediaVisibility();
+      if (showWif && !wifLoaded) {
+        wifLoaded = true;
+        wifIframe.src = '/willitfit/embed-boot.html';
       }
 
-      document.querySelectorAll('.brand-btn, .brand-card').forEach(el => {
-        el.addEventListener('click', (e) => {
-          if (e.target.closest('a')) return;
-          applyBrand(el.dataset.brand);
-        });
-        el.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); applyBrand(el.dataset.brand); }
-        });
+      if (showWebgl) {
+        requestAnimationFrame(() => applyFraming(currentModelKey));
+      }
+    }
+
+    function setBrand(key) {
+      const cfg = BRANDS[key];
+      if (!cfg) return;
+      currentBrand = key;
+      html.dataset.brand = key;
+      themeMeta.content = cfg.theme;
+      brandIcon.src = cfg.icon;
+      brandName.textContent = cfg.name;
+      brandSub.textContent = cfg.sub;
+      headerCta.textContent = cfg.headerCta[0];
+      headerCta.href = cfg.headerCta[1];
+      heroEyebrow.textContent = cfg.eyebrow;
+      heroTitle.innerHTML = cfg.title;
+      heroDesc.textContent = cfg.desc;
+      cta1.textContent = cfg.cta1[0]; cta1.href = cfg.cta1[1];
+      cta2.textContent = cfg.cta2[0]; cta2.href = cfg.cta2[1];
+      cfg.metrics.forEach(([v, l], i) => {
+        document.getElementById(`m${i + 1}-v`).textContent = v;
+        document.getElementById(`m${i + 1}-l`).textContent = l;
+      });
+      hudLeft.textContent = cfg.hudLeft;
+      hudRight.textContent = key === 'sceneview' ? (MODELS[currentModelKey]?.label || cfg.hudRight) : cfg.hudRight;
+      codeTitle.textContent = cfg.codeTitle;
+      codeSub.textContent = cfg.codeSub;
+      codePre.textContent = cfg.code;
+
+      document.querySelectorAll('.eco-tab').forEach(btn => {
+        btn.setAttribute('aria-selected', String(btn.dataset.switch === key));
+      });
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.setAttribute('aria-current', String(card.dataset.switch === key));
       });
 
-      document.querySelectorAll('.dock-btn[data-mode]').forEach(btn => {
-        btn.addEventListener('click', () => { mode = btn.dataset.mode; syncMode(); });
-      });
+      if (key === 'armv' && armvShowGlb && currentModelKey !== 'dragon') {
+        loadWebglModel('dragon');
+      }
+      syncStagePanes();
+    }
 
-      document.getElementById('btn-spin').addEventListener('click', (e) => {
-        autoSpin = !autoSpin;
-        e.currentTarget.setAttribute('aria-pressed', String(autoSpin));
-        e.currentTarget.textContent = autoSpin ? 'Orbit' : 'Paused';
+    document.querySelectorAll('[data-switch]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        setBrand(el.dataset.switch);
       });
+    });
 
-      const initial = new URLSearchParams(location.search).get('brand');
-      applyBrand(BRANDS[initial] ? initial : 'sceneview');
-      requestAnimationFrame(draw);
-    })();
+    document.querySelectorAll('#sv-dock [data-model]').forEach(btn => {
+      btn.addEventListener('click', () => loadWebglModel(btn.dataset.model));
+    });
+
+    document.querySelectorAll('#sv-dock [data-env]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const key = btn.dataset.env;
+        currentEnvKey = key;
+        document.querySelectorAll('#sv-dock [data-env]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        if (viewer && viewer.loadEnvironment) {
+          await viewer.loadEnvironment(ENVS[key], 34000).catch(() => {});
+        }
+      });
+    });
+
+    motionBtn.addEventListener('click', () => {
+      paused = !paused;
+      motionBtn.setAttribute('aria-pressed', String(paused));
+      motionBtn.textContent = paused ? 'Play' : 'Pause';
+      if (viewer) {
+        viewer.setAutoRotate(!paused);
+        if (paused) viewer.stopAnimation(); else viewer.playAnimation(0, true);
+      }
+    });
+
+    arBtnVideo.addEventListener('click', () => {
+      armvShowGlb = false;
+      arBtnVideo.setAttribute('aria-pressed', 'true');
+      arBtnGlb.setAttribute('aria-pressed', 'false');
+      hudLeft.textContent = BRANDS.armv.hudLeft;
+      syncStagePanes();
+    });
+
+    arBtnGlb.addEventListener('click', () => {
+      armvShowGlb = true;
+      arBtnVideo.setAttribute('aria-pressed', 'false');
+      arBtnGlb.setAttribute('aria-pressed', 'true');
+      hudLeft.textContent = 'INTERACTIVE 3D DRAGON · DRAG TO ORBIT';
+      if (currentModelKey !== 'dragon') loadWebglModel('dragon');
+      syncStagePanes();
+    });
+
+    initWebgl();
+  })();
   </script>
 </body>
 </html>

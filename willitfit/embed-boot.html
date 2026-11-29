@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Will It Fit — Interactive 3D Boot Embed</title>
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
+  <style>
+    :root {
+      --sv-stage-bg: #ebe8df;
+      --sv-fg: #141517;
+      --sv-accent-text: #ea580c;
+      --sv-fit-pass: #15803d;
+      --sv-fit-pass-bg: rgba(21, 128, 61, 0.12);
+      --sv-fit-tight: #b45309;
+      --sv-fit-tight-bg: rgba(180, 83, 9, 0.12);
+      --sv-fit-fail: #dc2626;
+      --sv-fit-fail-bg: rgba(220, 38, 38, 0.12);
+      --accent: #ea580c;
+      --ink: #141517;
+      --bg: #ebe8df;
+      --surface: #f4f3ef;
+      --line: rgba(20, 21, 23, 0.12);
+      --muted: #57534e;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #ebe8df;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+      color: #141517;
+    }
+    .embed-root {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      height: 100%;
+      width: 100%;
+      padding: 12px;
+      gap: 10px;
+    }
+    .embed-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 4;
+    }
+    .embed-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .embed-pill {
+      appearance: none;
+      border: 1px solid rgba(20, 21, 23, 0.12);
+      background: rgba(244, 243, 239, 0.92);
+      color: #141517;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font: 600 12px/1.2 inherit;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .embed-pill[aria-pressed="true"] {
+      background: #ea580c;
+      color: #ffffff;
+      border-color: #ea580c;
+    }
+    .sim-shell, #boot3d-mount {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      min-height: 0;
+      height: 100%;
+      gap: 8px;
+    }
+    .sim-layout {
+      display: block !important;
+      flex: 1 1 auto;
+      min-height: 0;
+      height: 100%;
+    }
+    .sim-viewport-col {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+      gap: 8px;
+    }
+    .sim-stage {
+      flex: 1 1 auto;
+      min-height: 220px !important;
+      height: auto !important;
+      border-radius: 16px;
+      background: #ebe8df;
+      border: 1px solid rgba(20, 21, 23, 0.08);
+    }
+    .sim-controls-col, .sim-cta-row, .sim-topbar, .sim-v-tip, .sim-fold-fix {
+      display: none !important;
+    }
+    .sim-verdict {
+      margin: 0 !important;
+      padding: 8px 14px !important;
+      border-radius: 12px !important;
+    }
+    .sim-v-title { font-size: 13px !important; margin: 0 !important; }
+    .sim-v-detail { font-size: 12px !important; margin: 2px 0 0 !important; }
+    .sim-hud-top { padding: 8px 10px !important; }
+    .sim-hud-pill { font-size: 11px !important; }
+  </style>
+</head>
+<body>
+  <div class="embed-root">
+    <div class="embed-bar">
+      <div class="embed-pills" role="group" aria-label="Quick cargo item">
+        <button type="button" class="embed-pill" data-item="tv65" data-w="158" data-d="19" data-h="96" data-name='65" TV Box' aria-pressed="true">65" TV Box</button>
+        <button type="button" class="embed-pill" data-item="sofa" data-w="198" data-d="92" data-h="78" data-name="3-Seat Sofa" aria-pressed="false">3-Seat Sofa</button>
+        <button type="button" class="embed-pill" data-item="pax" data-w="206" data-d="60" data-h="12" data-name="IKEA PAX 2m" aria-pressed="false">IKEA PAX</button>
+        <button type="button" class="embed-pill" data-item="washer" data-w="60" data-d="62" data-h="85" data-name="Washing Machine" aria-pressed="false">Washer</button>
+      </div>
+      <div class="embed-pills" role="group" aria-label="Quick car model">
+        <button type="button" class="embed-pill" data-car="modely" aria-pressed="true">Model Y</button>
+        <button type="button" class="embed-pill" data-car="octavia" aria-pressed="false">Octavia Combi</button>
+        <button type="button" class="embed-pill" data-car="clio" aria-pressed="false">Clio</button>
+      </div>
+    </div>
+    <section class="sim-shell" aria-label="3D Car Boot Simulator">
+      <div id="boot3d-mount" data-car="modely" data-item="tv65"></div>
+    </section>
+  </div>
+
+  <script src="/willitfit/shared-item.js" defer></script>
+  <script src="/willitfit/boot3d.js" defer></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('[data-item]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('[data-item]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+          if (window.WillItFitSim) {
+            window.WillItFitSim.setItem({
+              id: btn.dataset.item,
+              w: Number(btn.dataset.w),
+              d: Number(btn.dataset.d),
+              h: Number(btn.dataset.h),
+              name: btn.dataset.name
+            });
+          }
+        });
+      });
+      document.querySelectorAll('[data-car]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('[data-car]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+          if (window.WillItFitSim) window.WillItFitSim.setCar(btn.dataset.car);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
