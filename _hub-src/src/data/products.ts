@@ -36,7 +36,9 @@ export interface StageSpec {
   /** Multiplier on the roughness of metallic parts (tames burnt chrome). */
   metalRoughness?: number;
   /** Optional studio plinth the product rests on (metres). */
-  plinth?: { radius: number; height: number; color: string; roughness: number };
+  plinth?: { radius: number; height: number; color: string; roughness: number; texture?: string };
+  /** Optional piece of furniture the product rests on, with the height of its top (metres). */
+  support?: { model: string; top: number };
   /** Camera presets 2 and 3 (detail, profile): azimuth offset, absolute elevation, distance factor. */
   presets?: { detail?: Preset; profile?: Preset };
   /** Strength of the dark contact core under the feet (1 = default). */
@@ -70,6 +72,8 @@ export interface ProductSpec {
     accentOnBg: string;
     onAccent: string;
   };
+  /** Official store badges, shown instead of text buttons. */
+  stores?: { play?: string; appStore?: string };
   primaryCta: { label: string; short: string; href: string };
   secondaryCta: { label: string; short: string; href: string };
   specs: Array<{ label: string; value: string }>;
@@ -176,7 +180,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundHeight: 1.6,
       groundRadius: 8,
       metalRoughness: 1.6,
-      plinth: { radius: 0.12, height: 0.42, color: '#3A3D45', roughness: 0.7 },
+      plinth: { radius: 0.12, height: 0.42, color: '#F2EEE6', roughness: 1, texture: asset('textures/grey_plaster') },
       presets: { profile: { daz: 20, el: 62, k: 0.95 } },
       usage: 'Product shot of a film camera',
     },
@@ -192,6 +196,10 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       accent: '#F59E0B',
       accentOnBg: '#FBBF24',
       onAccent: '#140E02',
+    },
+    stores: {
+      play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
+      appStore: 'https://apps.apple.com/app/id6790808866',
     },
     primaryCta: {
       label: 'Get it on Google Play',
@@ -271,6 +279,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       accentOnBg: '#C2410C',
       onAccent: '#FFFFFF',
     },
+    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
     primaryCta: {
       label: 'Get it on Google Play',
       short: 'Google Play',
@@ -312,26 +321,26 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     headline: 'Your products, in 3D and in their room.',
     subheadline:
       'A free theme block brings Android AR back to your native Shopify 3D models. No model yet? Generate one from a product photo.',
-    icon: asset('icons/sceneview.png'),
+    icon: asset('icons/shopify3d.svg'),
     stage: {
       model: asset('models/ceramic-vase.glb'),
-      hdri: asset('hdri/studio_small_09_1k.hdr'),
+      hdri: asset('hdri/brown_photostudio_02_1k.hdr'),
       blur: 0,
-      exposure: 0.95,
-      envIntensity: 0.9,
-      bgIntensity: 1.0,
-      envRotation: 0,
+      exposure: 1.0,
+      envIntensity: 1.0,
+      bgIntensity: 0.92,
+      envRotation: 2.6,
       azimuth: 20,
-      elevation: 18,
+      elevation: 22,
       yaw: 0,
-      shadowOpacity: 0.45,
-      shadowCore: 0.8,
+      shadowOpacity: 0.8,
+      shadowCore: 1.2,
       keyLight: 0.6,
-      bg: asset('hdri/studio_small_09_bg.jpg'),
+      bg: asset('hdri/brown_photostudio_02_bg.jpg'),
       groundHeight: 1.6,
-      groundRadius: 8,
-      plinth: { radius: 0.2, height: 0.5, color: '#DCD6CB', roughness: 0.85 },
-      usage: 'A ceramic vase on a white plinth, ready for a product page',
+      groundRadius: 10,
+      support: { model: asset('models/side-table.glb'), top: 0.5507 },
+      usage: 'A ceramic vase on a side table in a bright living room, as a shopper would place it in AR',
     },
     theme: {
       isLight: true,

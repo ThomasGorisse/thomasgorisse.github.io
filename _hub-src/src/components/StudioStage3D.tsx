@@ -1,6 +1,6 @@
 import { Component, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Canvas, useFrame, useLoader, useThree } from '@react-three/fiber';
-import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
+import { Environment, Html, Line, OrbitControls, useGLTF, useProgress, useTexture } from '@react-three/drei';
 import * as THREE from 'three';
 import { GroundedSkybox } from 'three/examples/jsm/objects/GroundedSkybox.js';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
@@ -171,17 +171,35 @@ function KeyLight({ bounds, intensity, mood, fill }: { bounds: Bounds; intensity
 }
 
 /** Studio plinth with a softly rounded top edge. */
-function Plinth({ radius, height, color, roughness }: { radius: number; height: number; color: string; roughness: number }) {
-  const geometry = useMemo(() => {
-    const b = Math.min(0.012, radius * 0.08);
-    const pts = [new THREE.Vector2(0, 0), new THREE.Vector2(radius, 0), new THREE.Vector2(radius, height - b)];
-    for (let i = 1; i <= 6; i++) {
-      const a = (i / 6) * (Math.PI / 2);
-      pts.push(new THREE.Vector2(radius - b + Math.cos(a) * b, height - b + Math.sin(a) * b));
+function Plinth({
+  radius,
+  height,
+  color,
+  roughness,
+  texture,
+}: {
+  radius: number;
+  height: number;
+  color: string;
+  roughness: number;
+  texture?: string;
+}) {
+  const maps = useTexture(
+    texture
+      ? { map: `${texture}_diff.webp`, normalMap: `${texture}_nor_gl.webp`, roughnessMap: `${texture}_rough.webp` }
+      : {},
+  ) as { map?: THREE.Texture; normalMap?: THREE.Texture; roughnessMap?: THREE.Texture };
+  useMemo(() => {
+    for (const t of [maps.map, maps.normalMap, maps.roughnessMap]) {
+      if (!t) continue;
+      t.wrapS = t.wrapT = THREE.RepeatWrapping;
+      t.repeat.set(2.5, 1.4);
+      t.anisotropy = 8;
     }
-    pts.push(new THREE.Vector2(0, height));
-    return new THREE.LatheGeometry(pts, 96);
-  }, [radius, height]);
+    if (maps.map) maps.map.colorSpace = THREE.SRGBColorSpace;
+  }, [maps]);
+  // A plain cylinder: planar UVs on the top, so the plaster reads flat instead of as rings.
+  const geometry = useMemo(() => new THREE.CylinderGeometry(radius, radius, height, 96, 1).translate(0, height / 2, 0), [radius, height]);
   useEffect(() => () => geometry.dispose(), [geometry]);
   const bounds = useMemo<Bounds>(() => {
     const points: THREE.Vector3[] = [];
@@ -199,7 +217,7 @@ function Plinth({ radius, height, color, roughness }: { radius: number; height: 
   return (
     <>
       <mesh geometry={geometry}>
-        <meshStandardMaterial color={color} roughness={roughness} metalness={0} />
+        <meshStandardMaterial color={color} roughness={roughness} metalness={0} {...maps} />
       </mesh>
       <FootprintShadow bounds={bounds} opacity={0.85} round={1} />
     </>
@@ -295,6 +313,17 @@ function GroundedBackground({ url, height, radius, rotation, intensity }: { url:
   }, [tex, height, radius, rotation, intensity]);
   useEffect(() => () => sky.geometry.dispose(), [sky]);
   return <primitive object={sky} />;
+}
+
+/** A piece of furniture under the product (side table), with its own shadow on the floor. */
+function Support({ url, opacity }: { url: string; opacity: number }) {
+  const [b, setB] = useState<Bounds | null>(null);
+  return (
+    <>
+      <Product url={url} yaw={0} onBounds={setB} />
+      {b && <FootprintShadow bounds={b} opacity={opacity} round={0.5} />}
+    </>
+  );
 }
 
 /** Will It Fit: real dimensions drawn on the floor and up the side, in cm. */
@@ -547,7 +576,8 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
   const [bounds, setBounds] = useState<Bounds | null>(null);
   const [interactive, setInteractive] = useState(true);
   const plinth = stage.plinth;
-  const lift = plinth?.height ?? 0;
+  const support = stage.support;
+  const lift = plinth?.height ?? support?.top ?? 0;
 
   useEffect(() => {
     setBounds(null);
@@ -565,6 +595,14 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
         }
         return setBounds({ ...b, pad });
       }
+      if (support) {
+        // The product with the front of the table top: it rests on something real, in a room.
+        const t = support.top;
+        const pad = [
+          [-0.2, t, 0.17], [0.2, t, 0.17], [-0.2, t, -0.12], [0.2, t, -0.12],
+        ].map(([x, y, z]) => new THREE.Vector3(x, y, z));
+        return setBounds({ ...b, pad });
+      }
       if (productId !== 'willitfit') return setBounds(b);
       // Will It Fit draws dimension lines around the object: keep them and their pills in frame.
       const gap = Math.max(0.06, b.size.y * 0.12) + 0.08;
@@ -576,7 +614,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
       ].map(([x, y, z]) => new THREE.Vector3(b.center.x + x, y, b.center.z + z));
       setBounds({ ...b, pad: extra });
     },
-    [productId, plinth, onMeasured],
+    [productId, plinth, support, onMeasured],
   );
 
   useEffect(() => {
@@ -625,6 +663,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
               intensity={stage.bgIntensity}
             />
             {plinth && <Plinth {...plinth} />}
+            {support && <Support url={support.model} opacity={stage.shadowOpacity * 0.8} />}
             <Product
               url={stage.model}
               yaw={stage.yaw}

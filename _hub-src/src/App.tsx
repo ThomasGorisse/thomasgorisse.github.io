@@ -4,6 +4,7 @@ import { ArrowUpRight, Grid3x3, Pause, Play, Sun } from 'lucide-react';
 import type * as THREE from 'three';
 import { TopNav } from './components/TopNav';
 import { InteractiveLab } from './components/InteractiveLab';
+import { GitHubMark, ShopifyMark, StoreBadge } from './components/BrandMarks';
 import type { LightMood, StageExtras } from './components/StudioStage3D';
 import { PRODUCTS, PRODUCT_ORDER, VASE_VARIANTS, type CameraAngle, type ProductId, type VariantId } from './data/products';
 
@@ -73,7 +74,8 @@ export function App() {
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.2, ease: [0.2, 0, 0, 1] }}
                 >
-                  <p className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color: theme.accentOnBg }}>
+                  <p className="flex items-center gap-2.5 font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color: theme.accentOnBg }}>
+                    <img src={product.icon} alt="" width={28} height={28} className="h-7 w-7 rounded-[8px]" />
                     {product.eyebrow}
                   </p>
                   <h1 className="mt-3 text-[32px] font-semibold leading-[1.08] tracking-[-0.02em] sm:text-5xl lg:text-[56px]">
@@ -168,6 +170,7 @@ export function App() {
         />
 
         <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:pb-24">
+          {productId === 'sceneview' && <UsedIn />}
           <div className="grid gap-3 md:grid-cols-3">
             {product.highlights.map((item, n) => {
               const l = product.links[n];
@@ -214,7 +217,10 @@ export function App() {
               <a href="/arcamera/" className="hover:underline">3D AR Viewer</a>
               <a href="/willitfit/" className="hover:underline">Will It Fit</a>
               <a href="https://sceneview.dev/shopify/" className="hover:underline">Shopify 3D</a>
-              <a href="https://github.com/ThomasGorisse" className="hover:underline">GitHub</a>
+              <a href="https://github.com/ThomasGorisse" className="inline-flex items-center gap-1.5 hover:underline">
+                <GitHubMark className="h-3.5 w-3.5" title="" />
+                GitHub
+              </a>
               <a href="mailto:hello@sceneview.dev" className="hover:underline">hello@sceneview.dev</a>
             </nav>
           </div>
@@ -225,7 +231,8 @@ export function App() {
           </div>
           <p className="leading-relaxed">
             3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
-            Modern Wooden Cabinet, Ceramic Vase 01; Brown Photostudio 02, Monochrome Studio 02, Lebombo, Studio Small 09.
+            Modern Wooden Cabinet, Ceramic Vase 01, Side Table 01, Grey Plaster; Brown Photostudio 02, Monochrome Studio 02, Lebombo.
+            Store badges, GitHub, Shopify and client logos belong to their owners.
           </p>
         </div>
       </footer>
@@ -238,25 +245,38 @@ function Actions({ productId }: { productId: ProductId }) {
   const { theme } = p;
   const ext = (href: string) => (external(href) ? { target: '_blank', rel: 'noopener' } : {});
   const base = 'inline-flex h-12 min-w-0 items-center justify-center gap-2 rounded-full px-4 text-[15px] font-semibold transition-transform hover:-translate-y-0.5 sm:h-[52px] sm:px-6';
+  const secondary = { backgroundColor: theme.surface, border: `1.5px solid ${theme.borderStrong}`, color: theme.text };
+  const stores = p.stores;
   return (
     <div>
-      <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
-        <a href={p.primaryCta.href} {...ext(p.primaryCta.href)} className={base} style={{ backgroundColor: theme.accent, color: theme.onAccent }}>
-          <span className="truncate sm:hidden">{p.primaryCta.short}</span>
-          <span className="hidden sm:inline">{p.primaryCta.label}</span>
-          <ArrowUpRight className="h-4 w-4 shrink-0" />
-        </a>
-        <a
-          href={p.secondaryCta.href}
-          {...ext(p.secondaryCta.href)}
-          className={base}
-          style={{ backgroundColor: theme.surface, border: `1.5px solid ${theme.borderStrong}`, color: theme.text }}
-        >
-          <span className="truncate sm:hidden">{p.secondaryCta.short}</span>
-          <span className="hidden sm:inline">{p.secondaryCta.label}</span>
-          <ArrowUpRight className="h-4 w-4 shrink-0" style={{ color: theme.accentOnBg }} />
-        </a>
-      </div>
+      {stores ? (
+        <div className="flex flex-wrap items-center gap-3">
+          {stores.play && <StoreBadge store="play" href={stores.play} />}
+          {stores.appStore && <StoreBadge store="appStore" href={stores.appStore} />}
+          {!stores.appStore && (
+            <a href={p.secondaryCta.href} {...ext(p.secondaryCta.href)} className={base} style={secondary}>
+              <span className="truncate sm:hidden">{p.secondaryCta.short}</span>
+              <span className="hidden sm:inline">{p.secondaryCta.label}</span>
+              <ArrowUpRight className="h-4 w-4 shrink-0" style={{ color: theme.accentOnBg }} />
+            </a>
+          )}
+        </div>
+      ) : (
+        <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+          <a href={p.primaryCta.href} {...ext(p.primaryCta.href)} className={base} style={{ backgroundColor: theme.accent, color: theme.onAccent }}>
+            {productId === 'shopify' && <ShopifyMark className="h-4 w-4 shrink-0" />}
+            <span className="truncate sm:hidden">{p.primaryCta.short}</span>
+            <span className="hidden sm:inline">{p.primaryCta.label}</span>
+            {productId !== 'shopify' && <ArrowUpRight className="h-4 w-4 shrink-0" />}
+          </a>
+          <a href={p.secondaryCta.href} {...ext(p.secondaryCta.href)} className={base} style={secondary}>
+            {productId === 'sceneview' && <GitHubMark className="h-4 w-4 shrink-0" />}
+            <span className="truncate sm:hidden">{p.secondaryCta.short}</span>
+            <span className="hidden sm:inline">{p.secondaryCta.label}</span>
+            {productId !== 'sceneview' && <ArrowUpRight className="h-4 w-4 shrink-0" style={{ color: theme.accentOnBg }} />}
+          </a>
+        </div>
+      )}
       <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4 lg:grid-cols-2">
         {p.specs.map((s) => (
           <div key={s.label} className="min-w-0">
@@ -341,5 +361,47 @@ function DockExtra(p: DockExtraProps) {
         />
       ))}
     </span>
+  );
+}
+
+const USED_IN = [
+  ['volkswagen-logo', 'Volkswagen', 'h-7'],
+  ['audi-logo', 'myAudi', 'h-6'],
+  ['porsche-logo', 'My Porsche', 'h-3'],
+  ['cupra-logo', 'My CUPRA', 'h-3.5'],
+  ['philips-hue-logo', 'Philips Hue', 'h-7'],
+  ['ikea-wordmark-black', 'IKEA', 'h-5'],
+  ['medal-logo-black', 'Medal', 'h-5'],
+  ['bitkey-logo-black', 'Bitkey', 'h-5'],
+] as const;
+
+/** Apps whose Android builds ship SceneView, as listed on sceneview.dev/production.html. */
+function UsedIn() {
+  const { theme } = PRODUCTS.sceneview;
+  return (
+    <div className="mb-12">
+      <p className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color: theme.textMuted }}>
+        In the Android builds of
+      </p>
+      <ul className="m-0 mt-5 flex list-none flex-wrap items-center gap-x-10 gap-y-6 p-0">
+        {USED_IN.map(([file, name, h]) => (
+          <li key={file}>
+            <img
+              src={`/assets/hub-2026-media/brands/used-in/${file}.svg`}
+              alt={name}
+              className={`${h} w-auto opacity-80`}
+              style={{ filter: 'brightness(0) invert(1)' }}
+              loading="lazy"
+            />
+          </li>
+        ))}
+      </ul>
+      <p className="mt-5 text-xs" style={{ color: theme.textMuted }}>
+        Dependency observations from Google Play builds and public build files, not endorsements.{' '}
+        <a href="https://sceneview.dev/production.html" className="underline underline-offset-2" style={{ color: theme.accentOnBg }}>
+          See the list and dates
+        </a>
+      </p>
+    </div>
   );
 }

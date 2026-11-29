@@ -168,10 +168,10 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>Real-size inspector</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Know its size before you print it.</h2>
+        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Know its real size before you place it.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           The app reads the bounding box of every model. Here it is for the camera above, measured from the 3D file.
-          Scale it for a print, then place it 1:1 in AR.
+          Scale it if the model came out too big or too small, then place it 1:1 in AR.
         </p>
         <a
           href="/arcamera/"
@@ -221,7 +221,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
           </dl>
           <label className="mt-6 block">
             <span className="flex items-baseline justify-between text-sm">
-              <span style={{ color: theme.textMuted }}>Print scale</span>
+              <span style={{ color: theme.textMuted }}>Scale</span>
               <span className="font-mono-tech font-medium">{scale} %</span>
             </span>
             <input
@@ -258,7 +258,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
       <div className="min-w-0 lg:col-span-7">
         <div className="rounded-[20px] p-5 sm:p-6" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
           <p className="text-xs font-medium uppercase tracking-[0.1em]" style={{ color: theme.textMuted }}>
-            Demo product
+            Example product page
           </p>
           <div className="mt-2 flex items-baseline justify-between gap-4">
             <h3 className="text-xl font-semibold tracking-tight">Glazed ceramic vase</h3>
@@ -290,21 +290,16 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
               );
             })}
           </div>
-          <div className="mt-6 grid grid-cols-2 gap-3">
-            <span className="inline-flex h-12 items-center justify-center rounded-full text-[15px] font-semibold" style={{ backgroundColor: theme.text, color: theme.bg }}>
-              Add to cart
-            </span>
-            <span
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full text-[15px] font-semibold"
-              style={{ border: `1.5px solid ${theme.accent}`, color: theme.accentOnBg }}
-            >
-              <Box className="h-4 w-4" />
-              View in your space
-            </span>
-          </div>
-          <p className="mt-3 text-center text-xs" style={{ color: theme.textMuted }}>
-            Demo: these buttons are not live here.
-          </p>
+          <a
+            href="https://sceneview.dev/shopify/"
+            target="_blank"
+            rel="noopener"
+            className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full text-[15px] font-semibold transition-transform hover:-translate-y-0.5"
+            style={{ backgroundColor: theme.accent, color: theme.onAccent }}
+          >
+            <Box className="h-4 w-4" />
+            Add this block to your theme
+          </a>
         </div>
       </div>
     </div>
