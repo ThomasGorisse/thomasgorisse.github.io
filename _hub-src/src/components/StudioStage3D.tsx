@@ -1,0 +1,401 @@
+import { Component, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
+import * as THREE from 'three';
+import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
+import { PRODUCTS, type CameraAngle, type ProductId } from '../data/products';
+
+interface StudioStage3DProps {
+  productId: ProductId;
+  cameraAngle: CameraAngle;
+  autoRotate: boolean;
+  qa: boolean;
+}
+
+interface Bounds {
+  center: THREE.Vector3;
+  size: THREE.Vector3;
+  radius: number;
+  /** A few thousand surface points in world space, for tight framing. */
+  points: THREE.Vector3[];
+}
+
+class CanvasErrorBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { hasError: boolean }> {
+  state = { hasError: false };
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  render() {
+    return this.state.hasError ? this.props.fallback : this.props.children;
+  }
+}
+
+const DEG = Math.PI / 180;
+const FOV = 32;
+
+/** Real-scale model (metres), pivot on the floor, centred on X/Z. */
+function Product({ url, yaw, onBounds }: { url: string; yaw: number; onBounds: (b: Bounds) => void }) {
+  const gltf = useGLTF(url, false, true);
+  const scene = useMemo(() => {
+    const root = gltf.scene.clone(true);
+    root.rotation.y = yaw;
+    root.updateMatrixWorld(true);
+    const box = new THREE.Box3().setFromObject(root);
+    const center = box.getCenter(new THREE.Vector3());
+    root.position.set(-center.x, -box.min.y, -center.z);
+    root.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (m.isMesh) {
+        const mat = m.material as THREE.MeshStandardMaterial;
+        if (mat && 'envMapIntensity' in mat) mat.envMapIntensity = 1;
+      }
+    });
+    return root;
+  }, [gltf.scene, yaw]);
+
+  useLayoutEffect(() => {
+    scene.updateMatrixWorld(true);
+    const box = new THREE.Box3().setFromObject(scene);
+    const size = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+    const points: THREE.Vector3[] = [];
+    let total = 0;
+    scene.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (m.isMesh) total += m.geometry.attributes.position.count;
+    });
+    const step = Math.max(1, Math.floor(total / 3000));
+    scene.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (!m.isMesh) return;
+      const pos = m.geometry.attributes.position;
+      for (let i = 0; i < pos.count; i += step) points.push(new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld));
+    });
+    onBounds({ center, size, radius: size.length() / 2, points });
+  }, [scene, onBounds]);
+
+  return <primitive object={scene} />;
+}
+
+/** Key light on top of the HDRI: lifts the dark materials without flattening them. */
+function KeyLight({ bounds, intensity }: { bounds: Bounds; intensity: number }) {
+  const s = Math.max(bounds.size.x, bounds.size.z, bounds.size.y);
+  return <directionalLight position={[s * 1.5, s * 3, s * 2.5]} intensity={intensity} />;
+}
+
+/**
+ * Soft contact shadow drawn from the footprint: a tight dark core plus a wide penumbra.
+ * Deterministic and cheap, and it reads on any HDRI floor.
+ */
+function FootprintShadow({ bounds, opacity, round }: { bounds: Bounds; opacity: number; round: number }) {
+  const span = 1.9;
+  const texture = useMemo(() => {
+    const W = 512;
+    const c = document.createElement('canvas');
+    c.width = c.height = W;
+    const ctx = c.getContext('2d')!;
+    // alphaMap reads the green channel: white shapes on black.
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0, 0, W, W);
+    const fx = bounds.size.x / (Math.max(bounds.size.x, bounds.size.z) * span);
+    const fz = bounds.size.z / (Math.max(bounds.size.x, bounds.size.z) * span);
+    const layer = (k: number, blurPx: number, alpha: number) => {
+      ctx.filter = `blur(${blurPx}px)`;
+      ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+      const w = W * fx * k;
+      const h = W * fz * k;
+      const r = Math.min(w, h) * round;
+      ctx.beginPath();
+      ctx.roundRect((W - w) / 2, (W - h) / 2, w, h, r);
+      ctx.fill();
+    };
+    layer(1.15, W * 0.07, 0.5);
+    layer(0.95, W * 0.035, 0.7);
+    layer(0.78, W * 0.014, 0.75);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.NoColorSpace;
+    return t;
+  }, [bounds, round]);
+  useEffect(() => () => texture.dispose(), [texture]);
+  const size = Math.max(bounds.size.x, bounds.size.z) * span;
+  return (
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[bounds.center.x, 0.0008, bounds.center.z]} renderOrder={1}>
+      <planeGeometry args={[size, size]} />
+      <meshBasicMaterial color="#000000" alphaMap={texture} transparent opacity={opacity} depthWrite={false} toneMapped={false} />
+    </mesh>
+  );
+}
+
+/** Will It Fit: real dimensions drawn on the floor and up the side, in cm. */
+function Dimensions({ size, color }: { size: THREE.Vector3; color: string }) {
+  const hw = size.x / 2;
+  const hd = size.z / 2;
+  const gap = Math.max(0.06, size.y * 0.12);
+  const tick = gap * 0.35;
+  const y = 0.004;
+  const cm = (m: number) => `${Math.round(m * 100)} cm`;
+  const seg = (a: [number, number, number], b: [number, number, number], k: string) => (
+    <Line key={k} points={[a, b]} color={color} lineWidth={2} />
+  );
+  const label = (pos: [number, number, number], text: string) => (
+    <Html position={pos} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
+      <span className="dim-pill">{text}</span>
+    </Html>
+  );
+  return (
+    <group>
+      {seg([-hw, y, hd + gap], [hw, y, hd + gap], 'w')}
+      {seg([-hw, y, hd + gap - tick], [-hw, y, hd + gap + tick], 'w1')}
+      {seg([hw, y, hd + gap - tick], [hw, y, hd + gap + tick], 'w2')}
+      {seg([hw + gap, y, -hd], [hw + gap, y, hd], 'd')}
+      {seg([hw + gap - tick, y, -hd], [hw + gap + tick, y, -hd], 'd1')}
+      {seg([hw + gap - tick, y, hd], [hw + gap + tick, y, hd], 'd2')}
+      {seg([hw + gap, 0, -hd], [hw + gap, size.y, -hd], 'h')}
+      {seg([hw + gap - tick, size.y, -hd], [hw + gap + tick, size.y, -hd], 'h1')}
+      {label([0, y, hd + gap], cm(size.x))}
+      {label([hw + gap, y, 0], cm(size.z))}
+      {label([hw + gap, size.y / 2, -hd], cm(size.y))}
+    </group>
+  );
+}
+
+function prefersReducedMotion() {
+  return typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+}
+
+/** Frames the bounds so the object fills ~78 % of the safe area, above the control dock. */
+function CameraRig({
+  bounds,
+  angle,
+  autoRotate,
+  azimuth,
+  elevation,
+  interactive,
+  instant,
+}: {
+  bounds: Bounds | null;
+  angle: CameraAngle;
+  autoRotate: boolean;
+  azimuth: number;
+  elevation: number;
+  interactive: boolean;
+  instant: boolean;
+}) {
+  const controls = useRef<OrbitControlsImpl | null>(null);
+  const { camera, size } = useThree();
+  const anim = useRef<{ t: number; from: THREE.Vector3; to: THREE.Vector3; target: THREE.Vector3 } | null>(null);
+  const [limits, setLimits] = useState({ min: 0.5, max: 6 });
+  const lastBounds = useRef<Bounds | null>(null);
+
+  useEffect(() => {
+    if (!bounds) return;
+    const persp = camera as THREE.PerspectiveCamera;
+    persp.aspect = size.width / Math.max(size.height, 1);
+    persp.fov = FOV;
+    const preset =
+      angle === 'detail'
+        ? { az: azimuth - 14, el: elevation + 10, k: 0.62 }
+        : angle === 'profile'
+          ? { az: azimuth + 58, el: Math.max(12, elevation - 10), k: 1.0 }
+          : { az: azimuth, el: elevation, k: 1.0 };
+    const dirFor = (az: number, el: number) =>
+      new THREE.Vector3(Math.sin(az * DEG) * Math.cos(el * DEG), Math.sin(el * DEG), Math.cos(az * DEG) * Math.cos(el * DEG));
+    const corners = bounds.points;
+    // Safe area in NDC: object spans ~80 % of the width and sits between the dock and the top edge.
+    const safe = { x: 0.8, yMin: -0.6, yMax: 0.8 };
+    const fitAt = (az: number, el: number) => {
+      let target = bounds.center.clone();
+      let dist = bounds.radius * 3;
+      const dir = dirFor(az, el);
+      const p = new THREE.Vector3();
+      for (let i = 0; i < 6; i++) {
+        persp.position.copy(target).addScaledVector(dir, dist);
+        persp.lookAt(target);
+        persp.updateMatrixWorld(true);
+        persp.updateProjectionMatrix();
+        let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+        for (const c of corners) {
+          p.copy(c).project(persp);
+          minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
+          minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
+        }
+        const sx = Math.max(Math.abs(minX), Math.abs(maxX)) / safe.x;
+        const sy = (maxY - minY) / (safe.yMax - safe.yMin);
+        dist *= Math.max(sx, sy);
+        // Move the look-at point so the projected box is centred in the safe band.
+        const want = (safe.yMax + safe.yMin) / 2;
+        const now = (maxY + minY) / 2;
+        const visibleH = 2 * Math.tan((FOV * DEG) / 2) * dist;
+        target = target.clone().add(new THREE.Vector3(0, ((now - want) / 2) * visibleH * Math.cos(el * DEG), 0));
+      }
+      return { dist, target };
+    };
+    const hero = fitAt(preset.az, preset.el);
+    // While it turns, keep the widest pose inside the frame too.
+    let worst = hero.dist;
+    if (angle !== 'detail') for (let a = 0; a < 360; a += 45) worst = Math.max(worst, fitAt(a, preset.el).dist * 0.92);
+    const dist = Math.max(hero.dist, Math.min(worst, hero.dist * 1.12));
+    const d = dist * preset.k;
+    const target = hero.target;
+    const dir = dirFor(preset.az, preset.el);
+    const r = bounds.radius;
+    const to = target.clone().addScaledVector(dir, d);
+    setLimits({ min: Math.max(r * 0.8, dist * 0.45), max: dist * 1.5 });
+    persp.near = Math.max(0.005, d / 100);
+    persp.far = d * 60;
+    persp.updateProjectionMatrix();
+    const c = controls.current;
+    if (instant || prefersReducedMotion()) {
+      lastBounds.current = bounds;
+      camera.position.copy(to);
+      c?.target.copy(target);
+      anim.current = null;
+    } else {
+      // Entry: distance x1.06 -> 1.00, azimuth -12° -> 0 over 550 ms.
+      const startDir = dirFor(preset.az - 12, preset.el);
+      const isEntry = lastBounds.current !== bounds;
+      const from = isEntry ? target.clone().addScaledVector(startDir, d * 1.06) : camera.position.clone();
+      camera.position.copy(from);
+      anim.current = { t: 0, from, to, target };
+      lastBounds.current = bounds;
+      c?.target.copy(target);
+    }
+    c?.update();
+  }, [bounds, angle, azimuth, elevation, size.width, size.height, camera, instant]);
+
+  useFrame((_, delta) => {
+    const c = controls.current;
+    if (!c) return;
+    const a = anim.current;
+    c.autoRotate = autoRotate && !a;
+    if (a) {
+      a.t = Math.min(1, a.t + delta / 0.55);
+      // cubic-bezier(0.05, 0.7, 0.1, 1) approximated by an ease-out quint
+      const e = 1 - Math.pow(1 - a.t, 5);
+      camera.position.lerpVectors(a.from, a.to, e);
+      c.target.copy(a.target);
+      if (a.t >= 1) anim.current = null;
+    }
+    c.update();
+  });
+
+  return (
+    <OrbitControls
+      ref={controls}
+      makeDefault
+      enabled={interactive}
+      enablePan={false}
+      enableZoom={interactive}
+      minDistance={limits.min}
+      maxDistance={limits.max}
+      minPolarAngle={0.35}
+      maxPolarAngle={Math.PI / 2 - 0.06}
+      autoRotateSpeed={0.5}
+      enableDamping
+      dampingFactor={0.08}
+      onStart={() => {
+        anim.current = null;
+      }}
+    />
+  );
+}
+
+function LoadingVeil({ color, text }: { color: string; text: string }) {
+  const { active, progress } = useProgress();
+  const [shown, setShown] = useState(true);
+  useEffect(() => {
+    if (!active && progress >= 100) {
+      const t = setTimeout(() => setShown(false), 150);
+      return () => clearTimeout(t);
+    }
+    setShown(true);
+  }, [active, progress]);
+  if (!shown) return null;
+  return (
+    <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center" style={{ backgroundColor: color }}>
+      <span className="text-xs font-medium tracking-wide" style={{ color: text }}>
+        Loading 3D… {Math.round(progress)}%
+      </span>
+    </div>
+  );
+}
+
+export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: StudioStage3DProps) {
+  const product = PRODUCTS[productId];
+  const { theme } = product;
+  const stage = useMemo(() => {
+    if (!qa) return product.stage;
+    const q = new URLSearchParams(window.location.search);
+    const num = (k: string, v: number) => (q.has(k) ? Number(q.get(k)) : v);
+    const st = product.stage;
+    return {
+      ...st,
+      envRotation: num('rot', st.envRotation),
+      blur: num('blur', st.blur),
+      exposure: num('exp', st.exposure),
+      envIntensity: num('env', st.envIntensity),
+      azimuth: num('az', st.azimuth),
+      elevation: num('el', st.elevation),
+      yaw: num('yaw', st.yaw),
+      keyLight: num('key', st.keyLight),
+    };
+  }, [qa, product.stage]);
+  const [bounds, setBounds] = useState<Bounds | null>(null);
+  const [interactive, setInteractive] = useState(true);
+
+  useEffect(() => {
+    setBounds(null);
+  }, [productId]);
+
+  useEffect(() => {
+    // On touch screens a full-width canvas would trap page scrolling: keep it as a picture there.
+    const coarse = window.matchMedia?.('(pointer: coarse)').matches;
+    setInteractive(!coarse);
+  }, []);
+
+  const fallback = (
+    <div className="flex h-full w-full items-center justify-center p-8 text-center" style={{ color: theme.textMuted }}>
+      <p className="text-sm">3D is not available in this browser.</p>
+    </div>
+  );
+
+  return (
+    <div className="relative h-full w-full select-none" style={{ backgroundColor: theme.surfaceHigh }}>
+      <CanvasErrorBoundary fallback={fallback}>
+        <Canvas
+          key={productId}
+          dpr={[1, 1.75]}
+          camera={{ position: [2, 1.2, 2.5], fov: FOV, near: 0.01, far: 100 }}
+          gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: stage.exposure, preserveDrawingBuffer: qa }}
+          style={{ touchAction: interactive ? 'none' : 'pan-y' }}
+        >
+          <Suspense fallback={null}>
+            <Environment
+              files={stage.hdri}
+              background
+              backgroundBlurriness={stage.blur}
+              backgroundIntensity={stage.bgIntensity}
+              environmentIntensity={stage.envIntensity}
+              backgroundRotation={[0, stage.envRotation, 0]}
+              environmentRotation={[0, stage.envRotation, 0]}
+            />
+            <Product url={stage.model} yaw={stage.yaw} onBounds={setBounds} />
+            {bounds && <KeyLight bounds={bounds} intensity={stage.keyLight} />}
+            {bounds && <FootprintShadow bounds={bounds} opacity={stage.shadowOpacity} round={productId === 'willitfit' ? 0.2 : 0.5} />}
+            {bounds && productId === 'willitfit' && <Dimensions size={bounds.size} color={theme.accent} />}
+          </Suspense>
+          <CameraRig
+            bounds={bounds}
+            angle={cameraAngle}
+            autoRotate={autoRotate && !qa}
+            azimuth={stage.azimuth}
+            elevation={stage.elevation}
+            interactive={interactive}
+            instant={qa}
+          />
+        </Canvas>
+      </CanvasErrorBoundary>
+      <LoadingVeil color={theme.surfaceHigh} text={theme.textMuted} />
+    </div>
+  );
+}

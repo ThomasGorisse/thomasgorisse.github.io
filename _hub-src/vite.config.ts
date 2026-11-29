@@ -1,0 +1,16 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+
+// The site is served as-is by GitHub Pages (Jekyll). The built bundle lives in
+// /assets/hub-2026/ and scripts/postbuild.mjs moves the page to /index.html.
+export default defineConfig({
+  base: '/assets/hub-2026/',
+  plugins: [react(), tailwindcss()],
+  build: {
+    outDir: '../assets/hub-2026',
+    emptyOutDir: true,
+    assetsInlineLimit: 0,
+    chunkSizeWarningLimit: 1500,
+  },
+});
