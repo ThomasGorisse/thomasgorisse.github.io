@@ -1,8 +1,14 @@
-export type ProductId = 'sceneview' | 'armv' | 'willitfit';
+export type ProductId = 'sceneview' | 'armv' | 'willitfit' | 'shopify';
 export type CameraAngle = 'hero' | 'detail' | 'profile';
 
 /** Models and HDRIs are plain static files, committed once in /assets/hub-2026-media/. */
 export const asset = (path: string) => `/assets/hub-2026-media/${path}`;
+
+export interface Preset {
+  daz: number;
+  el: number;
+  k: number;
+}
 
 export interface StageSpec {
   model: string;
@@ -29,14 +35,33 @@ export interface StageSpec {
   groundRadius: number;
   /** Multiplier on the roughness of metallic parts (tames burnt chrome). */
   metalRoughness?: number;
-  /** Optional surface the product rests on (e.g. a side table), with the height of its top. */
-  support?: { model: string; top: number };
+  /** Optional studio plinth the product rests on (metres). */
+  plinth?: { radius: number; height: number; color: string; roughness: number; texture?: string };
+  /** Optional piece of furniture the product rests on, with the height of its top (metres). */
+  support?: { model: string; top: number; /** Framed part of the top: half width, front and back edges (metres). */ pad?: [number, number, number] };
+  /** Only meshes whose name contains this take the variant tint (e.g. the pot, not the plant). */
+  tintMesh?: string;
+  /** Camera presets 2 and 3 (detail, profile): azimuth offset, absolute elevation, distance factor. */
+  presets?: { detail?: Preset; profile?: Preset };
+  /** Strength of the dark contact core under the feet (1 = default). */
+  shadowCore?: number;
+  /**
+   * Main light of the HDRI (sun, window, softbox), as a direction in the HDRI's own frame.
+   * A shadow-casting key is placed there, so the cast shadow agrees with the light in the room.
+   */
+  sun?: { dir: [number, number, number]; opacity: number; softness: number };
+  /** Opacity of the wide soft halo around the footprint (0.35 = default). */
+  penumbra?: number;
   usage: string;
 }
 
 export interface ProductSpec {
   id: ProductId;
   name: string;
+  /** Tab label on phones. */
+  short: string;
+  /** Labels of the three camera presets in the viewer dock. */
+  views: [string, string, string];
   eyebrow: string;
   headline: string;
   subheadline: string;
@@ -56,6 +81,8 @@ export interface ProductSpec {
     accentOnBg: string;
     onAccent: string;
   };
+  /** Official store badges, shown instead of text buttons. */
+  stores?: { play?: string; appStore?: string };
   primaryCta: { label: string; short: string; href: string };
   secondaryCta: { label: string; short: string; href: string };
   specs: Array<{ label: string; value: string }>;
@@ -67,6 +94,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
   sceneview: {
     id: 'sceneview',
     name: 'SceneView',
+    short: 'SceneView',
+    views: ['Room', 'Detail', 'Side'],
     eyebrow: 'Open-source SDK · Apache 2.0',
     headline: 'Native 3D & AR for Jetpack Compose.',
     subheadline:
@@ -74,21 +103,24 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     icon: asset('icons/sceneview.png'),
     stage: {
       model: asset('models/lounge-chair.glb'),
-      hdri: asset('hdri/lythwood_lounge_1k.hdr'),
+      hdri: asset('hdri/brown_photostudio_02_1k.hdr'),
       blur: 0.06,
       exposure: 1.0,
-      envIntensity: 1.15,
-      bgIntensity: 0.78,
-      envRotation: 2.4,
+      envIntensity: 1.0,
+      bgIntensity: 0.92,
+      envRotation: 0,
       azimuth: 32,
       elevation: 26,
       yaw: 0,
-      shadowOpacity: 0.7,
+      shadowOpacity: 0.9,
+      shadowCore: 2.2,
+      sun: { dir: [0.662, 0.6, 0.449], opacity: 0.32, softness: 14 },
+      penumbra: 0.12,
       keyLight: 0.7,
-      bg: asset('hdri/lythwood_lounge_bg.jpg'),
+      bg: asset('hdri/brown_photostudio_02_bg.jpg'),
       groundHeight: 1.6,
       groundRadius: 10,
-      usage: 'Furniture placed in a living room',
+      usage: 'A lounge chair placed in a bright loft',
     },
     theme: {
       isLight: false,
@@ -118,14 +150,12 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
           'SceneView { } and ARSceneView { } are composables. Models, lights and anchors follow your state.',
       },
       {
-        title: 'Built for shopping and utility apps',
-        detail:
-          'Floor placement, contact shadows and real-scale models: the pieces a furniture or retail app needs.',
+        title: 'Try it before you add it',
+        detail: 'The playground runs the same models in your browser, with no install and no Android Studio.',
       },
       {
-        title: 'Android, web and Compose Multiplatform',
-        detail:
-          'The same models run on Android with Filament and in the browser with sceneview-web.',
+        title: 'Open source, Apache 2.0',
+        detail: 'Read the code, open an issue or send a pull request. Floor placement, contact shadows and real-scale models included.',
       },
     ],
     links: [
@@ -137,6 +167,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
   armv: {
     id: 'armv',
     name: '3D AR Viewer',
+    short: 'AR Viewer',
+    views: ['Hero', 'Lens', 'Top'],
     eyebrow: 'Photo or text → 3D · AR at 1:1',
     headline: 'Turn a photo into a 3D model.',
     subheadline:
@@ -144,23 +176,28 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     icon: asset('icons/armv.png'),
     stage: {
       model: asset('models/rangefinder.glb'),
-      hdri: asset('hdri/photo_studio_loft_hall_1k.hdr'),
+      hdri: asset('hdri/hotel_room_1k.hdr'),
       blur: 0.08,
-      exposure: 0.95,
+      exposure: 0.85,
       envIntensity: 1.0,
-      bgIntensity: 0.75,
-      envRotation: 2,
+      bgIntensity: 0.9,
+      // Curtained window and armchair behind the desk.
+      envRotation: 1.2,
       azimuth: -28,
-      elevation: 28,
+      elevation: 26,
       yaw: 0,
       shadowOpacity: 1,
-      keyLight: 0.3,
-      bg: asset('hdri/photo_studio_loft_hall_bg.jpg'),
+      keyLight: 0.9,
+      sun: { dir: [0.248, 0.894, -0.374], opacity: 0.3, softness: 12 },
+      penumbra: 0.12,
+      bg: asset('hdri/hotel_room_bg.jpg'),
       groundHeight: 1.6,
-      groundRadius: 12,
-      metalRoughness: 1.5,
-      support: { model: asset('models/side-table.glb'), top: 0.5507 },
-      usage: 'Product shot of a film camera',
+      groundRadius: 8,
+      metalRoughness: 1.6,
+      // On a real desk, at its real size: what the app shows in AR.
+      support: { model: asset('models/small-desk.glb'), top: 0.5331, pad: [0.12, 0.1, -0.08] },
+      presets: { profile: { daz: 20, el: 62, k: 0.95 } },
+      usage: 'A film camera on a wooden desk, at its real size',
     },
     theme: {
       isLight: false,
@@ -174,6 +211,10 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       accent: '#F59E0B',
       accentOnBg: '#FBBF24',
       onAccent: '#140E02',
+    },
+    stores: {
+      play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
+      appStore: 'https://apps.apple.com/app/id6790808866',
     },
     primaryCta: {
       label: 'Get it on Google Play',
@@ -193,16 +234,16 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     ],
     highlights: [
       {
-        title: 'One photo, one model',
-        detail: 'Shoot an object and get a textured 3D model you can turn around and inspect.',
+        title: 'Real size, in the browser',
+        detail: 'Drop an STL, OBJ or GLB and read its width, depth and height in mm, cm or inches.',
       },
       {
-        title: 'Studio light on any model',
-        detail: 'Switch between real studio and room lighting to see how the material reacts.',
+        title: 'Cost of a print',
+        detail: 'Estimate the filament weight and cost of a 3D print from the model itself.',
       },
       {
-        title: 'Real size, before you print',
-        detail: 'Check the bounding box in mm, cm or inches, then place it 1:1 in AR.',
+        title: 'Scale it right',
+        detail: 'Convert between mm, cm and inches, or scale a model to a target size before you print or place it.',
       },
     ],
     links: [
@@ -214,6 +255,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
   willitfit: {
     id: 'willitfit',
     name: 'Will It Fit',
+    short: 'Will It Fit',
+    views: ['Front', 'Top', 'Side'],
     eyebrow: 'Measure before you move it',
     headline: 'Know it fits before you lift.',
     subheadline:
@@ -226,15 +269,20 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       exposure: 0.95,
       envIntensity: 1.1,
       bgIntensity: 1.0,
-      envRotation: -0.5,
+      // The garden window behind the sideboard: the sun patch and the cast shadow agree.
+      envRotation: 2.9,
       azimuth: 28,
       elevation: 28,
       yaw: 0,
       shadowOpacity: 1,
       keyLight: 1.0,
+      // Low afternoon sun through the window: angle read from the light patch on the floor.
+      sun: { dir: [0.806, 0.588, -0.071], opacity: 0.42, softness: 6 },
+      penumbra: 0.15,
       bg: asset('hdri/lebombo_bg.jpg'),
+      presets: { detail: { daz: 0, el: 68, k: 1 } },
       groundHeight: 1.6,
-      groundRadius: 10,
+      groundRadius: 9,
       usage: 'A sideboard measured in a living room',
     },
     theme: {
@@ -250,6 +298,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       accentOnBg: '#C2410C',
       onAccent: '#FFFFFF',
     },
+    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
     primaryCta: {
       label: 'Get it on Google Play',
       short: 'Google Play',
@@ -272,19 +321,102 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
         detail: 'It tries the object upright, on its side and tilted, and checks the swept width around a 90° corner.',
       },
       {
-        title: 'Footprint in your room',
-        detail: 'Place the box at 1:1 on your floor in AR to see the space it takes.',
+        title: 'TV boxes, before the shop',
+        detail: 'A 65-inch TV box is longer than most boots are wide. See which cars take 55 to 85-inch boxes.',
       },
     ],
     links: [
       { label: 'Fit checker', href: '/willitfit/', note: 'Car, door, hallway' },
-      { label: 'TV in a car', href: '/willitfit/tv-in-car/', note: '55 to 85 inch boxes' },
       { label: 'Sofa through a door', href: '/willitfit/will-my-couch-fit-through-the-door/', note: 'Tilt and turn' },
+      { label: 'TV in a car', href: '/willitfit/tv-in-car/', note: '55 to 85 inch boxes' },
+    ],
+  },
+  shopify: {
+    id: 'shopify',
+    name: 'Shopify 3D',
+    short: 'Shopify',
+    views: ['Product', 'Detail', 'Side'],
+    eyebrow: 'SceneView for Shopify',
+    headline: 'Your products, in 3D and in their room.',
+    subheadline:
+      'A free theme block brings Android AR back to your native Shopify 3D models. No model yet? Generate one from a product photo.',
+    icon: asset('icons/shopify3d.svg'),
+    stage: {
+      model: asset('models/potted-succulent.glb'),
+      tintMesh: '_pot',
+      hdri: asset('hdri/brown_photostudio_02_1k.hdr'),
+      blur: 0,
+      exposure: 1.0,
+      envIntensity: 1.0,
+      bgIntensity: 0.92,
+      envRotation: 2.6,
+      azimuth: 20,
+      elevation: 22,
+      yaw: 0,
+      shadowOpacity: 0.8,
+      shadowCore: 1.2,
+      sun: { dir: [0.662, 0.6, 0.449], opacity: 0.28, softness: 14 },
+      penumbra: 0.15,
+      keyLight: 0.6,
+      bg: asset('hdri/brown_photostudio_02_bg.jpg'),
+      groundHeight: 1.6,
+      groundRadius: 10,
+      support: { model: asset('models/side-table.glb'), top: 0.5507 },
+      usage: 'A succulent in a glazed pot on a side table by the window, as a shopper would place it in AR',
+    },
+    theme: {
+      isLight: true,
+      bg: '#FAFAFB',
+      surface: '#FFFFFF',
+      surfaceHigh: '#EEF2F6',
+      border: '#E2E8F0',
+      borderStrong: '#64748B',
+      text: '#0F172A',
+      textMuted: '#475569',
+      accent: '#047857',
+      accentOnBg: '#047857',
+      onAccent: '#FFFFFF',
+    },
+    primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
+    secondaryCta: { label: 'See pricing', short: 'Pricing', href: 'https://sceneview.dev/shopify/#pricing' },
+    specs: [
+      { label: 'Android', value: 'Chrome · WebXR AR' },
+      { label: 'iOS', value: 'Quick Look' },
+      { label: 'AR fix', value: 'Free, no limit' },
+      { label: 'Photo-to-3D', value: '3 free models' },
+    ],
+    highlights: [
+      {
+        title: 'Android AR, back on the product page',
+        detail: 'One Online Store 2.0 block restores the AR button for the native 3D models you already have.',
+      },
+      {
+        title: 'One photo, no 3D studio',
+        detail: 'Pick a photo already on the product, enter its real height or width, and get a model at 1:1.',
+      },
+      {
+        title: 'Nothing goes live unchecked',
+        detail: 'Review the shape and the material checks, then publish to native Shopify 3D media.',
+      },
+    ],
+    links: [
+      { label: 'Install the free block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
+      { label: 'Photo-to-3D plans', href: 'https://sceneview.dev/shopify/#pricing', note: 'Free, then from $29' },
+      { label: 'Merchant support', href: 'https://3d.sceneview.dev/support', note: 'Setup and billing' },
     ],
   },
 };
 
-export const PRODUCT_ORDER: ProductId[] = ['sceneview', 'armv', 'willitfit'];
+export const PRODUCT_ORDER: ProductId[] = ['sceneview', 'armv', 'willitfit', 'shopify'];
+
+/** Glaze variants of the demo pot (Shopify tab): the viewer tints the pot. */
+export const VASE_VARIANTS = [
+  { id: 'porcelain', name: 'Porcelain', color: '#FFFFFF', swatch: '#F4F1EA' },
+  { id: 'sage', name: 'Sage', color: '#A7BFA2', swatch: '#8FAE8A' },
+  { id: 'clay', name: 'Clay', color: '#D99A78', swatch: '#C97B55' },
+  { id: 'ink', name: 'Ink', color: '#4A5A70', swatch: '#334155' },
+] as const;
+export type VariantId = (typeof VASE_VARIANTS)[number]['id'];
 
 /** Boot sizes in cm, copied from the live checker (willitfit/boot3d.js). */
 export interface CarPreset {

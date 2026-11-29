@@ -20,11 +20,10 @@ export function TopNav({ activeId, onSelect }: TopNavProps) {
         <a
           href="/"
           aria-label="Thomas Gorisse, home"
-          className="inline-flex shrink-0 items-center gap-2 rounded-full px-3 py-2 backdrop-blur-xl transition-colors duration-300"
+          className="inline-flex shrink-0 items-center gap-2 rounded-full p-2 backdrop-blur-xl transition-colors duration-300 md:px-3"
           style={{ ...chrome, color: theme.text }}
         >
-          <img src="/assets/avatar.webp" alt="" width={20} height={20} className="h-5 w-5 rounded-full object-cover" />
-          <span className="text-[13px] font-semibold tracking-tight md:hidden">TG</span>
+          <img src="/assets/avatar.webp" alt="" width={24} height={24} className="h-6 w-6 rounded-full object-cover md:h-5 md:w-5" />
           <span className="hidden text-sm font-semibold tracking-tight md:inline">Thomas Gorisse</span>
         </a>
 
@@ -45,7 +44,7 @@ export function TopNav({ activeId, onSelect }: TopNavProps) {
                 data-product={id}
                 aria-selected={selected}
                 onClick={() => onSelect(id)}
-                className="relative flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-2 text-[12px] font-semibold transition-colors duration-200 sm:px-3.5 sm:text-[13px]"
+                className="relative flex cursor-pointer items-center gap-1.5 rounded-full px-2 py-2 text-[12px] font-semibold transition-colors duration-200 sm:px-3.5 sm:text-[13px]"
                 style={{ color: selected ? p.theme.onAccent : theme.textMuted }}
               >
                 {selected && (
@@ -56,7 +55,8 @@ export function TopNav({ activeId, onSelect }: TopNavProps) {
                     style={{ backgroundColor: p.theme.accent }}
                   />
                 )}
-                <span className="relative z-10 whitespace-nowrap">{p.name}</span>
+                <span className="relative z-10 whitespace-nowrap sm:hidden">{p.short}</span>
+                <span className="relative z-10 hidden whitespace-nowrap sm:inline">{p.name}</span>
               </button>
             );
           })}
