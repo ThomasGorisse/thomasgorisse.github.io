@@ -786,10 +786,8 @@
       </div>
     </header>
 
-    <div class="eco-page-tools"><a href="/">Thomas Gorisse</a><a href="/arcamera/dragon/">AR Dragon</a><div class="unit-toggle" role="group" aria-label="Units"><button type="button" id="u-cm" aria-pressed="true">cm</button><button type="button" id="u-in" aria-pressed="false">in</button></div></div>
     <div class="hero-head">
       <div>
-        <span class="hero-badge">Live Interactive 3D Simulator · 60fps · Offline</span>
         <h1>Will it fit in your car boot or doorway?</h1>
         <p class="sub">Drag to orbit in 3D, fold rear seats, open the tailgate, and test 20 real cars or any doorway against your TV box, IKEA flat-pack, sofa, or washing machine — before you leave the store.</p>
       </div>
@@ -1433,20 +1431,20 @@
       });
     });
 
-    document.getElementById('u-cm').onclick = function () {
+    document.getElementById('sim-u-cm').addEventListener('click', function () {
       state.unit = 'cm';
       syncSellerUnit();
-      document.getElementById('u-cm').setAttribute('aria-pressed', 'true');
-      document.getElementById('u-in').setAttribute('aria-pressed', 'false');
+      document.getElementById('sim-u-cm').setAttribute('aria-pressed', 'true');
+      document.getElementById('sim-u-in').setAttribute('aria-pressed', 'false');
       syncInputs(); update();
-    };
-    document.getElementById('u-in').onclick = function () {
+    });
+    document.getElementById('sim-u-in').addEventListener('click', function () {
       state.unit = 'in';
       syncSellerUnit();
-      document.getElementById('u-in').setAttribute('aria-pressed', 'true');
-      document.getElementById('u-cm').setAttribute('aria-pressed', 'false');
+      document.getElementById('sim-u-in').setAttribute('aria-pressed', 'true');
+      document.getElementById('sim-u-cm').setAttribute('aria-pressed', 'false');
       syncInputs(); update();
-    };
+    });
 
     document.getElementById('share-btn').onclick = function () {
       var url = 'https://thomasgorisse.github.io/willitfit/check/?' + buildQuery();
@@ -1476,8 +1474,8 @@
       if (sharedItem) { state.presetId = null; state.obj = sharedItem.obj; }
       var cr = CARS.find(function (c) { return c.id === params.get('car'); });
       if (cr) { state.carId = cr.id; state.boot = { ow: cr.ow, oh: cr.oh, l: cr.l, w: cr.w, h: cr.h }; }
-      document.getElementById('u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
-      document.getElementById('u-in').setAttribute('aria-pressed', String(state.unit === 'in'));
+      document.getElementById('sim-u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
+      document.getElementById('sim-u-in').setAttribute('aria-pressed', String(state.unit === 'in'));
     })();
 
     syncInputs();

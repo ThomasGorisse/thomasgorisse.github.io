@@ -654,8 +654,8 @@
       floor: scene.body,
       boxRGB: scene.accentRGB,
       boxEdge: scene.accentEdge,
-      badgeBg: bg,
-      badgeFg: fg,
+      badgeBg: status === 'ok' ? (scene.dark ? '#064E3B' : '#34D399') : bg,
+      badgeFg: status === 'ok' ? (scene.dark ? '#ECFDF5' : '#042016') : fg,
       badgeBorder: fg
     };
   }
@@ -1527,17 +1527,10 @@
     if (bIn) bIn.setAttribute('aria-pressed', String(state.unit === 'in'));
   }
 
-  function setUnit(u, propagate) {
+  function setUnit(u) {
     if (u !== 'cm' && u !== 'in') return;
     state.unit = u;
     updateUI();
-    // Sync header unit buttons if present
-    if (propagate) {
-      var target = document.getElementById(u === 'cm' ? 'u-cm' : 'u-in');
-      if (target && target.getAttribute('aria-pressed') !== 'true') {
-        target.click();
-      }
-    }
   }
 
   function resizeCanvas() {
@@ -1800,14 +1793,8 @@
     // Simulator cm / in toggle
     var bCm = document.getElementById('sim-u-cm');
     var bIn = document.getElementById('sim-u-in');
-    if (bCm) bCm.addEventListener('click', function () { setUnit('cm', true); });
-    if (bIn) bIn.addEventListener('click', function () { setUnit('in', true); });
-
-    // Listen to global header unit toggle clicks too
-    var gCm = document.getElementById('u-cm');
-    var gIn = document.getElementById('u-in');
-    if (gCm) gCm.addEventListener('click', function () { setUnit('cm', false); });
-    if (gIn) gIn.addEventListener('click', function () { setUnit('in', false); });
+    if (bCm) bCm.addEventListener('click', function () { setUnit('cm'); });
+    if (bIn) bIn.addEventListener('click', function () { setUnit('in'); });
 
     // URL query param deep-link support (?car=golf&item=tv65&mode=door&u=in)
     var params = new URLSearchParams(window.location.search);
@@ -1931,7 +1918,6 @@
     mountEl.innerHTML =
       '<div class="sim-topbar">' +
         '<div class="sim-topbar-left">' +
-          '<span class="sim-live-badge">Live 3D Simulator · 60fps</span>' +
           '<div class="sim-mode-tabs" role="tablist" aria-label="3D Simulator Mode">' +
             '<button type="button" class="sim-mode-tab" role="tab" data-sim-mode="boot" aria-selected="true">Car Boot 3D</button>' +
             '<button type="button" class="sim-mode-tab" role="tab" data-sim-mode="door" aria-selected="false">Doorway 3D</button>' +

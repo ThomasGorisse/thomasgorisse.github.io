@@ -210,7 +210,7 @@
       min-height: 360px;
       border-radius: 20px;
       overflow: hidden;
-      background: #080C14;
+      background: #0D0E12;
       border: 1px solid color-mix(in srgb, var(--mood-rim) 72%, rgba(255,255,255,0.16));
       box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.14),
@@ -227,7 +227,7 @@
       position: relative;
       flex: 1;
       min-height: 360px;
-      background: #080C14;
+      background: #0D0E12;
       overflow: hidden;
     }
     @media (min-width: 640px) { .stage-iframe-wrap { min-height: 430px; } }
@@ -239,7 +239,7 @@
       height: 100%;
       border: 0;
       display: block;
-      background: #080C14;
+      background: #0D0E12;
       filter: var(--mood-filter);
       transition: filter 0.4s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: filter;
@@ -848,13 +848,13 @@
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--line-strong);
-      background: #0A0E17;
+      background: #0D0E12;
     }
     canvas#cv {
       width: 100%;
       height: 290px;
       display: block;
-      background: radial-gradient(circle at 50% 42%, #131B2E 0%, #090C14 82%);
+      background: radial-gradient(ellipse at 50% 42%, rgba(245, 158, 11, 0.06), transparent 72%), #0D0E12;
       cursor: grab;
       touch-action: none;
     }
@@ -1006,6 +1006,9 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
+    @media (max-width: 720px) {
+      .stage-hud-top, .stage-hud-bottom > span, .ar-dock-preview .dock-pill { display: none; }
+    }
   </style>
   <meta name="theme-color" content="#0D0E12">
   <link rel="stylesheet" href="/assets/eco/eco.css">
@@ -1062,7 +1065,7 @@
             <iframe
               id="filament-embed"
               class="stage-iframe"
-              data-eco-src="https://sceneview.github.io/embed?model=https://sceneview.github.io/web-demo/models/animated_dragon.glb&amp;autorotate=true&amp;bg=0b0f18"
+              data-eco-src="/arcamera/viewer/?autorotate=true"
               title="Interactive animated 3D dragon rendered live by SceneView WebGL2 on Google Filament"
               allow="autoplay; xr-spatial-tracking"
               allowfullscreen

@@ -62,30 +62,6 @@
   flex-wrap: wrap;
 }
 
-.sim-live-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .03em;
-  text-transform: uppercase;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--ok-bg, #e6f4ea);
-  color: var(--ok, #137333);
-  border: 1px solid var(--sim-ok-border);
-}
-
-.sim-live-badge::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
-  box-shadow: 0 0 8px currentColor;
-}
-
 .sim-mode-tabs {
   display: inline-flex;
   gap: 4px;

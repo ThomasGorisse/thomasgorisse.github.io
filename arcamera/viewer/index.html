@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Interactive 3D Dragon</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    body { background: radial-gradient(ellipse at 50% 42%, rgba(245,158,11,0.06), transparent 72%), #0D0E12; color: #E2E8F0; font: 14px system-ui, sans-serif; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #status { position: absolute; inset: 45% 12px auto; text-align: center; pointer-events: none; }
+    a { position: absolute; right: 12px; bottom: 10px; color: inherit; font-size: 11px; }
+  </style>
+  <script src="https://sceneview.github.io/js/filament/filament.js"></script>
+  <script src="https://sceneview.github.io/js/sceneview.js?v=4.76.0"></script>
+  <script src="https://sceneview.github.io/assets/hero-fit.js"></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <canvas id="viewer" aria-label="Interactive animated 3D dragon"></canvas>
+  <div id="status" role="status">Loading 3D model…</div>
+  <a href="https://sceneview.github.io/" target="_blank" rel="noopener">Powered by SceneView</a>
+</body>
+</html>
