@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="apple-itunes-app" content="app-id=6790808866">
-  <title>Thomas Gorisse — SceneView, 3D AR Viewer &amp; Will It Fit · Spatial 3D &amp; AR Ecosystem</title>
-  <meta name="description" content="Creator of SceneView (open-source 3D &amp; AR SDK), 3D AR Viewer, and Will It Fit. Unified 2026 spatial 3D &amp; AR ecosystem across Android, iOS, and WebGL2.">
+  <title>Thomas Gorisse — SceneView, 3D AR Viewer, Will It Fit &amp; Shopify 3D</title>
+  <meta name="description" content="Creator of SceneView (open-source 3D &amp; AR SDK), 3D AR Viewer, Will It Fit and Shopify 3D. Unified 2026 spatial 3D &amp; AR ecosystem across Android, iOS, and WebGL2.">
   <meta name="author" content="Thomas Gorisse">
   <link rel="canonical" href="https://thomasgorisse.github.io/">
   <meta name="color-scheme" content="dark light">
@@ -17,45 +17,128 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Thomas Gorisse · Spatial Ecosystem">
   <meta property="og:url" content="https://thomasgorisse.github.io/">
-  <meta property="og:title" content="SceneView Ecosystem — SceneView SDK, 3D AR Viewer &amp; Will It Fit">
-  <meta property="og:description" content="Spatial 3D &amp; AR ecosystem by Thomas Gorisse: SceneView open-source SDK, 3D AR Viewer studio, and Will It Fit.">
+  <meta property="og:title" content="Thomas Gorisse — SceneView, 3D AR Viewer, Will It Fit &amp; Shopify 3D">
+  <meta property="og:description" content="Spatial 3D &amp; AR ecosystem by Thomas Gorisse: SceneView open-source SDK, 3D AR Viewer studio, Will It Fit and Shopify 3D.">
   <meta property="og:image" content="https://thomasgorisse.github.io/og-2026-11.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@thomas_gorisse">
+  <meta name="twitter:title" content="Thomas Gorisse — SceneView, 3D AR Viewer, Will It Fit &amp; Shopify 3D">
+  <meta name="twitter:description" content="Open-source 3D &amp; AR for Android, and the apps built on it: 3D AR Viewer, Will It Fit and Shopify 3D.">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-2026-11.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Thomas Gorisse",
-    "url": "https://thomasgorisse.github.io/",
-    "sameAs": [
-      "https://github.com/ThomasGorisse",
-      "https://github.com/sceneview/sceneview",
-      "https://sceneview.dev/"
-    ],
-    "knowsAbout": ["SceneView", "3D Graphics", "Augmented Reality", "ARCore", "Filament", "Jetpack Compose", "SwiftUI", "WebGL2"]
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://thomasgorisse.github.io/#person",
+        "name": "Thomas Gorisse",
+        "url": "https://thomasgorisse.github.io/",
+        "image": "https://thomasgorisse.github.io/assets/avatar.webp",
+        "jobTitle": "Android engineer, creator of SceneView",
+        "description": "Mobile SDKs and the AI agent pipeline behind them. Creator of SceneView, open-source 3D and AR for Android.",
+        "email": "mailto:hello@sceneview.dev",
+        "sameAs": [
+          "https://github.com/ThomasGorisse",
+          "https://github.com/sceneview/sceneview",
+          "https://sceneview.dev/"
+        ],
+        "knowsAbout": ["SceneView", "3D graphics", "Augmented reality", "ARCore", "Filament", "Jetpack Compose", "Android SDKs", "AI coding agents"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SceneView",
+        "url": "https://sceneview.dev/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Android",
+        "description": "Open-source 3D and AR SDK for Jetpack Compose, with Filament PBR rendering and ARCore placement. Apache 2.0.",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "softwareVersion": "4.76.0",
+        "sameAs": "https://github.com/sceneview/sceneview",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@id": "https://thomasgorisse.github.io/#person" }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "3D AR Viewer",
+        "url": "https://thomasgorisse.github.io/arcamera/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Android, iOS",
+        "description": "Turn a photo or a sentence into a 3D model, check its real size in mm, cm or inches, and place it 1:1 in AR. Opens GLB, STL and OBJ.",
+        "installUrl": ["https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera", "https://apps.apple.com/app/id6790808866"],
+        "author": { "@id": "https://thomasgorisse.github.io/#person" }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "Will It Fit",
+        "url": "https://thomasgorisse.github.io/willitfit/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android",
+        "description": "Check whether furniture or a TV box fits in a car boot, through a door or around a hallway turn, then see it at 1:1 in AR. Free, no ads.",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@id": "https://thomasgorisse.github.io/#person" }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Shopify 3D by SceneView",
+        "url": "https://sceneview.dev/shopify/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Shopify Online Store 2.0",
+        "description": "Free Shopify theme block that restores Android AR (Chrome WebXR) and iOS Quick Look for native 3D product models, plus Photo-to-3D from a product photo.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free AR block; Photo-to-3D plans from 29 USD per 30 days" },
+        "author": { "@id": "https://thomasgorisse.github.io/#person" }
+      }
+    ]
   }
   </script>
   <style>
     html, body { background: #0B0F17; color: #F0F3F8; }
     .pre { max-width: 720px; margin: 0 auto; padding: 96px 20px; font: 16px/1.6 system-ui, sans-serif; }
     .pre a { color: #85B8FF; }
+    .pre img { max-width: 100%; height: auto; border-radius: 16px; }
   </style>
 </head>
 <body>
   <div id="root">
-    <div class="pre">
+    <main class="pre">
       <h1>Thomas Gorisse — 3D &amp; AR apps</h1>
-      <h2><a href="https://sceneview.dev/">SceneView</a></h2>
-      <p>Open-source 3D and AR SDK for Jetpack Compose: Filament rendering and ARCore placement. <a href="https://github.com/sceneview/sceneview">GitHub</a> · <a href="https://sceneview.dev/docs.html">Docs</a> · <a href="https://sceneview.dev/playground.html">Playground</a></p>
-      <h2><a href="/arcamera/">3D AR Viewer</a></h2>
-      <p>Turn a photo or a sentence into a 3D model, check its real size and place it 1:1 in AR. <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera">Google Play</a> · <a href="https://apps.apple.com/app/id6790808866">App Store</a> · <a href="/arcamera/stl-filament-calculator/">STL filament calculator</a></p>
-      <h2><a href="/willitfit/">Will It Fit</a></h2>
-      <p>Check if furniture or a TV box fits in your car boot, through a door or around a hallway turn. <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a> · <a href="/willitfit/tv-in-car/">TV in a car</a></p>
-    </div>
+      <p>Mobile SDKs and the AI agent pipeline behind them. Thomas Gorisse is an Android engineer and the creator of SceneView, an open-source 3D and AR SDK for Android. He builds the apps below on top of it, with AI coding agents in the loop. Contact: <a href="mailto:hello@sceneview.dev">hello@sceneview.dev</a> · <a href="https://github.com/ThomasGorisse">GitHub</a>.</p>
+
+      <section>
+        <h2><a href="https://sceneview.dev/">SceneView</a> — native 3D &amp; AR for Jetpack Compose</h2>
+        <p>Open-source SDK (Apache 2.0): Filament PBR rendering and ARCore placement, written as plain Compose code. SceneView { } and ARSceneView { } are composables; models, lights and anchors follow your state. Same models on Android and on the web with sceneview-web. More than 1,300 stars on GitHub; current release 4.76.0.</p>
+        <p><a href="https://github.com/sceneview/sceneview">Source code on GitHub</a> · <a href="https://sceneview.dev/docs.html">Documentation</a> · <a href="https://sceneview.dev/playground.html">Playground</a></p>
+        <noscript><img src="/assets/hub-2026-media/posters/sceneview.webp" width="698" height="496" alt="A mid-century lounge chair rendered in 3D in a bright loft, with a contact shadow on the floor"></noscript>
+      </section>
+
+      <section>
+        <h2><a href="/arcamera/">3D AR Viewer</a> — turn a photo into a 3D model</h2>
+        <p>Make a 3D model from a photo or a sentence, light it like a studio shot, check its real size in mm, cm or inches, then place it 1:1 in AR. Opens GLB, STL and OBJ. Android and iOS.</p>
+        <p><a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera">Google Play</a> · <a href="https://apps.apple.com/app/id6790808866">App Store</a> · <a href="/arcamera/">Real-size inspector</a> · <a href="/arcamera/stl-filament-calculator/">STL filament calculator</a> · <a href="/arcamera/3d-model-scale-converter/">3D model scale converter</a> · <a href="/arcamera/privacy/">Privacy</a></p>
+        <noscript><img src="/assets/hub-2026-media/posters/armv.webp" width="698" height="496" alt="A film camera on a dark studio plinth"></noscript>
+      </section>
+
+      <section>
+        <h2><a href="/willitfit/">Will It Fit</a> — know it fits before you lift</h2>
+        <p>Enter three sizes. Will It Fit checks the car boot (real opening and load length of 20 measured cars), the doorway and the hallway turn, then shows the object at 1:1 in AR. Free, no ads.</p>
+        <p><a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit">Google Play</a> · <a href="/willitfit/">Fit checker in the browser</a> · <a href="/willitfit/tv-in-car/">Will a TV fit in my car?</a> · <a href="/willitfit/will-my-couch-fit-through-the-door/">Will my couch fit through the door?</a> · <a href="/willitfit/privacy/">Privacy</a></p>
+        <noscript><img src="/assets/hub-2026-media/posters/willitfit.webp" width="698" height="496" alt="A 244 by 52 by 68 cm sideboard with its dimensions drawn on the floor"></noscript>
+      </section>
+
+      <section>
+        <h2><a href="https://sceneview.dev/shopify/">Shopify 3D</a> — your products, in 3D and in their room</h2>
+        <p>A free Online Store 2.0 theme block that brings Android AR (Chrome WebXR) back to native Shopify 3D models, with iOS Quick Look. No model yet? Generate one from a product photo: 3 free models, then plans from 29 USD per 30 days. Nothing goes live before the merchant approves it.</p>
+        <p><a href="https://sceneview.dev/shopify/">Install the free block</a> · <a href="https://sceneview.dev/shopify/#pricing">Pricing</a> · <a href="https://3d.sceneview.dev/support">Merchant support</a></p>
+        <noscript><img src="/assets/hub-2026-media/posters/shopify.webp" width="698" height="496" alt="A glazed ceramic vase on a plinth, ready for a product page"></noscript>
+      </section>
+
+      <p>3D models and HDRI lighting from Poly Haven (CC0).</p>
+    </main>
   </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>

@@ -1,0 +1,25 @@
+# Thomas Gorisse
+
+> Android engineer. Mobile SDKs and the AI agent pipeline behind them. Creator of SceneView, open-source 3D and AR for Android, and of the apps built on it.
+
+Contact: hello@sceneview.dev · GitHub: https://github.com/ThomasGorisse
+
+## Products
+
+- [SceneView](https://sceneview.dev/): open-source 3D and AR SDK for Jetpack Compose (Filament rendering, ARCore placement), Apache 2.0. Source: https://github.com/sceneview/sceneview · Docs: https://sceneview.dev/docs.html
+- [3D AR Viewer](https://thomasgorisse.github.io/arcamera/): turn a photo or a sentence into a 3D model, check its real size, place it 1:1 in AR. Android: https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera · iOS: https://apps.apple.com/app/id6790808866
+- [Will It Fit](https://thomasgorisse.github.io/willitfit/): check whether furniture or a TV box fits in a car boot, through a door or around a hallway turn, then see it at 1:1 in AR. Free, no ads. Android: https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit
+- [Shopify 3D](https://sceneview.dev/shopify/): free Shopify theme block that restores Android AR and iOS Quick Look for native 3D product models, plus Photo-to-3D from a product photo.
+
+## Free tools
+
+- [Real-size 3D inspector](https://thomasgorisse.github.io/arcamera/): STL, OBJ and GLB dimensions in the browser
+- [STL filament calculator](https://thomasgorisse.github.io/arcamera/stl-filament-calculator/)
+- [3D model scale converter](https://thomasgorisse.github.io/arcamera/3d-model-scale-converter/)
+- [Will a TV fit in my car?](https://thomasgorisse.github.io/willitfit/tv-in-car/)
+- [Will my couch fit through the door?](https://thomasgorisse.github.io/willitfit/will-my-couch-fit-through-the-door/)
+
+## Privacy
+
+- [3D AR Viewer privacy policy](https://thomasgorisse.github.io/arcamera/privacy/)
+- [Will It Fit privacy policy](https://thomasgorisse.github.io/willitfit/privacy/)

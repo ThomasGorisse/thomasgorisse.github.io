@@ -1,9 +1,11 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, Pause, Play, RotateCcw } from 'lucide-react';
+import { ArrowUpRight, Grid3x3, Pause, Play, Sun } from 'lucide-react';
+import type * as THREE from 'three';
 import { TopNav } from './components/TopNav';
 import { InteractiveLab } from './components/InteractiveLab';
-import { PRODUCTS, PRODUCT_ORDER, type CameraAngle, type ProductId } from './data/products';
+import type { LightMood, StageExtras } from './components/StudioStage3D';
+import { PRODUCTS, PRODUCT_ORDER, VASE_VARIANTS, type CameraAngle, type ProductId, type VariantId } from './data/products';
 
 const StudioStage3D = lazy(() => import('./components/StudioStage3D').then((m) => ({ default: m.StudioStage3D })));
 
@@ -24,6 +26,14 @@ export function App() {
   const { theme } = product;
   const [cameraAngle, setCameraAngle] = useState<CameraAngle>('hero');
   const [autoRotate, setAutoRotate] = useState(true);
+  const [wireframe, setWireframe] = useState(false);
+  const [light, setLight] = useState<LightMood>('soft');
+  const [units, setUnits] = useState<'cm' | 'in'>('cm');
+  const [variant, setVariant] = useState<VariantId>('porcelain');
+  const [measured, setMeasured] = useState<{ id: ProductId; size: THREE.Vector3 } | null>(null);
+  const onMeasured = useCallback((size: THREE.Vector3) => setMeasured({ id: productId, size }), [productId]);
+  const tint = VASE_VARIANTS.find((v) => v.id === variant)?.color ?? '#ffffff';
+  const extras: StageExtras = { wireframe, light, units, tint };
 
   useEffect(() => {
     const sync = () => setProductId(readProduct());
@@ -33,6 +43,7 @@ export function App() {
 
   useEffect(() => {
     setCameraAngle('hero');
+    setWireframe(false);
     if (window.location.hash !== `#${productId}`) {
       window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${productId}`);
     }
@@ -86,7 +97,14 @@ export function App() {
                   data-stage={productId}
                 >
                   <Suspense fallback={null}>
-                    <StudioStage3D productId={productId} cameraAngle={cameraAngle} autoRotate={autoRotate} qa={QA} />
+                    <StudioStage3D
+                      productId={productId}
+                      cameraAngle={cameraAngle}
+                      autoRotate={autoRotate}
+                      qa={QA}
+                      extras={extras}
+                      onMeasured={onMeasured}
+                    />
                   </Suspense>
 
                   <div className="pointer-events-none absolute inset-x-0 bottom-3 z-20 flex justify-center px-3">
@@ -99,10 +117,10 @@ export function App() {
                             type="button"
                             onClick={() => setCameraAngle(a)}
                             aria-pressed={on}
-                            className="cursor-pointer rounded-full px-3 py-1.5 text-xs font-medium capitalize transition-colors"
+                            className="cursor-pointer rounded-full px-2.5 py-1.5 text-xs font-medium transition-colors sm:px-3"
                             style={{ backgroundColor: on ? theme.accent : 'transparent', color: on ? theme.onAccent : dockText }}
                           >
-                            {a === 'hero' ? 'Front' : a === 'detail' ? 'Close-up' : 'Side'}
+                            {product.views[a === 'hero' ? 0 : a === 'detail' ? 1 : 2]}
                           </button>
                         );
                       })}
@@ -116,15 +134,19 @@ export function App() {
                       >
                         {autoRotate ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
                       </button>
-                      <button
-                        type="button"
-                        onClick={() => setCameraAngle('hero')}
-                        className="cursor-pointer rounded-full p-2 transition-opacity hover:opacity-100"
-                        style={{ color: dockText, opacity: 0.8 }}
-                        aria-label="Reset view"
-                      >
-                        <RotateCcw className="h-3.5 w-3.5" />
-                      </button>
+                      <span className="mx-0.5 h-4 w-px" style={{ backgroundColor: theme.isLight ? theme.border : 'rgba(255,255,255,0.3)' }} />
+                      <DockExtra
+                        productId={productId}
+                        text={dockText}
+                        wireframe={wireframe}
+                        setWireframe={setWireframe}
+                        light={light}
+                        setLight={setLight}
+                        units={units}
+                        setUnits={setUnits}
+                        variant={variant}
+                        setVariant={setVariant}
+                      />
                     </div>
                   </div>
                 </div>
@@ -138,38 +160,45 @@ export function App() {
           </div>
         </section>
 
-        <InteractiveLab productId={productId} />
+        <InteractiveLab
+          productId={productId}
+          variant={variant}
+          setVariant={setVariant}
+          measured={measured?.id === productId ? measured.size : null}
+        />
 
         <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:pb-24">
-          <div className="grid gap-x-10 gap-y-8 border-t pt-10 md:grid-cols-3" style={{ borderColor: theme.border }}>
-            {product.highlights.map((item) => (
-              <article key={item.title}>
-                <h3 className="text-base font-semibold tracking-tight">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed" style={{ color: theme.textMuted }}>
-                  {item.detail}
-                </p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-12 grid gap-3 sm:grid-cols-3">
-            {product.links.map((l) => (
-              <a
-                key={l.href}
-                href={l.href}
-                {...(external(l.href) ? { target: '_blank', rel: 'noopener' } : {})}
-                className="group flex items-center justify-between gap-4 rounded-[20px] px-5 py-4 transition-colors"
-                style={{ backgroundColor: theme.surface, border: `1px solid ${theme.border}` }}
-              >
-                <span>
-                  <span className="block text-sm font-semibold">{l.label}</span>
-                  <span className="block text-xs" style={{ color: theme.textMuted }}>
-                    {l.note}
+          <div className="grid gap-3 md:grid-cols-3">
+            {product.highlights.map((item, n) => {
+              const l = product.links[n];
+              return (
+                <a
+                  key={item.title}
+                  href={l.href}
+                  {...(external(l.href) ? { target: '_blank', rel: 'noopener' } : {})}
+                  className="group flex flex-col justify-between gap-6 rounded-[24px] p-6 transition-transform hover:-translate-y-0.5"
+                  style={{ backgroundColor: theme.surface, border: `1px solid ${theme.border}` }}
+                >
+                  <span>
+                    <span className="block text-base font-semibold tracking-tight">{item.title}</span>
+                    <span className="mt-2 block text-sm leading-relaxed" style={{ color: theme.textMuted }}>
+                      {item.detail}
+                    </span>
                   </span>
-                </span>
-                <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5" style={{ color: theme.accentOnBg }} />
-              </a>
-            ))}
+                  <span className="flex items-center justify-between gap-4 border-t pt-4" style={{ borderColor: theme.border }}>
+                    <span>
+                      <span className="block text-sm font-semibold" style={{ color: theme.accentOnBg }}>
+                        {l.label}
+                      </span>
+                      <span className="block text-xs" style={{ color: theme.textMuted }}>
+                        {l.note}
+                      </span>
+                    </span>
+                    <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-0.5" style={{ color: theme.accentOnBg }} />
+                  </span>
+                </a>
+              );
+            })}
           </div>
         </section>
       </main>
@@ -184,6 +213,7 @@ export function App() {
               <a href="https://sceneview.dev/" className="hover:underline">sceneview.dev</a>
               <a href="/arcamera/" className="hover:underline">3D AR Viewer</a>
               <a href="/willitfit/" className="hover:underline">Will It Fit</a>
+              <a href="https://sceneview.dev/shopify/" className="hover:underline">Shopify 3D</a>
               <a href="https://github.com/ThomasGorisse" className="hover:underline">GitHub</a>
               <a href="mailto:hello@sceneview.dev" className="hover:underline">hello@sceneview.dev</a>
             </nav>
@@ -194,8 +224,8 @@ export function App() {
             <a href="/willitfit/privacy/" className="hover:underline">Will It Fit</a>
           </div>
           <p className="leading-relaxed">
-            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed), Side Table 01,
-            Modern Wooden Cabinet; Lythwood Lounge, Photo Studio Loft Hall, Lebombo.
+            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
+            Modern Wooden Cabinet, Ceramic Vase 01; Brown Photostudio 02, Monochrome Studio 02, Lebombo, Studio Small 09.
           </p>
         </div>
       </footer>
@@ -240,5 +270,76 @@ function Actions({ productId }: { productId: ProductId }) {
         ))}
       </dl>
     </div>
+  );
+}
+
+interface DockExtraProps {
+  productId: ProductId;
+  text: string;
+  wireframe: boolean;
+  setWireframe: (v: boolean) => void;
+  light: LightMood;
+  setLight: (v: LightMood) => void;
+  units: 'cm' | 'in';
+  setUnits: (v: 'cm' | 'in') => void;
+  variant: VariantId;
+  setVariant: (v: VariantId) => void;
+}
+
+const MOODS: LightMood[] = ['soft', 'rim', 'warm'];
+
+/** The one control that belongs to each product: mesh, light, units or colour. */
+function DockExtra(p: DockExtraProps) {
+  const { theme } = PRODUCTS[p.productId];
+  const pill = 'inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1.5 text-xs font-medium transition-colors';
+  const on = { backgroundColor: theme.accent, color: theme.onAccent };
+  const off = { color: p.text };
+  if (p.productId === 'sceneview') {
+    return (
+      <button type="button" aria-pressed={p.wireframe} onClick={() => p.setWireframe(!p.wireframe)} className={pill} style={p.wireframe ? on : off}>
+        <Grid3x3 className="h-3.5 w-3.5" />
+        Mesh
+      </button>
+    );
+  }
+  if (p.productId === 'armv') {
+    const next = MOODS[(MOODS.indexOf(p.light) + 1) % MOODS.length];
+    return (
+      <button type="button" onClick={() => p.setLight(next)} className={pill} style={off} aria-label={`Lighting: ${p.light}. Switch to ${next}`}>
+        <Sun className="h-3.5 w-3.5" style={{ color: theme.accentOnBg }} />
+        <span className="capitalize">{p.light}</span>
+      </button>
+    );
+  }
+  if (p.productId === 'willitfit') {
+    return (
+      <span className="inline-flex items-center" role="group" aria-label="Units">
+        {(['cm', 'in'] as const).map((u) => (
+          <button key={u} type="button" aria-pressed={p.units === u} onClick={() => p.setUnits(u)} className={pill} style={p.units === u ? on : off}>
+            {u}
+          </button>
+        ))}
+      </span>
+    );
+  }
+  return (
+    <span className="inline-flex items-center gap-1 px-1" role="radiogroup" aria-label="Glaze">
+      {VASE_VARIANTS.map((v) => (
+        <button
+          key={v.id}
+          type="button"
+          role="radio"
+          aria-checked={p.variant === v.id}
+          aria-label={v.name}
+          title={v.name}
+          onClick={() => p.setVariant(v.id)}
+          className="h-6 w-6 cursor-pointer rounded-full transition-transform hover:scale-110"
+          style={{
+            backgroundColor: v.swatch,
+            boxShadow: p.variant === v.id ? `0 0 0 2px #fff, 0 0 0 4px ${theme.accent}` : `inset 0 0 0 1px rgba(15,23,42,0.18)`,
+          }}
+        />
+      ))}
+    </span>
   );
 }
