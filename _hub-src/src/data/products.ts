@@ -43,6 +43,13 @@ export interface StageSpec {
   presets?: { detail?: Preset; profile?: Preset };
   /** Strength of the dark contact core under the feet (1 = default). */
   shadowCore?: number;
+  /**
+   * Main light of the HDRI (sun, window, softbox), as a direction in the HDRI's own frame.
+   * A shadow-casting key is placed there, so the cast shadow agrees with the light in the room.
+   */
+  sun?: { dir: [number, number, number]; opacity: number; softness: number };
+  /** Opacity of the wide soft halo around the footprint (0.35 = default). */
+  penumbra?: number;
   usage: string;
 }
 
@@ -105,6 +112,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       yaw: 0,
       shadowOpacity: 0.9,
       shadowCore: 2.2,
+      sun: { dir: [0.662, 0.6, 0.449], opacity: 0.32, softness: 14 },
+      penumbra: 0.12,
       keyLight: 0.7,
       bg: asset('hdri/brown_photostudio_02_bg.jpg'),
       groundHeight: 1.6,
@@ -170,17 +179,18 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       exposure: 0.95,
       envIntensity: 1.0,
       bgIntensity: 0.75,
-      envRotation: 2,
+      // The white cyclorama of the studio behind the camera, not its stands and lamps.
+      envRotation: -1.43,
       azimuth: -28,
       elevation: 18,
       yaw: 0,
       shadowOpacity: 1,
-      keyLight: 0.3,
+      keyLight: 0.9,
       bg: asset('hdri/monochrome_studio_02_bg.jpg'),
       groundHeight: 1.6,
       groundRadius: 8,
       metalRoughness: 1.6,
-      plinth: { radius: 0.12, height: 0.42, color: '#F2EEE6', roughness: 1, texture: asset('textures/grey_plaster') },
+      plinth: { radius: 0.12, height: 0.42, color: '#ECE8E1', roughness: 0.9 },
       presets: { profile: { daz: 20, el: 62, k: 0.95 } },
       usage: 'Product shot of a film camera',
     },
@@ -254,12 +264,16 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       exposure: 0.95,
       envIntensity: 1.1,
       bgIntensity: 1.0,
-      envRotation: -1.4,
+      // The garden window behind the sideboard: the sun patch and the cast shadow agree.
+      envRotation: 2.9,
       azimuth: 28,
       elevation: 28,
       yaw: 0,
       shadowOpacity: 1,
       keyLight: 1.0,
+      // Low afternoon sun through the window: angle read from the light patch on the floor.
+      sun: { dir: [0.806, 0.588, -0.071], opacity: 0.42, softness: 6 },
+      penumbra: 0.15,
       bg: asset('hdri/lebombo_bg.jpg'),
       presets: { detail: { daz: 0, el: 68, k: 1 } },
       groundHeight: 1.6,
@@ -335,6 +349,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       yaw: 0,
       shadowOpacity: 0.8,
       shadowCore: 1.2,
+      sun: { dir: [0.662, 0.6, 0.449], opacity: 0.28, softness: 14 },
+      penumbra: 0.15,
       keyLight: 0.6,
       bg: asset('hdri/brown_photostudio_02_bg.jpg'),
       groundHeight: 1.6,

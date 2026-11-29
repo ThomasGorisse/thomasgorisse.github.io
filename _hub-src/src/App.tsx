@@ -231,7 +231,7 @@ export function App() {
           </div>
           <p className="leading-relaxed">
             3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
-            Modern Wooden Cabinet, Ceramic Vase 01, Side Table 01, Grey Plaster; Brown Photostudio 02, Monochrome Studio 02, Lebombo.
+            Modern Wooden Cabinet, Ceramic Vase 01, Side Table 01; Brown Photostudio 02, Monochrome Studio 02, Lebombo.
             Store badges, GitHub, Shopify and client logos belong to their owners.
           </p>
         </div>

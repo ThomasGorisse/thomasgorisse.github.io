@@ -61,6 +61,7 @@ function Product({
   metalRoughness = 1,
   tint,
   wireframe = false,
+  receive = false,
   onBounds,
 }: {
   url: string;
@@ -71,6 +72,8 @@ function Product({
   metalRoughness?: number;
   tint?: string;
   wireframe?: boolean;
+  /** Furniture under the product receives its shadow; the product itself does not (no self-shadow acne). */
+  receive?: boolean;
   onBounds: (b: Bounds) => void;
 }) {
   const gltf = useGLTF(url, false, true);
@@ -94,6 +97,8 @@ function Product({
     root.traverse((o) => {
       const m = o as THREE.Mesh;
       if (m.isMesh) {
+        m.castShadow = true;
+        m.receiveShadow = receive;
         // Own materials, so tint and wireframe never leak into the cached GLTF.
         const mat = (m.material as THREE.MeshStandardMaterial).clone();
         m.material = mat;
@@ -110,7 +115,7 @@ function Product({
       }
     });
     return root;
-  }, [gltf.scene, yaw, drop, lift, metalRoughness]);
+  }, [gltf.scene, yaw, drop, lift, metalRoughness, receive]);
 
   useEffect(() => {
     scene.traverse((o) => {
@@ -147,26 +152,77 @@ function Product({
   return <primitive object={scene} />;
 }
 
-/** Key light on top of the HDRI: lifts the dark materials without flattening them. */
-function KeyLight({ bounds, intensity, mood, fill }: { bounds: Bounds; intensity: number; mood: LightMood; fill: boolean }) {
+/**
+ * Key light on top of the HDRI: lifts the dark materials without flattening them, and casts
+ * the real shadow. With `sun`, it sits where the HDRI's own main light is (window, sun), so the
+ * shadow falls the way the room says it should.
+ */
+function KeyLight({
+  bounds,
+  intensity,
+  mood,
+  fill,
+  sun,
+  rotation,
+  extent,
+}: {
+  bounds: Bounds;
+  intensity: number;
+  mood: LightMood;
+  fill: boolean;
+  sun?: StageSpec['sun'];
+  rotation: number;
+  extent: number;
+}) {
   const s = Math.max(bounds.size.x, bounds.size.z, bounds.size.y);
   const c = bounds.center;
   const key =
     mood === 'rim'
-      ? { pos: [-s * 1.2, s * 2.2, -s * 3], i: intensity * 4, color: '#ffffff' }
+      ? { dir: new THREE.Vector3(-1.2, 2.2, -3), i: intensity * 4, color: '#ffffff' }
       : mood === 'warm'
-        ? { pos: [s * 3, s * 1.4, s * 1.2], i: intensity * 2.6, color: '#ffc58a' }
-        : { pos: [s * 1.5, s * 3, s * 2.5], i: intensity, color: '#ffffff' };
+        ? { dir: new THREE.Vector3(3, 1.4, 1.2), i: intensity * 2.6, color: '#ffc58a' }
+        : sun
+          ? { dir: new THREE.Vector3(...sun.dir).applyAxisAngle(new THREE.Vector3(0, 1, 0), rotation), i: intensity, color: '#fff6ea' }
+          : { dir: new THREE.Vector3(1.5, 3, 2.5), i: intensity, color: '#ffffff' };
+  key.dir.normalize();
+  const dist = Math.max(extent * 3, 2);
+  const target = useMemo(() => new THREE.Object3D(), []);
+  target.position.set(c.x, 0, c.z);
+  const softness = sun?.softness ?? 10;
   return (
     <>
+      <primitive object={target} />
       <directionalLight
-        position={[c.x + key.pos[0], c.y + key.pos[1], c.z + key.pos[2]]}
+        key={`${mood}-${softness}`}
+        target={target}
+        position={[c.x + key.dir.x * dist, key.dir.y * dist, c.z + key.dir.z * dist]}
         intensity={key.i}
         color={key.color}
+        castShadow
+        shadow-mapSize={[2048, 2048]}
+        shadow-radius={softness}
+        shadow-blurSamples={16}
+        shadow-bias={-0.0004}
+        shadow-camera-left={-extent}
+        shadow-camera-right={extent}
+        shadow-camera-top={extent}
+        shadow-camera-bottom={-extent}
+        shadow-camera-near={dist * 0.2}
+        shadow-camera-far={dist * 2}
       />
       {/* Soft fill from the left, so a dark body never blocks up on its shadow side. */}
       {fill && <directionalLight position={[c.x - s * 3, c.y + s * 1, c.z + s * 1.5]} intensity={intensity * 0.8} />}
     </>
+  );
+}
+
+/** Invisible floor that only shows the cast shadow, over the projected HDRI floor. */
+function ShadowCatcher({ extent, opacity }: { extent: number; opacity: number }) {
+  return (
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.0004, 0]} receiveShadow>
+      <planeGeometry args={[extent * 4, extent * 4]} />
+      <shadowMaterial transparent opacity={opacity} color="#1a1208" depthWrite={false} />
+    </mesh>
   );
 }
 
@@ -198,8 +254,19 @@ function Plinth({
     }
     if (maps.map) maps.map.colorSpace = THREE.SRGBColorSpace;
   }, [maps]);
-  // A plain cylinder: planar UVs on the top, so the plaster reads flat instead of as rings.
-  const geometry = useMemo(() => new THREE.CylinderGeometry(radius, radius, height, 96, 1).translate(0, height / 2, 0), [radius, height]);
+  const geometry = useMemo(() => {
+    // Textured: a plain cylinder, planar UVs on the top so the plaster reads flat, not as rings.
+    if (texture) return new THREE.CylinderGeometry(radius, radius, height, 96, 1).translate(0, height / 2, 0);
+    // Clean studio plinth: a small rounded edge catches a highlight, like a real turned plinth.
+    const b = Math.min(radius, height) * 0.05;
+    const pts = [new THREE.Vector2(0, 0), new THREE.Vector2(radius, 0), new THREE.Vector2(radius, height - b)];
+    for (let i = 1; i <= 8; i++) {
+      const a = (i / 8) * (Math.PI / 2);
+      pts.push(new THREE.Vector2(radius - b + Math.cos(a) * b, height - b + Math.sin(a) * b));
+    }
+    pts.push(new THREE.Vector2(0, height));
+    return new THREE.LatheGeometry(pts, 128);
+  }, [radius, height, texture]);
   useEffect(() => () => geometry.dispose(), [geometry]);
   const bounds = useMemo<Bounds>(() => {
     const points: THREE.Vector3[] = [];
@@ -216,7 +283,7 @@ function Plinth({
   }, [radius, height]);
   return (
     <>
-      <mesh geometry={geometry}>
+      <mesh geometry={geometry} castShadow receiveShadow>
         <meshStandardMaterial color={color} roughness={roughness} metalness={0} {...maps} />
       </mesh>
       <FootprintShadow bounds={bounds} opacity={0.85} round={1} />
@@ -234,12 +301,14 @@ function FootprintShadow({
   round,
   base = 0,
   core: coreStrength = 1,
+  penumbra = 0.35,
 }: {
   bounds: Bounds;
   opacity: number;
   round: number;
   base?: number;
   core?: number;
+  penumbra?: number;
 }) {
   const span = 1.9;
   const texture = useMemo(() => {
@@ -256,7 +325,7 @@ function FootprintShadow({
     const fx = bounds.size.x / extent;
     const fz = bounds.size.z / extent;
     ctx.filter = `blur(${W * 0.06}px)`;
-    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+    ctx.fillStyle = `rgba(255,255,255,${penumbra})`;
     ctx.beginPath();
     ctx.roundRect((W - W * fx) / 2, (W - W * fz) / 2, W * fx, W * fz, Math.min(fx, fz) * W * round);
     ctx.fill();
@@ -282,7 +351,7 @@ function FootprintShadow({
     const t = new THREE.CanvasTexture(c);
     t.colorSpace = THREE.NoColorSpace;
     return t;
-  }, [bounds, round, coreStrength, base]);
+  }, [bounds, round, coreStrength, base, penumbra]);
   useEffect(() => () => texture.dispose(), [texture]);
   const size = Math.max(bounds.size.x, bounds.size.z) * span;
   return (
@@ -320,7 +389,7 @@ function Support({ url, opacity }: { url: string; opacity: number }) {
   const [b, setB] = useState<Bounds | null>(null);
   return (
     <>
-      <Product url={url} yaw={0} onBounds={setB} />
+      <Product url={url} yaw={0} receive onBounds={setB} />
       {b && <FootprintShadow bounds={b} opacity={opacity} round={0.5} />}
     </>
   );
@@ -632,6 +701,8 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
   const isArmv = productId === 'armv';
   const mood: LightMood = isArmv ? extras.light : 'soft';
   const envFactor = mood === 'rim' ? 0.5 : mood === 'warm' ? 0.75 : 1;
+  // Half-size of the shadow map's footprint: the object, its plinth or table, and room for the cast shadow.
+  const shadowExtent = bounds ? Math.max(bounds.size.x, bounds.size.z, bounds.size.y + lift) * 1.6 + 0.2 : 1;
 
   return (
     <div
@@ -644,6 +715,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
         <Canvas
           key={productId}
           dpr={[1.5, 2]}
+          shadows="variance"
           camera={{ position: [2, 1.2, 2.5], fov: FOV, near: 0.01, far: 100 }}
           gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: stage.exposure, preserveDrawingBuffer: qa }}
           style={{ touchAction: interactive ? 'none' : 'pan-y' }}
@@ -674,13 +746,25 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
               wireframe={productId === 'sceneview' && extras.wireframe}
               onBounds={onBounds}
             />
-            {bounds && <KeyLight bounds={bounds} intensity={stage.keyLight} mood={mood} fill={isArmv} />}
+            {bounds && (
+              <KeyLight
+                bounds={bounds}
+                intensity={stage.keyLight}
+                mood={mood}
+                fill={isArmv}
+                sun={stage.sun}
+                rotation={stage.envRotation}
+                extent={shadowExtent}
+              />
+            )}
+            {bounds && <ShadowCatcher extent={shadowExtent} opacity={stage.sun?.opacity ?? 0.3} />}
             {bounds && (
               <FootprintShadow
                 bounds={bounds}
                 base={lift}
                 opacity={stage.shadowOpacity}
                 core={stage.shadowCore ?? 1}
+                penumbra={stage.penumbra}
                 round={productId === 'willitfit' ? 0.2 : 0.5}
               />
             )}
