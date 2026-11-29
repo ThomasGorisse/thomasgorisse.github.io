@@ -1,8 +1,8 @@
 export type ProductId = 'sceneview' | 'armv' | 'willitfit';
 export type CameraAngle = 'hero' | 'detail' | 'profile';
 
-const BASE = import.meta.env.BASE_URL;
-export const asset = (path: string) => `${BASE}${path}`;
+/** Models, HDRIs and screenshots are plain static files, committed once in /assets/hub-2026-media/. */
+export const asset = (path: string) => `/assets/hub-2026-media/${path}`;
 
 export interface StageSpec {
   model: string;
