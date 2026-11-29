@@ -1,11 +1,10 @@
 import { useState } from 'react';
-import { Check, Copy, X } from 'lucide-react';
+import { ArrowUpRight, Check, ChevronDown, Copy, X } from 'lucide-react';
 import { CAR_PRESETS, PRODUCTS, type ProductId } from '../data/products';
 
-const SNIPPET = `// build.gradle.kts
-implementation("io.github.sceneview:sceneview:4.76.0")
+const GRADLE = `implementation("io.github.sceneview:sceneview:4.76.0")`;
 
-@Composable
+const SNIPPET = `@Composable
 fun ChairScreen() {
     SceneView(modifier = Modifier.fillMaxSize()) {
         rememberModelInstance(modelLoader, "models/lounge_chair.glb")?.let {
@@ -68,18 +67,26 @@ function SceneViewLab() {
         <Kicker color={theme.accentOnBg}>Kotlin · Jetpack Compose</Kicker>
         <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">The chair above, in ten lines.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
-          Add the dependency, drop a GLB in your assets and declare it. SceneView loads it, lights it and gives you an
+          Add one dependency, drop a GLB in your assets and declare it. SceneView loads it, lights it and gives you an
           orbit camera. Swap SceneView for ARSceneView to place it on the floor.
         </p>
       </div>
       <div className="min-w-0 lg:col-span-7">
+        <div className="mb-3 overflow-hidden rounded-[20px]" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
+          <div className="px-4 py-2.5 text-xs" style={{ borderBottom: `1px solid ${theme.border}`, color: theme.textMuted }}>
+            <span className="font-mono-tech">build.gradle.kts</span>
+          </div>
+          <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:px-5 sm:text-[13px]" style={{ color: theme.text }}>
+            <code>{GRADLE}</code>
+          </pre>
+        </div>
         <div className="overflow-hidden rounded-[20px]" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
           <div className="flex items-center justify-between px-4 py-2.5 text-xs" style={{ borderBottom: `1px solid ${theme.border}`, color: theme.textMuted }}>
             <span className="font-mono-tech">ChairScreen.kt</span>
             <button
               type="button"
               onClick={() => {
-                navigator.clipboard?.writeText(SNIPPET);
+                navigator.clipboard?.writeText(`${GRADLE}\n\n${SNIPPET}`);
                 setCopied(true);
                 setTimeout(() => setCopied(false), 1600);
               }}
@@ -130,7 +137,7 @@ function ArmvLab() {
 
 function WifLab() {
   const { theme } = PRODUCTS.willitfit;
-  const [dims, setDims] = useState<Dims>({ w: 158, d: 19, h: 96 });
+  const [dims, setDims] = useState<Dims>({ w: 244, d: 52, h: 68 });
   const [carId, setCarId] = useState(CAR_PRESETS[0].id);
   const car = CAR_PRESETS.find((c) => c.id === carId) ?? CAR_PRESETS[0];
   const checks = [
@@ -148,10 +155,10 @@ function WifLab() {
     <div className="grid gap-8 lg:grid-cols-12">
       <div className="min-w-0 lg:col-span-6">
         <Kicker color={theme.accentOnBg}>Try it here</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Does a 65-inch TV box fit?</h2>
+        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Will the sideboard above fit?</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
-          The box is 158 × 19 × 96 cm. Change the sizes or the car: the same rules as the app, with real boot
-          measurements.
+          It is 244 × 52 × 68 cm. Not in a car, but through the door and around the corner. Change the sizes or
+          the car to try your own object: same rules as the app, real boot measurements.
         </p>
         <div className="mt-6 space-y-5">
           {sliders.map((s) => (
@@ -173,10 +180,11 @@ function WifLab() {
           ))}
           <label className="block text-sm">
             <span style={{ color: theme.textMuted }}>Car</span>
+            <span className="relative mt-2 block">
             <select
               value={carId}
               onChange={(e) => setCarId(e.target.value)}
-              className="mt-2 block h-12 w-full rounded-xl px-3 text-[15px]"
+              className="block h-12 w-full cursor-pointer appearance-none rounded-xl pr-10 pl-4 text-[15px] font-medium"
               style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}`, color: theme.text }}
             >
               {CAR_PRESETS.map((c) => (
@@ -185,6 +193,8 @@ function WifLab() {
                 </option>
               ))}
             </select>
+            <ChevronDown className="pointer-events-none absolute top-1/2 right-3 h-4 w-4 -translate-y-1/2" style={{ color: theme.textMuted }} />
+            </span>
           </label>
         </div>
       </div>
@@ -214,10 +224,11 @@ function WifLab() {
         </ul>
         <a
           href={`/willitfit/?car=${car.id}`}
-          className="mt-4 inline-flex h-12 items-center rounded-full px-5 text-sm font-semibold"
-          style={{ backgroundColor: theme.surfaceHigh, border: `1px solid ${theme.border}`, color: theme.text }}
+          className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline"
+          style={{ color: theme.accentOnBg }}
         >
-          Open the full checker with 3D boot view
+          See it inside the {car.name} boot, in 3D
+          <ArrowUpRight className="h-4 w-4" />
         </a>
       </div>
     </div>

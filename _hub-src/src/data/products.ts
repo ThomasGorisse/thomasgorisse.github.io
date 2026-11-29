@@ -45,8 +45,10 @@ export interface ProductSpec {
     accentOnBg: string;
     onAccent: string;
   };
-  primaryCta: { label: string; href: string };
-  secondaryCta: { label: string; href: string };
+  primaryCta: { label: string; short: string; href: string };
+  secondaryCta: { label: string; short: string; href: string };
+  /** Real store screenshots of the app, in /screens. */
+  screens: Array<{ src: string; alt: string }>;
   specs: Array<{ label: string; value: string }>;
   highlights: Array<{ title: string; detail: string }>;
   links: Array<{ label: string; href: string; note: string }>;
@@ -65,15 +67,15 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       model: asset('models/lounge-chair.glb'),
       hdri: asset('hdri/lythwood_lounge_1k.hdr'),
       blur: 0.06,
-      exposure: 1.15,
-      envIntensity: 1.25,
+      exposure: 1.0,
+      envIntensity: 1.15,
       bgIntensity: 1.0,
       envRotation: 2.4,
       azimuth: 32,
       elevation: 26,
       yaw: 0,
       shadowOpacity: 0.7,
-      keyLight: 1.2,
+      keyLight: 0.7,
       usage: 'Furniture placed in a living room',
     },
     theme: {
@@ -88,8 +90,13 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       accentOnBg: '#85B8FF',
       onAccent: '#061A3A',
     },
-    primaryCta: { label: 'Open sceneview.dev', href: 'https://sceneview.dev/' },
-    secondaryCta: { label: 'GitHub', href: 'https://github.com/sceneview/sceneview' },
+    primaryCta: { label: 'Open sceneview.dev', short: 'sceneview.dev', href: 'https://sceneview.dev/' },
+    secondaryCta: { label: 'GitHub', short: 'GitHub', href: 'https://github.com/sceneview/sceneview' },
+    screens: [
+      { src: asset('screens/sceneview-1.webp'), alt: 'SceneView Demo: cinematic 3D in Compose' },
+      { src: asset('screens/sceneview-2.webp'), alt: 'SceneView Demo: place a model on the floor' },
+      { src: asset('screens/sceneview-3.webp'), alt: 'SceneView Demo: true-scale AR' },
+    ],
     specs: [
       { label: 'Renderer', value: 'Filament PBR' },
       { label: 'AR', value: 'ARCore' },
@@ -129,17 +136,17 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     icon: asset('icons/armv.png'),
     stage: {
       model: asset('models/rangefinder.glb'),
-      hdri: asset('hdri/brown_photostudio_02_1k.hdr'),
-      blur: 0.12,
-      exposure: 1.2,
+      hdri: asset('hdri/photo_studio_loft_hall_1k.hdr'),
+      blur: 0.08,
+      exposure: 1.25,
       envIntensity: 1.5,
-      bgIntensity: 0.9,
-      envRotation: 2.4,
+      bgIntensity: 0.95,
+      envRotation: 2,
       azimuth: -28,
       elevation: 28,
-      yaw: Math.PI,
+      yaw: 0,
       shadowOpacity: 0.8,
-      keyLight: 1.6,
+      keyLight: 0.9,
       usage: 'Product shot of a film camera',
     },
     theme: {
@@ -156,12 +163,19 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     primaryCta: {
       label: 'Get it on Google Play',
+      short: 'Google Play',
       href: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
     },
     secondaryCta: {
       label: 'App Store',
+      short: 'App Store',
       href: 'https://apps.apple.com/app/id6790808866',
     },
+    screens: [
+      { src: asset('screens/armv-1.webp'), alt: '3D AR Viewer: explore models at 1:1' },
+      { src: asset('screens/armv-2.webp'), alt: '3D AR Viewer: studio lighting' },
+      { src: asset('screens/armv-3.webp'), alt: '3D AR Viewer: open GLB, STL and 3MF' },
+    ],
     specs: [
       { label: 'Input', value: 'Photo or text' },
       { label: 'Scale', value: '1:1 in AR' },
@@ -200,7 +214,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       model: asset('models/sideboard.glb'),
       hdri: asset('hdri/lebombo_1k.hdr'),
       blur: 0.06,
-      exposure: 1.0,
+      exposure: 0.95,
       envIntensity: 1.1,
       bgIntensity: 1.0,
       envRotation: -0.5,
@@ -225,9 +239,15 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     primaryCta: {
       label: 'Get it on Google Play',
+      short: 'Google Play',
       href: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit',
     },
-    secondaryCta: { label: 'Try it in the browser', href: '/willitfit/' },
+    secondaryCta: { label: 'Try it in the browser', short: 'Try online', href: '/willitfit/' },
+    screens: [
+      { src: asset('screens/willitfit-1.webp'), alt: 'Will It Fit: car boot check' },
+      { src: asset('screens/willitfit-2.webp'), alt: 'Will It Fit: doorway check' },
+      { src: asset('screens/willitfit-3.webp'), alt: 'Will It Fit: hallway turn' },
+    ],
     specs: [
       { label: 'Cars', value: '20 boots measured' },
       { label: 'Checks', value: 'Boot · door · turn' },

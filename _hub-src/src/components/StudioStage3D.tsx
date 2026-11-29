@@ -48,6 +48,11 @@ function Product({ url, yaw, onBounds }: { url: string; yaw: number; onBounds: (
       if (m.isMesh) {
         const mat = m.material as THREE.MeshStandardMaterial;
         if (mat && 'envMapIntensity' in mat) mat.envMapIntensity = 1;
+        // Sharp, moiré-free textures at grazing angles (slatted doors, leather grain).
+        for (const key of ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap'] as const) {
+          const t = mat?.[key] as THREE.Texture | null | undefined;
+          if (t) t.anisotropy = 8;
+        }
       }
     });
     return root;
@@ -97,21 +102,35 @@ function FootprintShadow({ bounds, opacity, round }: { bounds: Bounds; opacity: 
     // alphaMap reads the green channel: white shapes on black.
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, W, W);
-    const fx = bounds.size.x / (Math.max(bounds.size.x, bounds.size.z) * span);
-    const fz = bounds.size.z / (Math.max(bounds.size.x, bounds.size.z) * span);
-    const layer = (k: number, blurPx: number, alpha: number) => {
-      ctx.filter = `blur(${blurPx}px)`;
-      ctx.fillStyle = `rgba(255,255,255,${alpha})`;
-      const w = W * fx * k;
-      const h = W * fz * k;
-      const r = Math.min(w, h) * round;
-      ctx.beginPath();
-      ctx.roundRect((W - w) / 2, (W - h) / 2, w, h, r);
-      ctx.fill();
-    };
-    layer(1.15, W * 0.07, 0.5);
-    layer(0.95, W * 0.035, 0.7);
-    layer(0.78, W * 0.014, 0.75);
+    const extent = Math.max(bounds.size.x, bounds.size.z) * span;
+    const toPx = (v: number, c0: number) => ((v - c0) / extent + 0.5) * W;
+    // 1. Wide, faint penumbra from the footprint.
+    const fx = bounds.size.x / extent;
+    const fz = bounds.size.z / extent;
+    ctx.filter = `blur(${W * 0.06}px)`;
+    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+    ctx.beginPath();
+    ctx.roundRect((W - W * fx) / 2, (W - W * fz) / 2, W * fx, W * fz, Math.min(fx, fz) * W * round);
+    ctx.fill();
+    // 2. Contact core: surface points near the floor, darker the lower they are.
+    const core = document.createElement('canvas');
+    core.width = core.height = W;
+    const cc = core.getContext('2d')!;
+    const h = Math.max(bounds.size.y, 1e-3);
+    const dot = Math.max(2, W * 0.012);
+    for (const p of bounds.points) {
+      const k = 1 - p.y / (h * 0.45);
+      if (k <= 0) continue;
+      cc.fillStyle = `rgba(255,255,255,${(k * k * 0.35).toFixed(3)})`;
+      cc.beginPath();
+      cc.arc(toPx(p.x, bounds.center.x), toPx(p.z, bounds.center.z), dot * (1.6 - k * 0.6), 0, Math.PI * 2);
+      cc.fill();
+    }
+    ctx.filter = `blur(${W * 0.012}px)`;
+    ctx.globalCompositeOperation = 'lighter';
+    ctx.drawImage(core, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.filter = 'none';
     const t = new THREE.CanvasTexture(c);
     t.colorSpace = THREE.NoColorSpace;
     return t;
@@ -150,11 +169,12 @@ function Dimensions({ size, color }: { size: THREE.Vector3; color: string }) {
       {seg([hw + gap, y, -hd], [hw + gap, y, hd], 'd')}
       {seg([hw + gap - tick, y, -hd], [hw + gap + tick, y, -hd], 'd1')}
       {seg([hw + gap - tick, y, hd], [hw + gap + tick, y, hd], 'd2')}
-      {seg([hw + gap, 0, -hd], [hw + gap, size.y, -hd], 'h')}
-      {seg([hw + gap - tick, size.y, -hd], [hw + gap + tick, size.y, -hd], 'h1')}
+      {seg([-hw - gap, 0, -hd], [-hw - gap, size.y, -hd], 'h')}
+      {seg([-hw - gap - tick, size.y, -hd], [-hw - gap + tick, size.y, -hd], 'h1')}
+      {seg([-hw - gap - tick, 0, -hd], [-hw - gap + tick, 0, -hd], 'h2')}
       {label([0, y, hd + gap], cm(size.x))}
       {label([hw + gap, y, 0], cm(size.z))}
-      {label([hw + gap, size.y / 2, -hd], cm(size.y))}
+      {label([-hw - gap, size.y / 2, -hd], cm(size.y))}
     </group>
   );
 }

@@ -19,10 +19,12 @@ export function TopNav({ activeId, onSelect }: TopNavProps) {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-2">
         <a
           href="/"
+          aria-label="Thomas Gorisse, home"
           className="inline-flex shrink-0 items-center gap-2 rounded-full px-3 py-2 backdrop-blur-xl transition-colors duration-300"
           style={{ ...chrome, color: theme.text }}
         >
           <img src="/assets/avatar.webp" alt="" width={20} height={20} className="h-5 w-5 rounded-full object-cover" />
+          <span className="text-[13px] font-semibold tracking-tight md:hidden">TG</span>
           <span className="hidden text-sm font-semibold tracking-tight md:inline">Thomas Gorisse</span>
         </a>
 

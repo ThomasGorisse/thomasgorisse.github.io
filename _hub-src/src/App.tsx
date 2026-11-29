@@ -51,8 +51,8 @@ export function App() {
       <TopNav activeId={productId} onSelect={setProductId} />
 
       <main>
-        <section className="mx-auto max-w-7xl px-4 pt-20 pb-12 sm:px-6 sm:pt-24 lg:pb-16">
-          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
+        <section className="mx-auto flex max-w-7xl flex-col justify-center px-4 pt-20 pb-12 sm:px-6 sm:pt-24 lg:min-h-[100svh] lg:pb-16">
+          <div className="grid w-full items-center gap-6 lg:grid-cols-12 lg:gap-10">
             <div className="min-w-0 lg:col-span-5">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
@@ -138,6 +138,27 @@ export function App() {
 
         <InteractiveLab productId={productId} />
 
+        <section className="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:pb-20" aria-label={`${product.name} screenshots`}>
+          <p className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color: theme.accentOnBg }}>
+            In the app
+          </p>
+          <div className="-mx-4 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0">
+            {product.screens.map((sc) => (
+              <img
+                key={sc.src}
+                src={sc.src}
+                alt={sc.alt}
+                width={540}
+                height={960}
+                loading="lazy"
+                decoding="async"
+                className="aspect-[9/16] w-[62%] shrink-0 snap-center rounded-[20px] object-cover sm:w-full"
+                style={{ border: `1px solid ${theme.border}`, backgroundColor: theme.surface }}
+              />
+            ))}
+          </div>
+        </section>
+
         <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:pb-24">
           <div className="grid gap-x-10 gap-y-8 border-t pt-10 md:grid-cols-3" style={{ borderColor: theme.border }}>
             {product.highlights.map((item) => (
@@ -193,7 +214,7 @@ export function App() {
           </div>
           <p className="leading-relaxed">
             3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
-            Modern Wooden Cabinet; Lythwood Lounge, Brown Photostudio 02, Lebombo.
+            Modern Wooden Cabinet; Lythwood Lounge, Photo Studio Loft Hall, Lebombo.
           </p>
         </div>
       </footer>
@@ -205,25 +226,24 @@ function Actions({ productId }: { productId: ProductId }) {
   const p = PRODUCTS[productId];
   const { theme } = p;
   const ext = (href: string) => (external(href) ? { target: '_blank', rel: 'noopener' } : {});
+  const base = 'inline-flex h-12 min-w-0 items-center justify-center gap-2 rounded-full px-4 text-[15px] font-semibold transition-transform hover:-translate-y-0.5 sm:h-[52px] sm:px-6';
   return (
     <div>
-      <div className="grid grid-cols-1 gap-3 sm:flex sm:flex-wrap">
-        <a
-          href={p.primaryCta.href}
-          {...ext(p.primaryCta.href)}
-          className="inline-flex h-[52px] items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold transition-transform hover:-translate-y-0.5"
-          style={{ backgroundColor: theme.accent, color: theme.onAccent }}
-        >
-          <span className="truncate">{p.primaryCta.label}</span>
-          <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
+      <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+        <a href={p.primaryCta.href} {...ext(p.primaryCta.href)} className={base} style={{ backgroundColor: theme.accent, color: theme.onAccent }}>
+          <span className="truncate sm:hidden">{p.primaryCta.short}</span>
+          <span className="hidden sm:inline">{p.primaryCta.label}</span>
+          <ArrowUpRight className="h-4 w-4 shrink-0" />
         </a>
         <a
           href={p.secondaryCta.href}
           {...ext(p.secondaryCta.href)}
-          className="inline-flex h-[52px] items-center justify-center rounded-full px-6 text-[15px] font-semibold transition-colors"
+          className={base}
           style={{ backgroundColor: theme.surfaceHigh, border: `1px solid ${theme.border}`, color: theme.text }}
         >
-          <span className="truncate">{p.secondaryCta.label}</span>
+          <span className="truncate sm:hidden">{p.secondaryCta.short}</span>
+          <span className="hidden sm:inline">{p.secondaryCta.label}</span>
+          <ArrowUpRight className="h-4 w-4 shrink-0" style={{ color: theme.accentOnBg }} />
         </a>
       </div>
       <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4 lg:grid-cols-2">
