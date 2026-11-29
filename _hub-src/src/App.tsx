@@ -194,7 +194,7 @@ export function App() {
             <a href="/willitfit/privacy/" className="hover:underline">Will It Fit</a>
           </div>
           <p className="leading-relaxed">
-            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
+            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed), Side Table 01,
             Modern Wooden Cabinet; Lythwood Lounge, Photo Studio Loft Hall, Lebombo.
           </p>
         </div>
