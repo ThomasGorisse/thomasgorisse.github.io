@@ -28,8 +28,9 @@
     function frame() {
       if (!canvas.clientWidth || !canvas.clientHeight) return;
       var fit = SVHeroFit.fit(bounds, canvas.clientWidth / canvas.clientHeight);
-      viewer.setCameraOrbit(fit);
-      viewer.setOrbitLimits({ minHeight: fit.height, maxHeight: fit.height, minRadius: fit.radius, maxRadius: fit.radius });
+      fit.radius = Math.max(0.5, fit.radius * 0.62);
+      viewer.setCameraOrbit({ target: fit.target, radius: fit.radius, height: fit.height, fov: fit.fov, angle: 0.52 });
+      viewer.setOrbitLimits({ minHeight: fit.height, maxHeight: fit.height, minRadius: fit.radius * 0.65, maxRadius: fit.radius * 1.45 });
     }
     frame();
     observer = new ResizeObserver(frame);
