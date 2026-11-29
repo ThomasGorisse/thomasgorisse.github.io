@@ -230,8 +230,8 @@ export function App() {
             <a href="/willitfit/privacy/" className="hover:underline">Will It Fit</a>
           </div>
           <p className="leading-relaxed">
-            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01 (brand markings removed),
-            Modern Wooden Cabinet, Ceramic Vase 01, Side Table 01; Brown Photostudio 02, Monochrome Studio 02, Lebombo.
+            3D models and HDRI lighting: Poly Haven (CC0) — Mid-Century Lounge Chair, Camera 01, Modern Wooden Cabinet,
+            Potted Plant 04, Side Table 01, Small Wooden Table 01; Brown Photostudio 02, Hotel Room, Lebombo.
             Store badges, GitHub, Shopify and client logos belong to their owners.
           </p>
         </div>
@@ -343,7 +343,7 @@ function DockExtra(p: DockExtraProps) {
     );
   }
   return (
-    <span className="inline-flex items-center gap-1 px-1" role="radiogroup" aria-label="Glaze">
+    <span className="inline-flex items-center gap-2 px-1.5" role="radiogroup" aria-label="Glaze">
       {VASE_VARIANTS.map((v) => (
         <button
           key={v.id}
@@ -353,7 +353,7 @@ function DockExtra(p: DockExtraProps) {
           aria-label={v.name}
           title={v.name}
           onClick={() => p.setVariant(v.id)}
-          className="h-6 w-6 cursor-pointer rounded-full transition-transform hover:scale-110"
+          className="h-5 w-5 cursor-pointer rounded-full transition-transform hover:scale-110 sm:h-6 sm:w-6"
           style={{
             backgroundColor: v.swatch,
             boxShadow: p.variant === v.id ? `0 0 0 2px #fff, 0 0 0 4px ${theme.accent}` : `inset 0 0 0 1px rgba(15,23,42,0.18)`,

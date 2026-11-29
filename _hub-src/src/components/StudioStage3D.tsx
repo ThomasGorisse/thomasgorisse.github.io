@@ -15,7 +15,7 @@ export interface StageExtras {
   light: LightMood;
   /** Will It Fit: units of the dimension labels. */
   units: 'cm' | 'in';
-  /** Shopify: glaze colour of the vase. */
+  /** Shopify: glaze colour of the pot. */
   tint: string;
 }
 
@@ -60,6 +60,7 @@ function Product({
   lift = 0,
   metalRoughness = 1,
   tint,
+  tintMesh,
   wireframe = false,
   receive = false,
   onBounds,
@@ -71,6 +72,7 @@ function Product({
   lift?: number;
   metalRoughness?: number;
   tint?: string;
+  tintMesh?: string;
   wireframe?: boolean;
   /** Furniture under the product receives its shadow; the product itself does not (no self-shadow acne). */
   receive?: boolean;
@@ -123,10 +125,11 @@ function Product({
       if (!m.isMesh) return;
       const mat = m.material as THREE.MeshStandardMaterial;
       const base = mat.userData.baseColor as THREE.Color | undefined;
-      if (base) mat.color.copy(base).multiply(new THREE.Color(tint ?? '#ffffff'));
+      const tinted = !tintMesh || m.name.includes(tintMesh);
+      if (base) mat.color.copy(base).multiply(new THREE.Color(tinted ? (tint ?? '#ffffff') : '#ffffff'));
       mat.wireframe = wireframe;
     });
-  }, [scene, tint, wireframe]);
+  }, [scene, tint, tintMesh, wireframe]);
 
   useLayoutEffect(() => {
     scene.updateMatrixWorld(true);
@@ -667,8 +670,9 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
       if (support) {
         // The product with the front of the table top: it rests on something real, in a room.
         const t = support.top;
+        const [hx, front, back] = support.pad ?? [0.2, 0.17, -0.12];
         const pad = [
-          [-0.2, t, 0.17], [0.2, t, 0.17], [-0.2, t, -0.12], [0.2, t, -0.12],
+          [-hx, t, front], [hx, t, front], [-hx, t, back], [hx, t, back],
         ].map(([x, y, z]) => new THREE.Vector3(x, y, z));
         return setBounds({ ...b, pad });
       }
@@ -743,6 +747,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa, extras, 
               lift={lift}
               metalRoughness={stage.metalRoughness}
               tint={productId === 'shopify' ? extras.tint : undefined}
+              tintMesh={stage.tintMesh}
               wireframe={productId === 'sceneview' && extras.wireframe}
               onBounds={onBounds}
             />

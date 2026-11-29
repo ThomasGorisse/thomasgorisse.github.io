@@ -241,7 +241,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
   );
 }
 
-/** A product page as a shopper sees it: the glaze picked here recolours the vase above. */
+/** A product page as a shopper sees it: the glaze picked here recolours the pot above. */
 function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (v: VariantId) => void }) {
   const { theme } = PRODUCTS.shopify;
   const current = VASE_VARIANTS.find((v) => v.id === variant) ?? VASE_VARIANTS[0];
@@ -252,7 +252,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
         <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">The same 3D, right next to the price.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           The block sits in your theme, beside your photos. Shoppers turn the product, change the variant and open AR
-          at 1:1: WebXR in Chrome on Android, Quick Look on iPhone. Try a glaze: the vase above follows.
+          at 1:1: WebXR in Chrome on Android, Quick Look on iPhone. Try a glaze: the pot above follows.
         </p>
       </div>
       <div className="min-w-0 lg:col-span-7">
@@ -261,11 +261,11 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
             Example product page
           </p>
           <div className="mt-2 flex items-baseline justify-between gap-4">
-            <h3 className="text-xl font-semibold tracking-tight">Glazed ceramic vase</h3>
-            <span className="font-mono-tech text-lg font-medium">€64</span>
+            <h3 className="text-xl font-semibold tracking-tight">Haworthia in a glazed pot</h3>
+            <span className="font-mono-tech text-lg font-medium">€38</span>
           </div>
           <p className="mt-1 text-sm" style={{ color: theme.textMuted }}>
-            Height 40 cm · {current.name}
+            Height 27 cm · {current.name} glaze
           </p>
           <div className="mt-5 flex flex-wrap gap-2" role="radiogroup" aria-label="Glaze">
             {VASE_VARIANTS.map((v) => {

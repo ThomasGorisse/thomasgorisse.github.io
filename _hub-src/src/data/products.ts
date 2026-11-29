@@ -38,7 +38,9 @@ export interface StageSpec {
   /** Optional studio plinth the product rests on (metres). */
   plinth?: { radius: number; height: number; color: string; roughness: number; texture?: string };
   /** Optional piece of furniture the product rests on, with the height of its top (metres). */
-  support?: { model: string; top: number };
+  support?: { model: string; top: number; /** Framed part of the top: half width, front and back edges (metres). */ pad?: [number, number, number] };
+  /** Only meshes whose name contains this take the variant tint (e.g. the pot, not the plant). */
+  tintMesh?: string;
   /** Camera presets 2 and 3 (detail, profile): azimuth offset, absolute elevation, distance factor. */
   presets?: { detail?: Preset; profile?: Preset };
   /** Strength of the dark contact core under the feet (1 = default). */
@@ -174,25 +176,28 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     icon: asset('icons/armv.png'),
     stage: {
       model: asset('models/rangefinder.glb'),
-      hdri: asset('hdri/monochrome_studio_02_1k.hdr'),
+      hdri: asset('hdri/hotel_room_1k.hdr'),
       blur: 0.08,
-      exposure: 0.95,
+      exposure: 0.85,
       envIntensity: 1.0,
-      bgIntensity: 0.75,
-      // The white cyclorama of the studio behind the camera, not its stands and lamps.
-      envRotation: -1.43,
+      bgIntensity: 0.9,
+      // Curtained window and armchair behind the desk.
+      envRotation: 1.2,
       azimuth: -28,
-      elevation: 18,
+      elevation: 26,
       yaw: 0,
       shadowOpacity: 1,
       keyLight: 0.9,
-      bg: asset('hdri/monochrome_studio_02_bg.jpg'),
+      sun: { dir: [0.248, 0.894, -0.374], opacity: 0.3, softness: 12 },
+      penumbra: 0.12,
+      bg: asset('hdri/hotel_room_bg.jpg'),
       groundHeight: 1.6,
       groundRadius: 8,
       metalRoughness: 1.6,
-      plinth: { radius: 0.12, height: 0.42, color: '#ECE8E1', roughness: 0.9 },
+      // On a real desk, at its real size: what the app shows in AR.
+      support: { model: asset('models/small-desk.glb'), top: 0.5331, pad: [0.12, 0.1, -0.08] },
       presets: { profile: { daz: 20, el: 62, k: 0.95 } },
-      usage: 'Product shot of a film camera',
+      usage: 'A film camera on a wooden desk, at its real size',
     },
     theme: {
       isLight: false,
@@ -337,7 +342,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       'A free theme block brings Android AR back to your native Shopify 3D models. No model yet? Generate one from a product photo.',
     icon: asset('icons/shopify3d.svg'),
     stage: {
-      model: asset('models/ceramic-vase.glb'),
+      model: asset('models/potted-succulent.glb'),
+      tintMesh: '_pot',
       hdri: asset('hdri/brown_photostudio_02_1k.hdr'),
       blur: 0,
       exposure: 1.0,
@@ -356,7 +362,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundHeight: 1.6,
       groundRadius: 10,
       support: { model: asset('models/side-table.glb'), top: 0.5507 },
-      usage: 'A ceramic vase on a side table in a bright living room, as a shopper would place it in AR',
+      usage: 'A succulent in a glazed pot on a side table by the window, as a shopper would place it in AR',
     },
     theme: {
       isLight: true,
@@ -403,7 +409,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
 
 export const PRODUCT_ORDER: ProductId[] = ['sceneview', 'armv', 'willitfit', 'shopify'];
 
-/** Glaze variants of the demo vase (Shopify tab): the viewer tints the model. */
+/** Glaze variants of the demo pot (Shopify tab): the viewer tints the pot. */
 export const VASE_VARIANTS = [
   { id: 'porcelain', name: 'Porcelain', color: '#FFFFFF', swatch: '#F4F1EA' },
   { id: 'sage', name: 'Sage', color: '#A7BFA2', swatch: '#8FAE8A' },
