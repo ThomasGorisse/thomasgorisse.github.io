@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-brand="willitfit" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,8 +41,7 @@
   }
   </script>
   <style>
-    :root { color-scheme: light dark; --bg:#faf7f2; --surface:#fff; --card:#f2ede6; --text:#1c1b1a; --muted:#545f5f; --outline:#d5d0c8; --primary:#f2641f; --primary-ink:#fff; --ok:#137333; --ok-bg:#e6f4ea; --warn:#9a5b00; --warn-bg:#fef3dc; --no:#b3261e; --no-bg:#fce8e6; }
-    @media (prefers-color-scheme: dark) { :root { --bg:#0e1415; --surface:#161d1e; --card:#1d2526; --text:#e6ecec; --muted:#a2b0b0; --outline:#2e3a3b; --primary:#ff7a38; --primary-ink:#1b0b00; --ok:#81c995; --ok-bg:#112a1a; --warn:#f6c467; --warn-bg:#2e220a; --no:#f28b82; --no-bg:#351514; } }
+
     * { box-sizing: border-box; }
     body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
     .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
@@ -69,13 +68,33 @@
     footer a { color:inherit; }
   </style>
   <link rel="stylesheet" href="/willitfit/boot3d.css">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <a class="brand" href="/willitfit/"><img src="/willitfit/icon-192.png" alt="">Will It Fit</a>
-      <a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot&amp;preset=tv65box">Custom dimensions calculator →</a>
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
+        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+          <a href="https://sceneview.dev/">SceneView</a>
+          <a href="/arcamera/">3D AR Viewer</a>
+          <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
     </header>
+    <div class="eco-context"><a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot&amp;preset=tv65box">Custom dimensions calculator →</a></div>
 
     <h1>Will a 55″, 65″, 75″, or 85″ TV box fit in my car?</h1>
     <p class="sub">Pick your TV box size below for an instant seats-down verdict across popular hatchbacks and SUVs. Want to check your exact car trunk with your phone camera? Launch the free offline AR ruler.</p>

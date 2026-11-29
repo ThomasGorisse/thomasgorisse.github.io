@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-brand="armv" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,8 +48,7 @@
   }
   </script>
   <style>
-    :root { color-scheme: light dark; --bg:#f8f9fc; --surface:#fff; --card:#eef1f7; --text:#12151c; --muted:#525d73; --outline:#d7dde8; --primary:#005bc1; --primary-ink:#fff; --ok:#137333; --ok-bg:#e6f4ea; --warn:#9a5b00; --warn-bg:#fef3dc; }
-    @media (prefers-color-scheme: dark) { :root { --bg:#0e1117; --surface:#161b24; --card:#1e2532; --text:#edf2f8; --muted:#9aa7bd; --outline:#2b3446; --primary:#7eb3ff; --primary-ink:#071936; --ok:#81c995; --ok-bg:#112a1a; --warn:#f6c467; --warn-bg:#2e220a; } }
+
     * { box-sizing:border-box; }
     body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
     .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
@@ -82,13 +81,33 @@
   <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
+  <meta name="theme-color" content="#0D0E12">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <a class="brand" href="/arcamera/">← 3D AR Viewer</a>
-      <span class="badge">100% offline in browser · zero upload</span>
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/arcamera/" aria-label="3D AR Viewer home">
+        <img src="/arcamera/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">3D AR Viewer</span><span class="eco-subtitle">Spatial studio</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+          <a href="https://sceneview.dev/">SceneView</a>
+          <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+          <a href="/willitfit/">Will It Fit</a>
+            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
     </header>
+    <div class="eco-context"><span class="badge">100% offline in browser · zero upload</span></div>
 
     <h1>STL Volume, Filament Weight &amp; Print Bed Calculator</h1>
     <p class="sub">Drop any binary or ASCII <code>.stl</code> file to compute exact mesh volume, PLA / PETG / ABS filament weight in grams, spool usage, and Bambu Lab / Prusa / Ender 3 build-plate clearance — completely locally.</p>

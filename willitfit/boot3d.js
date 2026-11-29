@@ -10,6 +10,33 @@
   var sharedLinks = window.WillItFitSharedItem;
   var sharedItem = null;
 
+  var motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var scene;
+  function readSceneTheme() {
+    var dark = document.documentElement.dataset.theme === 'dark';
+    var css = getComputedStyle(document.documentElement);
+    function token(name) { return css.getPropertyValue(name).trim(); }
+    scene = {
+      dark: dark,
+      bg: token('--sv-stage-bg') || (dark ? '#15171A' : '#E9E6DE'),
+      line: dark ? '#A7ABB2' : '#55585F',
+      softLine: dark ? 'rgba(167,171,178,0.40)' : 'rgba(55,58,63,0.48)',
+      gridRGB: dark ? '242,241,237' : '20,21,23',
+      body: dark ? 'rgba(159,163,171,0.20)' : 'rgba(85,88,95,0.20)',
+      bodySolid: dark ? 'rgba(120,125,134,0.52)' : 'rgba(85,88,95,0.40)',
+      glass: dark ? 'rgba(200,205,213,0.12)' : 'rgba(85,88,95,0.12)',
+      shadow: dark ? 'rgba(0,0,0,0.25)' : 'rgba(20,21,23,0.10)',
+      labelBg: dark ? '#24272B' : '#F4F3EF',
+      labelFg: token('--sv-fg') || (dark ? '#F2F1ED' : '#141517'),
+      accentRGB: dark ? [249,115,22] : [234,88,12],
+      accentEdge: token('--sv-accent-text'),
+      pass: token('--sv-fit-pass'), passBg: token('--sv-fit-pass-bg'),
+      tight: token('--sv-fit-tight'), tightBg: token('--sv-fit-tight-bg'),
+      fail: token('--sv-fit-fail'), failBg: token('--sv-fit-fail-bg')
+    };
+  }
+  readSceneTheme();
+
   // 20 popular real-world vehicles (cm)
   // ow: opening width, oh: opening height, lUp: seats-up length, lDown: seats-down length,
   // w: interior width (between arches), h: interior ceiling height
@@ -494,7 +521,7 @@
 
     var baseRGB = opts.rgb || [186, 142, 98];
     var alpha = opts.alpha !== undefined ? opts.alpha : 0.94;
-    var edgeColor = opts.edge || 'rgba(255,255,255,0.28)';
+    var edgeColor = opts.edge || scene.line;
     var lineW = opts.lineWidth || 1.25;
 
     var renderList = [];
@@ -591,14 +618,14 @@
 
     ctx.beginPath();
     roundRect(ctx, bx, by, w, h, 999);
-    ctx.fillStyle = bg || 'rgba(12, 18, 28, 0.86)';
+    ctx.fillStyle = bg || scene.labelBg;
     ctx.fill();
     if (border) {
       ctx.strokeStyle = border;
       ctx.lineWidth = 1.2;
       ctx.stroke();
     }
-    ctx.fillStyle = fg || '#f1f5f9';
+    ctx.fillStyle = fg || scene.labelFg;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText(text, bx + w / 2, by + h / 2 + 0.5);
@@ -619,58 +646,22 @@
   // Scene Renderers: Floor Grid, Car Boot 3D, Doorway 3D
   // =========================================================================
   function getStatusPalette(status) {
-    if (status === 'ok') {
-      return {
-        glow: 'rgba(16, 185, 129, 0.22)',
-        wire: 'rgba(52, 211, 153, 0.85)',
-        wireSoft: 'rgba(52, 211, 153, 0.22)',
-        floor: 'rgba(16, 185, 129, 0.11)',
-        boxRGB: [56, 189, 138],
-        boxEdge: 'rgba(167, 243, 208, 0.85)',
-        badgeBg: 'rgba(6, 78, 59, 0.92)',
-        badgeFg: '#6ee7b7',
-        badgeBorder: 'rgba(52, 211, 153, 0.65)'
-      };
-    }
-    if (status === 'tight') {
-      return {
-        glow: 'rgba(245, 158, 11, 0.22)',
-        wire: 'rgba(251, 191, 36, 0.88)',
-        wireSoft: 'rgba(251, 191, 36, 0.22)',
-        floor: 'rgba(245, 158, 11, 0.11)',
-        boxRGB: [224, 156, 52],
-        boxEdge: 'rgba(254, 240, 138, 0.88)',
-        badgeBg: 'rgba(120, 53, 15, 0.92)',
-        badgeFg: '#fde68a',
-        badgeBorder: 'rgba(251, 191, 36, 0.65)'
-      };
-    }
+    var fg = status === 'ok' ? scene.pass : (status === 'tight' ? scene.tight : scene.fail);
+    var bg = status === 'ok' ? scene.passBg : (status === 'tight' ? scene.tightBg : scene.failBg);
     return {
-      glow: 'rgba(239, 68, 68, 0.24)',
-      wire: 'rgba(248, 113, 113, 0.85)',
-      wireSoft: 'rgba(248, 113, 113, 0.20)',
-      floor: 'rgba(239, 68, 68, 0.09)',
-      boxRGB: [158, 134, 112],
-      boxEdge: 'rgba(254, 202, 202, 0.72)',
-      badgeBg: 'rgba(127, 29, 29, 0.94)',
-      badgeFg: '#fecaca',
-      badgeBorder: 'rgba(248, 113, 113, 0.75)'
+      wire: scene.line,
+      wireSoft: scene.softLine,
+      floor: scene.body,
+      boxRGB: scene.accentRGB,
+      boxEdge: scene.accentEdge,
+      badgeBg: bg,
+      badgeFg: fg,
+      badgeBorder: fg
     };
   }
 
-  function drawStudioBackground(pal) {
-    var grad = ctx.createLinearGradient(0, 0, 0, ch);
-    grad.addColorStop(0, '#0a0f18');
-    grad.addColorStop(0.55, '#0f1724');
-    grad.addColorStop(1, '#090d14');
-    ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, cw, ch);
-
-    // Subtle verdict radial ambient glow
-    var rg = ctx.createRadialGradient(cw * 0.5, ch * 0.48, 12, cw * 0.5, ch * 0.48, Math.max(cw, ch) * 0.58);
-    rg.addColorStop(0, pal.glow);
-    rg.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = rg;
+  function drawStudioBackground() {
+    ctx.fillStyle = scene.bg;
     ctx.fillRect(0, 0, cw, ch);
   }
 
@@ -679,12 +670,12 @@
     for (var x = -extent; x <= extent; x += step) {
       var fade = 1 - Math.abs(x) / (extent + step);
       var a = (x === 0 ? 0.18 : 0.08) * fade;
-      drawLine3D([x, groundY, -extent], [x, groundY, extent], 'rgba(148, 163, 184, ' + a.toFixed(3) + ')', x === 0 ? 1.2 : 1);
+      drawLine3D([x, groundY, -extent], [x, groundY, extent], 'rgba(' + scene.gridRGB + ', ' + a.toFixed(3) + ')', x === 0 ? 1.2 : 1);
     }
     for (var z = -extent; z <= extent; z += step) {
       var fadeZ = 1 - Math.abs(z) / (extent + step);
       var az = (z === 0 ? 0.22 : 0.08) * fadeZ;
-      drawLine3D([-extent, groundY, z], [extent, groundY, z], 'rgba(148, 163, 184, ' + az.toFixed(3) + ')', z === 0 ? 1.4 : 1);
+      drawLine3D([-extent, groundY, z], [extent, groundY, z], 'rgba(' + scene.gridRGB + ', ' + az.toFixed(3) + ')', z === 0 ? 1.4 : 1);
     }
     ctx.restore();
   }
@@ -701,15 +692,15 @@
       outer.push([xOut, cy, cz]);
       inner.push([xIn, cy, cz]);
     }
-    drawPoly3D(inner, 'rgba(15, 23, 36, 0.72)', 'rgba(100, 116, 139, 0.3)', 1);
-    drawPoly3D(outer, 'rgba(18, 25, 38, 0.88)', 'rgba(148, 163, 184, 0.45)', 1.2);
+    drawPoly3D(inner, scene.bodySolid, scene.line, 1);
+    drawPoly3D(outer, scene.bodySolid, scene.line, 1.2);
     // Rim highlight
     var rim = [];
     for (var j = 0; j < segs; j++) {
       var a2 = (j / segs) * Math.PI * 2;
       rim.push([xOut + (xSide > 0 ? 0.6 : -0.6), groundY + radius + Math.sin(a2) * radius * 0.55, zCenter + Math.cos(a2) * radius * 0.55]);
     }
-    drawPoly3D(rim, 'rgba(51, 65, 85, 0.75)', 'rgba(203, 213, 225, 0.5)', 1);
+    drawPoly3D(rim, scene.bodySolid, scene.line, 1);
   }
 
   function drawCarSilhouette(car, groundY, W, H, Ldown, pal) {
@@ -729,7 +720,7 @@
     drawPoly3D(
       [[-hw * 1.06, groundY + 0.5, zRear + 12], [hw * 1.06, groundY + 0.5, zRear + 12],
        [hw * 1.06, groundY + 0.5, zHood - 12], [-hw * 1.06, groundY + 0.5, zHood - 12]],
-      'rgba(0, 0, 0, 0.46)', null, 0
+      scene.shadow, null, 0
     );
 
     // 4 wheels
@@ -740,15 +731,15 @@
     drawWheel(-hw + 4, groundY, frontAxleZ, wheelR, 18);
     drawWheel(hw - 4, groundY, frontAxleZ, wheelR, 18);
 
-    var glassFill = 'rgba(30, 41, 59, 0.24)';
-    var bodyFill  = 'rgba(30, 41, 59, 0.34)';
-    var contour   = 'rgba(148, 163, 184, 0.34)';
-    var brightEdge = 'rgba(203, 213, 225, 0.48)';
+    var glassFill = scene.glass;
+    var bodyFill  = scene.body;
+    var contour   = scene.line;
+    var brightEdge = scene.line;
 
     // Rear bumper
     drawPoly3D(
       [[-hw, sillY - 24, zRear], [hw, sillY - 24, zRear], [hw, sillY, zRear], [-hw, sillY, zRear]],
-      'rgba(24, 33, 47, 0.65)', contour, 1.2
+      scene.bodySolid, contour, 1.2
     );
 
     // Side panels (left and right)
@@ -782,7 +773,7 @@
     // Hood & Front fascia
     drawPoly3D(
       [[-hw, beltY, zFrontCab], [hw, beltY, zFrontCab], [hw * 0.94, hoodY, zHood], [-hw * 0.94, hoodY, zHood]],
-      'rgba(30, 41, 59, 0.42)', contour, 1.1
+      scene.bodySolid, contour, 1.1
     );
 
     // Roofline & Windshield
@@ -790,11 +781,11 @@
     var windTopZ = zFrontCab + (car.body === 'van' ? 20 : 48);
     drawPoly3D(
       [[-roofW, roofY, windTopZ], [roofW, roofY, windTopZ], [hw * 0.94, beltY, zFrontCab], [-hw * 0.94, beltY, zFrontCab]],
-      'rgba(56, 189, 248, 0.08)', brightEdge, 1.1
+      scene.glass, brightEdge, 1.1
     );
     drawPoly3D(
       [[-roofW, roofY, roofRearZ2], [roofW, roofY, roofRearZ2], [roofW, roofY, windTopZ], [-roofW, roofY, windTopZ]],
-      'rgba(30, 41, 59, 0.30)', contour, 1.1
+      scene.body, contour, 1.1
     );
 
     // Glowing LED Taillights (left & right)
@@ -819,7 +810,7 @@
       var tipZ = Math.sin(ang) * gateH;
       drawPoly3D(
         [[-owHalf, 0, 2], [owHalf, 0, 2], [owHalf, tipY, 2 + tipZ], [-owHalf, tipY, 2 + tipZ]],
-        'rgba(30, 41, 59, 0.65)', brightEdge, 1.5
+        scene.bodySolid, brightEdge, 1.5
       );
     } else if (car.body === 'van') {
       // Double van barn doors swinging out left & right
@@ -831,7 +822,7 @@
         var dz = Math.sin(doorAng) * panelW;
         drawPoly3D(
           [[hx, 0, 2], [hx + dx, 0, 2 + dz], [hx + dx, anim.curOH + 4, 2 + dz], [hx, anim.curOH + 4, 2]],
-          'rgba(30, 41, 59, 0.45)', brightEdge, 1.3
+          scene.body, brightEdge, 1.3
         );
       });
     } else {
@@ -846,7 +837,7 @@
       // Tailgate panel
       drawPoly3D(
         [[-owHalf, hingeY, hingeZ], [owHalf, hingeY, hingeZ], [owHalf * 0.96, tipY2, tipZ2], [-owHalf * 0.96, tipY2, tipZ2]],
-        'rgba(30, 41, 59, 0.44)', brightEdge, 1.4
+        scene.body, brightEdge, 1.4
       );
       // Rear window glass inside tailgate
       if (car.body !== 'sedan') {
@@ -854,14 +845,14 @@
         var g1 = lerpPt([owHalf * 0.84, hingeY, hingeZ],  [owHalf * 0.84, tipY2, tipZ2],  0.12);
         var g2 = lerpPt([owHalf * 0.84, hingeY, hingeZ],  [owHalf * 0.84, tipY2, tipZ2],  0.56);
         var g3 = lerpPt([-owHalf * 0.84, hingeY, hingeZ], [-owHalf * 0.84, tipY2, tipZ2], 0.56);
-        drawPoly3D([g0, g1, g2, g3], 'rgba(56, 189, 248, 0.14)', 'rgba(148, 163, 184, 0.4)', 1);
+        drawPoly3D([g0, g1, g2, g3], scene.glass, scene.line, 1);
       }
       // Hydraulic struts when opening
       if (openFrac > 0.08) {
         [-1, 1].forEach(function (side) {
           var anchorCar = [side * (owHalf - 4), hingeY * 0.62, 0];
           var anchorGate = lerpPt([side * (owHalf - 4), hingeY, hingeZ], [side * (owHalf - 4), tipY2, tipZ2], 0.46);
-          drawLine3D(anchorCar, anchorGate, 'rgba(148, 163, 184, 0.72)', 2);
+          drawLine3D(anchorCar, anchorGate, scene.line, 2);
         });
       }
     }
@@ -889,17 +880,17 @@
       [hw, topY, topZ - thick], [-hw, topY, topZ - thick]
     ];
 
-    var seatFill = seatFold > 0.5 ? 'rgba(51, 65, 85, 0.55)' : 'rgba(71, 85, 105, 0.75)';
-    var seatStroke = seatFold > 0.5 ? 'rgba(148, 163, 184, 0.42)' : 'rgba(203, 213, 225, 0.72)';
+    var seatFill = seatFold > 0.5 ? scene.body : scene.bodySolid;
+    var seatStroke = seatFold > 0.5 ? scene.line : scene.line;
 
-    drawPoly3D(ptsBack, 'rgba(30, 41, 59, 0.65)', seatStroke, 1);
+    drawPoly3D(ptsBack, scene.bodySolid, seatStroke, 1);
     drawPoly3D(ptsFront, seatFill, seatStroke, 1.3);
     // Top rim of backrest
-    drawPoly3D([ptsFront[3], ptsFront[2], ptsBack[2], ptsBack[3]], 'rgba(100, 116, 139, 0.6)', seatStroke, 1);
+    drawPoly3D([ptsFront[3], ptsFront[2], ptsBack[2], ptsBack[3]], scene.bodySolid, seatStroke, 1);
 
     // 60/40 split seam
     var splitX = -hw * 0.2;
-    drawLine3D([splitX, 0, zHinge + 0.5], [splitX, topY, topZ + 0.5], 'rgba(15, 23, 42, 0.75)', 1.4);
+    drawLine3D([splitX, 0, zHinge + 0.5], [splitX, topY, topZ + 0.5], scene.line, 1.4);
 
     // Two headrests on top when seats are upright/folding
     if (seatFold < 0.85) {
@@ -909,7 +900,7 @@
         var hz1 = topZ + Math.sin(ang) * hrH;
         drawPoly3D(
           [[hx - hrW, topY, topZ], [hx + hrW, topY, topZ], [hx + hrW, hy1, hz1], [hx - hrW, hy1, hz1]],
-          'rgba(51, 65, 85, 0.85)', 'rgba(148, 163, 184, 0.65)', 1.1
+          scene.bodySolid, scene.line, 1.1
         );
       });
     }
@@ -986,9 +977,9 @@
 
     // 5. RED COLLISION / PROTRUSION HIGHLIGHT when it won't fit (and slid in)
     if (v.status === 'no' && anim.slide > 0.65) {
-      var pulse = 0.55 + 0.35 * Math.sin(anim.time * 5.2);
+      var pulse = 0.75;
       var redRGB = [239, 68, 68];
-      var redEdge = 'rgba(254, 202, 202, ' + (0.65 + pulse * 0.3).toFixed(2) + ')';
+      var redEdge = scene.fail;
 
       // Rear length protrusion (z > 0)
       if (boxZMax > 0.5) {
@@ -999,7 +990,7 @@
         drawPoly3D(
           [[Math.max(-how, boxXMin), 0, 0.8], [Math.min(how, boxXMax), 0, 0.8],
            [Math.min(how, boxXMax), Math.min(OH, boxYMax), 0.8], [Math.max(-how, boxXMin), Math.min(OH, boxYMax), 0.8]],
-          'rgba(239, 68, 68, ' + (0.28 * pulse).toFixed(2) + ')', 'rgba(248, 113, 113, 0.95)', 2.4
+          'rgba(239, 68, 68, ' + (0.28 * pulse).toFixed(2) + ')', scene.fail, 2.4
         );
         drawCallout3D(0, boxYMax + 14, boxZMax * 0.5, '+' + fmtUnit(boxZMax) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
       }
@@ -1029,15 +1020,15 @@
     // 6. Clean 3D Dimension Callouts
     // Boot usable length along side floor (hide on narrow viewports to prevent overlap with cargo pill)
     var dimX = hw + 18;
-    drawLine3D([dimX, 0, 0], [dimX, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
-    drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], 'rgba(148, 163, 184, 0.55)', 1.2);
-    drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], 'rgba(148, 163, 184, 0.55)', 1.2);
+    drawLine3D([dimX, 0, 0], [dimX, 0, -L], scene.line, 1.2);
+    drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], scene.line, 1.2);
+    drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], scene.line, 1.2);
     if (cw >= 420) {
-      drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+      drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), scene.labelBg, scene.labelFg, scene.line);
     }
 
     // Opening width badge at top of rear frame
-    drawCallout3D(0, OH + 16, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), 'rgba(15, 23, 42, 0.82)', '#cbd5e1', 'rgba(148, 163, 184, 0.38)');
+    drawCallout3D(0, OH + 16, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), scene.labelBg, scene.labelFg, scene.line);
 
     // Cargo box label
     if (v.status !== 'no' || anim.slide <= 0.65) {
@@ -1062,10 +1053,10 @@
     drawFloorGrid(0, 320, 40);
 
     // 1. 3D Wall with Doorway Cutout (Left, Right, Lintel)
-    var wallRGB = [78, 92, 114];
-    drawShadedBox(-wallW * 0.5, -hdw, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
-    drawShadedBox(hdw, wallW * 0.5, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
-    drawShadedBox(-hdw, hdw, dh, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: 'rgba(148,163,184,0.4)' });
+    var wallRGB = scene.dark ? [110,114,122] : [165,162,154];
+    drawShadedBox(-wallW * 0.5, -hdw, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: scene.line });
+    drawShadedBox(hdw, wallW * 0.5, 0, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: scene.line });
+    drawShadedBox(-hdw, hdw, dh, wallH, -wallT * 0.5, wallT * 0.5, { rgb: wallRGB, alpha: 0.72, edge: scene.line });
 
     // Glowing doorway clearance aperture frame
     drawLine3D([-hdw, 0, wallT * 0.55], [hdw, 0, wallT * 0.55], pal.wire, 2);
@@ -1081,7 +1072,7 @@
     var dz = -Math.sin(openAng) * dw;
     drawPoly3D(
       [[hx, 0, hz], [hx + dx, 0, hz + dz], [hx + dx, dh - 2, hz + dz], [hx, dh - 2, hz]],
-      'rgba(51, 65, 85, 0.52)', 'rgba(203, 213, 225, 0.58)', 1.4
+      scene.body, scene.line, 1.4
     );
     // Door handle dot
     var hPos = lerpPt([hx, dh * 0.48, hz], [hx + dx, dh * 0.48, hz + dz], 0.88);
@@ -1103,9 +1094,9 @@
 
     // 3. Red collision highlight if box exceeds doorway width or height
     if (v.status === 'no' && anim.slide > 0.6) {
-      var pulse = 0.55 + 0.35 * Math.sin(anim.time * 5.2);
+      var pulse = 0.75;
       var redRGB = [239, 68, 68];
-      var redEdge = 'rgba(254, 202, 202, 0.9)';
+      var redEdge = scene.fail;
       if (bx > dw + 0.3) {
         drawShadedBox(hdw, boxXMax + 0.5, boxYMin, boxYMax, boxZMin, boxZMax, {
           rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
@@ -1124,7 +1115,7 @@
     }
 
     // 4. Dimension Callouts
-    drawCallout3D(0, dh + 18, wallT * 0.6, 'Door ' + fmtShort(dw) + ' × ' + fmtShort(dh), 'rgba(15, 23, 42, 0.86)', '#e2e8f0', 'rgba(148, 163, 184, 0.45)');
+    drawCallout3D(0, dh + 18, wallT * 0.6, 'Door ' + fmtShort(dw) + ' × ' + fmtShort(dh), scene.labelBg, scene.labelFg, scene.line);
     drawCallout3D(0, boxYMax + 12, boxZMax,
       fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
       pal.badgeBg, pal.badgeFg, pal.badgeBorder);
@@ -1133,17 +1124,25 @@
   // =========================================================================
   // Animation Loop (60fps smooth spring lerp)
   // =========================================================================
+  var framePending = false;
+  function requestScene() {
+    if (!ctx || framePending) return;
+    framePending = true;
+    window.requestAnimationFrame(tick);
+  }
   var lastTs = 0;
   function tick(ts) {
     var dt = lastTs ? Math.min((ts - lastTs) / 1000, 0.05) : 0.016;
     lastTs = ts;
-    anim.time += dt;
+    framePending = false;
+    var reduced = motionPreference.matches;
+    anim.time = 0;
 
-    var k = 1 - Math.exp(-9.5 * dt);
-    var kSlow = 1 - Math.exp(-6.5 * dt);
+    var k = reduced ? 1 : 1 - Math.exp(-9.5 * dt);
+    var kSlow = reduced ? 1 : 1 - Math.exp(-6.5 * dt);
 
     // Inertial orbit damping
-    if (!dragging) {
+    if (!dragging && !reduced) {
       anim.targetYaw += anim.velYaw;
       anim.targetPitch = clamp(anim.targetPitch + anim.velPitch, 0.06, 1.38);
       anim.velYaw *= Math.pow(0.88, dt * 60);
@@ -1179,7 +1178,7 @@
       else renderDoorScene();
     }
 
-    window.requestAnimationFrame(tick);
+    if (!motionPreference.matches) requestScene();
   }
 
   // =========================================================================
@@ -1375,6 +1374,7 @@
   // UI Binding & Synchronization
   // =========================================================================
   function updateUI() {
+    requestScene();
     var sharedBanner = document.getElementById('sim-shared-item');
     if (sharedBanner) {
       sharedBanner.hidden = !sharedItem;
@@ -1549,6 +1549,7 @@
     canvas.width = Math.floor(cw * dpr);
     canvas.height = Math.floor(ch * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    requestScene();
   }
 
   function initPointerControls() {
@@ -1570,6 +1571,7 @@
       anim.targetPitch = clamp(anim.targetPitch + dy * 0.0065, 0.06, 1.38);
       anim.velYaw = -dx * 0.0022;
       anim.velPitch = dy * 0.0016;
+      requestScene();
     });
     var endDrag = function () { dragging = false; };
     canvas.addEventListener('pointerup', endDrag);
@@ -1578,6 +1580,7 @@
     canvas.addEventListener('wheel', function (e) {
       e.preventDefault();
       anim.targetDist = clamp(anim.targetDist + e.deltaY * 0.45, 240, 740);
+      requestScene();
     }, { passive: false });
   }
 
@@ -1756,7 +1759,11 @@
 
     // Camera preset buttons
     document.querySelectorAll('[data-cam-view]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.camView === 'iso'));
       btn.addEventListener('click', function () {
+        document.querySelectorAll('[data-cam-view]').forEach(function (camera) {
+          camera.setAttribute('aria-pressed', String(camera === btn));
+        });
         var v = btn.dataset.camView;
         if (v === 'iso')  { anim.targetYaw = state.mode === 'boot' ? -0.62 : 0.45; anim.targetPitch = 0.34; }
         if (v === 'rear') { anim.targetYaw = 0.0; anim.targetPitch = 0.14; }
@@ -2040,6 +2047,30 @@
     updateUI();
     resizeCanvas();
     initPointerControls();
+    var stage = canvas.parentElement;
+    var cameraGroup = stage.querySelector('.sim-cam-group');
+    var bottom = stage.querySelector('.sim-hud-bottom');
+    var actions = stage.querySelector('.sim-stage-actions');
+    if (bottom && cameraGroup && actions) {
+      bottom.prepend(cameraGroup);
+      var popover = document.createElement('details');
+      popover.className = 'sim-actions-popover';
+      var trigger = document.createElement('summary');
+      trigger.textContent = 'Cargo';
+      popover.appendChild(trigger);
+      popover.appendChild(actions);
+      bottom.appendChild(popover);
+      document.addEventListener('click', function (event) {
+        if (!popover.contains(event.target)) popover.open = false;
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && popover.open) { popover.open = false; trigger.focus(); }
+      });
+    }
+    canvas.closest('.sim-shell').addEventListener('click', requestScene);
+    new MutationObserver(function () { readSceneTheme(); requestScene(); })
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    motionPreference.addEventListener('change', requestScene);
 
     // Start with immediate crisp dimensions (no initial jump)
     var car = getCar();
@@ -2089,7 +2120,7 @@
     };
 
     window.addEventListener('resize', resizeCanvas);
-    window.requestAnimationFrame(tick);
+    requestScene();
   }
 
   if (document.readyState === 'loading') {

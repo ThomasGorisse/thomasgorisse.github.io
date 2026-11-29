@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-brand="willitfit" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,8 +13,6 @@
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
-  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0a0e14" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
@@ -55,62 +53,7 @@
   }
   </script>
   <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f4ef;
-      --surface: #ffffff;
-      --surface-glass: rgba(255, 255, 255, 0.84);
-      --card: #efece6;
-      --text: #111418;
-      --muted: #525d69;
-      --outline: #dcd8cf;
-      --outline-strong: #c8c2b7;
-      --primary: #f2641f;
-      --primary-hover: #df5411;
-      --primary-ink: #ffffff;
-      --teal: #00696f;
-      --teal-soft: #dff2f3;
-      --ok: #047857;
-      --ok-bg: #ecfdf5;
-      --ok-border: #6ee7b7;
-      --warn: #b45309;
-      --warn-bg: #fffbeb;
-      --warn-border: #fcd34d;
-      --no: #b91c1c;
-      --no-bg: #fef2f2;
-      --no-border: #fca5a5;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 12px 32px -12px rgba(15, 23, 42, 0.14);
-      --sans: 'Inter', 'Google Sans Text', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0a0e14;
-        --surface: #121822;
-        --surface-glass: rgba(18, 24, 34, 0.84);
-        --card: #192230;
-        --text: #eef2f7;
-        --muted: #93a3b8;
-        --outline: #253142;
-        --outline-strong: #36465d;
-        --primary: #ff7633;
-        --primary-hover: #ff894f;
-        --primary-ink: #1a0900;
-        --teal: #5eead4;
-        --teal-soft: rgba(20, 184, 166, 0.16);
-        --ok: #34d399;
-        --ok-bg: rgba(16, 185, 129, 0.14);
-        --ok-border: rgba(52, 211, 153, 0.42);
-        --warn: #fbbf24;
-        --warn-bg: rgba(245, 158, 11, 0.14);
-        --warn-border: rgba(251, 191, 36, 0.42);
-        --no: #f87171;
-        --no-bg: rgba(239, 68, 68, 0.15);
-        --no-border: rgba(248, 113, 113, 0.45);
-        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-        --shadow-md: 0 18px 44px -14px rgba(0, 0, 0, 0.58);
-      }
-    }
+
     *, *::before, *::after { box-sizing: border-box; }
     [hidden] { display: none !important; }
     html { scroll-behavior: smooth; overflow-x: clip; }
@@ -300,7 +243,7 @@
       height: 350px;
       border-radius: 20px;
       overflow: hidden;
-      background: #0a0f18;
+      background: var(--sv-stage-bg);
       border: 1px solid rgba(148, 163, 184, 0.24);
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 36px -14px rgba(0, 0, 0, 0.55);
       touch-action: none;
@@ -815,25 +758,35 @@
       .sim-drag-hint { display: none; }
     }
   </style>
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="stylesheet" href="/willitfit/boot3d.css">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-        <a href="/" style="font-weight:700;font-size:.86rem;color:var(--muted);text-decoration:none;">← Thomas Gorisse</a>
-        <span style="color:var(--muted);opacity:.45">/</span>
-        <a class="brand" href="/willitfit/"><img src="/willitfit/icon-192.png" alt="">Will It Fit</a>
-      </div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        <a href="/arcamera/dragon/" class="nav-pill">AR Dragon</a>
-        <a href="https://sceneview.github.io/" class="nav-pill">SceneView</a>
-        <div class="unit-toggle" role="group" aria-label="Units">
-          <button type="button" id="u-cm" aria-pressed="true">cm</button>
-          <button type="button" id="u-in" aria-pressed="false">in</button>
-        </div>
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
+        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+          <a href="https://sceneview.dev/">SceneView</a>
+          <a href="/arcamera/">3D AR Viewer</a>
+          <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
       </div>
     </header>
 
+    <div class="eco-page-tools"><a href="/">Thomas Gorisse</a><a href="/arcamera/dragon/">AR Dragon</a><div class="unit-toggle" role="group" aria-label="Units"><button type="button" id="u-cm" aria-pressed="true">cm</button><button type="button" id="u-in" aria-pressed="false">in</button></div></div>
     <div class="hero-head">
       <div>
         <span class="hero-badge">Live Interactive 3D Simulator · 60fps · Offline</span>
@@ -980,8 +933,8 @@
     <!-- ANDROID REAL 3D FILAMENT + AR TAPE MEASURE SHOWCASE                 -->
     <!-- =================================================================== -->
     <section class="panel" style="margin-bottom:24px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:center;">
-      <div style="position:relative;border-radius:20px;overflow:hidden;background:#0a0d12;border:1px solid var(--outline);aspect-ratio:9/15.5;max-height:390px;max-width:232px;margin:0 auto;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.34);">
-        <video src="/willitfit/willitfit-3d-demo.mp4" poster="/willitfit/og-willitfit.png" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+      <div style="position:relative;border-radius:20px;overflow:hidden;background:#0a0d12;border:1px solid var(--outline);aspect-ratio:9/15.5;max-height:390px;max-width:232px;margin:0 auto;width:100%;box-shadow:none;">
+        <video src="/willitfit/willitfit-3d-demo.mp4" poster="/willitfit/og-willitfit.png" data-eco-autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
         <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,0.82);border:1px solid rgba(255,255,255,0.18);color:#86efac;font:700 0.72rem/1 system-ui,sans-serif;backdrop-filter:blur(8px);">● Real 3D Filament · On-Device</div>
       </div>
       <div>

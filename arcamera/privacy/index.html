@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-brand="armv" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,20 +8,7 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/privacy/" />
   <style>
-    :root {
-      --bg: #ffffff; --surface: #f6f8fc; --border: #e4e9f2;
-      --text: #1c2536; --text-2: #4a5670; --muted: #7b879e;
-      --accent: #2f6fe0; --accent-soft: #eaf1fd;
-      --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      --radius: 12px;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1120; --surface: #131c2e; --border: rgba(255,255,255,0.09);
-        --text: #e6ecf7; --text-2: #a9b6ce; --muted: #6f7d97;
-        --accent: #5c94f5; --accent-soft: rgba(92,148,245,0.12);
-      }
-    }
+
     * , *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: var(--sans); background: var(--bg); color: var(--text);
@@ -59,15 +46,38 @@
   </style>
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
+  <meta name="theme-color" content="#0D0E12">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="masthead">
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/arcamera/" aria-label="3D AR Viewer home">
+        <img src="/arcamera/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">3D AR Viewer</span><span class="eco-subtitle">Spatial studio</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+          <a href="https://sceneview.dev/">SceneView</a>
+          <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+          <a href="/willitfit/">Will It Fit</a>
+            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="policy-heading">
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
       <p class="updated">Last updated: November 19, 2026</p>
-    </header>
+    </div>
 
     <div class="callout accent tldr">
       <strong>The short version</strong>
