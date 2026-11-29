@@ -220,7 +220,7 @@ function Actions({ productId }: { productId: ProductId }) {
           href={p.secondaryCta.href}
           {...ext(p.secondaryCta.href)}
           className={base}
-          style={{ backgroundColor: theme.surfaceHigh, border: `1px solid ${theme.border}`, color: theme.text }}
+          style={{ backgroundColor: theme.surface, border: `1.5px solid ${theme.borderStrong}`, color: theme.text }}
         >
           <span className="truncate sm:hidden">{p.secondaryCta.short}</span>
           <span className="hidden sm:inline">{p.secondaryCta.label}</span>
@@ -230,7 +230,7 @@ function Actions({ productId }: { productId: ProductId }) {
       <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4 lg:grid-cols-2">
         {p.specs.map((s) => (
           <div key={s.label} className="min-w-0">
-            <dt className="text-[11px] uppercase tracking-[0.12em]" style={{ color: theme.textMuted }}>
+            <dt className="text-xs font-medium uppercase tracking-[0.1em]" style={{ color: theme.textMuted }}>
               {s.label}
             </dt>
             <dd className="font-mono-tech m-0 mt-0.5 truncate text-[13px] font-medium" style={{ color: theme.text }}>

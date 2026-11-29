@@ -1,7 +1,8 @@
 import { Component, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { Canvas, useFrame, useLoader, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
 import * as THREE from 'three';
+import { GroundedSkybox } from 'three/examples/jsm/objects/GroundedSkybox.js';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import { PRODUCTS, type CameraAngle, type ProductId } from '../data/products';
 
@@ -36,7 +37,22 @@ const DEG = Math.PI / 180;
 const FOV = 32;
 
 /** Real-scale model (metres), pivot on the floor, centred on X/Z. */
-function Product({ url, yaw, drop, onBounds }: { url: string; yaw: number; drop?: string; onBounds: (b: Bounds) => void }) {
+function Product({
+  url,
+  yaw,
+  drop,
+  lift = 0,
+  metalRoughness = 1,
+  onBounds,
+}: {
+  url: string;
+  yaw: number;
+  drop?: string;
+  /** Height of the surface the model rests on. */
+  lift?: number;
+  metalRoughness?: number;
+  onBounds: (b: Bounds) => void;
+}) {
   const gltf = useGLTF(url, false, true);
   const scene = useMemo(() => {
     const root = gltf.scene.clone(true);
@@ -54,12 +70,18 @@ function Product({ url, yaw, drop, onBounds }: { url: string; yaw: number; drop?
     root.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(root);
     const center = box.getCenter(new THREE.Vector3());
-    root.position.set(-center.x, -box.min.y, -center.z);
+    root.position.set(-center.x, lift - box.min.y, -center.z);
     root.traverse((o) => {
       const m = o as THREE.Mesh;
       if (m.isMesh) {
         const mat = m.material as THREE.MeshStandardMaterial;
         if (mat && 'envMapIntensity' in mat) mat.envMapIntensity = 1;
+        if (mat && metalRoughness !== 1 && (mat.metalness ?? 0) > 0.3) {
+          // Clone so the cached GLTF keeps its own values.
+          const own = mat.clone();
+          own.roughness = Math.min(1, Math.max(own.roughness, 0.35) * metalRoughness);
+          m.material = own;
+        }
         // Sharp, moiré-free textures at grazing angles (slatted doors, leather grain).
         for (const key of ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap'] as const) {
           const t = mat?.[key] as THREE.Texture | null | undefined;
@@ -68,7 +90,7 @@ function Product({ url, yaw, drop, onBounds }: { url: string; yaw: number; drop?
       }
     });
     return root;
-  }, [gltf.scene, yaw, drop]);
+  }, [gltf.scene, yaw, drop, lift, metalRoughness]);
 
   useLayoutEffect(() => {
     scene.updateMatrixWorld(true);
@@ -104,7 +126,7 @@ function KeyLight({ bounds, intensity }: { bounds: Bounds; intensity: number }) 
  * Soft contact shadow drawn from the footprint: a tight dark core plus a wide penumbra.
  * Deterministic and cheap, and it reads on any HDRI floor.
  */
-function FootprintShadow({ bounds, opacity, round }: { bounds: Bounds; opacity: number; round: number }) {
+function FootprintShadow({ bounds, opacity, round, base = 0 }: { bounds: Bounds; opacity: number; round: number; base?: number }) {
   const span = 1.9;
   const texture = useMemo(() => {
     const W = 512;
@@ -131,7 +153,7 @@ function FootprintShadow({ bounds, opacity, round }: { bounds: Bounds; opacity: 
     const h = Math.max(bounds.size.y, 1e-3);
     const dot = Math.max(2, W * 0.012);
     for (const p of bounds.points) {
-      const k = 1 - p.y / (h * 0.45);
+      const k = 1 - (p.y - base) / (h * 0.45);
       if (k <= 0) continue;
       cc.fillStyle = `rgba(255,255,255,${(k * k * 0.35).toFixed(3)})`;
       cc.beginPath();
@@ -150,10 +172,43 @@ function FootprintShadow({ bounds, opacity, round }: { bounds: Bounds; opacity: 
   useEffect(() => () => texture.dispose(), [texture]);
   const size = Math.max(bounds.size.x, bounds.size.z) * span;
   return (
-    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[bounds.center.x, 0.0008, bounds.center.z]} renderOrder={1}>
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[bounds.center.x, base + 0.0008, bounds.center.z]} renderOrder={1}>
       <planeGeometry args={[size, size]} />
       <meshBasicMaterial color="#000000" alphaMap={texture} transparent opacity={opacity} depthWrite={false} toneMapped={false} />
     </mesh>
+  );
+}
+
+/**
+ * The real HDRI projected on a ground disc, so the floor recedes with the same perspective
+ * as the object standing on it. The JPG is already tonemapped: no tonemapping on top.
+ */
+function GroundedBackground({ url, height, radius, rotation, intensity }: { url: string; height: number; radius: number; rotation: number; intensity: number }) {
+  const tex = useLoader(THREE.TextureLoader, url);
+  const sky = useMemo(() => {
+    tex.mapping = THREE.EquirectangularReflectionMapping;
+    tex.colorSpace = THREE.SRGBColorSpace;
+    tex.anisotropy = 8;
+    const s = new GroundedSkybox(tex, height, radius, 96);
+    s.position.y = height - 0.01;
+    s.rotation.y = rotation;
+    const m = s.material as THREE.MeshBasicMaterial;
+    m.toneMapped = false;
+    m.color.setScalar(intensity);
+    return s;
+  }, [tex, height, radius, rotation, intensity]);
+  useEffect(() => () => sky.geometry.dispose(), [sky]);
+  return <primitive object={sky} />;
+}
+
+/** A piece of furniture under the product (side table), with its own shadow on the floor. */
+function Support({ url, opacity }: { url: string; opacity: number }) {
+  const [b, setB] = useState<Bounds | null>(null);
+  return (
+    <>
+      <Product url={url} yaw={0} onBounds={setB} />
+      {b && <FootprintShadow bounds={b} opacity={opacity} round={0.5} />}
+    </>
   );
 }
 
@@ -168,9 +223,12 @@ function Dimensions({ size, color }: { size: THREE.Vector3; color: string }) {
   const seg = (a: [number, number, number], b: [number, number, number], k: string) => (
     <Line key={k} points={[a, b]} color={color} lineWidth={2} />
   );
-  const label = (pos: [number, number, number], text: string) => (
-    <Html position={pos} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
-      <span className="dim-pill">{text}</span>
+  // Labels sit beside their line, never on it: `shift` moves the pill off the anchor point.
+  const label = (pos: [number, number, number], text: string, shift: string) => (
+    <Html position={pos} zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
+      <span className="dim-pill" style={{ display: 'block', transform: shift, whiteSpace: 'nowrap' }}>
+        {text}
+      </span>
     </Html>
   );
   return (
@@ -184,9 +242,9 @@ function Dimensions({ size, color }: { size: THREE.Vector3; color: string }) {
       {seg([-hw - gap, 0, hd], [-hw - gap, size.y, hd], 'h')}
       {seg([-hw - gap - tick, size.y, hd], [-hw - gap + tick, size.y, hd], 'h1')}
       {seg([-hw - gap - tick, 0, hd], [-hw - gap + tick, 0, hd], 'h2')}
-      {label([0, y, hd + gap], cm(size.x))}
-      {label([hw + gap, y, 0], cm(size.z))}
-      {label([-hw - gap, size.y / 2, hd], cm(size.y))}
+      {label([0, y, hd + gap], cm(size.x), 'translate(-50%, 8px)')}
+      {label([hw + gap, y, hd], cm(size.z), 'translate(-30%, 12px)')}
+      {label([-hw - gap, size.y, hd], cm(size.y), 'translate(-50%, calc(-100% - 10px))')}
     </group>
   );
 }
@@ -238,7 +296,8 @@ function CameraRig({
     const safe = { x: 0.8, yMin: -1 + (2 * 76) / Math.max(size.height, 200) + 0.05, yMax: 0.8 };
     const fitAt = (az: number, el: number) => {
       let target = bounds.center.clone();
-      let dist = bounds.radius * 3;
+      // Start far enough that no framing point (e.g. the table edge) sits behind the camera.
+      let dist = Math.max(bounds.radius, ...corners.map((c) => c.distanceTo(bounds.center))) * 3;
       const dir = dirFor(az, el);
       const p = new THREE.Vector3();
       for (let i = 0; i < 6; i++) {
@@ -371,6 +430,10 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
       elevation: num('el', st.elevation),
       yaw: num('yaw', st.yaw),
       keyLight: num('key', st.keyLight),
+      groundHeight: num('gh', st.groundHeight),
+      groundRadius: num('gr', st.groundRadius),
+      bgIntensity: num('bgi', st.bgIntensity),
+      metalRoughness: num('mr', st.metalRoughness ?? 1),
     };
   }, [qa, product.stage]);
   const [bounds, setBounds] = useState<Bounds | null>(null);
@@ -383,16 +446,26 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
   // Will It Fit draws dimension lines around the object: keep them inside the frame too.
   const onBounds = useCallback(
     (b: Bounds) => {
+      const top = product.stage.support?.top;
+      if (top !== undefined) {
+        // Keep the front edge of the table top in frame: the camera rests on something real.
+        const pad = [
+          [-0.13, top, 0.13], [0.13, top, 0.13], [-0.13, top, -0.08], [0.13, top, -0.08],
+        ].map(([x, y, z]) => new THREE.Vector3(x, y, z));
+        return setBounds({ ...b, pad });
+      }
       if (productId !== 'willitfit') return setBounds(b);
       const gap = Math.max(0.06, b.size.y * 0.12) + 0.08;
       const hw = b.size.x / 2 + gap;
       const hd = b.size.z / 2 + gap;
       const extra = [
         [-hw, 0, -hd], [hw, 0, -hd], [-hw, 0, hd], [hw, 0, hd], [-hw, b.size.y, b.size.z / 2],
+        // Pills sit just outside their lines (below the floor lines, above the height line).
+        [0, 0, hd + 0.3], [hw, 0, b.size.z / 2 + 0.35], [-hw, b.size.y + 0.25, b.size.z / 2],
       ].map(([x, y, z]) => new THREE.Vector3(b.center.x + x, y, b.center.z + z));
       setBounds({ ...b, pad: extra });
     },
-    [productId],
+    [productId, product.stage.support?.top],
   );
 
   useEffect(() => {
@@ -420,16 +493,35 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
           <Suspense fallback={null}>
             <Environment
               files={stage.hdri}
-              background
-              backgroundBlurriness={stage.blur}
-              backgroundIntensity={stage.bgIntensity}
+              background={false}
               environmentIntensity={stage.envIntensity}
-              backgroundRotation={[0, stage.envRotation, 0]}
               environmentRotation={[0, stage.envRotation, 0]}
             />
-            <Product url={stage.model} yaw={stage.yaw} drop={productId === 'armv' ? 'strap' : undefined} onBounds={onBounds} />
+            <GroundedBackground
+              url={stage.bg}
+              height={stage.groundHeight}
+              radius={stage.groundRadius}
+              rotation={stage.envRotation}
+              intensity={stage.bgIntensity}
+            />
+            {stage.support && <Support url={stage.support.model} opacity={stage.shadowOpacity * 0.8} />}
+            <Product
+              url={stage.model}
+              yaw={stage.yaw}
+              drop={productId === 'armv' ? 'strap' : undefined}
+              lift={stage.support?.top ?? 0}
+              metalRoughness={stage.metalRoughness}
+              onBounds={onBounds}
+            />
             {bounds && <KeyLight bounds={bounds} intensity={stage.keyLight} />}
-            {bounds && <FootprintShadow bounds={bounds} opacity={stage.shadowOpacity} round={productId === 'willitfit' ? 0.2 : 0.5} />}
+            {bounds && (
+              <FootprintShadow
+                bounds={bounds}
+                base={stage.support?.top ?? 0}
+                opacity={stage.shadowOpacity}
+                round={productId === 'willitfit' ? 0.2 : 0.5}
+              />
+            )}
             {bounds && productId === 'willitfit' && <Dimensions size={bounds.size} color={theme.accent} />}
           </Suspense>
           <CameraRig

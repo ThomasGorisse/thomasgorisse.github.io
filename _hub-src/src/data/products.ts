@@ -22,6 +22,15 @@ export interface StageSpec {
   shadowOpacity: number;
   /** Intensity of the shadow-casting key light added on top of the HDRI. */
   keyLight: number;
+  /** Tonemapped JPG of the same HDRI, projected on a ground (GroundedSkybox). */
+  bg: string;
+  /** Height of the HDRI camera above its floor, metres, and radius of the projected dome. */
+  groundHeight: number;
+  groundRadius: number;
+  /** Multiplier on the roughness of metallic parts (tames burnt chrome). */
+  metalRoughness?: number;
+  /** Optional surface the product rests on (e.g. a side table), with the height of its top. */
+  support?: { model: string; top: number };
   usage: string;
 }
 
@@ -39,6 +48,8 @@ export interface ProductSpec {
     surface: string;
     surfaceHigh: string;
     border: string;
+    /** Border of outlined controls: at least 3:1 against bg (WCAG 1.4.11). */
+    borderStrong: string;
     text: string;
     textMuted: string;
     accent: string;
@@ -74,6 +85,9 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       yaw: 0,
       shadowOpacity: 0.7,
       keyLight: 0.7,
+      bg: asset('hdri/lythwood_lounge_bg.jpg'),
+      groundHeight: 1.6,
+      groundRadius: 10,
       usage: 'Furniture placed in a living room',
     },
     theme: {
@@ -82,6 +96,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       surface: '#151B27',
       surfaceHigh: '#212A3B',
       border: '#34415A',
+      borderStrong: '#6B7A96',
       text: '#F0F3F8',
       textMuted: '#A1AAB9',
       accent: '#6EA8FF',
@@ -131,15 +146,20 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       model: asset('models/rangefinder.glb'),
       hdri: asset('hdri/photo_studio_loft_hall_1k.hdr'),
       blur: 0.08,
-      exposure: 1.05,
-      envIntensity: 1.35,
+      exposure: 0.95,
+      envIntensity: 1.0,
       bgIntensity: 0.75,
       envRotation: 2,
       azimuth: -28,
       elevation: 28,
       yaw: 0,
-      shadowOpacity: 0.8,
-      keyLight: 0.5,
+      shadowOpacity: 1,
+      keyLight: 0.3,
+      bg: asset('hdri/photo_studio_loft_hall_bg.jpg'),
+      groundHeight: 1.6,
+      groundRadius: 12,
+      metalRoughness: 1.5,
+      support: { model: asset('models/side-table.glb'), top: 0.5507 },
       usage: 'Product shot of a film camera',
     },
     theme: {
@@ -148,6 +168,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       surface: '#181A1F',
       surfaceHigh: '#24272F',
       border: '#363A45',
+      borderStrong: '#72767F',
       text: '#F5F3EE',
       textMuted: '#ACA89E',
       accent: '#F59E0B',
@@ -211,6 +232,9 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       yaw: 0,
       shadowOpacity: 1,
       keyLight: 1.0,
+      bg: asset('hdri/lebombo_bg.jpg'),
+      groundHeight: 1.6,
+      groundRadius: 10,
       usage: 'A sideboard measured in a living room',
     },
     theme: {
@@ -219,6 +243,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       surface: '#FDFCFA',
       surfaceHigh: '#E7E2D8',
       border: '#D1CBC0',
+      borderStrong: '#7A7468',
       text: '#191816',
       textMuted: '#55524B',
       accent: '#C2410C',
