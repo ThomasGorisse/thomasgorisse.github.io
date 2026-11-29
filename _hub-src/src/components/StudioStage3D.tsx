@@ -1,4 +1,4 @@
-import { Component, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Component, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
 import * as THREE from 'three';
@@ -18,6 +18,8 @@ interface Bounds {
   radius: number;
   /** A few thousand surface points in world space, for tight framing. */
   points: THREE.Vector3[];
+  /** Extra points to keep in frame (dimension lines), not part of the object. */
+  pad?: THREE.Vector3[];
 }
 
 class CanvasErrorBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { hasError: boolean }> {
@@ -34,10 +36,20 @@ const DEG = Math.PI / 180;
 const FOV = 32;
 
 /** Real-scale model (metres), pivot on the floor, centred on X/Z. */
-function Product({ url, yaw, onBounds }: { url: string; yaw: number; onBounds: (b: Bounds) => void }) {
+function Product({ url, yaw, drop, onBounds }: { url: string; yaw: number; drop?: string; onBounds: (b: Bounds) => void }) {
   const gltf = useGLTF(url, false, true);
   const scene = useMemo(() => {
     const root = gltf.scene.clone(true);
+    if (drop) {
+      // e.g. the camera strap: draped in mid-air it reads as floating.
+      const gone: THREE.Object3D[] = [];
+      root.traverse((o) => {
+        const m = o as THREE.Mesh;
+        const name = (m.material as THREE.Material | undefined)?.name ?? '';
+        if (m.isMesh && (name.includes(drop) || m.name.includes(drop))) gone.push(m);
+      });
+      gone.forEach((o) => o.removeFromParent());
+    }
     root.rotation.y = yaw;
     root.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(root);
@@ -56,7 +68,7 @@ function Product({ url, yaw, onBounds }: { url: string; yaw: number; onBounds: (
       }
     });
     return root;
-  }, [gltf.scene, yaw]);
+  }, [gltf.scene, yaw, drop]);
 
   useLayoutEffect(() => {
     scene.updateMatrixWorld(true);
@@ -169,12 +181,12 @@ function Dimensions({ size, color }: { size: THREE.Vector3; color: string }) {
       {seg([hw + gap, y, -hd], [hw + gap, y, hd], 'd')}
       {seg([hw + gap - tick, y, -hd], [hw + gap + tick, y, -hd], 'd1')}
       {seg([hw + gap - tick, y, hd], [hw + gap + tick, y, hd], 'd2')}
-      {seg([-hw - gap, 0, -hd], [-hw - gap, size.y, -hd], 'h')}
-      {seg([-hw - gap - tick, size.y, -hd], [-hw - gap + tick, size.y, -hd], 'h1')}
-      {seg([-hw - gap - tick, 0, -hd], [-hw - gap + tick, 0, -hd], 'h2')}
+      {seg([-hw - gap, 0, hd], [-hw - gap, size.y, hd], 'h')}
+      {seg([-hw - gap - tick, size.y, hd], [-hw - gap + tick, size.y, hd], 'h1')}
+      {seg([-hw - gap - tick, 0, hd], [-hw - gap + tick, 0, hd], 'h2')}
       {label([0, y, hd + gap], cm(size.x))}
       {label([hw + gap, y, 0], cm(size.z))}
-      {label([-hw - gap, size.y / 2, -hd], cm(size.y))}
+      {label([-hw - gap, size.y / 2, hd], cm(size.y))}
     </group>
   );
 }
@@ -220,9 +232,10 @@ function CameraRig({
           : { az: azimuth, el: elevation, k: 1.0 };
     const dirFor = (az: number, el: number) =>
       new THREE.Vector3(Math.sin(az * DEG) * Math.cos(el * DEG), Math.sin(el * DEG), Math.cos(az * DEG) * Math.cos(el * DEG));
-    const corners = bounds.points;
+    const corners = bounds.pad ? [...bounds.points, ...bounds.pad] : bounds.points;
     // Safe area in NDC: object spans ~80 % of the width and sits between the dock and the top edge.
-    const safe = { x: 0.8, yMin: -0.6, yMax: 0.8 };
+    // The control dock covers ~76 px at the bottom of the card.
+    const safe = { x: 0.8, yMin: -1 + (2 * 76) / Math.max(size.height, 200) + 0.05, yMax: 0.8 };
     const fitAt = (az: number, el: number) => {
       let target = bounds.center.clone();
       let dist = bounds.radius * 3;
@@ -367,6 +380,21 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
     setBounds(null);
   }, [productId]);
 
+  // Will It Fit draws dimension lines around the object: keep them inside the frame too.
+  const onBounds = useCallback(
+    (b: Bounds) => {
+      if (productId !== 'willitfit') return setBounds(b);
+      const gap = Math.max(0.06, b.size.y * 0.12) + 0.08;
+      const hw = b.size.x / 2 + gap;
+      const hd = b.size.z / 2 + gap;
+      const extra = [
+        [-hw, 0, -hd], [hw, 0, -hd], [-hw, 0, hd], [hw, 0, hd], [-hw, b.size.y, b.size.z / 2],
+      ].map(([x, y, z]) => new THREE.Vector3(b.center.x + x, y, b.center.z + z));
+      setBounds({ ...b, pad: extra });
+    },
+    [productId],
+  );
+
   useEffect(() => {
     // On touch screens a full-width canvas would trap page scrolling: keep it as a picture there.
     const coarse = window.matchMedia?.('(pointer: coarse)').matches;
@@ -384,7 +412,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
       <CanvasErrorBoundary fallback={fallback}>
         <Canvas
           key={productId}
-          dpr={[1, 1.75]}
+          dpr={[1.5, 2]}
           camera={{ position: [2, 1.2, 2.5], fov: FOV, near: 0.01, far: 100 }}
           gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: stage.exposure, preserveDrawingBuffer: qa }}
           style={{ touchAction: interactive ? 'none' : 'pan-y' }}
@@ -399,7 +427,7 @@ export function StudioStage3D({ productId, cameraAngle, autoRotate, qa }: Studio
               backgroundRotation={[0, stage.envRotation, 0]}
               environmentRotation={[0, stage.envRotation, 0]}
             />
-            <Product url={stage.model} yaw={stage.yaw} onBounds={setBounds} />
+            <Product url={stage.model} yaw={stage.yaw} drop={productId === 'armv' ? 'strap' : undefined} onBounds={onBounds} />
             {bounds && <KeyLight bounds={bounds} intensity={stage.keyLight} />}
             {bounds && <FootprintShadow bounds={bounds} opacity={stage.shadowOpacity} round={productId === 'willitfit' ? 0.2 : 0.5} />}
             {bounds && productId === 'willitfit' && <Dimensions size={bounds.size} color={theme.accent} />}

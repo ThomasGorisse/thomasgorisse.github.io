@@ -41,10 +41,10 @@ export function App() {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.bg);
   }, [productId, theme.bg]);
 
-  const dock = {
-    backgroundColor: 'rgba(18,20,25,0.80)',
-    boxShadow: 'inset 0 0 0 1px rgba(255,255,255,0.36), 0 0 0 1px rgba(0,0,0,0.75)',
-  };
+  const dock = theme.isLight
+    ? { backgroundColor: 'rgba(253,252,250,0.90)', boxShadow: `0 0 0 1px ${theme.border}, 0 4px 16px rgba(0,0,0,0.08)` }
+    : { backgroundColor: 'rgba(18,20,25,0.80)', boxShadow: 'inset 0 0 0 1px rgba(255,255,255,0.36), 0 0 0 1px rgba(0,0,0,0.75)' };
+  const dockText = theme.isLight ? theme.text : '#FFFFFF';
 
   return (
     <div className="min-h-screen overflow-x-clip transition-colors duration-300" style={{ backgroundColor: theme.bg, color: theme.text }}>
@@ -100,17 +100,18 @@ export function App() {
                             onClick={() => setCameraAngle(a)}
                             aria-pressed={on}
                             className="cursor-pointer rounded-full px-3 py-1.5 text-xs font-medium capitalize transition-colors"
-                            style={{ backgroundColor: on ? theme.accent : 'transparent', color: on ? theme.onAccent : '#FFFFFF' }}
+                            style={{ backgroundColor: on ? theme.accent : 'transparent', color: on ? theme.onAccent : dockText }}
                           >
                             {a === 'hero' ? 'Front' : a === 'detail' ? 'Close-up' : 'Side'}
                           </button>
                         );
                       })}
-                      <span className="mx-0.5 h-4 w-px bg-white/30" />
+                      <span className="mx-0.5 h-4 w-px" style={{ backgroundColor: theme.isLight ? theme.border : 'rgba(255,255,255,0.3)' }} />
                       <button
                         type="button"
                         onClick={() => setAutoRotate((v) => !v)}
-                        className="cursor-pointer rounded-full p-2 text-white/80 transition-colors hover:text-white"
+                        className="cursor-pointer rounded-full p-2 transition-opacity hover:opacity-100"
+                        style={{ color: dockText, opacity: 0.8 }}
                         aria-label={autoRotate ? 'Pause rotation' : 'Play rotation'}
                       >
                         {autoRotate ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
@@ -118,7 +119,8 @@ export function App() {
                       <button
                         type="button"
                         onClick={() => setCameraAngle('hero')}
-                        className="cursor-pointer rounded-full p-2 text-white/80 transition-colors hover:text-white"
+                        className="cursor-pointer rounded-full p-2 transition-opacity hover:opacity-100"
+                        style={{ color: dockText, opacity: 0.8 }}
                         aria-label="Reset view"
                       >
                         <RotateCcw className="h-3.5 w-3.5" />
@@ -137,27 +139,6 @@ export function App() {
         </section>
 
         <InteractiveLab productId={productId} />
-
-        <section className="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:pb-20" aria-label={`${product.name} screenshots`}>
-          <p className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color: theme.accentOnBg }}>
-            In the app
-          </p>
-          <div className="-mx-4 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0">
-            {product.screens.map((sc) => (
-              <img
-                key={sc.src}
-                src={sc.src}
-                alt={sc.alt}
-                width={540}
-                height={960}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[9/16] w-[62%] shrink-0 snap-center rounded-[20px] object-cover sm:w-full"
-                style={{ border: `1px solid ${theme.border}`, backgroundColor: theme.surface }}
-              />
-            ))}
-          </div>
-        </section>
 
         <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:pb-24">
           <div className="grid gap-x-10 gap-y-8 border-t pt-10 md:grid-cols-3" style={{ borderColor: theme.border }}>

@@ -56,13 +56,6 @@ export function TopNav({ activeId, onSelect }: TopNavProps) {
                     style={{ backgroundColor: p.theme.accent }}
                   />
                 )}
-                <img
-                  src={p.icon}
-                  alt=""
-                  width={18}
-                  height={18}
-                  className="relative z-10 hidden h-[18px] w-[18px] shrink-0 rounded-[5px] object-cover sm:block"
-                />
                 <span className="relative z-10 whitespace-nowrap">{p.name}</span>
               </button>
             );

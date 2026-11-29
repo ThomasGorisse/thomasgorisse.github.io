@@ -1,7 +1,7 @@
 export type ProductId = 'sceneview' | 'armv' | 'willitfit';
 export type CameraAngle = 'hero' | 'detail' | 'profile';
 
-/** Models, HDRIs and screenshots are plain static files, committed once in /assets/hub-2026-media/. */
+/** Models and HDRIs are plain static files, committed once in /assets/hub-2026-media/. */
 export const asset = (path: string) => `/assets/hub-2026-media/${path}`;
 
 export interface StageSpec {
@@ -47,8 +47,6 @@ export interface ProductSpec {
   };
   primaryCta: { label: string; short: string; href: string };
   secondaryCta: { label: string; short: string; href: string };
-  /** Real store screenshots of the app, in /screens. */
-  screens: Array<{ src: string; alt: string }>;
   specs: Array<{ label: string; value: string }>;
   highlights: Array<{ title: string; detail: string }>;
   links: Array<{ label: string; href: string; note: string }>;
@@ -69,7 +67,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       blur: 0.06,
       exposure: 1.0,
       envIntensity: 1.15,
-      bgIntensity: 1.0,
+      bgIntensity: 0.78,
       envRotation: 2.4,
       azimuth: 32,
       elevation: 26,
@@ -92,11 +90,6 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     primaryCta: { label: 'Open sceneview.dev', short: 'sceneview.dev', href: 'https://sceneview.dev/' },
     secondaryCta: { label: 'GitHub', short: 'GitHub', href: 'https://github.com/sceneview/sceneview' },
-    screens: [
-      { src: asset('screens/sceneview-1.webp'), alt: 'SceneView Demo: cinematic 3D in Compose' },
-      { src: asset('screens/sceneview-2.webp'), alt: 'SceneView Demo: place a model on the floor' },
-      { src: asset('screens/sceneview-3.webp'), alt: 'SceneView Demo: true-scale AR' },
-    ],
     specs: [
       { label: 'Renderer', value: 'Filament PBR' },
       { label: 'AR', value: 'ARCore' },
@@ -138,15 +131,15 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       model: asset('models/rangefinder.glb'),
       hdri: asset('hdri/photo_studio_loft_hall_1k.hdr'),
       blur: 0.08,
-      exposure: 1.25,
-      envIntensity: 1.5,
-      bgIntensity: 0.95,
+      exposure: 1.05,
+      envIntensity: 1.35,
+      bgIntensity: 0.75,
       envRotation: 2,
       azimuth: -28,
       elevation: 28,
       yaw: 0,
       shadowOpacity: 0.8,
-      keyLight: 0.9,
+      keyLight: 0.5,
       usage: 'Product shot of a film camera',
     },
     theme: {
@@ -171,11 +164,6 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       short: 'App Store',
       href: 'https://apps.apple.com/app/id6790808866',
     },
-    screens: [
-      { src: asset('screens/armv-1.webp'), alt: '3D AR Viewer: explore models at 1:1' },
-      { src: asset('screens/armv-2.webp'), alt: '3D AR Viewer: studio lighting' },
-      { src: asset('screens/armv-3.webp'), alt: '3D AR Viewer: open GLB, STL and 3MF' },
-    ],
     specs: [
       { label: 'Input', value: 'Photo or text' },
       { label: 'Scale', value: '1:1 in AR' },
@@ -243,11 +231,6 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       href: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit',
     },
     secondaryCta: { label: 'Try it in the browser', short: 'Try online', href: '/willitfit/' },
-    screens: [
-      { src: asset('screens/willitfit-1.webp'), alt: 'Will It Fit: car boot check' },
-      { src: asset('screens/willitfit-2.webp'), alt: 'Will It Fit: doorway check' },
-      { src: asset('screens/willitfit-3.webp'), alt: 'Will It Fit: hallway turn' },
-    ],
     specs: [
       { label: 'Cars', value: '20 boots measured' },
       { label: 'Checks', value: 'Boot · door · turn' },
