@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { checkDoor, checkHall, checkStairWidth, turn, CARRIES, TIGHT_CM, PRESETS, WEB_EXAMPLES, presetDimensions, CM_PER_INCH } from '../fit.js';
+import { checkDoor, checkHall, checkLift, checkStairWidth, liftFloor, turn, CARRIES, TIGHT_CM, PRESETS, WEB_EXAMPLES, presetDimensions, CM_PER_INCH } from '../fit.js';
 
 const obj = ([widthCm, depthCm, heightCm]) => ({ widthCm, depthCm, heightCm });
 const door = ([widthCm, heightCm]) => ({ widthCm, heightCm });
@@ -88,3 +88,17 @@ for (const id of ['bed180', 'mattress140', 'mattress160', 'mattress180', 'dryer'
 assert.deepEqual(presetDimensions('washer', 'in'), [24, 24, 33].map(n => Math.fround(n * CM_PER_INCH)));
 assert.deepEqual(presetDimensions('bed140', 'in'), [59, 81, 37].map(n => Math.fround(n * CM_PER_INCH)));
 console.log('App presets, separate website examples and whole-inch conversion passed.');
+
+// Lift checks: door clearance + cabin ceiling + diagonal floor placement.
+const lift = (dw, dh, cw, cd, ch) => ({
+  doorWidthCm: dw, doorHeightCm: dh, cabinWidthCm: cw, cabinDepthCm: cd, cabinHeightCm: ch,
+});
+assert.equal(checkLift(obj([60, 60, 85]), lift(80, 200, 100, 125, 210)).fits, true);
+assert.equal(checkLift(obj([170, 90, 85]), lift(86, 200, 100, 125, 210)).fits, true); // stands on its end (85×170×90)
+assert.equal(checkLift(obj([220, 95, 85]), lift(80, 200, 100, 125, 205)).fits, false); // 220 > 205 ceiling & floor diag
+assert.equal(checkLift(obj([60, 66, 186]), lift(70, 190, 100, 125, 210)).fits, true); // clears 190 cm door upright
+assert.equal(checkLift(obj([60, 66, 186]), lift(70, 180, 100, 125, 210)).fits, false); // 186 misses 180 door & 100×125 floor diag
+assert.equal(checkLift(obj([100, 100, 100]), lift(80, 200, 120, 140, 210)).limit, 'DOOR_WIDTH');
+assert.ok(liftFloor(20, 132, 100, 125).marginCm > 0);
+assert.equal(presetDimensions('dishwasher').join('x'), '60x60x82');
+console.log('Lift diagonal floor checks and extended web examples passed.');

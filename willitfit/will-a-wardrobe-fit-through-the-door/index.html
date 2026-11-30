@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="willitfit" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will a wardrobe fit through the door (and stand up under my ceiling)? Size checker</title>
+  <meta name="description" content="Check whether an IKEA PAX or assembled wardrobe clears your door opening and has enough diagonal ceiling height to stand upright inside the room.">
+  <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/will-a-wardrobe-fit-through-the-door/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/will-a-wardrobe-fit-through-the-door/">
+  <meta property="og:title" content="Will a wardrobe or IKEA PAX fit through the door and stand up?">
+  <meta property="og:description" content="Check door opening clearance plus the room ceiling diagonal height required to tilt an assembled wardrobe upright.">
+  <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/site.css">
+  <script src="/assets/eco/eco.js"></script>
+  <script type="module" src="/willitfit/checker.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Will a wardrobe fit through the door? Size & ceiling tilt checker",
+    "url": "https://thomasgorisse.github.io/willitfit/will-a-wardrobe-fit-through-the-door/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web, Android",
+    "description": "Check door clearance for an assembled wardrobe or IKEA PAX frame and calculate the diagonal ceiling height needed to stand it upright.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Will It Fit", "item": "https://thomasgorisse.github.io/willitfit/" },
+      { "@type": "ListItem", "position": 2, "name": "Will a wardrobe fit through the door?", "item": "https://thomasgorisse.github.io/willitfit/will-a-wardrobe-fit-through-the-door/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How much ceiling height do I need to stand up an IKEA PAX 236 cm wardrobe?", "acceptedAnswer": { "@type": "Answer", "text": "A 236 × 60 cm PAX frame assembled flat on the floor has a diagonal of √(236² + 60²) = 243.5 cm (about 244 cm minimum ceiling height) to tilt upright without hitting the ceiling. If your ceiling is 240 cm, you must assemble it upright in place." } },
+      { "@type": "Question", "name": "Will an assembled 201 cm wardrobe fit through a standard 200 cm doorway?", "acceptedAnswer": { "@type": "Answer", "text": "Not upright: a 201 cm wardrobe will hit a 200 cm door header by 1 cm. You either carry it horizontally on its side or back (depth 60 cm through a 78 cm doorway) or disassemble the frame." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
+        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/">3D AR Viewer</a>
+            <a href="/willitfit/" aria-current="page">Will It Fit</a>
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="eco-context"><a class="small" href="/willitfit/ikea-in-car/">Transporting flat-pack PAX boxes in your car? →</a></div>
+    <main id="main">
+      <section class="intro" aria-labelledby="question-title">
+        <p class="eyebrow">Wardrobe &amp; closet checker</p>
+        <h1 id="question-title">Will a wardrobe fit through the door?</h1>
+        <p class="lead">An assembled 201 cm wardrobe won’t walk upright under a 200 cm doorway — it has to travel on its side or back, and you need enough hallway and room ceiling height to tilt it back up.</p>
+        <p>Check the clear door opening below, plus the minimum room ceiling height needed to tilt a flat-assembled wardrobe upright (<code>√(Height² + Depth²)</code>).</p>
+      </section>
+      <section aria-labelledby="checker-title">
+        <div class="checker">
+          <h2 id="checker-title">Check your wardrobe and door</h2>
+          <p class="small" id="example-help">Start with the 201 cm or 236 cm PAX wardrobe frame, or enter your cabinet measurements.</p>
+          <form data-checker="door" aria-labelledby="checker-title" aria-describedby="example-help">
+            <fieldset class="controls" disabled>
+              <legend class="small">Your measurements</legend>
+              <div class="toolbar">
+                <fieldset class="units">
+                  <legend>Units</legend>
+                  <label><input type="radio" name="unit" value="cm" checked>cm</label>
+                  <label><input type="radio" name="unit" value="in">in</label>
+                </fieldset>
+                <div class="preset">
+                  <label for="preset">Start with an object</label>
+                  <select id="preset" name="preset">
+                    <option value="custom">Your own sizes</option>
+                    <option value="wardrobe" selected>Wardrobe 201 cm (100×60×201)</option>
+                    <option value="wardrobe236">Tall Wardrobe 236 cm (100×60×236)</option>
+                  </select>
+                </div>
+              </div>
+              <fieldset>
+                <legend>Wardrobe · width × depth × height</legend>
+                <div class="fields">
+                  <label for="object-width">Width (<span data-unit>cm</span>)<input id="object-width" data-size type="text" inputmode="decimal" value="100" data-inches="39" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="object-depth">Depth (<span data-unit>cm</span>)<input id="object-depth" data-size type="text" inputmode="decimal" value="60" data-inches="24" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="object-height">Height (<span data-unit>cm</span>)<input id="object-height" data-size type="text" inputmode="decimal" value="201" data-inches="79" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Door · clear opening</legend>
+                <div class="fields two">
+                  <label for="space-width">Clear width (<span data-unit>cm</span>)<input id="space-width" data-size type="text" inputmode="decimal" value="78" data-inches="30" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-height">Clear height (<span data-unit>cm</span>)<input id="space-height" data-size type="text" inputmode="decimal" value="200" data-inches="80" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                </div>
+              </fieldset>
+              <p class="help" id="size-help">Tip: a 201 × 60 cm wardrobe needs a 210 cm ceiling to tilt upright from the floor; a 236 × 60 cm wardrobe needs 244 cm.</p>
+            </fieldset>
+          </form>
+          <div class="verdict" id="verdict" role="status" aria-live="polite" aria-atomic="true" data-state="empty">
+            <h3 id="verdict-title">Your fit verdict</h3>
+            <p id="verdict-margin">Enter your sizes to see the margin.</p>
+            <p class="small" id="verdict-carry">The carrying orientation will appear here.</p>
+          </div>
+          <noscript><p>This checker needs JavaScript enabled.</p></noscript>
+          <p class="small">Your measurements stay in this browser. Nothing is saved or sent.</p>
+        </div>
+      </section>
+      <section class="app-section" aria-labelledby="app-title">
+        <figure class="app-shot">
+          <img src="/willitfit/img/7-verdict.jpg" width="720" height="1440" loading="lazy" decoding="async" alt="Will It Fit doorway check in 3D.">
+          <figcaption>Preview tall wardrobes in your room at 1:1 scale before assembly.</figcaption>
+        </figure>
+        <div class="app-copy">
+          <h2 id="app-title">Measure your ceiling &amp; door in AR</h2>
+          <p>Use Will It Fit's free offline AR ruler on Android to check door width, hallway corner turns, and ceiling height before carrying or assembling a heavy wardrobe.</p>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dwardrobe_door%26utm_campaign%3Dwif-web">Get it on Google Play</a>
+          <p class="availability">Free for Android. AR needs a compatible phone.</p>
+        </div>
+      </section>
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Wardrobe moving &amp; assembly rules</h2>
+        <h3>How much ceiling height do I need to stand up an IKEA PAX 236 cm wardrobe?</h3>
+        <p>The diagonal of a 236 × 60 cm frame is <code>√(236² + 60²) = 243.5 cm</code>. If your ceiling is under 244 cm, build the frame upright in its final spot instead of flat on the floor.</p>
+        <h3>Will an assembled 201 cm wardrobe fit through a 200 cm doorway?</h3>
+        <p>Not upright — it misses the door header by 1 cm. Carry it horizontally on its side or back, or remove doors and shelves before moving.</p>
+      </section>
+      <section class="more-checks" aria-labelledby="more-title">
+        <h2 id="more-title">More size checks</h2>
+        <ul>
+          <li><a href="/willitfit/ikea-in-car/">Will IKEA PAX / BILLY fit in my car?</a></li>
+          <li><a href="/willitfit/will-my-couch-fit-around-the-corner/">Will it make the 90° hallway turn?</a></li>
+          <li><a href="/willitfit/will-it-fit-in-the-elevator/">Will it fit in the elevator?</a></li>
+          <li><a href="/willitfit/will-my-bed-fit-through-the-door/">Will my bed fit through the door?</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer><a href="/willitfit/">Main Calculator</a><a href="/willitfit/tv-in-car/">TV Box in Car</a><a href="/">Thomas Gorisse</a><a href="/willitfit/privacy/">Privacy</a></footer>
+  </div>
+</body>
+</html>
