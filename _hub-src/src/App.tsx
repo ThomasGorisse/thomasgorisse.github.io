@@ -57,10 +57,14 @@ export function App() {
     if (window.location.hash !== `#${productId}`) {
       window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${productId}`);
     }
+    const bg = PRODUCTS[productId].theme.bg;
+    document.documentElement.style.backgroundColor = bg;
+    document.body.style.backgroundColor = bg;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bg);
   }, [productId]);
 
   return (
-    <div className="min-h-screen overflow-x-clip" style={{ backgroundColor: PAPER.bg, color: PAPER.text }}>
+    <div className="min-h-screen overflow-x-clip transition-colors duration-500" style={{ backgroundColor: theme.bg, color: PAPER.text }}>
       <TopNav activeId={productId} onSelect={select} />
 
       <main>
@@ -238,7 +242,7 @@ function Family({ active, onSelect }: { active: ProductId; onSelect: (id: Produc
             const p = PRODUCTS[id];
             const on = id === active;
             return (
-              <li key={id} style={{ backgroundColor: on ? PAPER.surface : PAPER.bg }}>
+              <li key={id} className="transition-colors duration-500" style={{ backgroundColor: on ? PAPER.surface : PRODUCTS[active].theme.bg }}>
                 <button
                   type="button"
                   onClick={() => {
