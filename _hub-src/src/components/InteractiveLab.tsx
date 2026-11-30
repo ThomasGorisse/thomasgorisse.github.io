@@ -3,13 +3,16 @@ import { ArrowUpRight, Box, Check, ChevronDown, Copy, X } from 'lucide-react';
 import type * as THREE from 'three';
 import { CAR_PRESETS, PRODUCTS, VASE_VARIANTS, type ProductId, type VariantId } from '../data/products';
 
+/** Code panels are ink on the paper page, the one dark surface of the house. */
+const INK = '#1B1A17';
+
 const GRADLE = `implementation("io.github.sceneview:sceneview:4.76.0")`;
 
 const SNIPPET = `@Composable
-fun ChairScreen() {
+fun SideboardScreen() {
     SceneView(modifier = Modifier.fillMaxSize()) {
-        rememberModelInstance(modelLoader, "models/lounge_chair.glb")?.let {
-            ModelNode(modelInstance = it, scaleToUnits = 1.0f)
+        rememberModelInstance(modelLoader, "models/sideboard.glb")?.let {
+            ModelNode(modelInstance = it, scaleToUnits = 2.44f)
         }
     }
 }`;
@@ -62,7 +65,8 @@ export function InteractiveLab({ productId, variant, setVariant, measured }: Lab
 
 function Kicker({ children, color }: { children: string; color: string }) {
   return (
-    <p className="font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em]" style={{ color }}>
+    <p className="flex items-center gap-2 text-[13px] font-medium" style={{ color }}>
+      <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: 'currentColor' }} />
       {children}
     </p>
   );
@@ -75,26 +79,26 @@ function SceneViewLab() {
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>Kotlin · Jetpack Compose</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">The chair above, in ten lines.</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">The scene above, in ten lines.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           Add one dependency, drop a GLB in your assets and declare it. SceneView loads it, lights it and gives you an
           orbit camera. Swap SceneView for ARSceneView to place it on the floor.
         </p>
       </div>
       <div className="min-w-0 lg:col-span-7">
-        <div className="mb-3 overflow-hidden rounded-[20px]" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
-          <div className="px-4 py-2.5 text-xs" style={{ borderBottom: `1px solid ${theme.border}`, color: theme.textMuted }}>
+        <div className="mb-3 overflow-hidden rounded-[20px]" style={{ backgroundColor: INK, border: `1px solid ${INK}` }}>
+          <div className="px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid #34312b', color: '#a39e93' }}>
             <span className="font-mono-tech">build.gradle.kts</span>
           </div>
-          <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:px-5 sm:text-[13px]" style={{ color: theme.text }}>
+          <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:px-5 sm:text-[13px]" style={{ color: '#f2efe8' }}>
             <code>
               <Kotlin source={GRADLE} />
             </code>
           </pre>
         </div>
-        <div className="overflow-hidden rounded-[20px]" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
-          <div className="flex items-center justify-between px-4 py-2.5 text-xs" style={{ borderBottom: `1px solid ${theme.border}`, color: theme.textMuted }}>
-            <span className="font-mono-tech">ChairScreen.kt</span>
+        <div className="overflow-hidden rounded-[20px]" style={{ backgroundColor: INK, border: `1px solid ${INK}` }}>
+          <div className="flex items-center justify-between px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid #34312b', color: '#a39e93' }}>
+            <span className="font-mono-tech">SideboardScreen.kt</span>
             <button
               type="button"
               onClick={() => {
@@ -103,13 +107,13 @@ function SceneViewLab() {
                 setTimeout(() => setCopied(false), 1600);
               }}
               className="inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium"
-              style={{ backgroundColor: theme.surfaceHigh, color: theme.text }}
+              style={{ backgroundColor: '#34312b', color: '#f2efe8' }}
             >
               {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
               {copied ? 'Copied' : 'Copy'}
             </button>
           </div>
-          <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:p-5 sm:text-[13px]" style={{ color: theme.text }}>
+          <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:p-5 sm:text-[13px]" style={{ color: '#f2efe8' }}>
             <code>
               <Kotlin source={SNIPPET} />
             </code>
@@ -125,15 +129,14 @@ const KOTLIN_TOKENS =
   /(\/\/.*)|("(?:[^"\\]|\\.)*")|(@\w+)|\b(fun|val|var|return|if|else|null|true|false|it)\b|\b(\d+(?:\.\d+)?f?)\b|\b([A-Z]\w*)\b|\b([a-z]\w*)(?=\s*[({])/g;
 
 function Kotlin({ source }: { source: string }) {
-  const { theme } = PRODUCTS.sceneview;
   const colors = {
-    comment: theme.textMuted,
-    string: '#9BE3B4',
-    annotation: '#F5C26B',
-    keyword: '#C9A7FF',
-    number: '#F5C26B',
-    type: theme.accentOnBg,
-    call: '#7FD8F0',
+    comment: '#8c877c',
+    string: '#c5d6a2',
+    annotation: '#e3b482',
+    keyword: '#a9c0ff',
+    number: '#e3b482',
+    type: '#f2efe8',
+    call: '#d7c8ff',
   };
   const out: ReactNode[] = [];
   let last = 0;
@@ -168,7 +171,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>Real-size inspector</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Know its real size before you place it.</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">Know its real size before you place it.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           The app reads the bounding box of every model. Here it is for the camera above, measured from the 3D file.
           Scale it if the model came out too big or too small, then place it 1:1 in AR.
@@ -197,7 +200,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
                   aria-pressed={unit === u}
                   onClick={() => setUnit(u)}
                   className="font-mono-tech cursor-pointer rounded-full px-3 py-1 text-xs font-medium"
-                  style={unit === u ? { backgroundColor: theme.accent, color: theme.onAccent } : { color: theme.text }}
+                  style={unit === u ? { backgroundColor: theme.text, color: theme.bg } : { color: theme.text }}
                 >
                   {u}
                 </button>
@@ -207,7 +210,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
           <dl className="mt-5 grid grid-cols-3 gap-3">
             {axes.map((a, i) => (
               <div key={a} className="rounded-2xl px-3 py-3 sm:px-4" style={{ backgroundColor: theme.surface }}>
-                <dt className="text-xs font-medium uppercase tracking-[0.1em]" style={{ color: theme.textMuted }}>
+                <dt className="text-xs" style={{ color: theme.textMuted }}>
                   {a}
                 </dt>
                 <dd className="font-mono-tech m-0 mt-1 text-lg font-medium sm:text-xl">
@@ -249,7 +252,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>On the product page</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">The same 3D, right next to the price.</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">The same 3D, right next to the price.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           The block sits in your theme, beside your photos. Shoppers turn the product, change the variant and open AR
           at 1:1: WebXR in Chrome on Android, Quick Look on iPhone. Try a glaze: the pot above follows.
@@ -257,7 +260,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
       </div>
       <div className="min-w-0 lg:col-span-7">
         <div className="rounded-[20px] p-5 sm:p-6" style={{ backgroundColor: theme.bg, border: `1px solid ${theme.border}` }}>
-          <p className="text-xs font-medium uppercase tracking-[0.1em]" style={{ color: theme.textMuted }}>
+          <p className="text-xs" style={{ color: theme.textMuted }}>
             Example product page
           </p>
           <div className="mt-2 flex items-baseline justify-between gap-4">
@@ -326,7 +329,7 @@ function WifLab() {
     <div className="grid gap-8 lg:grid-cols-12">
       <div className="min-w-0 lg:col-span-6">
         <Kicker color={theme.accentOnBg}>Try it here</Kicker>
-        <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Will the sideboard above fit?</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">Will the sideboard above fit?</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           It is 244 × 52 × 68 cm. Not in a car, but through the door and around the corner. Change the sizes or
           the car to try your own object: same rules as the app, real boot measurements.
