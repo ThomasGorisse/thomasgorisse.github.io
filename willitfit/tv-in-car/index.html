@@ -180,9 +180,9 @@
         var upright = selected.w <= c.l && selected.h <= Math.min(c.h, c.oh) && selected.d <= Math.min(c.w, c.ow);
         var flatMargin = Math.min(c.l - selected.w, Math.min(c.w, c.ow) - selected.h, Math.min(c.h, c.oh) - selected.d);
         var flat = flatMargin >= 0;
-        var badge = upright ? '<span class="pill pill--ok">Est. fit upright</span>'
+        var badge = upright ? '<span class="pill pill--ok">Likely fits upright</span>'
                   : (flat && flatMargin < 5) ? '<span class="pill pill--warn">Tight flat (+' + (Math.round(flatMargin * 10) / 10) + ' cm)</span>'
-                  : flat ? '<span class="pill pill--ok">Est. fit flat (+' + (Math.round(flatMargin * 10) / 10) + ' cm)</span>'
+                  : flat ? '<span class="pill pill--ok">Likely fits flat (+' + (Math.round(flatMargin * 10) / 10) + ' cm)</span>'
                   : '<span class="pill pill--no">Won\'t fit in measured bay</span>';
         return '<tr><td><strong>' + c.name + '</strong></td><td>' + c.l + ' × ' + c.w + ' × ' + c.h + ' cm</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;preset=' + (selected.id === 'tv65box' || selected.id === 'tv75box' ? selected.id : 'tv65box') + '&amp;car=' + c.id + '">Adjust</a></td></tr>';
       }).join('');

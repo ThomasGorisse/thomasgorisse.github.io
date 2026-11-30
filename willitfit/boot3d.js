@@ -78,7 +78,7 @@
   var ITEMS = [
     { id: 'tv65',     name: '65" TV Box (typical)',           dimsLabel: '158×96×19 cm',         w: 158, d: 19, h: 96,  kind: 'box' },
     { id: 'billy',    name: 'IKEA BILLY (#002.638.50)',       dimsLabel: '206×30×13 cm',         w: 206, d: 30, h: 13,  kind: 'flatpack' },
-    { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes)',      dimsLabel: '151×41×17 + 144×40×11',w: 151, d: 41, h: 28,  kind: 'flatpack' },
+    { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes stacked)', dimsLabel: 'stacked 151×41×28 cm',w: 151, d: 41, h: 28,  kind: 'flatpack' },
     { id: 'washer',   name: 'Washing Machine',                dimsLabel: '60×60×85 cm',          w: 60,  d: 60, h: 85,  kind: 'appliance' },
     { id: 'sofa3',    name: '3-Seat Sofa',                    dimsLabel: '220×90×85 cm',         w: 220, d: 90, h: 85,  kind: 'sofa' },
     { id: 'mattress', name: 'Mattress 160×200 rolled',        dimsLabel: '165×42×42 cm',         w: 165, d: 42, h: 42,  kind: 'roll' }
@@ -321,7 +321,7 @@
 
     var title, detail, tip;
     if (status === 'ok') {
-      title = '✅ Est. fit ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
+      title = '✅ Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
       detail = 'Best orientation: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' ref. boot)';
       tip = 'Reference trim figures; trims & years vary — measure your tailgate opening or scan in Android AR.';
     } else if (status === 'tight') {

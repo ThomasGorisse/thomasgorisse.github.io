@@ -195,12 +195,12 @@
         if (kind === 'boxed') {
           var b = selected.box;
           var fitsBox = b[0] <= c.l && b[1] <= Math.min(c.w, c.ow) && b[2] <= Math.min(c.h, c.oh);
-          badge = fitsBox ? '<span class="pill pill--ok">Est. fit in box</span>' : '<span class="pill pill--no">Exceeds measured bay</span>';
+          badge = fitsBox ? '<span class="pill pill--ok">Likely fits in box</span>' : '<span class="pill pill--no">Exceeds measured bay</span>';
         } else {
           var flatOk = selected.w <= Math.min(c.w, c.ow) && selected.l <= c.l;
-          badge = flatOk ? '<span class="pill pill--ok">Est. fit flat inside</span>'
+          badge = flatOk ? '<span class="pill pill--ok">Likely fits flat inside</span>'
                 : (kind === 'foam' && selected.w <= Math.min(c.w, c.ow) + 45 && selected.l <= c.l && c.h >= 74)
-                ? '<span class="pill pill--warn">Tight · curved U-fold (foam only)</span>'
+                ? '<span class="pill pill--warn">Tight, measure first · curved U-fold (foam only)</span>'
                 : '<span class="pill pill--no">Exceeds bay — needs van / roof rack</span>';
         }
         return '<tr><td><strong>' + c.name + '</strong></td><td>' + c.l + ' × ' + c.w + ' × ' + c.h + ' cm</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;preset=bed160&amp;car=' + c.id + '">Adjust</a></td></tr>';

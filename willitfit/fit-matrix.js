@@ -246,11 +246,11 @@
   function pillHtml(verdict, unit) {
     if (verdict.status === 'ok') {
       var okDetail = verdict.note || verdict.carry;
-      return '<span class="pill pill--ok">Est. fit · ' + okDetail + ' (+' + fmtMargin(verdict.margin, unit) + ')</span>';
+      return '<span class="pill pill--ok">Likely fits · ' + okDetail + ' (+' + fmtMargin(verdict.margin, unit) + ')</span>';
     }
     if (verdict.status === 'tight') {
       var extra = verdict.note ? verdict.note : (verdict.carry + ' · +' + fmtMargin(verdict.margin, unit));
-      return '<span class="pill pill--warn">Tight · ' + extra + '</span>';
+      return '<span class="pill pill--warn">Tight, measure first · ' + extra + '</span>';
     }
     return '<span class="pill pill--no">Won\'t fit (' + fmtMargin(verdict.margin, unit) + ' ' + verdict.note + ')</span>';
   }

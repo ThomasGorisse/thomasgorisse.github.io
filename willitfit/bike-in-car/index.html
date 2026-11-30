@@ -218,13 +218,13 @@
         var badge;
 
         if (selected.folded) {
-          badge = '<span class="pill pill--ok">Est. fit (even seats up)</span>';
+          badge = '<span class="pill pill--ok">Likely fits (even seats up)</span>';
         } else if (uprightOk) {
-          badge = '<span class="pill pill--ok">Est. fit upright or flat</span>';
+          badge = '<span class="pill pill--ok">Likely fits upright or flat</span>';
         } else if (flatOk) {
-          badge = '<span class="pill pill--ok">Est. fit flat inside</span>';
+          badge = '<span class="pill pill--ok">Likely fits flat inside</span>';
         } else if (angledOk) {
-          badge = '<span class="pill pill--warn">Tight · angled inside bay</span>';
+          badge = '<span class="pill pill--warn">Tight, measure first · angled inside bay</span>';
         } else {
           badge = mode === 'both'
             ? '<span class="pill pill--no">Remove front wheel or use rack</span>'
