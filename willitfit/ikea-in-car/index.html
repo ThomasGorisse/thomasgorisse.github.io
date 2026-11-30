@@ -19,6 +19,28 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Will IKEA Boxes Fit in My Car?",
+    "url": "https://thomasgorisse.github.io/willitfit/ikea-in-car/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web, Android",
+    "description": "Check whether IKEA flat-pack boxes (BILLY, PAX 201 cm, KALLAX 4x4, FRIHETEN, KIVIK) fit in your car boot or through your doorway.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Will It Fit", "item": "https://thomasgorisse.github.io/willitfit/" },
+      { "@type": "ListItem", "position": 2, "name": "Will IKEA boxes fit in my car?", "item": "https://thomasgorisse.github.io/willitfit/ikea-in-car/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
       {
@@ -26,15 +48,15 @@
         "name": "Will an IKEA BILLY bookcase box fit in a regular car?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The 202 cm IKEA BILLY box is 206 x 29 x 13 cm (81 x 11.4 x 5.1 in). Because it is narrow, it fits in many hatchbacks and SUVs if you fold the rear seats and slide or recline the front passenger seat all the way."
+          "text": "The 202 cm white IKEA BILLY box (#002.638.50) is 206 × 30 × 13 cm (81 × 11.8 × 5.1 in). Because 206 cm exceeds typical SUV and hatchback folded boot floors (133–193.5 cm), fitting it inside a car usually requires resting the front end between or over the front passenger seat (verify clearance and safe driving visibility first)."
         }
       },
       {
         "@type": "Question",
-        "name": "Will an IKEA PAX 201 cm wardrobe frame fit in an SUV?",
+        "name": "Will an IKEA PAX 201 cm frame or KALLAX 4×4 fit in an SUV?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A 201 cm PAX frame box is about 207 x 61 x 9 cm (81.5 x 24 x 3.5 in). Its 61 cm width makes it much harder to rest between front seats than a BILLY box — usually requiring a large SUV, estate car, or van."
+          "text": "IKEA KALLAX 4×4 (#302.758.61) comes in two boxes: 151 × 41 × 17 cm and 144 × 40 × 11 cm — both fit inside most SUVs and estates with rear seats folded (162–193.5 cm floors). A 201 cm PAX frame box (#506.172.41, 210 × 61 × 8 cm) exceeds passenger SUV rear floor lengths (167–193.5 cm) and is too wide (61 cm) to sit between front seats."
         }
       }
     ]
@@ -96,13 +118,13 @@
 
     <div class="panel">
       <table>
-        <thead><tr><th>Popular IKEA item</th><th>Longest box (approx.)</th><th>Typical minimum vehicle</th><th>Check your car</th></tr></thead>
+        <thead><tr><th>Popular IKEA item</th><th>Package dimensions (article ref.)</th><th>Est. minimum vehicle</th><th>Check your car</th></tr></thead>
         <tbody>
-          <tr><td><strong>BILLY Bookcase (80×202)</strong></td><td>206 × 29 × 13 cm</td><td>Hatchback (front passenger seat reclined)</td><td><a href="/willitfit/?space=boot&amp;preset=billy&amp;car=golf">Test BILLY →</a></td></tr>
-          <tr><td><strong>PAX Wardrobe Frame (201 cm)</strong></td><td>207 × 61 × 9 cm</td><td>Large SUV, Estate, or Compact Van</td><td><a href="/willitfit/?space=boot&amp;preset=pax201&amp;car=modely">Test PAX →</a></td></tr>
-          <tr><td><strong>KALLAX 4×4 Shelf</strong></td><td>151 × 41 × 20 cm</td><td>Most hatchbacks (VW Golf, Civic)</td><td><a href="/willitfit/?space=boot&amp;preset=kallax&amp;car=golf">Test KALLAX →</a></td></tr>
-          <tr><td><strong>FRIHETEN Corner Sofa-Bed</strong></td><td>205 × 82 × 41 cm (largest of 3)</td><td>Van or roof rack (too long+wide for compact SUVs)</td><td><a href="/willitfit/?space=door&amp;preset=friheten">Test door/hall →</a></td></tr>
-          <tr><td><strong>KIVIK 3-Seat Sofa (assembled)</strong></td><td>228 × 95 × 83 cm</td><td>Check 90° hallway turn before moving</td><td><a href="/willitfit/?space=hall&amp;preset=sofa3">Test hallway →</a></td></tr>
+          <tr><td><strong>BILLY Bookcase (80×28×202)</strong></td><td>206 × 30 × 13 cm (#002.638.50, 1 box)</td><td>Exceeds 133–193.5 cm rear boot floors; requires van/estate or front-cabin pass-through</td><td><a href="/willitfit/?space=boot&amp;preset=billy&amp;car=golf">Test BILLY →</a></td></tr>
+          <tr><td><strong>PAX Wardrobe Frame (100×58×201)</strong></td><td>210 × 61 × 8 cm (#506.172.41, 1 box)</td><td>Van or roof rack (exceeds 167–193.5 cm SUV rear floors)</td><td><a href="/willitfit/?space=boot&amp;preset=pax201&amp;car=modely">Test PAX →</a></td></tr>
+          <tr><td><strong>KALLAX 4×4 Shelf (147×147)</strong></td><td>2 boxes: 151×41×17 + 144×40×11 cm (#302.758.61)</td><td>Compact SUV / Estate (≥ 151 cm seats-down floor; tight angled in 147.5 cm Golf)</td><td><a href="/willitfit/?space=boot&amp;preset=kallax&amp;car=p3008">Test KALLAX →</a></td></tr>
+          <tr><td><strong>FRIHETEN Corner Sofa-Bed</strong></td><td>3 boxes: 207×65×28 + 146×74×40 + 139×82×42 cm</td><td>Van or trailer (Box 1 is 207 cm long)</td><td><a href="/willitfit/?space=door&amp;preset=friheten">Test door/hall →</a></td></tr>
+          <tr><td><strong>KIVIK 3-Seat Sofa (assembled)</strong></td><td>228 × 95 × 83 cm</td><td>Van; check 90° hallway turn before moving</td><td><a href="/willitfit/?space=hall&amp;preset=sofa3">Test hallway →</a></td></tr>
         </tbody>
       </table>
       <div class="ctas">
@@ -114,7 +136,7 @@
     <footer>
       <a href="/willitfit/">Main Calculator</a>
       <a href="/willitfit/tv-in-car/">TV Box in Car Calculator</a>
-      <a href="/willitfit/sofa-through-door/">Sofa Door &amp; Hallway Guide</a>
+      <a href="/willitfit/will-my-couch-fit-through-the-door/">Sofa Door &amp; Hallway Guide</a>
       <a href="/arcamera/">3D AR Viewer</a>
       <a href="/willitfit/privacy/">Privacy</a>
     </footer>

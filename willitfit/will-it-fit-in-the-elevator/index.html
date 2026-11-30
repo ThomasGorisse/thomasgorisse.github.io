@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="willitfit" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will it fit in the elevator? Lift door &amp; diagonal cabin checker</title>
+  <meta name="description" content="Check whether your sofa, fridge, bed or wardrobe fits through the elevator door and inside the cabin — including diagonal floor angle. Free browser &amp; Android AR check.">
+  <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/">
+  <meta property="og:title" content="Will it fit in the elevator? Lift door &amp; diagonal cabin checker">
+  <meta property="og:description" content="Enter your item size, elevator door opening and cabin dimensions to check straight and diagonal lift clearance across all 6 orientations.">
+  <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/site.css">
+  <script src="/assets/eco/eco.js"></script>
+  <script type="module" src="/willitfit/checker.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Will it fit in the elevator? Lift door & diagonal cabin checker",
+    "url": "https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web, Android",
+    "description": "Check whether furniture or appliances fit through an elevator door and diagonally inside the lift cabin in cm or inches.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Will It Fit", "item": "https://thomasgorisse.github.io/willitfit/" },
+      { "@type": "ListItem", "position": 2, "name": "Will it fit in the elevator?", "item": "https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do I fit a sofa longer than the elevator depth?", "acceptedAnswer": { "@type": "Answer", "text": "Two ways: place it diagonally across the cabin floor, or stand the sofa upright on its end if the cabin ceiling (and door height when tilting in) is taller than the sofa's length. This checker tests both straight and diagonal floor angles across all six orientations." } },
+      { "@type": "Question", "name": "What elevator dimensions should I measure?", "acceptedAnswer": { "@type": "Answer", "text": "Measure five numbers: the clear door opening width and height (often narrower than the cabin interior), plus the cabin's inside width, depth and ceiling height. Exclude handrails or bumper rails from the usable floor width." } },
+      { "@type": "Question", "name": "Why can something fit inside the cabin but not get through the elevator door?", "acceptedAnswer": { "@type": "Answer", "text": "Most passenger lifts have a 70–90 cm door on a 100–110 cm wide cabin, and the lobby outside may not give enough approach room to angle a long object directly into the diagonal." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
+        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
+        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Apps <span aria-hidden="true">⌄</span></summary>
+          <nav aria-label="Ecosystem products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/">3D AR Viewer</a>
+            <a href="/willitfit/" aria-current="page">Will It Fit</a>
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="eco-context"><a class="small" href="/willitfit/?space=lift">Open full 4-mode calculator &amp; SVG diagram →</a></div>
+    <main id="main">
+      <section class="intro" aria-labelledby="question-title">
+        <p class="eyebrow">Elevator &amp; lift size checker</p>
+        <h1 id="question-title">Will it fit in the elevator?</h1>
+        <p class="lead">An elevator has two bottlenecks: the <strong>clear door opening</strong> and the <strong>cabin floor + ceiling</strong>. Even when a sofa is longer than the cabin depth, it can still fit diagonally across the floor or stood upright on its end.</p>
+        <p>Measure the clear door opening inside the frame, and the cabin interior inside any handrails. Leave 2–3 cm for hands and wall protection.</p>
+      </section>
+      <section aria-labelledby="checker-title">
+        <div class="checker">
+          <h2 id="checker-title">Check your object and elevator</h2>
+          <p class="small" id="example-help">Start with a common elevator preset or enter your exact door and cabin sizes.</p>
+          <div class="toolbar" style="margin-bottom:16px">
+            <div class="units">
+              <span class="small" style="width:100%;font-weight:500">Elevator presets</span>
+              <button type="button" class="chip" data-space-preset="70x200x90x100x205" aria-pressed="false">Small EU (90×100)</button>
+              <button type="button" class="chip" data-space-preset="80x200x100x125x210" aria-pressed="true">Standard Apt (100×125)</button>
+              <button type="button" class="chip" data-space-preset="90x200x110x140x215" aria-pressed="false">Accessible (110×140)</button>
+              <button type="button" class="chip" data-space-preset="110x210x150x210x230" aria-pressed="false">Freight (150×210)</button>
+            </div>
+          </div>
+          <form data-checker="lift" aria-labelledby="checker-title" aria-describedby="example-help">
+            <fieldset class="controls" disabled>
+              <legend class="small">Your measurements</legend>
+              <div class="toolbar">
+                <fieldset class="units">
+                  <legend>Units</legend>
+                  <label><input type="radio" name="unit" value="cm" checked>cm</label>
+                  <label><input type="radio" name="unit" value="in">in</label>
+                </fieldset>
+                <div class="preset">
+                  <label for="preset">Start with an object</label>
+                  <select id="preset" name="preset">
+                    <option value="custom">Your own sizes</option>
+                    <option value="sofa2" selected>2-seat sofa (170×90×85 cm)</option>
+                    <option value="sofa3">3-seat sofa (220×95×85 cm)</option>
+                    <option value="fridge">Fridge-freezer (60×66×186 cm)</option>
+                    <option value="bed160">Bed frame 160 (170×215×95 cm)</option>
+                    <option value="mattress160">Mattress 160×200</option>
+                    <option value="wardrobe">Wardrobe 201 cm</option>
+                    <option value="washer">Washing machine</option>
+                  </select>
+                </div>
+              </div>
+              <fieldset>
+                <legend>Object · width × depth × height</legend>
+                <div class="fields">
+                  <label for="object-width">Width (<span data-unit>cm</span>)<input id="object-width" data-size type="text" inputmode="decimal" value="170" data-inches="67" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="object-depth">Depth (<span data-unit>cm</span>)<input id="object-depth" data-size type="text" inputmode="decimal" value="90" data-inches="35" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="object-height">Height (<span data-unit>cm</span>)<input id="object-height" data-size type="text" inputmode="decimal" value="85" data-inches="33" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Elevator door · clear opening</legend>
+                <div class="fields two">
+                  <label for="space-width">Door width (<span data-unit>cm</span>)<input id="space-width" data-size type="text" inputmode="decimal" value="80" data-inches="31.5" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-height">Door height (<span data-unit>cm</span>)<input id="space-height" data-size type="text" inputmode="decimal" value="200" data-inches="79" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Elevator cabin · inside</legend>
+                <div class="fields lift-cabin">
+                  <label for="space-cabin-w">Cabin width (<span data-unit>cm</span>)<input id="space-cabin-w" data-size type="text" inputmode="decimal" value="100" data-inches="39" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-cabin-d">Cabin depth (<span data-unit>cm</span>)<input id="space-cabin-d" data-size type="text" inputmode="decimal" value="125" data-inches="49" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-cabin-h">Cabin height (<span data-unit>cm</span>)<input id="space-cabin-h" data-size type="text" inputmode="decimal" value="210" data-inches="83" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                </div>
+              </fieldset>
+              <p class="help" id="size-help">Use positive sizes from 1 to 1,000 cm (about 0.4 to 393.7 in). The diagonal sweep updates automatically.</p>
+            </fieldset>
+          </form>
+          <div class="verdict" id="verdict" role="status" aria-live="polite" aria-atomic="true" data-state="empty">
+            <h3 id="verdict-title">Your lift verdict</h3>
+            <p id="verdict-margin">Enter your sizes to check door opening and cabin floor diagonal.</p>
+            <p class="small" id="verdict-carry">The carrying orientation will appear here.</p>
+          </div>
+          <noscript><p>This checker needs JavaScript enabled.</p></noscript>
+          <p class="small">Your measurements stay in this browser. Nothing is saved or sent.</p>
+        </div>
+        <p class="small limitations"><strong>What this checks:</strong> a rigid box through the elevator door and across the cabin floor (including 0°–90° diagonal floor placement) across six orientations. Lobby turn space outside the door and tilting while stepping in are not simulated.</p>
+      </section>
+      <section class="app-section" aria-labelledby="app-title">
+        <figure class="app-shot">
+          <img src="/willitfit/img/8-hall.jpg" width="720" height="1440" loading="lazy" decoding="async" alt="Will It Fit measuring furniture clearances on Android.">
+          <figcaption>Save your building's lift and hallway sizes inside Will It Fit.</figcaption>
+        </figure>
+        <div class="app-copy">
+          <h2 id="app-title">Measure the lobby &amp; lift with your camera</h2>
+          <p>Will It Fit includes a free offline AR tape measure so you can measure the elevator door, cabin depth, hallway turn and apartment front door before moving day.</p>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Delevator%26utm_campaign%3Dwif-web">Get it on Google Play</a>
+          <p class="availability">Free for Android. AR needs a compatible phone.</p>
+        </div>
+      </section>
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Elevator moving tips</h2>
+        <h3>How do I fit a sofa longer than the elevator depth?</h3>
+        <p>Either place it diagonally across the cabin floor, or stand the sofa upright on its end if the cabin ceiling and door height allow. This checker sweeps 0° to 90° automatically to find the best diagonal angle.</p>
+        <h3>What elevator dimensions should I measure?</h3>
+        <p>Measure the clear door width and height separately from the interior cabin width, depth and height. Include any handrails inside the cabin.</p>
+        <h3>Why can something fit inside the cabin but miss the door?</h3>
+        <p>Door openings are typically 15–30 cm narrower than the cabin interior, and a shallow lobby outside may limit how sharply you can angle the item while loading.</p>
+      </section>
+      <section class="more-checks" aria-labelledby="more-title">
+        <h2 id="more-title">More size checks</h2>
+        <ul>
+          <li><a href="/willitfit/will-my-couch-fit-through-the-door/">Will my couch fit through the door?</a></li>
+          <li><a href="/willitfit/will-my-couch-fit-around-the-corner/">Will my couch fit around the corner?</a></li>
+          <li><a href="/willitfit/will-my-couch-fit-up-the-stairs/">Will my couch fit up the stairs?</a></li>
+          <li><a href="/willitfit/will-my-sectional-sofa-fit-through-the-door/">Will my sectional sofa fit through the door?</a></li>
+          <li><a href="/willitfit/will-a-wardrobe-fit-through-the-door/">Will a wardrobe fit through the door?</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer><a href="/willitfit/">Main Calculator</a><a href="/willitfit/tv-in-car/">TV Box in Car</a><a href="/willitfit/ikea-in-car/">IKEA Box in Car</a><a href="/">Thomas Gorisse</a><a href="/willitfit/privacy/">Privacy</a></footer>
+  </div>
+</body>
+</html>

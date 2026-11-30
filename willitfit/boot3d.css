@@ -9,9 +9,9 @@
 
 .sim-shell {
   --sim-outline-strong: #c8c2b7;
-  --sim-primary-hover: #df5411;
-  --sim-teal: #00696f;
-  --sim-teal-soft: #dff2f3;
+  --sim-primary-hover: #c2410c;
+  --sim-teal: #c2410c;
+  --sim-teal-soft: rgba(194, 65, 12, 0.12);
   --sim-ok-border: #6ee7b7;
   --sim-warn-border: #fcd34d;
   --sim-no-border: #fca5a5;
@@ -29,9 +29,9 @@
 @media (prefers-color-scheme: dark) {
   .sim-shell {
     --sim-outline-strong: #36465d;
-    --sim-primary-hover: #ff894f;
-    --sim-teal: #5eead4;
-    --sim-teal-soft: rgba(20, 184, 166, 0.16);
+    --sim-primary-hover: #fb923c;
+    --sim-teal: #fb923c;
+    --sim-teal-soft: rgba(249, 115, 22, 0.16);
     --sim-ok-border: rgba(52, 211, 153, 0.42);
     --sim-warn-border: rgba(251, 191, 36, 0.42);
     --sim-no-border: rgba(248, 113, 113, 0.45);

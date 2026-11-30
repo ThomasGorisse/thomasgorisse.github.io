@@ -172,15 +172,15 @@
       { id: 'double', label: 'Double Side-by-Side', l: 86, w: 76, h: 40 }
     ];
     var CARS = [
-      { id: 'clio', name: 'Renault Clio / Subcompact', l: 142, w: 98, h: 70, ow: 96, oh: 67, ul: 68, uw: 98, uh: 54 },
-      { id: 'golf', name: 'VW Golf / Compact Hatch', l: 158, w: 100, h: 74, ow: 102, oh: 71, ul: 78, uw: 100, uh: 56 },
-      { id: 'civic', name: 'Honda Civic Hatchback', l: 165, w: 102, h: 72, ow: 104, oh: 69, ul: 86, uw: 102, uh: 52 },
-      { id: 'p3008', name: 'Peugeot 3008 / Compact SUV', l: 172, w: 105, h: 80, ow: 106, oh: 76, ul: 88, uw: 105, uh: 60 },
-      { id: 'x3', name: 'BMW X3 / Mid SUV', l: 178, w: 109, h: 80, ow: 110, oh: 77, ul: 94, uw: 109, uh: 62 },
-      { id: 'rav4', name: 'Toyota RAV4', l: 180, w: 108, h: 84, ow: 110, oh: 79, ul: 98, uw: 108, uh: 64 },
-      { id: 'crv', name: 'Honda CR-V', l: 184, w: 107, h: 86, ow: 112, oh: 82, ul: 100, uw: 107, uh: 66 },
-      { id: 'modely', name: 'Tesla Model Y', l: 192, w: 105, h: 78, ow: 109, oh: 74, ul: 106, uw: 105, uh: 60 },
-      { id: 'kangoo', name: 'Compact Van / Kangoo', l: 188, w: 119, h: 115, ow: 120, oh: 112, ul: 102, uw: 119, uh: 95 }
+      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3, ul: 64.5, uw: 100.5, uh: 54 },
+      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5, ul: 75.5, uw: 101, uh: 56 },
+      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6, ul: 92, uw: 87, uh: 52 },
+      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2, ul: 98.5, uw: 100.7, uh: 60 },
+      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7, ul: 95.2, uw: 109.6, uh: 62 },
+      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5, ul: 101, uw: 100, uh: 64 },
+      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3, ul: 88, uw: 100.5, uh: 66 },
+      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5, ul: 111, uw: 95, uh: 56 },
+      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1, ul: 102, uw: 119.4, uh: 95 }
     ];
     var selected = STROLLERS[3];
     var seats = 'up';
@@ -228,7 +228,7 @@
 
         if (fit) {
           if (fit.margin < 5) {
-            badge = '<span class="pill pill--warn">Tight · fits ' + fit.mode + ' (' + fit.margin + ' cm)</span>';
+            badge = '<span class="pill pill--warn">Tight, measure first · fits ' + fit.mode + ' (' + fit.margin + ' cm)</span>';
           } else if (fit.floorRatio < 0.45) {
             badge = '<span class="pill pill--ok">Fits easily + luggage space</span>';
           } else {

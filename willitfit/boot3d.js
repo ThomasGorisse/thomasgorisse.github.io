@@ -37,30 +37,33 @@
   }
   readSceneTheme();
 
-  // 20 popular real-world vehicles (cm)
+  // Reference real-world vehicles (cm). Core models sourced from RiDC / ADAC tests;
+  // trims & model years vary — measure your boot before pickup.
   // ow: opening width, oh: opening height, lUp: seats-up length, lDown: seats-down length,
-  // w: interior width (between arches), h: interior ceiling height
+  // w: narrowest interior width (between arches), h: usable clear height
   var CARS = [
-    { id: 'modely',      name: 'Tesla Model Y',        cat: 'SUV',    body: 'suv',    ow: 109, oh: 74, lUp: 108, lDown: 192, w: 105, h: 78 },
-    { id: 'p308sw',      name: 'Peugeot 308 SW',       cat: 'Estate', body: 'wagon',  ow: 105, oh: 72, lUp: 106, lDown: 185, w: 104, h: 77 },
-    { id: 'p2008',       name: 'Peugeot 2008',         cat: 'SUV',    body: 'suv',    ow: 101, oh: 73, lUp: 78,  lDown: 152, w: 100, h: 78 },
-    { id: 'p3008',       name: 'Peugeot 3008',         cat: 'SUV',    body: 'suv',    ow: 106, oh: 76, lUp: 91,  lDown: 172, w: 105, h: 80 },
-    { id: 'clio',        name: 'Renault Clio',         cat: 'Hatch',  body: 'hatch',  ow: 96,  oh: 67, lUp: 72,  lDown: 142, w: 98,  h: 70 },
-    { id: 'captur',      name: 'Renault Captur',       cat: 'SUV',    body: 'suv',    ow: 100, oh: 71, lUp: 79,  lDown: 151, w: 99,  h: 76 },
-    { id: 'kangoo',      name: 'Renault Kangoo',       cat: 'Van',    body: 'van',    ow: 118, oh: 112, lUp: 103, lDown: 188, w: 119, h: 115 },
-    { id: 'golf',        name: 'VW Golf',              cat: 'Hatch',  body: 'hatch',  ow: 102, oh: 71, lUp: 80,  lDown: 158, w: 100, h: 74 },
-    { id: 'tiguan',      name: 'VW Tiguan',            cat: 'SUV',    body: 'suv',    ow: 108, oh: 78, lUp: 94,  lDown: 176, w: 105, h: 82 },
-    { id: 'model3',      name: 'Tesla Model 3',        cat: 'Sedan',  body: 'sedan',  ow: 96,  oh: 48, lUp: 105, lDown: 182, w: 100, h: 52 },
-    { id: 'duster',      name: 'Dacia Duster',         cat: 'SUV',    body: 'suv',    ow: 103, oh: 76, lUp: 86,  lDown: 165, w: 100, h: 80 },
-    { id: 'yaris',       name: 'Toyota Yaris',         cat: 'Hatch',  body: 'hatch',  ow: 94,  oh: 65, lUp: 66,  lDown: 136, w: 95,  h: 68 },
-    { id: 'rav4',        name: 'Toyota RAV4',          cat: 'SUV',    body: 'suv',    ow: 110, oh: 79, lUp: 102, lDown: 180, w: 108, h: 84 },
-    { id: 'berlingo',    name: 'Citroën Berlingo',     cat: 'Van',    body: 'van',    ow: 119, oh: 114, lUp: 100, lDown: 188, w: 120, h: 117 },
-    { id: 'x1',          name: 'BMW X1',               cat: 'SUV',    body: 'suv',    ow: 104, oh: 74, lUp: 88,  lDown: 168, w: 102, h: 77 },
-    { id: 'octavia',     name: 'Skoda Octavia Combi',  cat: 'Estate', body: 'wagon',  ow: 107, oh: 75, lUp: 108, lDown: 190, w: 101, h: 80 },
-    { id: 'f150',        name: 'Ford F-150',           cat: 'Pickup', body: 'pickup', ow: 154, oh: 120, lUp: 168, lDown: 215, w: 128, h: 120 },
-    { id: 'crv',         name: 'Honda CR-V',           cat: 'SUV',    body: 'suv',    ow: 112, oh: 82, lUp: 98,  lDown: 184, w: 107, h: 86 },
-    { id: 'tucson',      name: 'Hyundai Tucson',       cat: 'SUV',    body: 'suv',    ow: 107, oh: 77, lUp: 92,  lDown: 174, w: 104, h: 80 },
-    { id: 'van6m3',      name: 'Small Rental Van 6 m³',cat: 'Van',    body: 'van',    ow: 142, oh: 138, lUp: 245, lDown: 255, w: 162, h: 140 }
+    { id: 'modely',      name: 'Tesla Model Y (2021/2026)',   cat: 'SUV',    body: 'suv',    ow: 88,    oh: 64.5,  lUp: 111,   lDown: 193.5, w: 95,    h: 64.5 },
+    { id: 'p308sw',      name: 'Peugeot 308 SW (est.)',       cat: 'Estate', body: 'wagon',  ow: 105,   oh: 72,    lUp: 106,   lDown: 185,   w: 104,   h: 72 },
+    { id: 'p2008',       name: 'Peugeot 2008 (est.)',         cat: 'SUV',    body: 'suv',    ow: 101,   oh: 73,    lUp: 78,    lDown: 152,   w: 100,   h: 73 },
+    { id: 'p3008',       name: 'Peugeot 3008 (2025 Hybrid)',  cat: 'SUV',    body: 'suv',    ow: 102.1, oh: 78.2,  lUp: 98.5,  lDown: 167,   w: 100.7, h: 78.2 },
+    { id: 'clio',        name: 'Renault Clio (2024 TCe 90)',  cat: 'Hatch',  body: 'hatch',  ow: 99.5,  oh: 74.3,  lUp: 64.5,  lDown: 133,   w: 100.5, h: 74.3 },
+    { id: 'captur',      name: 'Renault Captur (est.)',       cat: 'SUV',    body: 'suv',    ow: 100,   oh: 71,    lUp: 79,    lDown: 151,   w: 99,    h: 71 },
+    { id: 'kangoo',      name: 'Renault Kangoo (2023 EV45)',  cat: 'Van',    body: 'van',    ow: 119.6, oh: 111.1, lUp: 102,   lDown: 176,   w: 119.4, h: 111.1 },
+    { id: 'golf',        name: 'VW Golf (2024 1.5 TSI)',      cat: 'Hatch',  body: 'hatch',  ow: 103.5, oh: 77.5,  lUp: 75.5,  lDown: 147.5, w: 101,   h: 77.5 },
+    { id: 'civic',       name: 'Honda Civic (2022 Hybrid)',   cat: 'Hatch',  body: 'hatch',  ow: 95.6,  oh: 74.6,  lUp: 92,    lDown: 180,   w: 87,    h: 74.6 },
+    { id: 'tiguan',      name: 'VW Tiguan (2024 eTSI)',       cat: 'SUV',    body: 'suv',    ow: 109.3, oh: 74,    lUp: 87.5,  lDown: 172,   w: 100.5, h: 74 },
+    { id: 'x3',          name: 'BMW X3 (2022 xDrive)',        cat: 'SUV',    body: 'suv',    ow: 112,   oh: 78.7,  lUp: 95.2,  lDown: 177.5, w: 109.6, h: 78.7 },
+    { id: 'model3',      name: 'Tesla Model 3 (2024)',        cat: 'Sedan',  body: 'sedan',  ow: 99.5,  oh: 51.5,  lUp: 106.5, lDown: 186.5, w: 94.5,  h: 51.5 },
+    { id: 'duster',      name: 'Dacia Duster (2024 Hybrid)',  cat: 'SUV',    body: 'suv',    ow: 98.2,  oh: 84.5,  lUp: 93,    lDown: 162,   w: 99.5,  h: 84.5 },
+    { id: 'yaris',       name: 'Toyota Yaris (est.)',         cat: 'Hatch',  body: 'hatch',  ow: 94,    oh: 65,    lUp: 66,    lDown: 136,   w: 95,    h: 65 },
+    { id: 'rav4',        name: 'Toyota RAV4 (2024 Hybrid)',   cat: 'SUV',    body: 'suv',    ow: 104,   oh: 86.5,  lUp: 101,   lDown: 180.5, w: 100,   h: 86.5 },
+    { id: 'berlingo',    name: 'Citroën Berlingo (est.)',     cat: 'Van',    body: 'van',    ow: 119,   oh: 114,   lUp: 100,   lDown: 188,   w: 120,   h: 114 },
+    { id: 'x1',          name: 'BMW X1 (est.)',               cat: 'SUV',    body: 'suv',    ow: 104,   oh: 74,    lUp: 88,    lDown: 168,   w: 102,   h: 74 },
+    { id: 'octavia',     name: 'Skoda Octavia Combi (est.)',  cat: 'Estate', body: 'wagon',  ow: 107,   oh: 75,    lUp: 108,   lDown: 190,   w: 101,   h: 75 },
+    { id: 'f150',        name: 'Ford F-150 (est.)',           cat: 'Pickup', body: 'pickup', ow: 154,   oh: 120,   lUp: 168,   lDown: 215,   w: 128,   h: 120 },
+    { id: 'crv',         name: 'Honda CR-V (2025 e:PHEV)',    cat: 'SUV',    body: 'suv',    ow: 111.3, oh: 82.3,  lUp: 88,    lDown: 186,   w: 100.5, h: 82.3 },
+    { id: 'tucson',      name: 'Hyundai Tucson (est.)',       cat: 'SUV',    body: 'suv',    ow: 107,   oh: 77,    lUp: 92,    lDown: 174,   w: 104,   h: 77 },
+    { id: 'van6m3',      name: 'Small Rental Van 6 m³ (est.)',cat: 'Van',    body: 'van',    ow: 142,   oh: 138,   lUp: 245,   lDown: 255,   w: 162,   h: 138 }
   ];
 
   // Doorway presets for 3D Doorway mode
@@ -73,19 +76,29 @@
 
   // Quick 1-click item presets (core 6 shown on /willitfit/index.html)
   var ITEMS = [
-    { id: 'tv65',     name: 'Sony 65" TV Box',        dimsLabel: '158×96×19 cm', w: 158, d: 19, h: 96,  kind: 'box' },
-    { id: 'billy',    name: 'IKEA BILLY',             dimsLabel: '206×30×13 cm', w: 206, d: 30, h: 13,  kind: 'flatpack' },
-    { id: 'kallax',   name: 'IKEA KALLAX 4×4',        dimsLabel: '150×41×28 cm', w: 150, d: 41, h: 28,  kind: 'flatpack' },
-    { id: 'washer',   name: 'Washing Machine',        dimsLabel: '60×60×85 cm',  w: 60,  d: 60, h: 85,  kind: 'appliance' },
-    { id: 'sofa3',    name: '3-Seat Sofa',            dimsLabel: '220×90×85 cm', w: 220, d: 90, h: 85,  kind: 'sofa' },
-    { id: 'mattress', name: 'Mattress 160×200 rolled',dimsLabel: '165×42×42 cm', w: 165, d: 42, h: 42,  kind: 'roll' }
+    { id: 'tv65',     name: '65" TV Box (typical)',           dimsLabel: '158×96×19 cm',         w: 158, d: 19, h: 96,  kind: 'box' },
+    { id: 'billy',    name: 'IKEA BILLY (#002.638.50)',       dimsLabel: '206×30×13 cm',         w: 206, d: 30, h: 13,  kind: 'flatpack' },
+    { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes stacked)', dimsLabel: 'stacked 151×41×28 cm',w: 151, d: 41, h: 28,  kind: 'flatpack' },
+    { id: 'washer',   name: 'Washing Machine',                dimsLabel: '60×60×85 cm',          w: 60,  d: 60, h: 85,  kind: 'appliance' },
+    { id: 'sofa3',    name: '3-Seat Sofa',                    dimsLabel: '220×90×85 cm',         w: 220, d: 90, h: 85,  kind: 'sofa' },
+    { id: 'mattress', name: 'Mattress 160×200 rolled',        dimsLabel: '165×42×42 cm',         w: 165, d: 42, h: 42,  kind: 'roll' }
   ];
 
   // Extended presets for satellite SEO landing pages & deep links
   var EXTRA_ITEMS = [
-    { id: 'fridge',   name: 'Fridge',                 dimsLabel: '60×65×185 cm',  w: 60,  d: 65, h: 185, kind: 'appliance' },
-    { id: 'stroller', name: 'Folded Stroller',        dimsLabel: '85×58×35 cm',   w: 85,  d: 58, h: 35,  kind: 'box' },
-    { id: 'bike',     name: 'Adult Bike',             dimsLabel: '175×65×105 cm', w: 175, d: 65, h: 105, kind: 'box' }
+    { id: 'fridge',       name: 'Fridge',                     dimsLabel: '60×65×185 cm',         w: 60,  d: 65, h: 185, kind: 'appliance' },
+    { id: 'stroller',     name: 'Folded Stroller',            dimsLabel: '85×58×35 cm',          w: 85,  d: 58, h: 35,  kind: 'box' },
+    { id: 'bike',         name: 'Adult Bike',                 dimsLabel: '175×65×105 cm',        w: 175, d: 65, h: 105, kind: 'box' },
+    { id: 'dishwasher',   name: 'Dishwasher',                 dimsLabel: '60×60×82 cm',          w: 60,  d: 60, h: 82,  kind: 'appliance' },
+    { id: 'dryer',        name: 'Tumble Dryer',               dimsLabel: '60×65×85 cm',          w: 60,  d: 65, h: 85,  kind: 'appliance' },
+    { id: 'chestfreezer', name: 'Chest Freezer 200L',         dimsLabel: '95×62×85 cm',          w: 95,  d: 62, h: 85,  kind: 'appliance' },
+    { id: 'desk',         name: 'IKEA Desk Top 160×80',       dimsLabel: '162×82×6 cm',          w: 162, d: 82, h: 6,   kind: 'flatpack' },
+    { id: 'sofa2',        name: '2-Seat Sofa',                dimsLabel: '170×90×85 cm',         w: 170, d: 90, h: 85,  kind: 'sofa' },
+    { id: 'pax201',       name: 'IKEA PAX 201 (#506.172.41)', dimsLabel: '210×61×8 cm',          w: 210, d: 61, h: 8,   kind: 'flatpack' },
+    { id: 'friheten',     name: 'IKEA FRIHETEN (Box 1/3)',    dimsLabel: '207×65×28 cm',         w: 207, d: 65, h: 28,  kind: 'flatpack' },
+    { id: 'tree7ft',      name: '7 ft Christmas Tree',        dimsLabel: '210×48×48 cm',         w: 210, d: 48, h: 48,  kind: 'roll' },
+    { id: 'tv55',         name: '55" TV Box',                 dimsLabel: '138×84×17 cm',         w: 138, d: 17, h: 84,  kind: 'box' },
+    { id: 'tv75',         name: '75" TV Box',                 dimsLabel: '184×112×21 cm',        w: 184, d: 21, h: 112, kind: 'box' }
   ];
 
   var ITEM_ALIASES = {
@@ -152,11 +165,11 @@
     seatFold: 1,         // 0 = up, 1 = down
     tailgate: 1,         // 0 = closed, 1 = open
     slide: 1,            // 0 = pulled out behind, 1 = slid inside
-    curL: 192,
-    curW: 105,
-    curH: 78,
-    curOW: 109,
-    curOH: 74,
+    curL: 193.5,
+    curW: 95,
+    curH: 64.5,
+    curOW: 88,
+    curOH: 64.5,
     curBoxX: 96,
     curBoxY: 19,
     curBoxZ: 158,
@@ -308,16 +321,16 @@
 
     var title, detail, tip;
     if (status === 'ok') {
-      title = '✅ Fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' to spare';
-      detail = 'Best fit: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' boot)';
-      tip = 'Drag the 3D view to inspect tailgate clearance, or scan your real trunk in Android AR.';
+      title = '✅ Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
+      detail = 'Best orientation: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' ref. boot)';
+      tip = 'Reference trim figures; trims & years vary — measure your tailgate opening or scan in Android AR.';
     } else if (status === 'tight') {
       if (best.diagonal) {
-        title = '⚠️ Tight diagonal fit (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
+        title = '⚠️ Tight diagonal estimate (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
         detail = 'Requires angling ' + Math.round(best.diagDeg) + '° across the floor (' + best.carry.label + ')';
         tip = 'Measure wheel arches and trim lip carefully — diagonal fits leave very little margin.';
       } else {
-        title = '⚠️ Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' to spare';
+        title = '⚠️ Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' margin';
         detail = 'Load ' + best.carry.label + ' · tightest spot: ' + best.limitLabel;
         tip = 'Under 5 cm clearance! Double-check boot lip trim, hinges, and headrests before pickup.';
       }
@@ -326,14 +339,14 @@
       if (best.limitKey === 'length') {
         title = '❌ Too long by ' + over + ' — ' + (canFixByFolding ? 'try folding rear seats' : 'try roof rack or rental van');
       } else if (best.limitKey === 'width') {
-        title = '❌ Too wide by ' + over + ' — won’t clear ' + (best.gOW < best.gW ? 'tailgate opening' : 'wheel arches');
+        title = '❌ Too wide by ' + over + ' — misses reference ' + (best.gOW < best.gW ? 'tailgate opening' : 'wheel arches');
       } else {
-        title = '❌ Too tall by ' + over + ' — hits ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
+        title = '❌ Too tall by ' + over + ' — misses reference ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
       }
       detail = 'Closest orientation: ' + best.carry.label + ' · red zone shows exact collision protrusion';
       tip = canFixByFolding
-        ? 'Good news: folding the rear seats gives ' + fmtUnit(seatsDownMargin) + ' to spare!'
-        : 'Tip: try the Small Rental Van 6 m³ preset or check if packaging can be removed safely.';
+        ? 'Folding rear seats may clear it (~' + fmtUnit(seatsDownMargin) + ' margin on reference trim).'
+        : 'Try another trim measurement, remove packaging safely, or use a compact van.';
     }
 
     best.status = status;

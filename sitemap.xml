@@ -2,39 +2,151 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thomasgorisse.github.io/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/tv-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/ikea-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/mattress-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/fridge-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/washer-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/bike-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/willitfit/stroller-in-car/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/dishwasher-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/sofa-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/desk-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/chest-freezer-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/dryer-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/christmas-tree-in-car/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-sectional-sofa-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-around-the-corner/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-up-the-stairs/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-a-wardrobe-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-fridge-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-a-washing-machine-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-a-dishwasher-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-bed-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-mattress-fit-up-the-stairs/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-my-dining-table-fit-through-the-door/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-tesla-model-y/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-tesla-model-3/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-vw-golf/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-vw-tiguan/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-toyota-rav4/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-honda-crv/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-peugeot-3008/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-renault-clio/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/will-it-fit-in-dacia-duster/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://thomasgorisse.github.io/willitfit/privacy/</loc>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://thomasgorisse.github.io/arcamera/</loc>
@@ -59,33 +171,5 @@
   <url>
     <loc>https://thomasgorisse.github.io/arcamera/privacy/</loc>
     <lastmod>2026-11-19</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/privacy/</loc>
-    <lastmod>2026-11-19</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-through-the-door/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-around-the-corner/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-my-fridge-fit-through-the-door/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-a-washing-machine-fit-through-the-door/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-my-bed-fit-through-the-door/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://thomasgorisse.github.io/willitfit/will-my-couch-fit-up-the-stairs/</loc>
-    <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>

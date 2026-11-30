@@ -1,4 +1,4 @@
-import { checkDoor, checkHall, checkStairWidth, presetDimensions, CM_PER_INCH } from './fit.js';
+import { checkDoor, checkHall, checkLift, checkStairWidth, presetDimensions, CM_PER_INCH } from './fit.js';
 
 const form = document.querySelector('[data-checker]');
 const mode = form.dataset.checker;
@@ -81,21 +81,51 @@ function update() {
     orientation.textContent = 'The result updates as you type.';
     return;
   }
-  const space = { widthCm: values.get('space-width'), heightCm: values.get('space-height'),
-    turnWidthCm: values.get('space-turn'), ceilingCm: values.get('space-ceiling') };
-  const v = mode === 'door' ? checkDoor(obj, space) : checkHall(obj, space);
+  const space = {
+    widthCm: values.get('space-width'),
+    heightCm: values.get('space-height'),
+    turnWidthCm: values.get('space-turn'),
+    ceilingCm: values.get('space-ceiling'),
+    doorWidthCm: values.get('space-width'),
+    doorHeightCm: values.get('space-height'),
+    cabinWidthCm: values.get('space-cabin-w'),
+    cabinDepthCm: values.get('space-cabin-d'),
+    cabinHeightCm: values.get('space-cabin-h'),
+  };
+  const v = mode === 'door' ? checkDoor(obj, space)
+    : mode === 'lift' ? checkLift(obj, space)
+    : checkHall(obj, space);
   const nonUprightAppliance = appliance && v.fits && !v.carry.startsWith('UPRIGHT');
   status.dataset.state = !v.fits ? 'no' : v.isTight || nonUprightAppliance ? 'tight' : 'yes';
   title.textContent = mode === 'door'
     ? (!v.fits ? "No, it won't go through" : nonUprightAppliance ? 'Only a non-upright size match' : v.isTight ? "Yes, but it's tight" : 'Yes, it goes through')
+    : mode === 'lift'
+      ? (!v.fits ? "No, it won't fit in the elevator" : nonUprightAppliance ? 'Only a non-upright size match' : v.isTight ? 'Yes, tight fit in the elevator' : 'Yes, it fits in the elevator')
     : mode === 'stairs'
       ? (!v.fits ? 'Landing turn: no size match' : v.isTight ? 'Landing turn: a tight size match' : 'Landing turn: a size match')
     : (!v.fits ? "No, it won't make the turn" : v.isTight ? 'Yes, but the turn is tight' : 'Yes, it makes the turn');
   const gap = gapText(v.marginCm);
-  const limits = { WIDTH: mode === 'stairs' ? 'landing approach width' : 'hallway width', TURN: 'the turn', CEILING: mode === 'stairs' ? 'landing headroom' : 'ceiling' };
-  margin.textContent = v.fits ? `${gap} to spare${mode !== 'door' ? ` · ${limits[v.limit]}` : ''}`
-    : mode === 'door' ? `${gap} too big`
-      : ({ WIDTH: `${gap} too wide for the ${mode === 'stairs' ? 'landing approach' : 'hallway'}`, TURN: `${gap} too long to make the turn`, CEILING: `${gap} too tall for the ${mode === 'stairs' ? 'landing headroom' : 'ceiling'}` })[v.limit];
+  const limits = {
+    WIDTH: mode === 'stairs' ? 'landing approach width' : 'hallway width',
+    TURN: 'the turn',
+    CEILING: mode === 'stairs' ? 'landing headroom' : 'ceiling',
+    DOOR_WIDTH: 'elevator door width',
+    DOOR_HEIGHT: 'elevator door height',
+    CABIN_HEIGHT: 'elevator cabin ceiling',
+    CABIN_FLOOR: 'elevator cabin floor',
+  };
+  const failReasons = {
+    WIDTH: `${gap} too wide for the ${mode === 'stairs' ? 'landing approach' : 'hallway'}`,
+    TURN: `${gap} too long to make the turn`,
+    CEILING: `${gap} too tall for the ${mode === 'stairs' ? 'landing headroom' : 'ceiling'}`,
+    DOOR_WIDTH: `${gap} too wide for the elevator door`,
+    DOOR_HEIGHT: `${gap} too tall for the elevator door`,
+    CABIN_HEIGHT: `${gap} too tall for the elevator cabin`,
+    CABIN_FLOOR: `${gap} too long for the elevator floor (even diagonally)`,
+  };
+  margin.textContent = v.fits
+    ? `${gap} to spare${mode !== 'door' ? ` · ${limits[v.limit]}` : ''}${v.diagonal ? ` · diagonal (${Math.round(v.angleDeg)}°)` : ''}`
+    : mode === 'door' ? `${gap} too big` : failReasons[v.limit];
   const [across, up] = axes[v.carry];
   orientation.textContent = `${appliance || mode === 'stairs' ? 'Geometric orientation:' : v.fits ? 'Carry it' : 'Closest orientation:'} ${carries[v.carry]}. Object ${sideNames[across]} across, ${sideNames[up]} up.`;
 }
@@ -134,6 +164,26 @@ for (const radio of unitInputs) radio.addEventListener('change', () => {
   renderFields();
 });
 preset.addEventListener('change', applyPreset);
+for (const btn of document.querySelectorAll('[data-space-preset]')) {
+  btn.addEventListener('click', () => {
+    const dims = (btn.dataset.spacePreset || '').split('x').map(Number);
+    const ids = mode === 'lift'
+      ? ['space-width', 'space-height', 'space-cabin-w', 'space-cabin-d', 'space-cabin-h']
+      : mode === 'hall'
+        ? ['space-width', 'space-turn', 'space-ceiling']
+        : ['space-width', 'space-height'];
+    if (dims.length !== ids.length || dims.some(n => !Number.isFinite(n))) return;
+    ids.forEach((id, i) => {
+      values.set(id, dims[i]);
+      const el = document.getElementById(id);
+      if (el) el.value = fieldNumber(dims[i]);
+    });
+    for (const other of document.querySelectorAll('[data-space-preset]')) {
+      other.setAttribute('aria-pressed', String(other === btn));
+    }
+    update();
+  });
+}
 // Defensive: even Enter in a field cannot submit sizes or navigate away.
 form.addEventListener('submit', event => event.preventDefault());
 form.querySelector('.controls').disabled = false;

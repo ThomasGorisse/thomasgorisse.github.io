@@ -17,7 +17,10 @@ Contact: hello@sceneview.dev · GitHub: https://github.com/ThomasGorisse
 - [STL filament calculator](https://thomasgorisse.github.io/arcamera/stl-filament-calculator/)
 - [3D model scale converter](https://thomasgorisse.github.io/arcamera/3d-model-scale-converter/)
 - [Will a TV fit in my car?](https://thomasgorisse.github.io/willitfit/tv-in-car/)
+- [Will IKEA boxes fit in my car?](https://thomasgorisse.github.io/willitfit/ikea-in-car/)
 - [Will my couch fit through the door?](https://thomasgorisse.github.io/willitfit/will-my-couch-fit-through-the-door/)
+- [Will it fit in the elevator?](https://thomasgorisse.github.io/willitfit/will-it-fit-in-the-elevator/)
+- [All 34 Will It Fit car, door, hallway & stair guides](https://thomasgorisse.github.io/willitfit/#guides-dir-title)
 
 ## Privacy
 

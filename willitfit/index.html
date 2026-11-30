@@ -749,6 +749,13 @@
     .faq details { background: var(--surface); border: 1px solid var(--outline); border-radius: 14px; padding: 14px 16px; }
     .faq summary { font-weight: 700; cursor: pointer; }
     .faq p { margin: 8px 0 0; color: var(--muted); font-size: .92rem; }
+    .guides-dir { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--outline); }
+    .guides-dir h2 { font-size: 1.35rem; margin: 0 0 8px; }
+    .guides-dir > p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; }
+    .guides-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .guides-cols h3 { font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+    .guides-cols ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+    .guides-cols a { display: inline-block; padding: 4px 0; font-size: .92rem; }
     footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--outline); display: flex; flex-wrap: wrap; gap: 12px 16px; font-size: .85rem; color: var(--muted); }
     footer a { color: inherit; }
 
@@ -815,7 +822,7 @@
             <canvas id="boot3d-canvas" aria-label="Interactive 3D car boot and doorway fit simulator"></canvas>
 
             <div class="sim-hud-top">
-              <div class="sim-hud-pill" id="sim-hud-space">Tesla Model Y · 192cm L × 105cm W × 78cm H</div>
+              <div class="sim-hud-pill" id="sim-hud-space">Tesla Model Y · 193.5cm L × 95cm W × 64.5cm H</div>
               <div class="sim-cam-group" role="group" aria-label="Camera angles">
                 <button type="button" class="sim-cam-btn" data-cam-view="iso">3/4</button>
                 <button type="button" class="sim-cam-btn" data-cam-view="rear">Rear</button>
@@ -1009,6 +1016,62 @@
       </details>
     </section>
 
+    <section class="guides-dir" aria-labelledby="guides-dir-title">
+      <h2 id="guides-dir-title">Fit guides by item, room &amp; vehicle</h2>
+      <p>Instant size tables and pre-configured 3D checks for common moving and parking-lot situations.</p>
+      <div class="guides-cols">
+        <div>
+          <h3>Car boot by item</h3>
+          <ul>
+            <li><a href="/willitfit/tv-in-car/">55″, 65″, 75″ &amp; 85″ TV box in car</a></li>
+            <li><a href="/willitfit/ikea-in-car/">IKEA BILLY, PAX &amp; KALLAX in car</a></li>
+            <li><a href="/willitfit/sofa-in-car/">Sofa or loveseat in car</a></li>
+            <li><a href="/willitfit/mattress-in-car/">Twin, Queen or King mattress in car</a></li>
+            <li><a href="/willitfit/fridge-in-car/">Fridge or mini-fridge in car</a></li>
+            <li><a href="/willitfit/washer-in-car/">Washing machine in car</a></li>
+            <li><a href="/willitfit/dryer-in-car/">Tumble dryer in car</a></li>
+            <li><a href="/willitfit/dishwasher-in-car/">Dishwasher in car</a></li>
+            <li><a href="/willitfit/chest-freezer-in-car/">Chest freezer in car</a></li>
+            <li><a href="/willitfit/desk-in-car/">IKEA desk or tabletop in car</a></li>
+            <li><a href="/willitfit/bike-in-car/">Bicycle or e-bike in car</a></li>
+            <li><a href="/willitfit/stroller-in-car/">Folded stroller in car</a></li>
+            <li><a href="/willitfit/christmas-tree-in-car/">6ft–8ft Christmas tree in car</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Doors, hallways, stairs &amp; lifts</h3>
+          <ul>
+            <li><a href="/willitfit/will-my-couch-fit-through-the-door/">Couch through the door</a></li>
+            <li><a href="/willitfit/will-my-sectional-sofa-fit-through-the-door/">Sectional L-sofa through the door</a></li>
+            <li><a href="/willitfit/will-my-couch-fit-around-the-corner/">Couch around a 90° hallway corner</a></li>
+            <li><a href="/willitfit/will-my-couch-fit-up-the-stairs/">Couch up the stairs &amp; landing</a></li>
+            <li><a href="/willitfit/will-it-fit-in-the-elevator/">Sofa or fridge in the elevator</a></li>
+            <li><a href="/willitfit/will-a-wardrobe-fit-through-the-door/">Wardrobe / PAX through door &amp; ceiling tilt</a></li>
+            <li><a href="/willitfit/will-my-bed-fit-through-the-door/">Bed frame &amp; mattress through door</a></li>
+            <li><a href="/willitfit/will-my-mattress-fit-up-the-stairs/">Mattress up the stairs &amp; landing</a></li>
+            <li><a href="/willitfit/will-my-fridge-fit-through-the-door/">Fridge through the door</a></li>
+            <li><a href="/willitfit/will-a-washing-machine-fit-through-the-door/">Washing machine through the door</a></li>
+            <li><a href="/willitfit/will-a-dishwasher-fit-through-the-door/">Dishwasher through the door</a></li>
+            <li><a href="/willitfit/will-my-dining-table-fit-through-the-door/">Dining table through the door</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Car boot by vehicle</h3>
+          <ul>
+            <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">Tesla Model Y boot fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-tesla-model-3/">Tesla Model 3 trunk fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-vw-golf/">VW Golf boot fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-vw-tiguan/">VW Tiguan boot fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-toyota-rav4/">Toyota RAV4 cargo fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-honda-crv/">Honda CR-V cargo fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-peugeot-3008/">Peugeot 3008 boot fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-renault-clio/">Renault Clio boot fit guide</a></li>
+            <li><a href="/willitfit/will-it-fit-in-dacia-duster/">Dacia Duster boot fit guide</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <footer>
       <a href="/willitfit/tv-in-car/">TV Box in Car</a>
       <a href="/willitfit/ikea-in-car/">IKEA Box in Car</a>
@@ -1038,25 +1101,25 @@
       { id: 'sofa2', name: 'Sofa, 2 seats', w: 170, d: 90, h: 85 },
       { id: 'tv65box', name: '65″ TV (box)', w: 160, d: 19, h: 97 },
       { id: 'tv75box', name: '75″ TV (box)', w: 184, d: 21, h: 112 },
-      { id: 'billy', name: 'IKEA BILLY (box)', w: 206, d: 29, h: 13 },
-      { id: 'pax201', name: 'IKEA PAX 201 (box)', w: 207, d: 61, h: 9 },
-      { id: 'kallax', name: 'IKEA KALLAX 4×4', w: 151, d: 41, h: 20 },
-      { id: 'friheten', name: 'IKEA FRIHETEN', w: 230, d: 151, h: 66 },
+      { id: 'billy', name: 'IKEA BILLY (box)', w: 206, d: 30, h: 13 },
+      { id: 'pax201', name: 'IKEA PAX 201 (box)', w: 210, d: 61, h: 8 },
+      { id: 'kallax', name: 'IKEA KALLAX 4×4 (2 boxes)', w: 151, d: 41, h: 28 },
+      { id: 'friheten', name: 'IKEA FRIHETEN (Box 1/3)', w: 207, d: 65, h: 28 },
       { id: 'bed160', name: 'Queen bed', w: 170, d: 215, h: 95 },
       { id: 'fridge', name: 'Fridge', w: 60, d: 66, h: 186 },
       { id: 'washer', name: 'Washer', w: 60, d: 60, h: 85 },
       { id: 'bike', name: 'Bike', w: 178, d: 60, h: 105 }
     ];
     var CARS = [
-      { id: 'golf', name: 'VW Golf (seats down)', ow: 102, oh: 71, l: 158, w: 100, h: 74 },
-      { id: 'clio', name: 'Renault Clio (seats down)', ow: 96, oh: 67, l: 142, w: 98, h: 70 },
-      { id: 'civic', name: 'Honda Civic Hatch', ow: 104, oh: 69, l: 165, w: 102, h: 72 },
-      { id: 'p3008', name: 'Peugeot 3008 SUV', ow: 106, oh: 76, l: 172, w: 105, h: 80 },
-      { id: 'rav4', name: 'Toyota RAV4', ow: 110, oh: 79, l: 180, w: 108, h: 84 },
-      { id: 'crv', name: 'Honda CR-V', ow: 112, oh: 82, l: 184, w: 107, h: 86 },
-      { id: 'modely', name: 'Tesla Model Y', ow: 109, oh: 74, l: 192, w: 105, h: 78 },
-      { id: 'x3', name: 'BMW X3', ow: 110, oh: 77, l: 178, w: 109, h: 80 },
-      { id: 'kangoo', name: 'Compact Van / Kangoo', ow: 120, oh: 112, l: 188, w: 119, h: 115 }
+      { id: 'golf', name: 'VW Golf 2024 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 147.5, w: 101, h: 77.5 },
+      { id: 'clio', name: 'Renault Clio 2024 (seats down, RiDC)', ow: 99.5, oh: 74.3, l: 133, w: 100.5, h: 74.3 },
+      { id: 'civic', name: 'Honda Civic 2022 (RiDC)', ow: 95.6, oh: 74.6, l: 180, w: 87, h: 74.6 },
+      { id: 'p3008', name: 'Peugeot 3008 2025 (RiDC)', ow: 102.1, oh: 78.2, l: 167, w: 100.7, h: 78.2 },
+      { id: 'rav4', name: 'Toyota RAV4 2024 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
+      { id: 'crv', name: 'Honda CR-V 2025 (RiDC)', ow: 111.3, oh: 82.3, l: 186, w: 100.5, h: 82.3 },
+      { id: 'modely', name: 'Tesla Model Y (ADAC/RiDC)', ow: 88, oh: 64.5, l: 193.5, w: 95, h: 64.5 },
+      { id: 'x3', name: 'BMW X3 2022 (RiDC)', ow: 112, oh: 78.7, l: 177.5, w: 109.6, h: 78.7 },
+      { id: 'kangoo', name: 'Renault Kangoo 2023 (RiDC)', ow: 119.6, oh: 111.1, l: 176, w: 119.4, h: 111.1 }
     ];
     var CARRIES = [
       { id: 'UPRIGHT', label: 'upright', upright: true, across: 'w', up: 'h', along: 'd' },
