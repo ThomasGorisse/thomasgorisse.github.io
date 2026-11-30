@@ -367,7 +367,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       { label: 'Android', value: 'Chrome · WebXR AR' },
       { label: 'iOS', value: 'Quick Look' },
       { label: 'AR fix', value: 'Free, no limit' },
-      { label: 'Photo-to-3D', value: '3 free models' },
+      { label: 'Photo-to-3D', value: '$49 / 30 days' },
     ],
     highlights: [
       {
@@ -385,7 +385,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     ],
     links: [
       { label: 'Install the free block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
-      { label: 'Photo-to-3D plans', href: 'https://sceneview.dev/shopify/#pricing', note: 'Free, then from $29' },
+      { label: 'Photo-to-3D plan', href: 'https://sceneview.dev/shopify/#pricing', note: '$49 / 30 days, 7-day free trial' },
       { label: 'Merchant support', href: 'https://3d.sceneview.dev/support', note: 'Setup and billing' },
     ],
   },
