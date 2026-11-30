@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Will a 55″, 65″, 75″, or 85″ TV Box Fit in My Car? — Instant Fit Table &amp; Calculator</title>
-  <meta name="description" content="Standing in the store parking lot? Check instantly whether a 55-inch, 65-inch, 75-inch, or 85-inch TV box fits in a VW Golf, Honda Civic, Toyota RAV4, Tesla Model Y, CR-V, or Peugeot 3008 — with seats down and exact box sizes.">
+  <meta name="description" content="Standing in the store parking lot? Check estimated fit for a typical 55-inch, 65-inch, 75-inch, or 85-inch TV box in a VW Golf, Honda Civic, Toyota RAV4, Tesla Model Y, CR-V, or Peugeot 3008.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/tv-in-car/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Will a 55″, 65″, 75″ or 85″ TV Box Fit in My Car?">
@@ -48,7 +48,7 @@
         "name": "Will a 65-inch TV box fit in a hatchback or compact SUV?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A typical 65-inch TV box measures about 160 x 97 x 19 cm (63 x 38 x 7.5 in). It fits flat with rear seats folded in most compact SUVs (RAV4, CR-V, Model Y, Peugeot 3008) and many hatchbacks (Civic, Golf) if front seats are moved forward, but rarely fits in sedans due to the narrow trunk pass-through."
+          "text": "A typical 65-inch TV box measures roughly 158 × 96 × 19 cm (62 × 38 × 7.5 in, varies by brand). In RiDC/ADAC reference tests, it is a tight flat fit in several SUVs (RAV4, CR-V, Peugeot 3008 — ~100 cm wheel-arch width), whereas a 2024 VW Golf floor (147.5 cm) is too short and a Model Y's 95 cm wheel-arch width / 88 cm ADAC opening leaves no margin without checking your exact carton."
         }
       },
       {
@@ -131,7 +131,7 @@
         <thead><tr><th>Car (rear seats folded)</th><th>Typical cargo (L × W × H)</th><th>Verdict</th><th>Action</th></tr></thead>
         <tbody id="rows"></tbody>
       </table>
-      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Safety note:</strong> TV makers advise carrying large OLED/QLED boxes upright. Flat transport is only for short, smooth drives with the screen side facing up and nothing stacked on top.</p>
+      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Safety &amp; source note:</strong> TV makers advise carrying large OLED/QLED boxes upright. Flat transport is only for short, smooth drives with the screen side facing up and nothing stacked on top. Reference car dims: RiDC (2022–2025 trims) &amp; ADAC Model Y (2026 RWD min opening) — trims vary, measure your boot and TV carton.</p>
       <div class="ctas">
         <a class="btn" id="play-cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dtv_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
         <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=tv65box">Open full boot &amp; door calculator</a>
@@ -151,20 +151,20 @@
   (function () {
     var TVS = [
       { id: 'tv55', label: '55″ TV Box', w: 138, h: 84, d: 17 },
-      { id: 'tv65box', label: '65″ TV Box', w: 160, h: 97, d: 19 },
+      { id: 'tv65box', label: '65″ TV Box', w: 158, h: 96, d: 19 },
       { id: 'tv75box', label: '75″ TV Box', w: 184, h: 112, d: 21 },
       { id: 'tv85', label: '85″ TV Box', w: 210, h: 126, d: 24 }
     ];
     var CARS = [
-      { id: 'clio', name: 'Renault Clio / Subcompact', l: 142, w: 98, h: 70, ow: 96, oh: 67 },
-      { id: 'golf', name: 'VW Golf / Compact Hatch', l: 158, w: 100, h: 74, ow: 102, oh: 71 },
-      { id: 'civic', name: 'Honda Civic Hatchback', l: 165, w: 102, h: 72, ow: 104, oh: 69 },
-      { id: 'p3008', name: 'Peugeot 3008 / Compact SUV', l: 172, w: 105, h: 80, ow: 106, oh: 76 },
-      { id: 'x3', name: 'BMW X3 / Mid SUV', l: 178, w: 109, h: 80, ow: 110, oh: 77 },
-      { id: 'rav4', name: 'Toyota RAV4', l: 180, w: 108, h: 84, ow: 110, oh: 79 },
-      { id: 'crv', name: 'Honda CR-V', l: 184, w: 107, h: 86, ow: 112, oh: 82 },
-      { id: 'modely', name: 'Tesla Model Y', l: 192, w: 105, h: 78, ow: 109, oh: 74 },
-      { id: 'kangoo', name: 'Compact Van / Kangoo', l: 188, w: 119, h: 115, ow: 120, oh: 112 }
+      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3 },
+      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5 },
+      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6 },
+      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2 },
+      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7 },
+      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5 },
+      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3 },
+      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5 },
+      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1 }
     ];
     var selected = TVS[1];
     function render() {
@@ -178,12 +178,12 @@
       document.getElementById('tv-dim').textContent = 'Typical retail box: ' + selected.w + ' × ' + selected.h + ' × ' + selected.d + ' cm (' + Math.round(selected.w/2.54) + ' × ' + Math.round(selected.h/2.54) + ' × ' + Math.round(selected.d/2.54) + ' in)';
       document.getElementById('rows').innerHTML = CARS.map(function (c) {
         var upright = selected.w <= c.l && selected.h <= Math.min(c.h, c.oh) && selected.d <= Math.min(c.w, c.ow);
-        var flat = selected.w <= c.l && selected.h <= Math.min(c.w, c.ow) && selected.d <= Math.min(c.h, c.oh);
-        var tight = !flat && selected.w <= c.l + 10 && selected.h <= Math.min(c.w, c.ow);
-        var badge = upright ? '<span class="pill pill--ok">Fits upright</span>'
-                  : flat ? '<span class="pill pill--ok">Fits flat</span>'
-                  : tight ? '<span class="pill pill--warn">Tight · slide front seats</span>'
-                  : '<span class="pill pill--no">Won\'t fit in box</span>';
+        var flatMargin = Math.min(c.l - selected.w, Math.min(c.w, c.ow) - selected.h, Math.min(c.h, c.oh) - selected.d);
+        var flat = flatMargin >= 0;
+        var badge = upright ? '<span class="pill pill--ok">Est. fit upright</span>'
+                  : (flat && flatMargin < 5) ? '<span class="pill pill--warn">Tight flat (+' + (Math.round(flatMargin * 10) / 10) + ' cm)</span>'
+                  : flat ? '<span class="pill pill--ok">Est. fit flat (+' + (Math.round(flatMargin * 10) / 10) + ' cm)</span>'
+                  : '<span class="pill pill--no">Won\'t fit in measured bay</span>';
         return '<tr><td><strong>' + c.name + '</strong></td><td>' + c.l + ' × ' + c.w + ' × ' + c.h + ' cm</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;preset=' + (selected.id === 'tv65box' || selected.id === 'tv75box' ? selected.id : 'tv65box') + '&amp;car=' + c.id + '">Adjust</a></td></tr>';
       }).join('');
     }

@@ -1,61 +1,149 @@
 /* Shared interactive matrix engine for Will It Fit pSEO guides.
-   Pure client-side computation; zero network calls. */
-(function () {
+   Pure client-side computation; zero network calls.
+   Reference dimensions are sourced from RiDC (ridc.org.uk) & ADAC compilations. */
+(function (rootScope) {
   'use strict';
 
   var CM_PER_IN = 2.54;
+
+  // 10 reference vehicles used in item-in-car comparison tables.
+  // ow: tailgate opening width, oh: vertical opening height,
+  // lUp: floor length seats up, lDown: floor length seats folded,
+  // w: narrowest floor width (between wheel arches), h: conservative clear height (= oh).
   var CARS = [
-    { id: 'clio',   name: 'Renault Clio / Subcompact',  ow: 96,  oh: 67, lUp: 72,  lDown: 142, w: 98,  h: 70 },
-    { id: 'golf',   name: 'VW Golf / Compact Hatch',    ow: 102, oh: 71, lUp: 80,  lDown: 158, w: 100, h: 74 },
-    { id: 'civic',  name: 'Honda Civic Hatchback',      ow: 104, oh: 69, lUp: 85,  lDown: 165, w: 102, h: 72 },
-    { id: 'p3008',  name: 'Peugeot 3008 / Compact SUV', ow: 106, oh: 76, lUp: 91,  lDown: 172, w: 105, h: 80 },
-    { id: 'tiguan', name: 'VW Tiguan',                  ow: 108, oh: 78, lUp: 94,  lDown: 176, w: 105, h: 82 },
-    { id: 'x3',     name: 'BMW X3 / Mid SUV',           ow: 110, oh: 77, lUp: 95,  lDown: 178, w: 109, h: 80 },
-    { id: 'rav4',   name: 'Toyota RAV4',                ow: 110, oh: 79, lUp: 102, lDown: 180, w: 108, h: 84 },
-    { id: 'crv',    name: 'Honda CR-V',                 ow: 112, oh: 82, lUp: 98,  lDown: 184, w: 107, h: 86 },
-    { id: 'modely', name: 'Tesla Model Y',              ow: 109, oh: 74, lUp: 108, lDown: 192, w: 105, h: 78 },
-    { id: 'kangoo', name: 'Compact Van / Kangoo',       ow: 118, oh: 112, lUp: 103, lDown: 188, w: 119, h: 115 }
+    { id: 'clio',   name: 'Renault Clio (2024 TCe 90)',  source: 'RiDC',        ow: 99.5,  oh: 74.3,  lUp: 64.5,  lDown: 133,   w: 100.5, h: 74.3 },
+    { id: 'golf',   name: 'VW Golf (2024 1.5 TSI)',      source: 'RiDC',        ow: 103.5, oh: 77.5,  lUp: 75.5,  lDown: 147.5, w: 101,   h: 77.5 },
+    { id: 'civic',  name: 'Honda Civic (2022 Hybrid)',   source: 'RiDC',        ow: 95.6,  oh: 74.6,  lUp: 92,    lDown: 180,   w: 87,    h: 74.6 },
+    { id: 'p3008',  name: 'Peugeot 3008 (2025 Hybrid)',  source: 'RiDC',        ow: 102.1, oh: 78.2,  lUp: 98.5,  lDown: 167,   w: 100.7, h: 78.2 },
+    { id: 'tiguan', name: 'VW Tiguan (2024 eTSI)',       source: 'RiDC',        ow: 109.3, oh: 74,    lUp: 87.5,  lDown: 172,   w: 100.5, h: 74 },
+    { id: 'x3',     name: 'BMW X3 (2022 xDrive)',        source: 'RiDC',        ow: 112,   oh: 78.7,  lUp: 95.2,  lDown: 177.5, w: 109.6, h: 78.7 },
+    { id: 'rav4',   name: 'Toyota RAV4 (2024 Hybrid)',   source: 'RiDC',        ow: 104,   oh: 86.5,  lUp: 101,   lDown: 180.5, w: 100,   h: 86.5 },
+    { id: 'crv',    name: 'Honda CR-V (2025 e:PHEV)',    source: 'RiDC',        ow: 111.3, oh: 82.3,  lUp: 88,    lDown: 186,   w: 100.5, h: 82.3 },
+    { id: 'modely', name: 'Tesla Model Y (2021/2026)',   source: 'ADAC / RiDC', ow: 88,    oh: 64.5,  lUp: 111,   lDown: 193.5, w: 95,    h: 64.5 },
+    { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)',  source: 'RiDC',        ow: 119.6, oh: 111.1, lUp: 102,   lDown: 176,   w: 119.4, h: 111.1 }
   ];
 
+  // Dedicated car landing page reference specs with explicit trim, year, and source attribution.
   var CAR_DETAILS = {
-    modely: { name: 'Tesla Model Y',        ow: 109, oh: 74, lUp: 108, lDown: 192, w: 105, h: 78 },
-    golf:   { name: 'VW Golf',              ow: 102, oh: 71, lUp: 80,  lDown: 158, w: 100, h: 74 },
-    rav4:   { name: 'Toyota RAV4',          ow: 110, oh: 79, lUp: 102, lDown: 180, w: 108, h: 84 },
-    crv:    { name: 'Honda CR-V',           ow: 112, oh: 82, lUp: 98,  lDown: 184, w: 107, h: 86 },
-    p3008:  { name: 'Peugeot 3008',         ow: 106, oh: 76, lUp: 91,  lDown: 172, w: 105, h: 80 },
-    clio:   { name: 'Renault Clio',         ow: 96,  oh: 67, lUp: 72,  lDown: 142, w: 98,  h: 70 },
-    duster: { name: 'Dacia Duster',         ow: 103, oh: 76, lUp: 86,  lDown: 165, w: 100, h: 80 },
-    tiguan: { name: 'VW Tiguan',            ow: 108, oh: 78, lUp: 94,  lDown: 176, w: 105, h: 82 },
-    model3: { name: 'Tesla Model 3',        ow: 96,  oh: 48, lUp: 105, lDown: 182, w: 100, h: 52 }
+    modely: {
+      name: 'Tesla Model Y',
+      trim: '2021 Long Range AWD floor (RiDC) & 2026 RWD minimum opening (ADAC)',
+      source: 'ADAC / RiDC',
+      sourceNote: 'Floor length & narrowest width between wheel arches (95 cm) from RiDC (2021 AWD); conservative clear tailgate opening (88 × 64.5 cm) from ADAC 2026 RWD compilation (RiDC 2021 bottom opening: 100.5 × 69 cm).',
+      ow: 88, oh: 64.5, lUp: 111, lDown: 193.5, w: 95, h: 64.5
+    },
+    golf: {
+      name: 'VW Golf',
+      trim: '2024 1.5 TSI Life 5dr Hatchback',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 VW Golf 1.5 TSI 5dr Hatch (RiDC): bottom opening width 103.5 cm, vertical opening height 77.5 cm, narrowest wheel-arch width 101 cm. Upper/parcel-shelf openings on Mk8 hatches can be narrower depending on load height.',
+      ow: 103.5, oh: 77.5, lUp: 75.5, lDown: 147.5, w: 101, h: 77.5
+    },
+    rav4: {
+      name: 'Toyota RAV4',
+      trim: '2024 2.5 Hybrid 5dr',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 Toyota RAV4 2.5 Hybrid (RiDC): bottom opening 104 × 86.5 cm, narrowest floor width 100 cm. Note: Plug-in Hybrid (2021) trims have a lower 77.6 cm opening height.',
+      ow: 104, oh: 86.5, lUp: 101, lDown: 180.5, w: 100, h: 86.5
+    },
+    crv: {
+      name: 'Honda CR-V',
+      trim: '2025 2.0 i-MMD e:PHEV 5dr',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2025 Honda CR-V e:PHEV (RiDC): bottom opening 111.3 × 82.3 cm, narrowest wheel-arch width 100.5 cm. Hybrid/petrol trims and sliding rear bench positions vary.',
+      ow: 111.3, oh: 82.3, lUp: 88, lDown: 186, w: 100.5, h: 82.3
+    },
+    p3008: {
+      name: 'Peugeot 3008',
+      trim: '2025 1.2 Hybrid 136 5dr',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2025 Peugeot 3008 1.2 Hybrid (RiDC): bottom opening 102.1 × 78.2 cm, narrowest wheel-arch width 100.7 cm. Previous-gen (2020) trims measure slightly wider at 105 cm floor width.',
+      ow: 102.1, oh: 78.2, lUp: 98.5, lDown: 167, w: 100.7, h: 78.2
+    },
+    clio: {
+      name: 'Renault Clio',
+      trim: '2024 TCe 90 Techno 5dr Hatchback',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 Renault Clio TCe 90 5dr (RiDC): bottom opening 99.5 × 74.3 cm, narrowest wheel-arch width 100.5 cm, with a 24.3 cm boot sill drop to floor.',
+      ow: 99.5, oh: 74.3, lUp: 64.5, lDown: 133, w: 100.5, h: 74.3
+    },
+    duster: {
+      name: 'Dacia Duster',
+      trim: '2024 Hybrid 140 5dr',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 Dacia Duster Hybrid 140 (RiDC): bottom opening 98.2 × 84.5 cm, narrowest floor width 99.5 cm. Non-hybrid 4×2/4×4 trims differ slightly in boot floor height.',
+      ow: 98.2, oh: 84.5, lUp: 93, lDown: 162, w: 99.5, h: 84.5
+    },
+    tiguan: {
+      name: 'VW Tiguan',
+      trim: '2024 1.5 eTSI Elegance 5dr',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 VW Tiguan 1.5 eTSI (RiDC): bottom opening 109.3 × 74 cm, narrowest floor width 100.5 cm. Sliding rear bench and dual-height floor trims vary.',
+      ow: 109.3, oh: 74, lUp: 87.5, lDown: 172, w: 100.5, h: 74
+    },
+    model3: {
+      name: 'Tesla Model 3',
+      trim: '2024 Refresh (Highland) Saloon',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2024 Tesla Model 3 (RiDC): bottom opening 99.5 × 51.5 cm, narrowest floor width 94.5 cm. Saloon pass-through aperture height (~46–51.5 cm) is the primary gate.',
+      ow: 99.5, oh: 51.5, lUp: 106.5, lDown: 186.5, w: 94.5, h: 51.5
+    }
   };
 
   var CAR_CHECK_ITEMS = [
-    { id: 'tv55',     label: '55″ TV Box',            w: 138, d: 17, h: 84,  preset: 'tv55',     uprightRecommended: false },
-    { id: 'tv65',     label: '65″ TV Box',            w: 158, d: 19, h: 96,  preset: 'tv65',     uprightRecommended: false },
-    { id: 'tv75',     label: '75″ TV Box',            w: 184, d: 21, h: 112, preset: 'tv75',     uprightRecommended: false },
-    { id: 'billy',    label: 'IKEA BILLY (80×202)',   w: 206, d: 30, h: 13,  preset: 'billy',    uprightRecommended: false },
-    { id: 'kallax',   label: 'IKEA KALLAX 4×4',       w: 150, d: 41, h: 28,  preset: 'kallax',   uprightRecommended: false },
-    { id: 'pax201',   label: 'IKEA PAX 201 cm',       w: 207, d: 61, h: 9,   preset: 'pax201',   uprightRecommended: false },
-    { id: 'washer',   label: 'Washing Machine',       w: 60,  d: 60, h: 85,  preset: 'washer',   uprightRecommended: true },
-    { id: 'fridge',   label: 'EU Fridge (185 cm)',    w: 60,  d: 65, h: 185, preset: 'fridge',   uprightRecommended: true },
-    { id: 'sofa2',    label: '2-Seat Sofa',           w: 170, d: 90, h: 85,  preset: 'sofa2',    uprightRecommended: false },
-    { id: 'stroller', label: 'Folded Stroller',       w: 85,  d: 58, h: 35,  preset: 'stroller', uprightRecommended: false }
+    { id: 'tv55',     label: '55″ TV Box (typical)',               w: 138, d: 17, h: 84,  preset: 'tv55',     uprightRecommended: false },
+    { id: 'tv65',     label: '65″ TV Box (typical)',               w: 158, d: 19, h: 96,  preset: 'tv65',     uprightRecommended: false },
+    { id: 'tv75',     label: '75″ TV Box (typical)',               w: 184, d: 21, h: 112, preset: 'tv75',     uprightRecommended: false },
+    { id: 'billy',    label: 'IKEA BILLY 80×202 (#002.638.50)',    w: 206, d: 30, h: 13,  preset: 'billy',    uprightRecommended: false },
+    {
+      id: 'kallax',
+      label: 'IKEA KALLAX 4×4 (#302.758.61)',
+      w: 151, d: 41, h: 28,
+      boxes: [
+        { w: 151, d: 41, h: 17 },
+        { w: 144, d: 40, h: 11 }
+      ],
+      preset: 'kallax',
+      uprightRecommended: false
+    },
+    { id: 'pax201',   label: 'IKEA PAX 201 cm (#506.172.41)',      w: 210, d: 61, h: 8,   preset: 'pax201',   uprightRecommended: false },
+    { id: 'washer',   label: 'Washing Machine (typical EU 60 cm)', w: 60,  d: 60, h: 85,  preset: 'washer',   uprightRecommended: true },
+    { id: 'fridge',   label: 'EU Fridge-Freezer (typical 185 cm)', w: 60,  d: 65, h: 185, preset: 'fridge',   uprightRecommended: true },
+    { id: 'sofa2',    label: '2-Seat Sofa (typical assembled)',    w: 170, d: 90, h: 85,  preset: 'sofa2',    uprightRecommended: false },
+    { id: 'stroller', label: 'Folded Stroller (typical compact)',  w: 85,  d: 58, h: 35,  preset: 'stroller', uprightRecommended: false }
   ];
 
   var CARRIES = [
-    { id: 'UPRIGHT',              label: 'Upright',         upright: true,  across: 'w', up: 'h', along: 'd' },
-    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright turned',  upright: true,  across: 'd', up: 'h', along: 'w' },
-    { id: 'ON_ITS_SIDE',          label: 'On its side',     upright: false, across: 'h', up: 'w', along: 'd' },
-    { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'On side, length', upright: false, across: 'd', up: 'w', along: 'h' },
-    { id: 'ON_ITS_BACK',          label: 'Flat on back',    upright: false, across: 'w', up: 'd', along: 'h' },
-    { id: 'ON_ITS_BACK_SIDEWAYS', label: 'Flat, lengthwise',upright: false, across: 'h', up: 'd', along: 'w' }
+    { id: 'UPRIGHT',              label: 'Upright',          upright: true,  across: 'w', up: 'h', along: 'd' },
+    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright turned',   upright: true,  across: 'd', up: 'h', along: 'w' },
+    { id: 'ON_ITS_SIDE',          label: 'On its side',      upright: false, across: 'h', up: 'w', along: 'd' },
+    { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'On side, length',  upright: false, across: 'd', up: 'w', along: 'h' },
+    { id: 'ON_ITS_BACK',          label: 'Flat on back',     upright: false, across: 'w', up: 'd', along: 'h' },
+    { id: 'ON_ITS_BACK_SIDEWAYS', label: 'Flat, lengthwise', upright: false, across: 'h', up: 'd', along: 'w' }
   ];
+
+  function fmtNumCm(cm) {
+    return String(Math.round(cm * 10) / 10);
+  }
 
   function fmtDims(w, d, h, unit) {
     if (unit === 'in') {
       return Math.round(w / CM_PER_IN) + ' × ' + Math.round(d / CM_PER_IN) + ' × ' + Math.round(h / CM_PER_IN) + ' in';
     }
-    return Math.round(w) + ' × ' + Math.round(d) + ' × ' + Math.round(h) + ' cm';
+    return fmtNumCm(w) + ' × ' + fmtNumCm(d) + ' × ' + fmtNumCm(h) + ' cm';
+  }
+
+  function fmtItemDims(item, unit) {
+    if (item && item.boxes && item.boxes.length > 1) {
+      var parts = item.boxes.map(function (b) {
+        if (unit === 'in') {
+          return Math.round(b.w / CM_PER_IN) + '×' + Math.round(b.d / CM_PER_IN) + '×' + Math.round(b.h / CM_PER_IN);
+        }
+        return fmtNumCm(b.w) + '×' + fmtNumCm(b.d) + '×' + fmtNumCm(b.h);
+      });
+      return item.boxes.length + ' boxes: ' + parts.join(' + ') + ' ' + (unit === 'in' ? 'in' : 'cm');
+    }
+    return fmtDims(item.w, item.d, item.h, unit);
   }
 
   function fmtMargin(cm, unit) {
@@ -64,7 +152,7 @@
     return r + ' ' + unit;
   }
 
-  function checkBoxInCar(item, car, seatsDown, allowFlat, allowFrontSeatSlide) {
+  function checkSingleBoxInCar(item, car, seatsDown, allowFlat) {
     var activeL = seatsDown ? car.lDown : car.lUp;
     var bestOk = null;
     var bestTight = null;
@@ -83,11 +171,15 @@
       var minMargin = Math.min(gOW, gOH, gW, gH, gL);
 
       if (minMargin >= 0) {
-        if (!bestOk || minMargin > bestOk.margin) {
-          bestOk = { status: minMargin < 3 ? 'tight' : 'ok', margin: minMargin, carry: c.label, note: '' };
+        var status = minMargin < 5 ? 'tight' : 'ok';
+        var cand = { status: status, margin: minMargin, carry: c.label, note: '' };
+        if (status === 'ok') {
+          if (!bestOk || minMargin > bestOk.margin) bestOk = cand;
+        } else {
+          if (!bestTight || minMargin > bestTight.margin) bestTight = cand;
         }
       } else {
-        // Check diagonal floor clearance if width/height clear
+        // Pure 2D floor diagonal clearance inside the measured floor rectangle (no unmeasured seat-slide gain)
         if (Math.min(gOH, gH, gOW) >= 0) {
           for (var deg = 4; deg <= 40; deg += 2) {
             var rad = deg * Math.PI / 180;
@@ -96,20 +188,14 @@
             var dm = Math.min(car.w - pw, activeL - pl, car.ow - across, car.oh - up, car.h - up);
             if (dm >= 0) {
               if (!bestTight || dm > bestTight.margin) {
-                bestTight = { status: 'tight', margin: dm, carry: c.label + ' (angled ' + deg + '°)', note: 'Angled load' };
+                bestTight = { status: 'tight', margin: dm, carry: c.label + ' (angled ' + deg + '°)', note: 'Angled load (' + deg + '°)' };
               }
               break;
             }
           }
         }
-        // Check front-seat-forward recovery (up to 16 cm in hatchbacks/SUVs when seats are down)
-        if (allowFrontSeatSlide && seatsDown && Math.min(gOW, gOH, gW, gH) >= 0 && gL >= -16) {
-          if (!bestTight) {
-            bestTight = { status: 'tight', margin: gL, carry: c.label, note: 'Slide front seats forward' };
-          }
-        }
         if (!bestFail || minMargin > bestFail.margin) {
-          var limit = gL < Math.min(gOW, gOH, gW, gH) ? 'too long' : (Math.min(gOH, gH) < Math.min(gOW, gW) ? 'too tall' : 'too wide');
+          var limit = gL <= Math.min(gOW, gOH, gW, gH) ? 'too long' : (Math.min(gOH, gH) <= Math.min(gOW, gW) ? 'too tall' : 'too wide');
           bestFail = { status: 'no', margin: minMargin, carry: c.label, note: limit };
         }
       }
@@ -118,9 +204,49 @@
     return bestOk || bestTight || bestFail;
   }
 
+  function checkBoxInCar(item, car, seatsDown, allowFlat) {
+    if (item && item.boxes && item.boxes.length > 1) {
+      var b1 = item.boxes[0];
+      var b2 = item.boxes[1];
+      var stacked = {
+        w: Math.max(b1.w, b2.w),
+        d: Math.max(b1.d, b2.d),
+        h: b1.h + b2.h
+      };
+      var sideBySide = {
+        w: Math.max(b1.w, b2.w),
+        d: b1.d + b2.d,
+        h: Math.max(b1.h, b2.h)
+      };
+      var rStack = checkSingleBoxInCar(stacked, car, seatsDown, allowFlat);
+      var rSide = checkSingleBoxInCar(sideBySide, car, seatsDown, allowFlat);
+      var best = null;
+      if (rStack.status !== 'no' && rSide.status !== 'no') {
+        if (rStack.status === 'ok' && rSide.status !== 'ok') best = { res: rStack, pack: '2 boxes stacked' };
+        else if (rSide.status === 'ok' && rStack.status !== 'ok') best = { res: rSide, pack: '2 boxes side-by-side' };
+        else best = rStack.margin >= rSide.margin ? { res: rStack, pack: '2 boxes stacked' } : { res: rSide, pack: '2 boxes side-by-side' };
+      } else if (rStack.status !== 'no') {
+        best = { res: rStack, pack: '2 boxes stacked' };
+      } else if (rSide.status !== 'no') {
+        best = { res: rSide, pack: '2 boxes side-by-side' };
+      } else {
+        best = { res: rStack.margin >= rSide.margin ? rStack : rSide, pack: '2 boxes' };
+      }
+      var out = {
+        status: best.res.status,
+        margin: best.res.margin,
+        carry: best.res.carry,
+        note: best.res.status === 'no' ? best.res.note : (best.res.note ? best.pack + ' · ' + best.res.note : best.pack + ' · ' + best.res.carry)
+      };
+      return out;
+    }
+    return checkSingleBoxInCar(item, car, seatsDown, allowFlat);
+  }
+
   function pillHtml(verdict, unit) {
     if (verdict.status === 'ok') {
-      return '<span class="pill pill--ok">Fits · ' + verdict.carry + ' (+' + fmtMargin(verdict.margin, unit) + ')</span>';
+      var okDetail = verdict.note || verdict.carry;
+      return '<span class="pill pill--ok">Est. fit · ' + okDetail + ' (+' + fmtMargin(verdict.margin, unit) + ')</span>';
     }
     if (verdict.status === 'tight') {
       var extra = verdict.note ? verdict.note : (verdict.carry + ' · +' + fmtMargin(verdict.margin, unit));
@@ -175,12 +301,12 @@
       var seatsDown = mode !== 'seatsUp';
       var allowFlat = mode !== 'upright';
       if (dimEl) {
-        dimEl.textContent = selected.label + ': ' + fmtDims(activeDims.w, activeDims.d, activeDims.h, unit) + (selected.note ? ' — ' + selected.note : '');
+        dimEl.textContent = selected.label + ': ' + fmtItemDims(activeDims, unit) + (selected.note ? ' — ' + selected.note : '');
       }
 
       if (rowsEl) {
         rowsEl.innerHTML = CARS.map(function (car) {
-          var v = checkBoxInCar(activeDims, car, seatsDown, allowFlat, cfg.allowFrontSeatSlide !== false);
+          var v = checkBoxInCar(activeDims, car, seatsDown, allowFlat);
           var cargoL = seatsDown ? car.lDown : car.lUp;
           var simBtn = '<button type="button" class="load-3d-btn" data-load-car="' + car.id + '">3D check</button>';
           return '<tr><td><strong>' + car.name + '</strong></td><td>' + fmtDims(cargoL, car.w, car.h, unit) + '</td><td>' + pillHtml(v, unit) + '</td><td>' + simBtn + '</td></tr>';
@@ -247,15 +373,16 @@
 
       var cargoL = seatsDown ? car.lDown : car.lUp;
       if (dimEl) {
-        dimEl.textContent = car.name + ' (' + (seatsDown ? 'rear seats folded' : 'rear seats up') + '): ' +
+        dimEl.textContent = car.name + ' · ' + car.trim + ' (' + (seatsDown ? 'rear seats folded' : 'rear seats up') + '): ' +
           fmtDims(cargoL, car.w, car.h, unit) + ' · tailgate opening ' +
-          (unit === 'in' ? Math.round(car.ow / CM_PER_IN) + ' × ' + Math.round(car.oh / CM_PER_IN) + ' in' : car.ow + ' × ' + car.oh + ' cm');
+          (unit === 'in' ? Math.round(car.ow / CM_PER_IN) + ' × ' + Math.round(car.oh / CM_PER_IN) + ' in' : fmtNumCm(car.ow) + ' × ' + fmtNumCm(car.oh) + ' cm') +
+          ' [' + car.source + ']';
       }
 
       if (rowsEl) {
         rowsEl.innerHTML = CAR_CHECK_ITEMS.map(function (item) {
-          var v = checkBoxInCar(item, car, seatsDown, true, true);
-          return '<tr><td><strong>' + item.label + '</strong></td><td>' + fmtDims(item.w, item.d, item.h, unit) + '</td><td>' + pillHtml(v, unit) + '</td><td><button type="button" class="load-3d-btn" data-load-item="' + item.id + '">Load in 3D</button></td></tr>';
+          var v = checkBoxInCar(item, car, seatsDown, true);
+          return '<tr><td><strong>' + item.label + '</strong></td><td>' + fmtItemDims(item, unit) + '</td><td>' + pillHtml(v, unit) + '</td><td><button type="button" class="load-3d-btn" data-load-item="' + item.id + '">Load in 3D</button></td></tr>';
         }).join('');
 
         rowsEl.querySelectorAll('[data-load-item]').forEach(function (btn) {
@@ -298,6 +425,23 @@
     else if (root.dataset.matrix === 'car-fit') initCarFit(root);
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
-})();
+  var api = {
+    CARS: CARS,
+    CAR_DETAILS: CAR_DETAILS,
+    CAR_CHECK_ITEMS: CAR_CHECK_ITEMS,
+    CARRIES: CARRIES,
+    fmtDims: fmtDims,
+    fmtItemDims: fmtItemDims,
+    fmtMargin: fmtMargin,
+    checkBoxInCar: checkBoxInCar,
+    pillHtml: pillHtml
+  };
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = api;
+  } else {
+    rootScope.WillItFitMatrix = api;
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  }
+})(typeof window !== 'undefined' ? window : globalThis);
