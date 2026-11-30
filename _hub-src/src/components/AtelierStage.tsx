@@ -534,7 +534,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
       {focus === 'willitfit' && <Dimensions size={set.b.board.size} units={extras.units} />}
       {focus === 'sceneview' && !qa && (
         <>
-          <Tag id="armv" position={tagAt(set.b.cam, 0.07)} onSelect={onSelect} />
+          <Tag id="armv" position={tagAt(set.b.cam, 0.09)} onSelect={onSelect} />
           <Tag id="shopify" position={tagAt(set.b.pot, 0.06)} onSelect={onSelect} />
           <Tag id="willitfit" position={new THREE.Vector3(0, set.top * 0.42, set.b.board.center.z + set.b.board.size.z / 2 + 0.02)} onSelect={onSelect} />
         </>

@@ -143,10 +143,24 @@ input[type='range'].studio-range::-moz-range-thumb {
 @keyframes tag-in {
   from {
     opacity: 0;
-    transform: translateY(4px);
   }
   to {
     opacity: 1;
-    transform: none;
+  }
+}
+
+/* Phones: the tag must never hide its object. Name only, smaller, lifted a little more. */
+@media (max-width: 640px) {
+  .scene-tag {
+    gap: 5px;
+    padding: 4px 9px 4px 7px;
+    font-size: 11px;
+    transform: translateY(-10px);
+  }
+  .scene-tag:hover {
+    transform: translateY(-12px);
+  }
+  .scene-tag-verb {
+    display: none;
   }
 }
