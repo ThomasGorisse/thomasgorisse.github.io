@@ -60,6 +60,10 @@ export interface ProductSpec {
   name: string;
   /** Tab label on phones. */
   short: string;
+  /** What this module does with the shared scene: one verb. */
+  verb: string;
+  /** One line for the family index. */
+  role: string;
   /** Labels of the three camera presets in the viewer dock. */
   views: [string, string, string];
   eyebrow: string;
@@ -90,16 +94,37 @@ export interface ProductSpec {
   links: Array<{ label: string; href: string; note: string }>;
 }
 
+/**
+ * One house, four products: every page shares the same paper, ink and hairlines.
+ * A product only brings its signature colour (graphics) and a darker cut of it for text (AA on paper).
+ */
+export const PAPER = {
+  isLight: true,
+  bg: '#EEEBE5',
+  surface: '#F7F5F1',
+  surfaceHigh: '#E4E0D8',
+  border: '#D6D1C7',
+  borderStrong: '#8A857B',
+  text: '#1B1A17',
+  textMuted: '#5E5A52',
+} as const;
+
+function paperTheme(accent: string, accentOnBg: string) {
+  return { ...PAPER, accent, accentOnBg, onAccent: '#FFFFFF' };
+}
+
 export const PRODUCTS: Record<ProductId, ProductSpec> = {
   sceneview: {
     id: 'sceneview',
     name: 'SceneView',
     short: 'SceneView',
+    verb: 'Render',
+    role: 'The open-source engine under every page and app here.',
     views: ['Room', 'Detail', 'Side'],
     eyebrow: 'Open-source SDK · Apache 2.0',
     headline: 'Native 3D & AR for Jetpack Compose.',
     subheadline:
-      'Put a real product in a real room: Filament PBR rendering and ARCore placement, written as plain Compose code.',
+      'Filament PBR rendering and ARCore placement, written as plain Compose code. The scene on this page is SceneView too.',
     icon: asset('icons/sceneview.png'),
     stage: {
       model: asset('models/lounge-chair.glb'),
@@ -122,19 +147,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundRadius: 10,
       usage: 'A lounge chair placed in a bright loft',
     },
-    theme: {
-      isLight: false,
-      bg: '#0B0F17',
-      surface: '#151B27',
-      surfaceHigh: '#212A3B',
-      border: '#34415A',
-      borderStrong: '#6B7A96',
-      text: '#F0F3F8',
-      textMuted: '#A1AAB9',
-      accent: '#6EA8FF',
-      accentOnBg: '#85B8FF',
-      onAccent: '#061A3A',
-    },
+    theme: paperTheme('#1346D1', '#1346D1'),
     primaryCta: { label: 'Open sceneview.dev', short: 'sceneview.dev', href: 'https://sceneview.dev/' },
     secondaryCta: { label: 'GitHub', short: 'GitHub', href: 'https://github.com/sceneview/sceneview' },
     specs: [
@@ -168,6 +181,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     id: 'armv',
     name: '3D AR Viewer',
     short: 'AR Viewer',
+    verb: 'Create',
+    role: 'A photo or a sentence becomes a real-size 3D model.',
     views: ['Hero', 'Lens', 'Top'],
     eyebrow: 'Photo or text → 3D · AR at 1:1',
     headline: 'Turn a photo into a 3D model.',
@@ -199,19 +214,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       presets: { profile: { daz: 20, el: 62, k: 0.95 } },
       usage: 'A film camera on a wooden desk, at its real size',
     },
-    theme: {
-      isLight: false,
-      bg: '#0E0F12',
-      surface: '#181A1F',
-      surfaceHigh: '#24272F',
-      border: '#363A45',
-      borderStrong: '#72767F',
-      text: '#F5F3EE',
-      textMuted: '#ACA89E',
-      accent: '#F59E0B',
-      accentOnBg: '#FBBF24',
-      onAccent: '#140E02',
-    },
+    theme: paperTheme('#B86A3C', '#94522A'),
     stores: {
       play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
       appStore: 'https://apps.apple.com/app/id6790808866',
@@ -256,6 +259,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     id: 'willitfit',
     name: 'Will It Fit',
     short: 'Will It Fit',
+    verb: 'Measure',
+    role: 'Boot, doorway and hallway checks before you carry it.',
     views: ['Front', 'Top', 'Side'],
     eyebrow: 'Measure before you move it',
     headline: 'Know it fits before you lift.',
@@ -285,19 +290,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundRadius: 9,
       usage: 'A sideboard measured in a living room',
     },
-    theme: {
-      isLight: true,
-      bg: '#F4F1EA',
-      surface: '#FDFCFA',
-      surfaceHigh: '#E7E2D8',
-      border: '#D1CBC0',
-      borderStrong: '#7A7468',
-      text: '#191816',
-      textMuted: '#55524B',
-      accent: '#C2410C',
-      accentOnBg: '#C2410C',
-      onAccent: '#FFFFFF',
-    },
+    theme: paperTheme('#C64220', '#A8361A'),
     stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
     primaryCta: {
       label: 'Get it on Google Play',
@@ -335,6 +328,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     id: 'shopify',
     name: 'Shopify 3D',
     short: 'Shopify',
+    verb: 'Sell',
+    role: 'Product pages in 3D and AR, from one product photo.',
     views: ['Product', 'Detail', 'Side'],
     eyebrow: 'SceneView for Shopify',
     headline: 'Your products, in 3D and in their room.',
@@ -364,19 +359,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       support: { model: asset('models/side-table.glb'), top: 0.5507 },
       usage: 'A succulent in a glazed pot on a side table by the window, as a shopper would place it in AR',
     },
-    theme: {
-      isLight: true,
-      bg: '#FAFAFB',
-      surface: '#FFFFFF',
-      surfaceHigh: '#EEF2F6',
-      border: '#E2E8F0',
-      borderStrong: '#64748B',
-      text: '#0F172A',
-      textMuted: '#475569',
-      accent: '#047857',
-      accentOnBg: '#047857',
-      onAccent: '#FFFFFF',
-    },
+    theme: paperTheme('#0B6E41', '#0B6E41'),
     primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
     secondaryCta: { label: 'See pricing', short: 'Pricing', href: 'https://sceneview.dev/shopify/#pricing' },
     specs: [
