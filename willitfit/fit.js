@@ -34,6 +34,14 @@ export const WEB_EXAMPLES = Object.freeze({
   mattress160: Object.freeze([160, 200, 25]),
   mattress180: Object.freeze([180, 200, 25]),
   dryer: Object.freeze([60, 65, 85]),
+  dishwasher: Object.freeze([60, 60, 82]),
+  dishwasherSlim: Object.freeze([45, 60, 82]),
+  wardrobe236: Object.freeze([100, 60, 236]),
+  sectionalChaise: Object.freeze([175, 95, 85]),
+  sectionalMain: Object.freeze([215, 95, 85]),
+  diningtable: Object.freeze([180, 90, 75]),
+  diningtableTop: Object.freeze([180, 90, 6]),
+  chestfreezer: Object.freeze([112, 65, 85]),
 });
 
 // Preset.dimensionsIn(INCH): whole inches, converted back to Float centimetres.
@@ -108,4 +116,56 @@ export function checkHall(obj, hall) {
   const best = fitting.length ? fitting.sort(fittingOrder)[0]
     : all.sort((a, b) => b.missing - a.missing || a.carry.ordinal - b.carry.ordinal)[0];
   return result(fitting.length > 0, best.carry, best.marginCm, { limit: best.limit, angleDeg: best.angleDeg });
+}
+
+export function liftFloor(acrossCm, alongCm, cabinWidthCm, cabinDepthCm) {
+  const cw = f(cabinWidthCm), cd = f(cabinDepthCm);
+  const a = f(acrossCm), b = f(alongCm);
+  const straight = Math.min(f(cw - a), f(cd - b));
+  const turned = Math.min(f(cw - b), f(cd - a));
+  if (Math.max(straight, turned) >= 0) {
+    return straight >= turned ? { marginCm: straight, angleDeg: 0 } : { marginCm: turned, angleDeg: 90 };
+  }
+  const gap = deg => {
+    const t = deg * Math.PI / 180;
+    const s = Math.sin(t), c = Math.cos(t);
+    return Math.min(f(cw - a * c - b * s), f(cd - a * s - b * c));
+  };
+  let best = straight, bestDeg = 0;
+  for (let i = 1; i <= 900; i++) {
+    const g = gap(i / 10);
+    if (g > best) { best = g; bestDeg = i / 10; }
+  }
+  return { marginCm: f(best), angleDeg: f(bestDeg) };
+}
+
+export function checkLift(obj, lift) {
+  const all = CARRIES.map(carry => {
+    const across = f(obj[carry.across]), along = f(obj[carry.along]), up = f(obj[carry.up]);
+    const floor = liftFloor(across, along, lift.cabinWidthCm, lift.cabinDepthCm);
+    const gaps = [
+      { limit: 'DOOR_WIDTH', gap: f(f(lift.doorWidthCm) - across) },
+      { limit: 'DOOR_HEIGHT', gap: f(f(lift.doorHeightCm) - up) },
+      { limit: 'CABIN_HEIGHT', gap: f(f(lift.cabinHeightCm) - up) },
+      { limit: 'CABIN_FLOOR', gap: floor.marginCm },
+    ];
+    const tightest = gaps.reduce((a, b) => b.gap < a.gap ? b : a);
+    const missing = f(gaps.reduce((sum, g) => sum + Math.min(g.gap, 0), 0));
+    return {
+      carry,
+      marginCm: tightest.gap,
+      limit: tightest.limit,
+      angleDeg: floor.angleDeg,
+      diagonal: floor.angleDeg > 0 && floor.angleDeg < 90,
+      missing,
+    };
+  });
+  const fitting = all.filter(v => v.marginCm >= 0);
+  const best = fitting.length ? fitting.sort(fittingOrder)[0]
+    : all.sort((a, b) => b.missing - a.missing || a.carry.ordinal - b.carry.ordinal)[0];
+  return result(fitting.length > 0, best.carry, best.marginCm, {
+    limit: best.limit,
+    angleDeg: best.angleDeg,
+    diagonal: best.diagonal,
+  });
 }

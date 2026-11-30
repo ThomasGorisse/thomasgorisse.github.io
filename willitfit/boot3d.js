@@ -83,9 +83,19 @@
 
   // Extended presets for satellite SEO landing pages & deep links
   var EXTRA_ITEMS = [
-    { id: 'fridge',   name: 'Fridge',                 dimsLabel: '60×65×185 cm',  w: 60,  d: 65, h: 185, kind: 'appliance' },
-    { id: 'stroller', name: 'Folded Stroller',        dimsLabel: '85×58×35 cm',   w: 85,  d: 58, h: 35,  kind: 'box' },
-    { id: 'bike',     name: 'Adult Bike',             dimsLabel: '175×65×105 cm', w: 175, d: 65, h: 105, kind: 'box' }
+    { id: 'fridge',       name: 'Fridge',                 dimsLabel: '60×65×185 cm',  w: 60,  d: 65, h: 185, kind: 'appliance' },
+    { id: 'stroller',     name: 'Folded Stroller',        dimsLabel: '85×58×35 cm',   w: 85,  d: 58, h: 35,  kind: 'box' },
+    { id: 'bike',         name: 'Adult Bike',             dimsLabel: '175×65×105 cm', w: 175, d: 65, h: 105, kind: 'box' },
+    { id: 'dishwasher',   name: 'Dishwasher',             dimsLabel: '60×60×82 cm',   w: 60,  d: 60, h: 82,  kind: 'appliance' },
+    { id: 'dryer',        name: 'Tumble Dryer',           dimsLabel: '60×65×85 cm',   w: 60,  d: 65, h: 85,  kind: 'appliance' },
+    { id: 'chestfreezer', name: 'Chest Freezer 200L',     dimsLabel: '95×62×85 cm',   w: 95,  d: 62, h: 85,  kind: 'appliance' },
+    { id: 'desk',         name: 'IKEA Desk 160×80',       dimsLabel: '162×82×10 cm',  w: 162, d: 82, h: 10,  kind: 'flatpack' },
+    { id: 'sofa2',        name: '2-Seat Sofa',            dimsLabel: '170×90×85 cm',  w: 170, d: 90, h: 85,  kind: 'sofa' },
+    { id: 'pax201',       name: 'IKEA PAX 201',           dimsLabel: '207×61×9 cm',   w: 207, d: 61, h: 9,   kind: 'flatpack' },
+    { id: 'friheten',     name: 'IKEA FRIHETEN',          dimsLabel: '205×82×41 cm',  w: 205, d: 82, h: 41,  kind: 'flatpack' },
+    { id: 'tree7ft',      name: '7 ft Christmas Tree',    dimsLabel: '210×48×48 cm',  w: 210, d: 48, h: 48,  kind: 'roll' },
+    { id: 'tv55',         name: '55" TV Box',             dimsLabel: '138×84×17 cm',  w: 138, d: 17, h: 84,  kind: 'box' },
+    { id: 'tv75',         name: '75" TV Box',             dimsLabel: '184×112×21 cm', w: 184, d: 21, h: 112, kind: 'box' }
   ];
 
   var ITEM_ALIASES = {
