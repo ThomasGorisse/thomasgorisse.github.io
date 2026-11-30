@@ -164,3 +164,7 @@ input[type='range'].studio-range::-moz-range-thumb {
     display: none;
   }
 }
+
+/* The still life's Compose code: each object's lines open its tool. */
+.scene-code-line { transition: background-color 160ms ease; }
+.scene-code-line:hover, .scene-code-line:focus-visible { background-color: #2b2823; outline: none; }

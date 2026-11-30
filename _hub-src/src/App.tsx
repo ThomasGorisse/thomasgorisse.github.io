@@ -4,6 +4,7 @@ import { ArrowUpRight, Grid3x3, Pause, Play, Sun } from 'lucide-react';
 import type * as THREE from 'three';
 import { TopNav } from './components/TopNav';
 import { InteractiveLab } from './components/InteractiveLab';
+import { SceneCode } from './components/SceneCode';
 import { GitHubMark, ShopifyMark, StoreBadge } from './components/BrandMarks';
 import type { LightMood, StageExtras } from './components/AtelierStage';
 import { PAPER, PRODUCTS, PRODUCT_ORDER, VASE_VARIANTS, type CameraAngle, type ProductId, type VariantId } from './data/products';
@@ -23,7 +24,7 @@ const external = (href: string) => /^https?:/.test(href);
 
 /** What the figure shows, per product: the same scene, read by a different tool. */
 const CAPTIONS: Record<ProductId, string> = {
-  sceneview: 'One scene, rendered live in your browser. Pick an object to open its tool.',
+  sceneview: 'One scene, rendered live in your browser. Pick an object, or its lines of code, to open its tool.',
   armv: 'The camera on the sideboard, as 3D AR Viewer models it: real size, studio light.',
   willitfit: 'The sideboard, measured the way Will It Fit measures it before it leaves the shop.',
   shopify: 'The pot on the sideboard, as a Shopify store shows it: turn it, change the glaze.',
@@ -89,7 +90,7 @@ export function App() {
                   {product.subheadline}
                 </p>
                 <div className="mt-7">
-                  <Actions productId={productId} />
+                  <Actions productId={productId} onSelect={select} />
                 </div>
               </motion.div>
             </AnimatePresence>
@@ -235,7 +236,7 @@ function Family({ active, onSelect }: { active: ProductId; onSelect: (id: Produc
     <section aria-labelledby="family-title" className="mx-auto max-w-[1440px] px-4 pb-14 sm:px-8 lg:pb-20">
       <div className="border-t pt-10" style={{ borderColor: PAPER.border }}>
         <h2 id="family-title" className="font-display max-w-3xl text-[30px] leading-[1.08] sm:text-[40px]">
-          One engine, four tools. <span style={{ color: PAPER.textMuted }}>Every object you see above is the same SceneView scene.</span>
+          One scene, four tools. <span style={{ color: PAPER.textMuted }}>Each object you see above belongs to one of them.</span>
         </h2>
         <ol className="m-0 mt-8 grid list-none grid-cols-2 gap-px overflow-hidden rounded-[20px] p-0 lg:grid-cols-4" style={{ backgroundColor: PAPER.border, border: `1px solid ${PAPER.border}` }}>
           {PRODUCT_ORDER.map((id, n) => {
@@ -280,7 +281,7 @@ function Family({ active, onSelect }: { active: ProductId; onSelect: (id: Produc
   );
 }
 
-function Actions({ productId }: { productId: ProductId }) {
+function Actions({ productId, onSelect }: { productId: ProductId; onSelect: (id: ProductId) => void }) {
   const p = PRODUCTS[productId];
   const ext = (href: string) => (external(href) ? { target: '_blank', rel: 'noopener' } : {});
   const base = 'inline-flex h-12 min-w-0 items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold transition-transform hover:-translate-y-0.5 sm:h-[52px] sm:px-6';
@@ -317,7 +318,15 @@ function Actions({ productId }: { productId: ProductId }) {
           </a>
         </div>
       )}
-      <dl className="m-0 mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t pt-5 sm:grid-cols-4 lg:grid-cols-2" style={{ borderColor: PAPER.border }}>
+      {productId === 'sceneview' ? (
+        <>
+          <SceneCode onSelect={onSelect} />
+          <p className="font-mono-tech m-0 mt-3 px-1 text-[12px]" style={{ color: PAPER.textMuted }}>
+            {p.specs.map((s) => s.value).join('  ·  ')}
+          </p>
+        </>
+      ) : (
+      <dl className={`m-0 mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t pt-5 sm:grid-cols-4 lg:grid-cols-2`} style={{ borderColor: PAPER.border }}>
         {p.specs.map((s) => (
           <div key={s.label} className="min-w-0">
             <dt className="text-xs" style={{ color: PAPER.textMuted }}>
@@ -329,6 +338,7 @@ function Actions({ productId }: { productId: ProductId }) {
           </div>
         ))}
       </dl>
+      )}
     </div>
   );
 }
