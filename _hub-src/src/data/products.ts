@@ -120,12 +120,12 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     name: 'SceneView',
     short: 'SceneView',
     verb: 'Render',
-    role: 'The open-source engine under every page and app here.',
+    role: 'The open-source 3D and AR engine for Android.',
     views: ['Room', 'Detail', 'Side'],
     eyebrow: 'Open-source SDK · Apache 2.0',
     headline: 'Native 3D & AR for Jetpack Compose.',
     subheadline:
-      'Filament PBR rendering and ARCore placement, written as plain Compose code. The scene on this page is SceneView too.',
+      'Filament PBR rendering and ARCore placement, written as plain Compose code.',
     icon: asset('icons/sceneview.png'),
     stage: {
       model: asset('models/lounge-chair.glb'),
