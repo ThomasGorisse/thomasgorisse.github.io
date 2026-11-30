@@ -6,7 +6,7 @@ import { CAR_PRESETS, PRODUCTS, VASE_VARIANTS, type ProductId, type VariantId } 
 /** Code panels are ink on the paper page, the one dark surface of the house. */
 const INK = '#1B1A17';
 
-const GRADLE = `implementation("io.github.sceneview:sceneview:4.76.0")`;
+const GRADLE = `implementation("io.github.sceneview:sceneview:4.78.0")`;
 
 const SNIPPET = `@Composable
 fun SideboardScreen() {
@@ -128,7 +128,7 @@ function SceneViewLab() {
 const KOTLIN_TOKENS =
   /(\/\/.*)|("(?:[^"\\]|\\.)*")|(@\w+)|\b(fun|val|var|return|if|else|null|true|false|it)\b|\b(\d+(?:\.\d+)?f?)\b|\b([A-Z]\w*)\b|\b([a-z]\w*)(?=\s*[({])/g;
 
-function Kotlin({ source }: { source: string }) {
+export function Kotlin({ source }: { source: string }) {
   const colors = {
     comment: '#8c877c',
     string: '#c5d6a2',
