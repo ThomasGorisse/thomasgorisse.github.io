@@ -154,7 +154,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     specs: [
       { label: 'Renderer', value: 'Filament PBR' },
       { label: 'AR', value: 'ARCore' },
-      { label: 'GitHub', value: '1,390+ stars' },
+      { label: 'GitHub', value: 'more than 1,300 stars' },
       { label: 'Release', value: '4.78.0' },
     ],
     highlights: [
