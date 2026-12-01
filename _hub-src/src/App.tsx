@@ -4,6 +4,7 @@ import { ArrowUpRight, Grid3x3, Pause, Play, Sun } from 'lucide-react';
 import type * as THREE from 'three';
 import { TopNav } from './components/TopNav';
 import { InteractiveLab } from './components/InteractiveLab';
+import { Creation } from './components/Creation';
 import { SceneCode } from './components/SceneCode';
 import { GitHubMark, ShopifyMark, StoreBadge } from './components/BrandMarks';
 import type { LightMood, StageExtras } from './components/AtelierStage';
@@ -25,7 +26,7 @@ const external = (href: string) => /^https?:/.test(href);
 /** What the figure shows, per product: the same scene, read by a different tool. */
 const CAPTIONS: Record<ProductId, string> = {
   sceneview: 'One scene, rendered live in your browser. Pick an object, or its lines of code, to open its tool.',
-  armv: 'The camera on the sideboard, as 3D AR Viewer models it: real size, studio light.',
+  armv: 'The camera on the sideboard, shown the way 3D AR Viewer shows a model: real size, studio light.',
   willitfit: 'The sideboard, measured the way Will It Fit measures it before it leaves the shop.',
   shopify: 'The pot on the sideboard, as a Shopify store shows it: turn it, change the glaze.',
 };
@@ -318,9 +319,9 @@ function Actions({ productId, onSelect }: { productId: ProductId; onSelect: (id:
           </a>
         </div>
       )}
-      {productId === 'sceneview' ? (
+      {productId === 'sceneview' || productId === 'armv' ? (
         <>
-          <SceneCode onSelect={onSelect} />
+          {productId === 'sceneview' ? <SceneCode onSelect={onSelect} /> : <Creation />}
           <p className="font-mono-tech m-0 mt-3 px-1 text-[12px]" style={{ color: PAPER.textMuted }}>
             {p.specs.map((s) => s.value).join('  ·  ')}
           </p>
