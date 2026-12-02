@@ -81,6 +81,7 @@ export interface ProductSpec {
     borderStrong: string;
     text: string;
     textMuted: string;
+    paperHex: string;
     accent: string;
     accentOnBg: string;
     onAccent: string;
@@ -97,21 +98,44 @@ export interface ProductSpec {
 /**
  * One house, four products: every page shares the same paper, ink and hairlines.
  * A product only brings its signature colour (graphics) and a darker cut of it for text (AA on paper).
+ * Colours are CSS variables (src/index.css): on a dark system the paper turns to AtelierTheme's ink,
+ * never to a night blue. PAPER_HEX keeps the raw values for WebGL and <meta name="theme-color">.
  */
 export const PAPER = {
   isLight: true,
-  bg: '#EEEBE5',
-  surface: '#F7F5F1',
-  surfaceHigh: '#E4E0D8',
-  border: '#D6D1C7',
-  borderStrong: '#8A857B',
-  text: '#1B1A17',
-  textMuted: '#5E5A52',
+  bg: 'var(--paper)',
+  surface: 'var(--surface)',
+  surfaceHigh: 'var(--surface-high)',
+  border: 'var(--hairline)',
+  borderStrong: 'var(--hairline-strong)',
+  text: 'var(--ink)',
+  textMuted: 'var(--muted)',
 } as const;
 
+export const PAPER_HEX = {
+  light: { bg: '#EEEBE5', ink: '#1B1A17' },
+  dark: { bg: '#1B1A17', ink: '#F2EFE8' },
+} as const;
+
+/** Signature colours as raw hex, for WebGL (Will It Fit's dimension lines). */
+export const ACCENT_HEX: Record<ProductId, string> = {
+  sceneview: '#1346D1',
+  armv: '#B86A3C',
+  willitfit: '#C64220',
+  shopify: '#0B6E41',
+};
+
 /** Each universe tints the paper a little (cool, warm, stone, gallery): four climates, one family. */
-function paperTheme(accent: string, accentOnBg: string, bg: string) {
-  return { ...PAPER, bg, accent, accentOnBg, onAccent: '#FFFFFF' };
+function paperTheme(id: ProductId, light: string) {
+  return {
+    ...PAPER,
+    bg: `var(--paper-${id})`,
+    accent: `var(--accent-${id})`,
+    accentOnBg: `var(--accent-text-${id})`,
+    onAccent: '#FFFFFF',
+    /** Raw paper of this universe in light mode (theme-color). */
+    paperHex: light,
+  };
 }
 
 export const PRODUCTS: Record<ProductId, ProductSpec> = {
@@ -148,7 +172,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundRadius: 10,
       usage: 'A lounge chair placed in a bright loft',
     },
-    theme: paperTheme('#1346D1', '#1346D1', '#E8EAED'),
+    theme: paperTheme('sceneview', '#E8EAED'),
     primaryCta: { label: 'Open sceneview.dev', short: 'sceneview.dev', href: 'https://sceneview.dev/' },
     secondaryCta: { label: 'GitHub', short: 'GitHub', href: 'https://github.com/sceneview/sceneview' },
     specs: [
@@ -215,7 +239,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       presets: { profile: { daz: 20, el: 62, k: 0.95 } },
       usage: 'A film camera on a wooden desk, at its real size',
     },
-    theme: paperTheme('#B86A3C', '#94522A', '#EDE6DD'),
+    theme: paperTheme('armv', '#EDE6DD'),
     stores: {
       play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera',
       appStore: 'https://apps.apple.com/app/id6790808866',
@@ -291,7 +315,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       groundRadius: 9,
       usage: 'A sideboard measured in a living room',
     },
-    theme: paperTheme('#C64220', '#A8361A', '#EEEBE5'),
+    theme: paperTheme('willitfit', '#EEEBE5'),
     stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
     primaryCta: {
       label: 'Get it on Google Play',
@@ -360,7 +384,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       support: { model: asset('models/side-table.glb'), top: 0.5507 },
       usage: 'A succulent in a glazed pot on a side table by the window, as a shopper would place it in AR',
     },
-    theme: paperTheme('#0B6E41', '#0B6E41', '#F3F2EE'),
+    theme: paperTheme('shopify', '#F3F2EE'),
     primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
     secondaryCta: { label: 'See pricing', short: 'Pricing', href: 'https://sceneview.dev/shopify/#pricing' },
     specs: [

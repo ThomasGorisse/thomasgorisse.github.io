@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import { PAPER, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
+import { ACCENT_HEX, PAPER, PAPER_HEX, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
 
 export type LightMood = 'soft' | 'rim' | 'warm';
 
@@ -208,7 +208,8 @@ function FootprintShadow({ bounds, opacity, round, base = 0, core: coreStrength 
 /** Will It Fit: real dimensions drawn on the floor and up the side, like a technical drawing. */
 function Dimensions({ size, units }: { size: THREE.Vector3; units: 'cm' | 'in' }) {
   const narrow = useThree((st) => st.size.width) < 520;
-  const color = PRODUCTS.willitfit.theme.accent;
+  const color = ACCENT_HEX.willitfit;
+  const paper = useDark() ? PAPER_HEX.dark.bg : PAPER_HEX.light.bg;
   const hw = size.x / 2;
   const hd = size.z / 2;
   const gap = Math.max(0.06, size.y * 0.12);
@@ -217,7 +218,7 @@ function Dimensions({ size, units }: { size: THREE.Vector3; units: 'cm' | 'in' }
   const fmt = (m: number) => (units === 'in' ? `${Math.round((m * 100) / 2.54)} in` : `${Math.round(m * 100)} cm`);
   const seg = (a: [number, number, number], b: [number, number, number], k: string) => (
     <group key={k}>
-      <Line points={[a, b]} color={PAPER.bg} lineWidth={5} transparent opacity={0.9} depthWrite={false} renderOrder={2} />
+      <Line points={[a, b]} color={paper} lineWidth={5} transparent opacity={0.9} depthWrite={false} renderOrder={2} />
       <Line points={[a, b]} color={color} lineWidth={1.75} transparent opacity={1} depthWrite={false} renderOrder={3} />
     </group>
   );
@@ -260,6 +261,20 @@ function Tag({ position, id, onSelect }: { position: THREE.Vector3; id: ProductI
       </button>
     </Html>
   );
+}
+
+/** Follows the system light / dark setting, live. */
+export function useDark() {
+  const query = '(prefers-color-scheme: dark)';
+  const [dark, setDark] = useState(() => typeof window !== 'undefined' && !!window.matchMedia?.(query).matches);
+  useEffect(() => {
+    const m = window.matchMedia?.(query);
+    if (!m) return;
+    const on = () => setDark(m.matches);
+    m.addEventListener('change', on);
+    return () => m.removeEventListener('change', on);
+  }, []);
+  return dark;
 }
 
 function prefersReducedMotion() {

@@ -1,7 +1,7 @@
 import { asset, PRODUCTS } from '../data/products';
 
-const INK = '#1B1A17';
-const INK_SURFACE = '#26241F';
+const CODE = { backgroundColor: 'var(--code)', boxShadow: 'inset 0 0 0 1px var(--code-edge)' };
+const INK_SURFACE = 'var(--code-tile)';
 const INK_MUTED = '#a8a296';
 
 /**
@@ -18,7 +18,7 @@ const STEPS = [
 export function Creation() {
   const accent = PRODUCTS.armv.theme.accent;
   return (
-    <figure className="m-0 mt-8 overflow-hidden rounded-[16px]" style={{ backgroundColor: INK }}>
+    <figure className="m-0 mt-8 overflow-hidden rounded-[16px]" style={CODE}>
       <figcaption className="flex items-center justify-between gap-3 px-4 pt-3 pb-1 text-[12px]" style={{ color: INK_MUTED }}>
         <span className="font-mono-tech flex items-center gap-2">
           <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full" style={{ backgroundColor: accent }} />
