@@ -2,6 +2,7 @@ import { Fragment, useState, type ReactNode } from 'react';
 import { ArrowUpRight, Box, Check, ChevronDown, Copy, X } from 'lucide-react';
 import type * as THREE from 'three';
 import { CAR_PRESETS, PRODUCTS, VASE_VARIANTS, type ProductId, type VariantId } from '../data/products';
+import { bootFit, doorFit, FITS_GREEN, turnFit, type Dims } from '../data/fit';
 
 /** Code panels are ink on the paper page, the one dark surface of the house. */
 const CODE = { backgroundColor: 'var(--code)', border: '1px solid var(--code-edge)' };
@@ -16,30 +17,6 @@ fun SideboardScreen() {
         }
     }
 }`;
-
-type Dims = { w: number; d: number; h: number };
-
-/** Lying flat through the tailgate: longest side along the boot, the other two through the opening. */
-function bootFit(o: Dims, car: (typeof CAR_PRESETS)[number]) {
-  const [a, b, c] = [o.w, o.d, o.h].sort((x, y) => y - x);
-  const margins = [car.lDown - a, Math.min(car.ow, car.w) - b, Math.min(car.oh, car.h) - c];
-  const spare = Math.min(...margins);
-  return { fits: spare >= 0, spare: Math.round(spare) };
-}
-
-/** Standard 83 × 204 cm interior door: the two smallest sides must pass the frame. */
-function doorFit(o: Dims) {
-  const [a, b] = [o.w, o.d, o.h].sort((x, y) => x - y);
-  const spare = Math.min(83 - a, 204 - b);
-  return { fits: spare >= 0, spare: Math.round(spare) };
-}
-
-/** 100 cm hallway with a 90° turn, carried flat: swept width (a + b) / √2. */
-function turnFit(o: Dims) {
-  const [a, b] = [o.w, o.d, o.h].sort((x, y) => x - y);
-  const spare = 100 - (a + b) / Math.SQRT2;
-  return { fits: spare >= 0, spare: Math.round(spare) };
-}
 
 interface LabProps {
   productId: ProductId;
@@ -324,7 +301,7 @@ function WifLab() {
     { key: 'd', label: 'Depth', min: 5, max: 120 },
     { key: 'h', label: 'Height', min: 10, max: 220 },
   ];
-  const ok = '#146C43';
+  const ok = FITS_GREEN;
   return (
     <div className="grid gap-8 lg:grid-cols-12">
       <div className="min-w-0 lg:col-span-6">

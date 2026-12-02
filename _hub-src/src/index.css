@@ -165,7 +165,8 @@ input[type='range'].studio-range::-moz-range-thumb {
   mask-composite: intersect;
 }
 
-.dock {
+.dock,
+.stage-note {
   background: var(--chrome);
   box-shadow: 0 0 0 1px var(--hairline), 0 6px 20px var(--shade);
   backdrop-filter: blur(14px);

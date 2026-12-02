@@ -6,6 +6,7 @@ import { TopNav } from './components/TopNav';
 import { InteractiveLab } from './components/InteractiveLab';
 import { Creation } from './components/Creation';
 import { SceneCode } from './components/SceneCode';
+import { FitVerdict, ProductCard } from './components/StageNotes';
 import { GitHubMark, ShopifyMark, StoreBadge } from './components/BrandMarks';
 import type { LightMood, StageExtras } from './components/AtelierStage';
 import { PAPER, PRODUCTS, PRODUCT_ORDER, VASE_VARIANTS, type CameraAngle, type ProductId, type VariantId } from './data/products';
@@ -47,7 +48,13 @@ export function App() {
   const extras: StageExtras = { wireframe: productId === 'sceneview' && wireframe, light, units, tint };
 
   const select = useCallback((id: ProductId) => setProductId(id), []);
-  const proof = productId === 'sceneview' ? <SceneCode onSelect={select} /> : productId === 'armv' ? <Creation /> : null;
+  const nextLight = () => setLight((l) => MOODS[(MOODS.indexOf(l) + 1) % MOODS.length]);
+  const proof =
+    productId === 'sceneview' ? (
+      <SceneCode onSelect={select} />
+    ) : productId === 'armv' ? (
+      <Creation size={sizes?.armv ?? null} light={light} onLight={nextLight} />
+    ) : null;
 
   useEffect(() => {
     const sync = () => setProductId(readProduct());
@@ -109,6 +116,17 @@ export function App() {
                 <AtelierStage focus={productId} angle={cameraAngle} sway={sway} qa={QA} extras={extras} onSelect={select} onMeasured={onMeasured} />
               </Suspense>
 
+              {productId === 'willitfit' && (
+                <div className="pointer-events-none absolute top-4 left-4 z-20 hidden sm:block lg:top-10 lg:left-6">
+                  <FitVerdict size={sizes?.willitfit ?? null} units={units} />
+                </div>
+              )}
+              {productId === 'shopify' && (
+                <div className="pointer-events-none absolute bottom-20 left-4 z-20 hidden sm:block lg:bottom-24 lg:left-6">
+                  <ProductCard variant={variant} height={sizes?.shopify.y ?? null} />
+                </div>
+              )}
+
               <div className="pointer-events-none absolute inset-x-0 bottom-3 z-20 flex justify-center px-3">
                 <div className="dock pointer-events-auto flex items-center gap-1 rounded-full p-1">
                   {(['hero', 'detail', 'profile'] as const).map((a, n) => {
@@ -151,6 +169,17 @@ export function App() {
                 </div>
               </div>
             </div>
+            {/* Phones: the verdict and the product page sit under the stage, the object stays clear. */}
+            {productId === 'willitfit' && (
+              <div className="sm:hidden">
+                <FitVerdict size={sizes?.willitfit ?? null} units={units} compact />
+              </div>
+            )}
+            {productId === 'shopify' && (
+              <div className="sm:hidden">
+                <ProductCard variant={variant} height={sizes?.shopify.y ?? null} compact />
+              </div>
+            )}
             <figcaption className="mt-1 flex items-baseline gap-3 px-1 text-[13px] leading-snug lg:pr-8" style={{ color: PAPER.textMuted }}>
               <span className="font-display shrink-0 italic" style={{ color: PAPER.text }}>
                 Fig. {PRODUCT_ORDER.indexOf(productId) + 1}
@@ -399,7 +428,7 @@ function DockExtra(p: DockExtraProps) {
     );
   }
   return (
-    <span className="inline-flex items-center gap-2 px-1.5" role="radiogroup" aria-label="Glaze">
+    <span className="inline-flex items-center gap-1.5 px-1 sm:gap-2 sm:px-1.5" role="radiogroup" aria-label="Glaze">
       {VASE_VARIANTS.map((v) => (
         <button
           key={v.id}
@@ -409,7 +438,7 @@ function DockExtra(p: DockExtraProps) {
           aria-label={v.name}
           title={v.name}
           onClick={() => p.setVariant(v.id)}
-          className="h-5 w-5 cursor-pointer rounded-full transition-transform hover:scale-110 sm:h-6 sm:w-6"
+          className="h-[18px] w-[18px] cursor-pointer rounded-full transition-transform hover:scale-110 sm:h-6 sm:w-6"
           style={{
             backgroundColor: v.swatch,
             boxShadow: p.variant === v.id ? `0 0 0 2px ${PAPER.surface}, 0 0 0 3.5px ${PAPER.text}` : 'inset 0 0 0 1px rgba(27,26,23,0.2)',
