@@ -1,0 +1,5 @@
+/* Shared typography for the static tools. */
+@font-face { font-family: Inter; src: url('/assets/eco/InterVariable.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/assets/eco/JetBrainsMono-latin.woff2') format('woff2'); font-weight: 100 800; font-style: normal; font-display: swap; }
+body, button, input, select, textarea { font-family: Inter, system-ui, sans-serif; }
+pre, code, pre code { font-family: 'JetBrains Mono', ui-monospace, monospace; }

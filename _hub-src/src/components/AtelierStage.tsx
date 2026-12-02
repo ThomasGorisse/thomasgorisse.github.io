@@ -1,6 +1,6 @@
 import { Component, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Environment, Html, Line, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
+import { Environment, Html, Line, OrbitControls, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import { ACCENT_HEX, PAPER, PAPER_HEX, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
@@ -567,26 +567,6 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
   );
 }
 
-function LoadingVeil() {
-  const { active, progress } = useProgress();
-  const [shown, setShown] = useState(true);
-  useEffect(() => {
-    if (!active && progress >= 100) {
-      const t = setTimeout(() => setShown(false), 200);
-      return () => clearTimeout(t);
-    }
-    setShown(true);
-  }, [active, progress]);
-  if (!shown) return null;
-  return (
-    <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
-      <span className="font-mono-tech text-[12px]" style={{ color: PAPER.textMuted }}>
-        Setting up the scene · {Math.round(progress)} %
-      </span>
-    </div>
-  );
-}
-
 export interface AtelierStageProps {
   focus: ProductId;
   angle: CameraAngle;
@@ -598,23 +578,30 @@ export interface AtelierStageProps {
 }
 
 export function AtelierStage(props: AtelierStageProps) {
-  const [interactive, setInteractive] = useState(true);
+  const container = useRef<HTMLDivElement>(null);
+  const [running, setRunning] = useState(false);
+  useEffect(() => {
+    let visible = false;
+    const sync = () => setRunning(visible && !document.hidden);
+    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); });
+    if (container.current) observer.observe(container.current);
+    document.addEventListener("visibilitychange", sync);
+    return () => { observer.disconnect(); document.removeEventListener("visibilitychange", sync); };
+  }, []);
+  const interactive = true;
   const [ready, setReady] = useState(false);
   const onReady = useMemo(() => () => setReady(true), []);
-  useEffect(() => {
-    // On touch screens a large canvas would trap page scrolling: it stays a living picture there.
-    setInteractive(!window.matchMedia?.('(pointer: coarse)').matches);
-  }, []);
   const fallback = (
     <div className="flex h-full w-full items-center justify-center p-8 text-center" style={{ color: PAPER.textMuted }}>
       <p className="text-sm">3D is not available in this browser.</p>
     </div>
   );
   return (
-    <div className="relative h-full w-full select-none" data-ready={ready ? 'true' : undefined}>
+    <div ref={container} className="stage-live relative h-full w-full select-none" data-ready={ready ? 'true' : undefined}>
       <CanvasErrorBoundary fallback={fallback}>
         <Canvas
-          dpr={[1, 2]}
+          dpr={[1, 1.5]}
+          frameloop={running ? "always" : "never"}
           shadows="variance"
           camera={{ position: [2, 1.2, 3], fov: FOV, near: 0.01, far: 60 }}
           gl={{ antialias: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05, preserveDrawingBuffer: props.qa }}
@@ -625,7 +612,6 @@ export function AtelierStage(props: AtelierStageProps) {
           </Suspense>
         </Canvas>
       </CanvasErrorBoundary>
-      <LoadingVeil />
     </div>
   );
 }

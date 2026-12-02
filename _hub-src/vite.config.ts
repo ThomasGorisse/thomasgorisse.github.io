@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 // Media (GLB, HDR, screenshots) live in /assets/hub-2026-media/, outside the build.
 export default defineConfig({
   base: '/assets/hub-2026/',
-  publicDir: false,
+  publicDir: 'public',
   plugins: [react(), tailwindcss()],
   build: {
     outDir: '../assets/hub-2026',

@@ -203,7 +203,7 @@ html[data-brand], [data-brand] body { overflow-x: clip; }
 [data-brand] .eco-lockup { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; flex-shrink: 0; color: var(--sv-fg); text-decoration: none; }
 [data-brand] .eco-lockup img { display: block; width: 28px; height: 28px; border: 0; border-radius: 7px; flex: none; }
 .eco-title { display: block; font-size: .875rem; font-weight: 600; letter-spacing: -.025em; }
-.eco-subtitle { display: block; font: 500 .625rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--sv-muted); }
+.eco-subtitle { display: block; font: 500 .625rem/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--sv-muted); }
 .eco-tools { display: flex; align-items: center; gap: 8px; }
 [data-brand] .eco-switcher { position: relative; border: 0; padding: 0; margin: 0; }
 .eco-switcher > summary { display: none; }
@@ -235,7 +235,7 @@ html[data-brand], [data-brand] body { overflow-x: clip; }
 }
 [data-brand] :where(.eyebrow-pill i, .hero-badge::before, .feat-top .feat-icon, .mood-swatch, .ambient, .studio-aura, .dragon-glow) { display: none; }
 [data-brand] :where(.eyebrow-row, .hero-badge) { margin-bottom: 24px; }
-[data-brand] :where(.eyebrow-pill, .section-eyebrow, .section-label, .sim-label) { font-family: var(--mono); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+[data-brand] :where(.eyebrow-pill, .section-eyebrow, .section-label, .sim-label) { font-family: var(--sans); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
 [data-brand] .hl, [data-brand] .hero h1 .hl { background: none; color: var(--sv-accent-text); -webkit-text-fill-color: currentColor; }
 [data-brand] :where(.btn, .btn-primary, .btn-sec, .cta, .pill-link) { box-shadow: none; transform: none; font-weight: 600; }
 [data-brand] :where(.btn--primary, .btn-primary, .cta) { background: var(--sv-accent-fill); color: var(--sv-on-accent); border-color: transparent; }
@@ -327,3 +327,6 @@ html[data-brand], [data-brand] body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { [data-brand] body { transition: none; } }
 /* Default inline links also need a deliberate colour on dark satellite pages. */
 :where([data-brand]) a { color: var(--sv-accent-text); }
+
+.eco-load-model { display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+.eco-load-model[hidden], iframe[hidden] { display: none !important; }
