@@ -469,7 +469,7 @@ function Lights({ mood, focusArmv }: { mood: LightMood; focusArmv: boolean }) {
   );
 }
 
-function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasured }: {
+function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasured, onReady }: {
   focus: ProductId;
   angle: CameraAngle;
   sway: boolean;
@@ -478,6 +478,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
   interactive: boolean;
   onSelect: (id: ProductId) => void;
   onMeasured?: (sizes: Record<ProductId, THREE.Vector3>) => void;
+  onReady?: () => void;
 }) {
   const [boardG, cameraG, plantG] = useGLTF([SET.board, SET.camera, SET.plant], false, true);
   const set = useMemo(() => {
@@ -488,6 +489,9 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
     const b = { board: sample(board), cam: sample(cam), pot: sample(pot) };
     return { board, cam, pot, top, b, all: union([b.board, b.cam, b.pot]) };
   }, [boardG.scene, cameraG.scene, plantG.scene]);
+
+  // The set is built and in the scene: the tags and the camera's entry start from here, on every load.
+  useEffect(() => onReady?.(), [onReady]);
 
   useEffect(() => {
     onMeasured?.({ sceneview: set.all.size, armv: set.b.cam.size, willitfit: set.b.board.size, shopify: set.b.pot.size });
@@ -591,6 +595,8 @@ export interface AtelierStageProps {
 
 export function AtelierStage(props: AtelierStageProps) {
   const [interactive, setInteractive] = useState(true);
+  const [ready, setReady] = useState(false);
+  const onReady = useMemo(() => () => setReady(true), []);
   useEffect(() => {
     // On touch screens a large canvas would trap page scrolling: it stays a living picture there.
     setInteractive(!window.matchMedia?.('(pointer: coarse)').matches);
@@ -601,7 +607,7 @@ export function AtelierStage(props: AtelierStageProps) {
     </div>
   );
   return (
-    <div className="relative h-full w-full select-none">
+    <div className="relative h-full w-full select-none" data-ready={ready ? 'true' : undefined}>
       <CanvasErrorBoundary fallback={fallback}>
         <Canvas
           dpr={[1, 2]}
@@ -611,7 +617,7 @@ export function AtelierStage(props: AtelierStageProps) {
           style={{ touchAction: interactive ? 'none' : 'pan-y' }}
         >
           <Suspense fallback={null}>
-            <Scene {...props} interactive={interactive} />
+            <Scene {...props} interactive={interactive} onReady={onReady} />
           </Suspense>
         </Canvas>
       </CanvasErrorBoundary>
