@@ -11,6 +11,69 @@
   src: url('/assets/eco/InterVariable.woff2') format('woff2');
 }
 
+
+/* AtelierTheme tokens. Paper by day; on a dark system, the house's ink (#1B1A17), never a night blue. */
+:root {
+  color-scheme: light dark;
+  --paper: #eeebe5;
+  --surface: #f7f5f1;
+  --surface-high: #e4e0d8;
+  --hairline: #d6d1c7;
+  --hairline-strong: #8a857b;
+  --ink: #1b1a17;
+  --muted: #5e5a52;
+  --chrome: rgba(247, 245, 241, 0.88);
+  --code: #1b1a17;
+  --code-edge: #1b1a17;
+  --code-hover: #2b2823;
+  --code-bar: #34312b;
+  --code-tile: #26241f;
+  --shade: rgba(27, 26, 23, 0.1);
+  --paper-sceneview: #e8eaed;
+  --paper-armv: #ede6dd;
+  --paper-willitfit: #eeebe5;
+  --paper-shopify: #f3f2ee;
+  --accent-sceneview: #1346d1;
+  --accent-armv: #b86a3c;
+  --accent-willitfit: #c64220;
+  --accent-shopify: #0b6e41;
+  --accent-text-sceneview: #1346d1;
+  --accent-text-armv: #94522a;
+  --accent-text-willitfit: #a8361a;
+  --accent-text-shopify: #0b6e41;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1b1a17;
+    --surface: #26241f;
+    --surface-high: #34312b;
+    --hairline: #3a372f;
+    --hairline-strong: #8a857b;
+    --ink: #f2efe8;
+    --muted: #a8a296;
+    --chrome: rgba(38, 36, 31, 0.88);
+    --code: #26241f;
+    --code-edge: #3a372f;
+    --code-hover: #34312b;
+    --code-bar: #3a372f;
+    --code-tile: #34312b;
+    --shade: rgba(0, 0, 0, 0.35);
+    --paper-sceneview: #1b1a17;
+    --paper-armv: #1b1a17;
+    --paper-willitfit: #1b1a17;
+    --paper-shopify: #1b1a17;
+    /* Signatures lifted for the ink: AA as text (>= 5.6:1 on #1B1A17). */
+    --accent-sceneview: #7d9bff;
+    --accent-armv: #d98e5f;
+    --accent-willitfit: #e5714f;
+    --accent-shopify: #3fbf85;
+    --accent-text-sceneview: #7d9bff;
+    --accent-text-armv: #d98e5f;
+    --accent-text-willitfit: #e5714f;
+    --accent-text-shopify: #3fbf85;
+  }
+}
+
 @layer base {
   html {
     font-family: 'InterVariable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -19,8 +82,8 @@
   }
   body {
     margin: 0;
-    background: #eeebe5;
-    color: #1b1a17;
+    background: var(--paper);
+    color: var(--ink);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -103,8 +166,8 @@ input[type='range'].studio-range::-moz-range-thumb {
 }
 
 .dock {
-  background: rgba(247, 245, 241, 0.88);
-  box-shadow: 0 0 0 1px #d6d1c7, 0 6px 20px rgba(27, 26, 23, 0.08);
+  background: var(--chrome);
+  box-shadow: 0 0 0 1px var(--hairline), 0 6px 20px var(--shade);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -118,16 +181,16 @@ input[type='range'].studio-range::-moz-range-thumb {
   cursor: pointer;
   padding: 6px 11px 6px 9px;
   border-radius: 9999px;
-  background: rgba(247, 245, 241, 0.92);
-  color: #1b1a17;
+  background: var(--chrome);
+  color: var(--ink);
   font: 500 12px/1.1 'InterVariable', system-ui, sans-serif;
-  box-shadow: 0 0 0 1px #d6d1c7, 0 4px 14px rgba(27, 26, 23, 0.1);
+  box-shadow: 0 0 0 1px var(--hairline), 0 4px 14px var(--shade);
   transition: transform 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms;
   animation: tag-in 420ms cubic-bezier(0.05, 0.7, 0.1, 1) both 900ms;
 }
 .scene-tag:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 0 1px #8a857b, 0 6px 18px rgba(27, 26, 23, 0.14);
+  box-shadow: 0 0 0 1px var(--hairline-strong), 0 6px 18px var(--shade);
 }
 .scene-tag-dot {
   width: 7px;
@@ -138,7 +201,7 @@ input[type='range'].studio-range::-moz-range-thumb {
   font-family: 'Newsreader Variable', Georgia, serif;
   font-style: italic;
   font-size: 13px;
-  color: #5e5a52;
+  color: var(--muted);
 }
 @keyframes tag-in {
   from {
@@ -167,4 +230,10 @@ input[type='range'].studio-range::-moz-range-thumb {
 
 /* The still life's Compose code: each object's lines open its tool. */
 .scene-code-line { transition: background-color 160ms ease; }
-.scene-code-line:hover, .scene-code-line:focus-visible { background-color: #2b2823; outline: none; }
+.scene-code-line:hover, .scene-code-line:focus-visible { background-color: var(--code-hover); outline: none; }
+
+/* Client logos are drawn in the ink of the page. */
+.logo-ink { filter: brightness(0); }
+@media (prefers-color-scheme: dark) {
+  .logo-ink { filter: brightness(0) invert(1); }
+}

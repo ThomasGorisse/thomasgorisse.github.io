@@ -4,7 +4,7 @@ import type * as THREE from 'three';
 import { CAR_PRESETS, PRODUCTS, VASE_VARIANTS, type ProductId, type VariantId } from '../data/products';
 
 /** Code panels are ink on the paper page, the one dark surface of the house. */
-const INK = '#1B1A17';
+const CODE = { backgroundColor: 'var(--code)', border: '1px solid var(--code-edge)' };
 
 const GRADLE = `implementation("io.github.sceneview:sceneview:4.78.0")`;
 
@@ -86,8 +86,8 @@ function SceneViewLab() {
         </p>
       </div>
       <div className="min-w-0 lg:col-span-7">
-        <div className="mb-3 overflow-hidden rounded-[20px]" style={{ backgroundColor: INK, border: `1px solid ${INK}` }}>
-          <div className="px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid #34312b', color: '#a39e93' }}>
+        <div className="mb-3 overflow-hidden rounded-[20px]" style={CODE}>
+          <div className="px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid var(--code-bar)', color: '#a39e93' }}>
             <span className="font-mono-tech">build.gradle.kts</span>
           </div>
           <pre className="font-mono-tech m-0 overflow-x-auto p-4 text-[12px] leading-relaxed sm:px-5 sm:text-[13px]" style={{ color: '#f2efe8' }}>
@@ -96,8 +96,8 @@ function SceneViewLab() {
             </code>
           </pre>
         </div>
-        <div className="overflow-hidden rounded-[20px]" style={{ backgroundColor: INK, border: `1px solid ${INK}` }}>
-          <div className="flex items-center justify-between px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid #34312b', color: '#a39e93' }}>
+        <div className="overflow-hidden rounded-[20px]" style={CODE}>
+          <div className="flex items-center justify-between px-4 py-2.5 text-xs" style={{ borderBottom: '1px solid var(--code-bar)', color: '#a39e93' }}>
             <span className="font-mono-tech">SideboardScreen.kt</span>
             <button
               type="button"
@@ -107,7 +107,7 @@ function SceneViewLab() {
                 setTimeout(() => setCopied(false), 1600);
               }}
               className="inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium"
-              style={{ backgroundColor: '#34312b', color: '#f2efe8' }}
+              style={{ backgroundColor: 'var(--code-bar)', color: '#f2efe8' }}
             >
               {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
               {copied ? 'Copied' : 'Copy'}
@@ -298,7 +298,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
             target="_blank"
             rel="noopener"
             className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full text-[15px] font-semibold transition-transform hover:-translate-y-0.5"
-            style={{ backgroundColor: theme.accent, color: theme.onAccent }}
+            style={{ backgroundColor: theme.text, color: theme.bg }}
           >
             <Box className="h-4 w-4" />
             Add this block to your theme
@@ -387,8 +387,8 @@ function WifLab() {
                 </span>
               </span>
               <span
-                className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-white"
-                style={{ backgroundColor: c.fits ? ok : theme.text }}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold"
+                style={c.fits ? { backgroundColor: ok, color: '#fff' } : { backgroundColor: theme.text, color: theme.bg }}
               >
                 {c.fits ? <Check className="h-3.5 w-3.5" /> : <X className="h-3.5 w-3.5" />}
                 {c.fits ? 'Fits' : 'No'}

@@ -8,7 +8,7 @@ interface TopNavProps {
 
 /** The house name on the left, its four tools on the right. Only a small dot carries each product's colour. */
 export function TopNav({ activeId, onSelect }: TopNavProps) {
-  const chrome = { backgroundColor: 'rgba(247,245,241,0.86)', border: `1px solid ${PAPER.border}` };
+  const chrome = { backgroundColor: 'var(--chrome)', border: `1px solid ${PAPER.border}` };
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-2.5 pt-3 sm:px-8 sm:pt-4">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-2">

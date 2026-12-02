@@ -59,10 +59,10 @@ export function App() {
     if (window.location.hash !== `#${productId}`) {
       window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${productId}`);
     }
-    const bg = PRODUCTS[productId].theme.bg;
+    const { bg, paperHex } = PRODUCTS[productId].theme;
     document.documentElement.style.backgroundColor = bg;
     document.body.style.backgroundColor = bg;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bg);
+    document.querySelector('meta[name="theme-color"][media*="light"]')?.setAttribute('content', paperHex);
   }, [productId]);
 
   return (
@@ -438,8 +438,7 @@ function UsedIn() {
             <img
               src={`/assets/hub-2026-media/brands/used-in/${file}.svg`}
               alt={name}
-              className={`${h} w-auto opacity-70`}
-              style={{ filter: 'brightness(0)' }}
+              className={`${h} logo-ink w-auto opacity-70`}
               loading="lazy"
             />
           </li>

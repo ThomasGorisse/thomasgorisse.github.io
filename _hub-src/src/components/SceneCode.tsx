@@ -1,7 +1,8 @@
 import { Kotlin } from './InteractiveLab';
 import { PRODUCTS, type ProductId } from '../data/products';
 
-const INK = '#1B1A17';
+/** The code panel: ink on paper, a raised ink surface on the dark page. */
+const CODE = { backgroundColor: 'var(--code)', boxShadow: 'inset 0 0 0 1px var(--code-edge)' };
 
 /** The Compose code for the still life on the right, with the scene's real numbers. Each object opens the tool that uses it. */
 const BLOCKS: Array<{ product: ProductId | null; lines: string[] }> = [
@@ -23,7 +24,7 @@ const BLOCKS: Array<{ product: ProductId | null; lines: string[] }> = [
 
 export function SceneCode({ onSelect }: { onSelect: (id: ProductId) => void }) {
   return (
-    <figure className="m-0 mt-8 overflow-hidden rounded-[16px]" style={{ backgroundColor: INK }}>
+    <figure className="m-0 mt-8 overflow-hidden rounded-[16px]" style={CODE}>
       <figcaption className="flex items-center justify-between gap-3 px-4 pt-3 pb-1 text-[12px]" style={{ color: '#a8a296' }}>
         <span className="font-mono-tech">StillLife.kt</span>
         <span className="font-display italic">
