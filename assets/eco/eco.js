@@ -78,7 +78,7 @@
       var load = document.createElement('button');
       load.type = 'button';
       load.className = 'eco-load-model';
-      load.textContent = 'Voir en 3D';
+      load.textContent = 'View in 3D';
       var poster = document.createElement('img');
       poster.src = '/assets/eco/dragon-poster.webp';
       poster.alt = 'Animated dragon rendered in 3D';

@@ -144,7 +144,7 @@ export function App() {
                 </div>
               )}
 
-              {!show3D && <button type="button" className="poster-launch" onClick={() => setRequested3D(true)}>Voir en 3D</button>}
+              {!show3D && <button type="button" className="poster-launch" onClick={() => setRequested3D(true)}>View in 3D</button>}
               {show3D && <div className="pointer-events-none absolute inset-x-0 bottom-3 z-20 flex justify-center px-3">
                 <div className="dock pointer-events-auto flex items-center gap-1 rounded-full p-1">
                   {(['hero', 'detail', 'profile'] as const).map((a, n) => {

@@ -2556,7 +2556,7 @@
         const poster = document.createElement('button');
         poster.type = 'button';
         poster.style.cssText = 'position:absolute;inset:0;z-index:5;border:0;background:var(--sv-bg);color:var(--sv-fg);cursor:pointer';
-        poster.innerHTML = '<img src="/assets/eco/fitprint-poster.webp" alt="FitPrint CAD preview" width="840" height="700" style="width:100%;height:85%;object-fit:contain;display:block">Voir en 3D';
+        poster.innerHTML = '<img src="/assets/eco/fitprint-poster.webp" alt="FitPrint CAD preview" width="840" height="700" style="width:100%;height:85%;object-fit:contain;display:block">View in 3D';
         canvas.before(poster);
         poster.addEventListener('click', () => { poster.remove(); startRenderer(); });
       }
