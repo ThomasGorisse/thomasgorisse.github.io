@@ -487,14 +487,16 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
     const cam = place(cameraG.scene, { yaw: 0.55, at: CAMERA_AT, lift: top, drop: 'strap', metalRoughness: 1.6 });
     const pot = place(plantG.scene, { at: PLANT_AT, lift: top });
     const b = { board: sample(board), cam: sample(cam), pot: sample(pot) };
-    return { board, cam, pot, top, b, all: union([b.board, b.cam, b.pot]) };
+    // The camera stands at an angle: its real size comes from its own axes, not from the world box.
+    const camSize = new THREE.Box3().setFromObject(place(cameraG.scene, { drop: 'strap' })).getSize(new THREE.Vector3());
+    return { board, cam, pot, top, b, camSize, all: union([b.board, b.cam, b.pot]) };
   }, [boardG.scene, cameraG.scene, plantG.scene]);
 
   // The set is built and in the scene: the tags and the camera's entry start from here, on every load.
   useEffect(() => onReady?.(), [onReady]);
 
   useEffect(() => {
-    onMeasured?.({ sceneview: set.all.size, armv: set.b.cam.size, willitfit: set.b.board.size, shopify: set.b.pot.size });
+    onMeasured?.({ sceneview: set.all.size, armv: set.camSize, willitfit: set.b.board.size, shopify: set.b.pot.size });
   }, [set, onMeasured]);
 
   // Glaze on the pot only, triangles everywhere.
