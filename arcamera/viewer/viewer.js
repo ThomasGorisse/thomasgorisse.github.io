@@ -60,6 +60,7 @@
     iblUrl: iblUrl
   }).then(async function (instance) {
     viewer = instance;
+    viewer.setPixelRatio(1.5);
     if (disposed) { viewer.dispose(); return; }
     await applyFraming(modelKey);
     observer = new ResizeObserver(function () { applyFraming(modelKey); });

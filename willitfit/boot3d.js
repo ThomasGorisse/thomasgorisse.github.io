@@ -179,7 +179,7 @@
 
   // DOM handles
   var canvas, ctx;
-  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   var cw = 640, ch = 420;
   var dragging = false, lastX = 0, lastY = 0;
 
@@ -1138,8 +1138,11 @@
   // Animation Loop (60fps smooth spring lerp)
   // =========================================================================
   var framePending = false;
-  function requestScene() {
-    if (!ctx || framePending) return;
+  var sceneVisible = false;
+  var animateUntil = 0;
+  function requestScene(continuation) {
+    if (continuation !== true) animateUntil = performance.now() + 1800;
+    if (!ctx || framePending || !sceneVisible || document.hidden) return;
     framePending = true;
     window.requestAnimationFrame(tick);
   }
@@ -1148,6 +1151,7 @@
     var dt = lastTs ? Math.min((ts - lastTs) / 1000, 0.05) : 0.016;
     lastTs = ts;
     framePending = false;
+    if (!sceneVisible || document.hidden) return;
     var reduced = motionPreference.matches;
     anim.time = 0;
 
@@ -1191,7 +1195,7 @@
       else renderDoorScene();
     }
 
-    if (!motionPreference.matches) requestScene();
+    if (!motionPreference.matches && performance.now() < animateUntil) requestScene(true);
   }
 
   // =========================================================================
@@ -1551,7 +1555,7 @@
     var rect = canvas.parentElement.getBoundingClientRect();
     cw = Math.max(280, Math.floor(rect.width));
     ch = Math.max(300, Math.floor(rect.height));
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.floor(cw * dpr);
     canvas.height = Math.floor(ch * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -2039,6 +2043,12 @@
     }
 
     if (!canvas) return;
+    var visibility = new IntersectionObserver(function (entries) {
+      sceneVisible = entries[0].isIntersecting;
+      if (sceneVisible) requestScene();
+    });
+    visibility.observe(canvas);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) requestScene(); });
     ctx = canvas.getContext('2d');
     if (!ctx) return;
 

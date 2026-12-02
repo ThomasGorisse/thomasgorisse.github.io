@@ -21,6 +21,11 @@ function readProduct(): ProductId {
   return 'sceneview';
 }
 
+const STATIC_SCENE_QUERY = '(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)';
+function allowsAutomatic3D() {
+  return !window.matchMedia(STATIC_SCENE_QUERY).matches && !(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+}
+
 const QA = new URLSearchParams(window.location.search).has('qa');
 const external = (href: string) => /^https?:/.test(href);
 
@@ -33,6 +38,17 @@ const CAPTIONS: Record<ProductId, string> = {
 };
 
 export function App() {
+  const [automatic3D, setAutomatic3D] = useState(allowsAutomatic3D);
+  const [requested3D, setRequested3D] = useState(false);
+  const show3D = automatic3D || requested3D;
+  useEffect(() => {
+    const query = window.matchMedia(STATIC_SCENE_QUERY);
+    const connection = (navigator as Navigator & { connection?: EventTarget }).connection;
+    const sync = () => setAutomatic3D(allowsAutomatic3D());
+    query.addEventListener('change', sync);
+    connection?.addEventListener('change', sync);
+    return () => { query.removeEventListener('change', sync); connection?.removeEventListener('change', sync); };
+  }, []);
   const [productId, setProductId] = useState<ProductId>(readProduct);
   const product = PRODUCTS[productId];
   const { theme } = product;
@@ -112,9 +128,10 @@ export function App() {
               className={`stage-fade relative w-full sm:h-[520px] lg:h-[min(78svh,760px)] ${productId === 'sceneview' ? 'h-[40svh] min-h-[300px]' : 'h-[52svh] min-h-[340px]'}`}
               data-stage={productId}
             >
-              <Suspense fallback={null}>
+              <StagePoster onSelect={select} />
+              {show3D && <Suspense fallback={null}>
                 <AtelierStage focus={productId} angle={cameraAngle} sway={sway} qa={QA} extras={extras} onSelect={select} onMeasured={onMeasured} />
-              </Suspense>
+              </Suspense>}
 
               {productId === 'willitfit' && (
                 <div className="pointer-events-none absolute top-4 left-4 z-20 hidden sm:block lg:top-10 lg:left-6">
@@ -127,7 +144,8 @@ export function App() {
                 </div>
               )}
 
-              <div className="pointer-events-none absolute inset-x-0 bottom-3 z-20 flex justify-center px-3">
+              {!show3D && <button type="button" className="poster-launch" onClick={() => setRequested3D(true)}>Voir en 3D</button>}
+              {show3D && <div className="pointer-events-none absolute inset-x-0 bottom-3 z-20 flex justify-center px-3">
                 <div className="dock pointer-events-auto flex items-center gap-1 rounded-full p-1">
                   {(['hero', 'detail', 'profile'] as const).map((a, n) => {
                     const on = cameraAngle === a;
@@ -167,7 +185,7 @@ export function App() {
                     setVariant={setVariant}
                   />
                 </div>
-              </div>
+              </div>}
             </div>
             {/* Phones: the verdict and the product page sit under the stage, the object stays clear. */}
             {productId === 'willitfit' && (
@@ -473,8 +491,10 @@ function UsedIn() {
             <img
               src={`/assets/hub-2026-media/brands/used-in/${file}.svg`}
               alt={name}
-              className={`${h} logo-ink w-auto opacity-70`}
-              loading="lazy"
+              width={100}
+              height={28}
+              className={`${h} logo-ink w-auto max-w-[140px] opacity-70`}
+              loading="eager"
             />
           </li>
         ))}
@@ -487,4 +507,18 @@ function UsedIn() {
       </p>
     </div>
   );
+}
+
+function StagePoster({ onSelect }: { onSelect: (id: ProductId) => void }) {
+  return <div className="stage-poster">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcSet="/assets/hub-2026/atelier-dark.webp" />
+      <img src="/assets/hub-2026/atelier-light.webp" alt="A wooden sideboard with a carved owl and a potted succulent" width={840} height={718} fetchPriority="high" />
+    </picture>
+    <nav aria-label="Tools in the scene" className="poster-tags">
+      {PRODUCT_ORDER.map(id => <button key={id} type="button" className="scene-tag" onClick={() => onSelect(id)}>
+        <span className="scene-tag-dot" style={{ backgroundColor: PRODUCTS[id].theme.accent }} />{PRODUCTS[id].name}
+      </button>)}
+    </nav>
+  </div>;
 }

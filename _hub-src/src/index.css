@@ -1,6 +1,4 @@
 @import "tailwindcss";
-@import "@fontsource-variable/newsreader/opsz.css";
-@import "@fontsource-variable/newsreader/opsz-italic.css";
 @import "@fontsource-variable/jetbrains-mono/wght.css";
 
 @font-face {
@@ -95,15 +93,16 @@
 }
 
 .font-display {
-  font-family: 'Newsreader Variable', 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-family: 'InterVariable', Inter, system-ui, sans-serif;
   font-optical-sizing: auto;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: -0.018em;
   text-wrap: balance;
 }
 
 .font-mono-tech {
-  font-family: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-family: 'InterVariable', Inter, system-ui, sans-serif;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -114,7 +113,7 @@
   border-radius: 9999px;
   background: #c64220;
   color: #fff;
-  font: 600 12px/1.2 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  font: 600 12px/1.2 'InterVariable', Inter, system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
 }
@@ -199,7 +198,7 @@ input[type='range'].studio-range::-moz-range-thumb {
   border-radius: 9999px;
 }
 .scene-tag-verb {
-  font-family: 'Newsreader Variable', Georgia, serif;
+  font-family: 'InterVariable', Inter, system-ui, sans-serif;
   font-style: italic;
   font-size: 13px;
   color: var(--muted);
@@ -238,3 +237,15 @@ input[type='range'].studio-range::-moz-range-thumb {
 @media (prefers-color-scheme: dark) {
   .logo-ink { filter: brightness(0) invert(1); }
 }
+
+/* Keep the still life visible while the optional renderer loads. */
+.font-display, .scene-tag-verb { font-style: normal; }
+pre, code, pre.font-mono-tech, .scene-code { font-family: 'JetBrains Mono Variable', ui-monospace, monospace; }
+.stage-poster { position: absolute; inset: 0; }
+.stage-poster picture, .stage-poster img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.poster-tags { position: absolute; inset: auto 8px 64px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.poster-tags .scene-tag { animation: none; font-size: 11px; padding: 6px 9px; }
+.poster-launch { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); border: 1px solid var(--hairline-strong); border-radius: 999px; padding: 9px 18px; background: var(--surface); color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.stage-live { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.stage-live[data-ready=true] { opacity: 1; pointer-events: auto; }
+.stage-fade:has(.stage-live[data-ready=true]) .stage-poster { visibility: hidden; }

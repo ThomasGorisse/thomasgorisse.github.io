@@ -8,18 +8,17 @@
   <style>
     html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
     body { background: radial-gradient(ellipse at 50% 42%, rgba(245,158,11,0.06), transparent 72%), #0D0E12; color: #E2E8F0; font: 14px system-ui, sans-serif; }
+    [hidden] { display: none !important; }
     canvas { display: block; width: 100%; height: 100%; touch-action: none; }
     #status { position: absolute; inset: 45% 12px auto; text-align: center; pointer-events: none; }
     a { position: absolute; right: 12px; bottom: 10px; color: inherit; font-size: 11px; }
   </style>
-  <script src="https://sceneview.github.io/js/filament/filament.js"></script>
-  <script src="https://sceneview.github.io/js/sceneview.js?v=4.76.0"></script>
-  <script src="https://sceneview.github.io/assets/hero-fit.js"></script>
-  <script src="viewer.js" defer></script>
+  <script src="loader.js" defer></script>
 </head>
 <body>
-  <canvas id="viewer" aria-label="Interactive animated 3D dragon"></canvas>
-  <div id="status" role="status">Loading 3D model…</div>
+  <canvas hidden id="viewer" aria-label="Interactive animated 3D dragon"></canvas>
+  <div hidden id="status" role="status">Loading 3D model…</div>
+  <button id="load-model" type="button" style="border:0;background:transparent;color:inherit;width:100%;height:100%;cursor:pointer"><img src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" style="display:block;width:100%;height:85%;object-fit:contain">Voir en 3D</button>
   <a href="https://sceneview.github.io/" target="_blank" rel="noopener">Powered by SceneView</a>
 </body>
 </html>

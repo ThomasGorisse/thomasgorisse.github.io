@@ -131,6 +131,7 @@
   <meta name="theme-color" content="#0D0E12">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
   <div class="wrap">
@@ -714,12 +715,21 @@
       ctx.stroke();
     }
 
+    var spinVisible = false;
+    var spinPending = false;
+    function requestSpin() {
+      if (spinPending || !spinVisible || document.hidden || !autoSpin) return;
+      spinPending = true;
+      requestAnimationFrame(tick);
+    }
     function tick() {
+      spinPending = false;
+      if (!spinVisible || document.hidden) return;
       if (autoSpin && !dragging && current) {
         yaw += 0.006;
         draw3D();
       }
-      requestAnimationFrame(tick);
+      requestSpin();
     }
 
     function loadSample(key) {
@@ -772,6 +782,7 @@
     spinBtn.onclick = function () {
       autoSpin = !autoSpin;
       spinBtn.textContent = autoSpin ? 'Pause Spin' : 'Auto Spin';
+      requestSpin();
     };
     document.getElementById('reset-btn').onclick = function () {
       yaw = 0.62; pitch = 0.32; draw3D();
@@ -789,8 +800,14 @@
     cv.onpointerup = function () { dragging = false; };
     cv.onpointercancel = function () { dragging = false; };
 
+    if (matchMedia('(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData)) {
+      autoSpin = false;
+      spinBtn.textContent = 'Auto Spin';
+    }
+    new IntersectionObserver(function (entries) { spinVisible = entries[0].isIntersecting; requestSpin(); }).observe(cv);
+    document.addEventListener('visibilitychange', requestSpin);
     loadSample('chair');
-    requestAnimationFrame(tick);
+    requestSpin();
   })();
   </script>
 </body>

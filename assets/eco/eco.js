@@ -70,29 +70,38 @@
       video.controls = true;
       if (!motion.matches) video.play().catch(function () {});
     });
+    var staticScene = window.matchMedia('(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)');
+    var connection = navigator.connection;
     document.querySelectorAll('iframe[data-eco-src]').forEach(function (frame) {
       // A remote animated renderer cannot be paused reliably cross-origin.
       // Under reduced motion it loads only after an explicit user action.
       var load = document.createElement('button');
       load.type = 'button';
       load.className = 'eco-load-model';
-      load.textContent = 'Load interactive 3D model';
+      load.textContent = 'Voir en 3D';
+      var poster = document.createElement('img');
+      poster.src = '/assets/eco/dragon-poster.webp';
+      poster.alt = 'Animated dragon rendered in 3D';
+      poster.width = 840; poster.height = 700;
+      poster.style.cssText = 'display:block;width:100%;height:auto;max-height:420px;object-fit:contain';
+      load.prepend(poster);
       frame.before(load);
       function showModel() {
-        frame.src = frame.dataset.ecoSrc.replace('autorotate=true', 'autorotate=false');
+        frame.src = frame.dataset.ecoSrc.replace('autorotate=true', 'autorotate=false') + '&interactive=1';
         frame.hidden = false;
         load.hidden = true;
       }
       load.addEventListener('click', showModel);
       function syncFrame() {
-        if (motion.matches) {
+        if (staticScene.matches || (connection && connection.saveData)) {
           frame.removeAttribute('src');
           frame.hidden = true;
           load.hidden = false;
         } else showModel();
       }
       syncFrame();
-      motion.addEventListener('change', syncFrame);
+      staticScene.addEventListener('change', syncFrame);
+      if (connection) connection.addEventListener('change', syncFrame);
     });
     motion.addEventListener('change', function () {
       if (motion.matches) document.querySelectorAll('video').forEach(function (video) { video.pause(); });
