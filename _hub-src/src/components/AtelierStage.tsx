@@ -10,7 +10,7 @@ export type LightMood = 'soft' | 'rim' | 'warm';
 export interface StageExtras {
   /** SceneView: show the triangles of the whole scene. */
   wireframe: boolean;
-  /** 3D AR Viewer: studio lighting on the camera. */
+  /** 3D AR Viewer: studio lighting on the owl. */
   light: LightMood;
   /** Will It Fit: units of the dimension labels. */
   units: 'cm' | 'in';
@@ -32,16 +32,18 @@ const DEG = Math.PI / 180;
 const FOV = 30;
 
 /**
- * One scene for the whole house. The sideboard is what Will It Fit measures, the camera on it is
- * what 3D AR Viewer turns into a model, the pot is what a Shopify store sells, and SceneView
+ * One scene for the whole house. The sideboard is what Will It Fit measures, the carved owl on it
+ * was made in 3D AR Viewer from one sentence, the pot is what a Shopify store sells, and SceneView
  * renders the lot. Switching product moves the camera; it never changes the world.
  */
 const SET = {
   board: asset('models/sideboard.glb'),
-  camera: asset('models/rangefinder.glb'),
+  owl: asset('models/carved-owl.glb'),
   plant: asset('models/potted-succulent.glb'),
 };
-const CAMERA_AT: [number, number] = [-0.6, 0.03];
+const OWL_AT: [number, number] = [-0.6, 0.03];
+/** The owl turns a little towards the 3D AR Viewer view, radians. */
+const OWL_YAW = 0;
 const PLANT_AT: [number, number] = [0.72, -0.03];
 
 /** Where the camera looks from for each product, and its two alternative views (degrees). */
@@ -480,23 +482,23 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
   onMeasured?: (sizes: Record<ProductId, THREE.Vector3>) => void;
   onReady?: () => void;
 }) {
-  const [boardG, cameraG, plantG] = useGLTF([SET.board, SET.camera, SET.plant], false, true);
+  const [boardG, owlG, plantG] = useGLTF([SET.board, SET.owl, SET.plant], false, true);
   const set = useMemo(() => {
     const board = place(boardG.scene, { receive: true });
     const top = new THREE.Box3().setFromObject(board).max.y;
-    const cam = place(cameraG.scene, { yaw: 0.55, at: CAMERA_AT, lift: top, drop: 'strap', metalRoughness: 1.6 });
+    const owl = place(owlG.scene, { yaw: OWL_YAW, at: OWL_AT, lift: top });
     const pot = place(plantG.scene, { at: PLANT_AT, lift: top });
-    const b = { board: sample(board), cam: sample(cam), pot: sample(pot) };
-    // The camera stands at an angle: its real size comes from its own axes, not from the world box.
-    const camSize = new THREE.Box3().setFromObject(place(cameraG.scene, { drop: 'strap' })).getSize(new THREE.Vector3());
-    return { board, cam, pot, top, b, camSize, all: union([b.board, b.cam, b.pot]) };
-  }, [boardG.scene, cameraG.scene, plantG.scene]);
+    const b = { board: sample(board), owl: sample(owl), pot: sample(pot) };
+    // The owl stands at an angle: its real size comes from its own axes, not from the world box.
+    const owlSize = new THREE.Box3().setFromObject(place(owlG.scene, {})).getSize(new THREE.Vector3());
+    return { board, owl, pot, top, b, owlSize, all: union([b.board, b.owl, b.pot]) };
+  }, [boardG.scene, owlG.scene, plantG.scene]);
 
   // The set is built and in the scene: the tags and the camera's entry start from here, on every load.
   useEffect(() => onReady?.(), [onReady]);
 
   useEffect(() => {
-    onMeasured?.({ sceneview: set.all.size, armv: set.camSize, willitfit: set.b.board.size, shopify: set.b.pot.size });
+    onMeasured?.({ sceneview: set.all.size, armv: set.owlSize, willitfit: set.b.board.size, shopify: set.b.pot.size });
   }, [set, onMeasured]);
 
   // Glaze on the pot only, triangles everywhere.
@@ -510,7 +512,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
     });
   }, [set, extras.tint]);
   useEffect(() => {
-    for (const root of [set.board, set.cam, set.pot]) {
+    for (const root of [set.board, set.owl, set.pot]) {
       root.traverse((o) => {
         const m = o as THREE.Mesh;
         if (m.isMesh) (m.material as THREE.MeshStandardMaterial).wireframe = extras.wireframe;
@@ -520,7 +522,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
 
   const bounds = useMemo<Bounds>(() => {
     const { b, top } = set;
-    if (focus === 'armv') return { ...b.cam, pad: patch(b.cam, top, 0.1, 0.05) };
+    if (focus === 'armv') return { ...b.owl, pad: patch(b.owl, top, 0.1, 0.05) };
     if (focus === 'shopify') return { ...b.pot, pad: patch(b.pot, top, 0.12, 0.05) };
     if (focus === 'willitfit') {
       const s = b.board.size;
@@ -531,7 +533,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
         [-hw, 0, -hd], [hw, 0, -hd], [-hw, 0, hd], [hw, 0, hd], [-hw, s.y, s.z / 2],
         [0, 0, hd + 0.3], [hw, 0, s.z / 2 + 0.35], [-hw - 0.3, s.y + 0.3, s.z / 2],
       ].map(([x, y, z]) => new THREE.Vector3(b.board.center.x + x, y, b.board.center.z + z));
-      return { ...union([b.board, b.cam, b.pot]), pad };
+      return { ...union([b.board, b.owl, b.pot]), pad };
     }
     return set.all;
   }, [set, focus]);
@@ -543,19 +545,19 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
       <Environment files={asset('hdri/brown_photostudio_02_1k.hdr')} background={false} environmentIntensity={0.9} environmentRotation={[0, 2.2, 0]} />
       <Lights mood={extras.light} focusArmv={focus === 'armv'} />
       <primitive object={set.board} />
-      <primitive object={set.cam} />
+      <primitive object={set.owl} />
       <primitive object={set.pot} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.0004, 0]} receiveShadow>
         <planeGeometry args={[14, 14]} />
         <shadowMaterial transparent opacity={0.16} color="#2a1e12" depthWrite={false} />
       </mesh>
       <FootprintShadow bounds={set.b.board} opacity={0.75} round={0.15} core={2} penumbra={0.22} />
-      <FootprintShadow bounds={set.b.cam} base={set.top} opacity={0.8} round={0.5} core={1.4} />
+      <FootprintShadow bounds={set.b.owl} base={set.top} opacity={0.8} round={0.8} core={1.4} />
       <FootprintShadow bounds={set.b.pot} base={set.top} opacity={0.75} round={1} core={1.2} />
       {focus === 'willitfit' && <Dimensions size={set.b.board.size} units={extras.units} />}
       {focus === 'sceneview' && !qa && (
         <>
-          <Tag id="armv" position={tagAt(set.b.cam, 0.09)} onSelect={onSelect} />
+          <Tag id="armv" position={tagAt(set.b.owl, 0.06)} onSelect={onSelect} />
           <Tag id="shopify" position={tagAt(set.b.pot, 0.06)} onSelect={onSelect} />
           <Tag id="willitfit" position={new THREE.Vector3(0, set.top * 0.42, set.b.board.center.z + set.b.board.size.z / 2 + 0.02)} onSelect={onSelect} />
         </>

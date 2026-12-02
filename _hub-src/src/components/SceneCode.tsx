@@ -13,7 +13,7 @@ const BLOCKS: Array<{ product: ProductId | null; lines: string[] }> = [
   },
   {
     product: 'armv',
-    lines: ['    rememberModelInstance(modelLoader, "camera.glb")', '        ?.let { ModelNode(it, position = Position(-0.6f, 0.68f)) }'],
+    lines: ['    rememberModelInstance(modelLoader, "owl.glb")', '        ?.let { ModelNode(it, position = Position(-0.6f, 0.68f)) }'],
   },
   {
     product: 'shopify',
