@@ -18,7 +18,7 @@ const STEPS = [
 export function Creation() {
   const accent = PRODUCTS.armv.theme.accent;
   return (
-    <figure className="m-0 mt-8 overflow-hidden rounded-[16px]" style={CODE}>
+    <figure className="m-0 mt-5 overflow-hidden rounded-[16px] lg:mt-8" style={CODE}>
       <figcaption className="flex items-center justify-between gap-3 px-4 pt-3 pb-1 text-[12px]" style={{ color: INK_MUTED }}>
         <span className="font-mono-tech flex items-center gap-2">
           <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full" style={{ backgroundColor: accent }} />

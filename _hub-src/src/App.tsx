@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight, Grid3x3, Pause, Play, Sun } from 'lucide-react';
 import type * as THREE from 'three';
@@ -47,6 +47,7 @@ export function App() {
   const extras: StageExtras = { wireframe: productId === 'sceneview' && wireframe, light, units, tint };
 
   const select = useCallback((id: ProductId) => setProductId(id), []);
+  const proof = productId === 'sceneview' ? <SceneCode onSelect={select} /> : productId === 'armv' ? <Creation /> : null;
 
   useEffect(() => {
     const sync = () => setProductId(readProduct());
@@ -87,18 +88,23 @@ export function App() {
                   <span>{product.eyebrow}</span>
                 </p>
                 <h1 className="font-display mt-4 text-[40px] leading-[1.02] sm:text-[56px] lg:text-[54px] xl:text-[68px]">{product.headline}</h1>
+                {/* Phones: the proof (code, creation) comes right under the headline, inside the first screen. */}
+                {proof && <div className="lg:hidden">{productId === 'sceneview' ? <SceneCode onSelect={select} compact /> : proof}</div>}
                 <p className="mt-5 max-w-[34rem] text-[16px] leading-relaxed sm:text-[18px]" style={{ color: PAPER.textMuted }}>
                   {product.subheadline}
                 </p>
                 <div className="mt-7">
-                  <Actions productId={productId} onSelect={select} />
+                  <Actions productId={productId} proof={proof} />
                 </div>
               </motion.div>
             </AnimatePresence>
           </div>
 
           <figure className="order-1 m-0 min-w-0 lg:order-2 lg:col-span-7 lg:-mr-8">
-            <div className="stage-fade relative h-[52svh] min-h-[340px] w-full sm:h-[520px] lg:h-[min(78svh,760px)]" data-stage={productId}>
+            <div
+              className={`stage-fade relative w-full sm:h-[520px] lg:h-[min(78svh,760px)] ${productId === 'sceneview' ? 'h-[40svh] min-h-[300px]' : 'h-[52svh] min-h-[340px]'}`}
+              data-stage={productId}
+            >
               <Suspense fallback={null}>
                 <AtelierStage focus={productId} angle={cameraAngle} sway={sway} qa={QA} extras={extras} onSelect={select} onMeasured={onMeasured} />
               </Suspense>
@@ -282,7 +288,7 @@ function Family({ active, onSelect }: { active: ProductId; onSelect: (id: Produc
   );
 }
 
-function Actions({ productId, onSelect }: { productId: ProductId; onSelect: (id: ProductId) => void }) {
+function Actions({ productId, proof }: { productId: ProductId; proof: ReactNode }) {
   const p = PRODUCTS[productId];
   const ext = (href: string) => (external(href) ? { target: '_blank', rel: 'noopener' } : {});
   const base = 'inline-flex h-12 min-w-0 items-center justify-center gap-2 rounded-full px-5 text-[15px] font-semibold transition-transform hover:-translate-y-0.5 sm:h-[52px] sm:px-6';
@@ -321,7 +327,7 @@ function Actions({ productId, onSelect }: { productId: ProductId; onSelect: (id:
       )}
       {productId === 'sceneview' || productId === 'armv' ? (
         <>
-          {productId === 'sceneview' ? <SceneCode onSelect={onSelect} /> : <Creation />}
+          <div className="hidden lg:block">{proof}</div>
           <p className="font-mono-tech m-0 mt-3 px-1 text-[12px]" style={{ color: PAPER.textMuted }}>
             {p.specs.map((s) => s.value).join('  ·  ')}
           </p>
