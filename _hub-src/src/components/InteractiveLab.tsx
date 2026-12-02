@@ -133,7 +133,7 @@ export function Kotlin({ source }: { source: string }) {
   return <>{out}</>;
 }
 
-/** Real-size inspector, as in the app: the bounding box of the camera above, scaled for a print. */
+/** Real-size inspector, as in the app: the bounding box of the owl above, scaled for a print. */
 function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
   const { theme } = PRODUCTS.armv;
   const [scale, setScale] = useState(100);
@@ -150,7 +150,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
         <Kicker color={theme.accentOnBg}>Real-size inspector</Kicker>
         <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">Know its real size before you place it.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
-          The app reads the bounding box of every model. Here it is for the camera above, measured from the 3D file.
+          The app reads the bounding box of every model. Here it is for the owl above, made in the app and measured from its 3D file.
           Scale it if the model came out too big or too small, then place it 1:1 in AR.
         </p>
         <a
@@ -167,7 +167,7 @@ function ArmvLab({ measured }: { measured: THREE.Vector3 | null }) {
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-2 text-sm font-semibold">
               <Box className="h-4 w-4" style={{ color: theme.accentOnBg }} />
-              camera_01.glb
+              carved-owl.glb
             </span>
             <span className="inline-flex rounded-full p-0.5" style={{ backgroundColor: theme.surfaceHigh }} role="group" aria-label="Units">
               {(['mm', 'cm', 'in'] as const).map((u) => (

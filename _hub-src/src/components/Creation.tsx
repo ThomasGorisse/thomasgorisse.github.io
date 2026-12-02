@@ -1,18 +1,20 @@
 import { Sun } from 'lucide-react';
 import type * as THREE from 'three';
 import type { LightMood } from './AtelierStage';
-import { PRODUCTS } from '../data/products';
+import { PRODUCTS, asset } from '../data/products';
 
 const CODE = { backgroundColor: 'var(--code)', boxShadow: 'inset 0 0 0 1px var(--code-edge)' };
 const TILE = 'var(--code-tile)';
 const INK_MUTED = '#a8a296';
 const INK_TEXT = '#f2efe8';
 
+/** The sentence typed in the app's Create field (3.6, 02/12/2026); the owl of the scene came out of it. */
+const PROMPT = 'A carved walnut owl sculpture with smooth stylised feathers and large round eyes, sitting upright on a sideboard, about 25 cm tall';
+
 /**
- * What 3D AR Viewer does with a model, shown on the very camera of the scene: its real size read
- * from the file, the studio light (the tile drives the stage), AR at 1:1 and the export formats.
- * It replaces the 3.5.20 pouf thumbnails (mesh holes, old navy background) until a clean 3.6
- * creation can stand in for the camera in the scene itself.
+ * A real 3D AR Viewer creation, and the very object of the scene: the sentence, the picture the app
+ * draws first, then the model on the stage with its real size read from the file, the studio light
+ * (the tile drives the stage), AR at 1:1 and the export formats.
  */
 export function Creation({ size, light, onLight }: { size: THREE.Vector3 | null; light: LightMood; onLight: () => void }) {
   const accent = PRODUCTS.armv.theme.accent;
@@ -27,13 +29,28 @@ export function Creation({ size, light, onLight }: { size: THREE.Vector3 | null;
       <figcaption className="flex items-center justify-between gap-3 px-4 pt-3 pb-1 text-[12px]" style={{ color: INK_MUTED }}>
         <span className="font-mono-tech flex items-center gap-2">
           <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full" style={{ backgroundColor: accent }} />
-          camera.glb
+          carved-owl.glb
         </span>
         <span className="font-display italic">
-          the camera <span className="lg:hidden">above</span>
-          <span className="hidden lg:inline">on the right</span>, as the app shows it
+          the owl <span className="lg:hidden">above</span>
+          <span className="hidden lg:inline">on the right</span>, made in the app
         </span>
       </figcaption>
+      <div className="mx-3 mt-2 flex items-center gap-3 rounded-[10px] p-2 pr-3" style={{ backgroundColor: TILE }}>
+        <img
+          src={asset('creation/owl-concept.webp')}
+          width={56}
+          height={56}
+          alt="The picture the app drew from the sentence, before the 3D"
+          className="h-14 w-14 shrink-0 rounded-[8px] object-cover"
+        />
+        <p className="m-0 min-w-0 text-[12.5px] leading-snug sm:text-[13px]" style={{ color: INK_TEXT }}>
+          <span className="font-mono-tech mb-0.5 block text-[10.5px] sm:text-[11px]" style={{ color: INK_MUTED }}>
+            Typed in the app
+          </span>
+          “{PROMPT}”
+        </p>
+      </div>
       <ul className="m-0 grid list-none grid-cols-2 gap-1.5 p-3 pt-2 sm:grid-cols-3 sm:gap-2">
         {tiles.map((t) => {
           const body = (
@@ -55,7 +72,7 @@ export function Creation({ size, light, onLight }: { size: THREE.Vector3 | null;
                   onClick={t.action}
                   className="scene-code-line block h-full w-full cursor-pointer rounded-[10px] px-2.5 py-2.5 text-left sm:px-3"
                   style={{ backgroundColor: TILE }}
-                  aria-label={`Studio light: ${t.value}. Change it on the camera`}
+                  aria-label={`Studio light: ${t.value}. Change it on the owl`}
                 >
                   {body}
                 </button>
@@ -69,7 +86,7 @@ export function Creation({ size, light, onLight }: { size: THREE.Vector3 | null;
         })}
       </ul>
       <p className="font-mono-tech m-0 px-4 pb-3 text-[11px]" style={{ color: INK_MUTED }}>
-        Opens and exports GLB · OBJ · STL · model: Poly Haven, CC0
+        Sentence → picture → 3D, in 3D AR Viewer · exports GLB · OBJ · STL
       </p>
     </figure>
   );

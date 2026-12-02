@@ -27,7 +27,7 @@ const external = (href: string) => /^https?:/.test(href);
 /** What the figure shows, per product: the same scene, read by a different tool. */
 const CAPTIONS: Record<ProductId, string> = {
   sceneview: 'One scene, rendered live in your browser. Pick an object, or its lines of code, to open its tool.',
-  armv: 'The camera on the sideboard, shown the way 3D AR Viewer shows a model: real size, studio light.',
+  armv: 'An owl made in 3D AR Viewer from one sentence, on the sideboard at its real size, in studio light.',
   willitfit: 'The sideboard, measured the way Will It Fit measures it before it leaves the shop.',
   shopify: 'The pot on the sideboard, as a Shopify store shows it: turn it, change the glaze.',
 };
