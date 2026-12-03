@@ -133,7 +133,7 @@
     our server links them to:</p>
     <ul>
       <li>a <strong>random install identifier</strong> created by the App the first time it runs;</li>
-      <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID, so the same key comes
+      <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID, which is specific to the App and the phone, so the same key comes
       back if you reinstall the App on the same phone (a factory reset changes it); on iOS, a
       random key kept in the iPhone's Keychain, which survives uninstalling and reinstalling the App. It lets a free trial be given once per device.</li>
     </ul>
@@ -181,8 +181,9 @@
       Standard results; <strong>Tripo3D</strong> builds the Detailed ones, and redraws children's drawings and pets
       first. <strong>fal.ai</strong> (TRELLIS, Hunyuan3D) can replace them; it is not used with the current settings.</li>
       <li><strong>Full scenes:</strong> the text you type, and the style you pick. <strong>Anthropic</strong> (Claude)
-      plans the scene from that text and style only — no photo, no image; each object is then generated as above or taken
-      from the catalog.</li>
+      plans the scene from that text and style only — no photo, no image. From that plan, <strong>OpenAI</strong> draws
+      the sky and ground textures and, for the hybrid style, <strong>Tripo3D</strong> builds the main model; our server
+      builds the rest of the scene itself.</li>
       <li><strong>Bring to Life (Android):</strong> the still image described above, the model's name and the motion you pick or
       type. <strong>Runware</strong> turns it into a 5-second video with <strong>ByteDance's Seedance</strong> model
       (or Kuaishou's Kling, as a fallback); depending on the model, Runware may have it run by the model's maker,
@@ -322,15 +323,16 @@
         <tr><th>Data</th><th>Why</th><th>Leaves device?</th><th>Who receives it</th><th>Kept by us</th></tr>
       </thead>
       <tbody>
-        <tr><td data-label="Data">Install identifier and device key</td><td data-label="Why">Keep your credits, purchases and free allowances</td><td data-label="Leaves device">Yes, with requests to our server (not with anonymous usage events)</td><td data-label="Who receives it">Us; Google, if Android backup is on</td><td data-label="Kept by us">While the App uses its credit record; the device key also stays with a trial record, no set end date. On request (section 5), both are removed from the credit record and the trial record is deleted</td></tr>
+        <tr><td data-label="Data">Install identifier and device key</td><td data-label="Why">Keep your credits, purchases and free allowances</td><td data-label="Leaves device">Yes, with requests to our server (not with anonymous usage events)</td><td data-label="Who receives it">Us; Google, if Android backup is on</td><td data-label="Kept by us">As long as its credit record exists (uninstalling the App does not remove it); the device key also stays with a trial record, no set end date. On request (section 5), both are removed from the credit record and the trial record is deleted</td></tr>
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
         <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance Seedance, or Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: no set end date yet, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
-        <tr><td data-label="Data">Preview images, scenes</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">—</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
+        <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
+        <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
         <tr><td data-label="Data">Shared model link</td><td data-label="Why">Let people you share with view the model</td><td data-label="Leaves device">When you share it</td><td data-label="Who receives it">Anyone with the link; our server serves the page and counts its openings</td><td data-label="Kept by us">Opening counts, no visitor identity, 90 days</td></tr>
-        <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only (Cloudflare)</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
+        <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
         <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us; Sketchfab and Poly Haven for downloads and thumbnails</td><td data-label="Kept by us">Mostly up to 48 hours; 40 days for creator codes; hashed with a trial, no set end date; server logs (content reports) not stored by default, at most 7 days</td></tr>
         <tr><td data-label="Data">Purchase token or transaction ID</td><td data-label="Why">Verify the purchase</td><td data-label="Leaves device">After a purchase</td><td data-label="Who receives it">Us; Google or Apple, to confirm it</td><td data-label="Kept by us">With the verified purchase: accounting records, no set end date</td></tr>
         <tr><td data-label="Data">Credit balance, history and generation costs</td><td data-label="Why">Run credits, accounting</td><td data-label="Leaves device">— (kept by our server)</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Accounting records, no set end date</td></tr>
@@ -370,7 +372,7 @@
     Android ID. If Android backup is on, the App's settings and identifiers are also kept in your Google account.</p>
     <p><strong>Accounts from older Android versions.</strong> In those versions, open the <strong>Account</strong>
     section, tap <strong>Delete account</strong> and confirm; or email us from the address attached to the account.
-    Deletion is immediate: your Google user ID and email address are erased, every session is revoked and the link
+    Deletion in the App is immediate (by email, within 30 days): your Google user ID and email address are erased, every session is revoked and the link
     to your installs is removed. Credit history, balances and verified purchases are kept as
     <strong>financial and accounting records</strong> (for tax, audit, refunds and chargebacks), against an anonymous
     identifier we can no longer connect to you or to a Google account. Credits left on the account are not refunded.</p>
@@ -396,7 +398,7 @@
       <li><strong>December 3, 2026</strong> — checked against the code of version 3 and of our server, and corrected.
       The summary said photos and prompts go to a single AI service; they go to several, listed in the summary and section 2. Added
       Bring to Life (ByteDance Seedance, or Kling, via Runware) and its stored videos, Icosa Gallery and Poly Haven,
-      dictation, shared model links, Android backup and the iOS Keychain key, usage statistics, IP-based limits, content reports, device checks and the
+      dictation, shared model links, the Android and iOS device keys, Android backup, usage statistics, IP-based limits, content reports, device checks and the
       7-day working copies. Corrected: version 3 has
       no sign-in and no Firebase (they belonged to older versions); Anthropic receives only the text and style of a full scene,
       not photos (the "AI assistant" section was wrong); fal.ai is not used with the current settings. Nothing new is
