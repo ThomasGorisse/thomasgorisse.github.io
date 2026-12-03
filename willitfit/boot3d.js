@@ -321,27 +321,27 @@
 
     var title, detail, tip;
     if (status === 'ok') {
-      title = '✅ Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
+      title = 'Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
       detail = 'Best orientation: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' ref. boot)';
       tip = 'Reference trim figures; trims & years vary — measure your tailgate opening or scan in Android AR.';
     } else if (status === 'tight') {
       if (best.diagonal) {
-        title = '⚠️ Tight diagonal estimate (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
+        title = 'Tight diagonal estimate (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
         detail = 'Requires angling ' + Math.round(best.diagDeg) + '° across the floor (' + best.carry.label + ')';
         tip = 'Measure wheel arches and trim lip carefully — diagonal fits leave very little margin.';
       } else {
-        title = '⚠️ Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' margin';
+        title = 'Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' margin';
         detail = 'Load ' + best.carry.label + ' · tightest spot: ' + best.limitLabel;
         tip = 'Under 5 cm clearance! Double-check boot lip trim, hinges, and headrests before pickup.';
       }
     } else {
       var over = fmtUnit(best.margin);
       if (best.limitKey === 'length') {
-        title = '❌ Too long by ' + over + ' — ' + (canFixByFolding ? 'try folding rear seats' : 'try roof rack or rental van');
+        title = 'Too long by ' + over + ' — ' + (canFixByFolding ? 'try folding rear seats' : 'try roof rack or rental van');
       } else if (best.limitKey === 'width') {
-        title = '❌ Too wide by ' + over + ' — misses reference ' + (best.gOW < best.gW ? 'tailgate opening' : 'wheel arches');
+        title = 'Too wide by ' + over + ' — misses reference ' + (best.gOW < best.gW ? 'tailgate opening' : 'wheel arches');
       } else {
-        title = '❌ Too tall by ' + over + ' — misses reference ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
+        title = 'Too tall by ' + over + ' — misses reference ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
       }
       detail = 'Closest orientation: ' + best.carry.label + ' · red zone shows exact collision protrusion';
       tip = canFixByFolding
@@ -402,16 +402,16 @@
 
     var status = !best.fits ? 'no' : (best.margin < 5 ? 'tight' : 'ok');
     if (status === 'ok') {
-      best.title = '✅ Clears doorway — ' + fmtUnit(best.margin) + ' to spare';
+      best.title = 'Clears doorway — ' + fmtUnit(best.margin) + ' to spare';
       best.detail = 'Carry ' + best.carry.label + ' (' + fmtShort(best.across) + ' wide × ' + fmtShort(best.up) + ' tall)';
       best.tip = 'Remember to account for door handle projection (~6 cm) when carrying through.';
     } else if (status === 'tight') {
-      best.title = '⚠️ Tight doorway clearance — ' + fmtUnit(best.margin) + ' to spare';
+      best.title = 'Tight doorway clearance — ' + fmtUnit(best.margin) + ' to spare';
       best.detail = 'Carry ' + best.carry.label + ' · tightest side: ' + best.limitLabel;
       best.tip = 'Remove door stop or hinge pin if needed, and protect jambs with blankets.';
     } else {
       var over = fmtUnit(best.margin);
-      best.title = '❌ Too ' + (best.limitKey === 'width' ? 'wide' : 'tall') + ' by ' + over + ' for this doorway';
+      best.title = 'Too ' + (best.limitKey === 'width' ? 'wide' : 'tall') + ' by ' + over + ' for this doorway';
       best.detail = 'Closest orientation: ' + best.carry.label + ' · red zone highlights frame collision';
       best.tip = 'Tip: removing sofa legs or feet often saves 10–15 cm and lets you hook it around the frame.';
     }
@@ -963,7 +963,8 @@
     var by = anim.curBoxY;
     var bz = anim.curBoxZ;
     var slideOffset = (1 - anim.slide) * (bz * 0.72 + 55);
-    var boxZMin = -L + 2 + slideOffset;
+    var frontGap = bz > L ? 0 : Math.min(2, (L - bz) * 0.5);
+    var boxZMin = -L + frontGap + slideOffset;
     var boxZMax = boxZMin + bz;
     var boxXMin = -bx * 0.5;
     var boxXMax = bx * 0.5;
@@ -995,7 +996,8 @@
       var redEdge = scene.fail;
 
       // Rear length protrusion (z > 0)
-      if (boxZMax > 0.5) {
+      var overLen = Math.max(0, bz - L);
+      if (overLen > 0.4 && boxZMax > 0.4) {
         drawShadedBox(boxXMin - 0.5, boxXMax + 0.5, boxYMin, boxYMax + 0.5, 0, boxZMax + 0.5, {
           rgb: redRGB, alpha: 0.72 * pulse + 0.2, edge: redEdge, lineWidth: 2, hazard: true
         });
@@ -1005,7 +1007,7 @@
            [Math.min(how, boxXMax), Math.min(OH, boxYMax), 0.8], [Math.max(-how, boxXMin), Math.min(OH, boxYMax), 0.8]],
           'rgba(239, 68, 68, ' + (0.28 * pulse).toFixed(2) + ')', scene.fail, 2.4
         );
-        drawCallout3D(0, boxYMax + 14, boxZMax * 0.5, '+' + fmtUnit(boxZMax) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        drawCallout3D(0, boxYMax + 14, boxZMax * 0.5, '+' + fmtUnit(overLen) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
       }
 
       // Width protrusion (left & right beyond min(ow, w))
@@ -1978,7 +1980,7 @@
             '<p class="sim-v-tip" id="sim-v-tip"></p>' +
           '</div>' +
           '<div class="sim-cta-row">' +
-            '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">📸 Share Verdict Card (PNG)</button>' +
+            '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>' +
             '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d">Measure your exact boot in Android AR (free)</a>' +
           '</div>' +
         '</div>' +
@@ -2094,6 +2096,13 @@
       anim.curBoxY = state.verdict.up;
       anim.curBoxZ = state.verdict.along;
       anim.curBoxAngle = state.verdict.diagonal ? state.verdict.diagDeg : 0;
+    }
+
+    // Draw one crisp initial frame immediately so below-the-fold canvases on mobile are never blank.
+    if (ctx) {
+      updateCamera();
+      if (state.mode === 'boot') renderBootScene();
+      else renderDoorScene();
     }
 
     window.WillItFitSim = {

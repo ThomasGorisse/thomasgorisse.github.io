@@ -626,7 +626,7 @@
 .sim-shell .shared-item-banner {
   font-size: 0.875rem;
   overflow-wrap: anywhere;
-  color: var(--brand-wif-text);
+  color: var(--brand-text);
 }
 
 .sim-shell .shared-item-fields {

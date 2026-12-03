@@ -19,8 +19,8 @@
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
   <style>
-    .wrap { max-width: var(--size-page-max); margin: 0 auto; padding: 0 var(--gutter) var(--space-48); }
-    main { max-width: var(--size-content-max); margin: 0 auto; padding: var(--space-24) 0 var(--space-32); }
+    .wrap { max-width: var(--size-page-max); min-height: 100svh; display: flex; flex-direction: column; margin: 0 auto; padding: 0 var(--gutter); }
+    main { flex: 1; width: 100%; max-width: var(--size-content-max); margin: 0 auto; padding: var(--space-24) 0 var(--space-32); }
     .app { display: flex; align-items: center; gap: var(--space-12); color: var(--text-dim); font-weight: 500; }
     .app img { width: 32px; height: 32px; border-radius: var(--radius-media); }
     h1 { margin: var(--space-24) 0 var(--space-16); }
@@ -36,7 +36,7 @@
       font-size: 1rem; font-weight: 600; text-decoration: none; padding: 0 var(--space-24); text-align: center;
     }
     .note { font-size: 0.875rem; color: var(--text-dim); margin-top: var(--space-12); }
-    .note a { color: var(--brand-wif-text); }
+    .note a { color: var(--brand-text); }
   </style>
 </head>
 <body>

@@ -36,10 +36,32 @@
     .callout.accent { background: var(--accent-soft); border-color: transparent; }
     .tldr { font-size: 15px; }
     .tldr li { color: var(--text); }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; display: block; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
     th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { color: var(--text); font-weight: 650; white-space: nowrap; }
+    th { color: var(--text); font-weight: 600; white-space: nowrap; }
     td { color: var(--text-2); }
+    @media (max-width: 680px) {
+      table, tbody { display: block; width: 100%; }
+      thead { display: none; }
+      tbody tr {
+        display: block;
+        padding: var(--space-16);
+        margin-bottom: var(--space-12);
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: var(--radius-media);
+      }
+      tbody td {
+        display: block;
+        border: 0;
+        padding: 4px 0;
+        overflow-wrap: break-word;
+      }
+      tbody td:nth-child(1) { font-weight: 600; color: var(--text); padding-bottom: 6px; }
+      tbody td:nth-child(2)::before { content: "Why: "; font-weight: 600; color: var(--text); }
+      tbody td:nth-child(3)::before { content: "Leaves device: "; font-weight: 600; color: var(--text); }
+      tbody td:nth-child(4)::before { content: "Shared with: "; font-weight: 600; color: var(--text); }
+    }
     .contact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin: 28px 0; }
     footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; }
     footer a { color: var(--muted); text-decoration: underline; }
