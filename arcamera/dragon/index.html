@@ -386,7 +386,20 @@
     .cross-body p { color: var(--muted); font-size: 0.92rem; line-height: 1.55; margin: 0 0 18px; }
     .cross-actions {
       margin-top: auto;
-      display: flex; flex-wrap: wrap; gap: 8px;
+      display: flex; flex-wrap: wrap; gap: var(--space-12);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-8);
+      min-height: 44px;
+      padding: var(--space-8) var(--space-16);
+      border-radius: var(--radius-full);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
     }
     .pill-link {
       display: inline-flex; align-items: center; justify-content: center; gap: 6px;
@@ -545,7 +558,7 @@
           <h3>Why real geometry beats pure text-to-video</h3>
           <p>Start with an actual rigged <code>.glb</code> mesh (drag on the left to inspect every wing, claw, and animation frame in 360°). Anchor any model at true 1:1 physical size on your floor with <strong>SceneView</strong> so perspective and cast shadows stay physically locked — then animate on top of reality.</p>
           <p style="font-size:0.82rem;color:var(--faint);margin-top:4px;">3D Model: <a href="https://sceneview.github.io/web-demo/">Animated Dragon</a> by LasquetiSpice (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
-          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:4px;">
             <a class="btn btn--secondary" href="https://sceneview.github.io/web-demo/">Open Full WebGL2 Demo →</a>
             <a class="btn btn--secondary" href="/arcamera/">Inspect Your Own .GLB / .STL</a>
           </div>
