@@ -103,13 +103,13 @@ export interface ProductSpec {
  */
 export const PAPER = {
   isLight: true,
-  bg: 'var(--paper)',
+  bg: 'var(--page)',
   surface: 'var(--surface)',
-  surfaceHigh: 'var(--surface-high)',
+  surfaceHigh: 'var(--surface-raised)',
   border: 'var(--hairline)',
-  borderStrong: 'var(--hairline-strong)',
-  text: 'var(--ink)',
-  textMuted: 'var(--muted)',
+  borderStrong: 'var(--outline)',
+  text: 'var(--text)',
+  textMuted: 'var(--text-dim)',
 } as const;
 
 export const PAPER_HEX = {
@@ -127,12 +127,13 @@ export const ACCENT_HEX: Record<ProductId, string> = {
 
 /** Each universe tints the paper a little (cool, warm, stone, gallery): four climates, one family. */
 function paperTheme(id: ProductId, light: string) {
+  const brandKey = id === 'willitfit' ? 'wif' : id;
   return {
     ...PAPER,
-    bg: `var(--paper-${id})`,
-    accent: `var(--accent-${id})`,
-    accentOnBg: `var(--accent-text-${id})`,
-    onAccent: '#FFFFFF',
+    bg: 'var(--page)',
+    accent: `var(--brand-${brandKey})`,
+    accentOnBg: `var(--brand-${brandKey}-text)`,
+    onAccent: 'var(--on-primary)',
     /** Raw paper of this universe in light mode (theme-color). */
     paperHex: light,
   };
@@ -178,8 +179,8 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     specs: [
       { label: 'Renderer', value: 'Filament PBR' },
       { label: 'AR', value: 'ARCore' },
-      { label: 'GitHub', value: 'more than 1,300 stars' },
-      { label: 'Release', value: '4.78.0' },
+      { label: 'License', value: 'Apache 2.0' },
+      { label: 'Platform', value: 'Jetpack Compose' },
     ],
     highlights: [
       {

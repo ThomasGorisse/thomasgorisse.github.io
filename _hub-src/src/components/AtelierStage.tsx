@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import { ACCENT_HEX, PAPER, PAPER_HEX, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
+import { ACCENT_HEX, PAPER_HEX, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
 
 export type LightMood = 'soft' | 'rim' | 'warm';
 
@@ -592,12 +592,12 @@ export function AtelierStage(props: AtelierStageProps) {
   const [ready, setReady] = useState(false);
   const onReady = useMemo(() => () => setReady(true), []);
   const fallback = (
-    <div className="flex h-full w-full items-center justify-center p-8 text-center" style={{ color: PAPER.textMuted }}>
-      <p className="text-sm">3D is not available in this browser.</p>
+    <div className="stage-fallback">
+      <p>3D is not available in this browser.</p>
     </div>
   );
   return (
-    <div ref={container} className="stage-live relative h-full w-full select-none" data-ready={ready ? 'true' : undefined}>
+    <div ref={container} className="stage-live" data-ready={ready ? 'true' : undefined}>
       <CanvasErrorBoundary fallback={fallback}>
         <Canvas
           dpr={[1, 1.5]}

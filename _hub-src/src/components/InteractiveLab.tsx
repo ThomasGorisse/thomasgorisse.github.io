@@ -7,7 +7,7 @@ import { bootFit, doorFit, FITS_GREEN, turnFit, type Dims } from '../data/fit';
 /** Code panels are ink on the paper page, the one dark surface of the house. */
 const CODE = { backgroundColor: 'var(--code)', border: '1px solid var(--code-edge)' };
 
-const GRADLE = `implementation("io.github.sceneview:sceneview:4.78.0")`;
+const GRADLE = `implementation("io.github.sceneview:sceneview:<latest>")`;
 
 const SNIPPET = `@Composable
 fun SideboardScreen() {
