@@ -620,6 +620,19 @@
 @media (max-width: 420px) {
   .sim-item-grid { grid-template-columns: 1fr; }
   .sim-stage { height: 310px; }
+  .sim-hud-top {
+    top: var(--space-8);
+    left: var(--space-8);
+    right: var(--space-8);
+  }
+  .sim-hud-pill {
+    padding: var(--space-4) var(--space-8);
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.3;
+    border-radius: var(--radius-card);
+  }
 }
 
 /* Shared seller sizes stay editable, with a pre-filled visual treatment. */

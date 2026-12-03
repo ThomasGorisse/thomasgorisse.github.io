@@ -1142,6 +1142,12 @@
   var framePending = false;
   var sceneVisible = false;
   var animateUntil = 0;
+  function drawSceneNow() {
+    if (!ctx || !state.verdict) return;
+    updateCamera();
+    if (state.mode === 'boot') renderBootScene();
+    else renderDoorScene();
+  }
   function requestScene(continuation) {
     if (continuation !== true) animateUntil = performance.now() + 1800;
     if (!ctx || framePending || !sceneVisible || document.hidden) return;
@@ -1553,14 +1559,20 @@
   }
 
   function resizeCanvas() {
-    if (!canvas) return;
+    if (!canvas || !ctx) return;
     var rect = canvas.parentElement.getBoundingClientRect();
     cw = Math.max(280, Math.floor(rect.width));
     ch = Math.max(300, Math.floor(rect.height));
+    var prevDpr = dpr;
     dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    canvas.width = Math.floor(cw * dpr);
-    canvas.height = Math.floor(ch * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var nextW = Math.floor(cw * dpr);
+    var nextH = Math.floor(ch * dpr);
+    if (canvas.width !== nextW || canvas.height !== nextH || dpr !== prevDpr) {
+      canvas.width = nextW;
+      canvas.height = nextH;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      drawSceneNow();
+    }
     requestScene();
   }
 
@@ -2054,9 +2066,28 @@
     ctx = canvas.getContext('2d');
     if (!ctx) return;
 
+    readSceneTheme();
     populateControls();
     updateUI();
+
+    // Start with immediate crisp dimensions (no initial jump)
+    var car = getCar();
+    anim.dist = anim.targetDist;
+    anim.seatFold = state.seatsDown ? 1 : 0;
+    anim.curL = state.seatsDown ? car.lDown : car.lUp;
+    anim.curW = car.w;
+    anim.curH = car.h;
+    anim.curOW = car.ow;
+    anim.curOH = car.oh;
+    if (state.verdict) {
+      anim.curBoxX = state.verdict.across;
+      anim.curBoxY = state.verdict.up;
+      anim.curBoxZ = state.verdict.along;
+      anim.curBoxAngle = state.verdict.diagonal ? state.verdict.diagDeg : 0;
+    }
+
     resizeCanvas();
+    drawSceneNow();
     initPointerControls();
     var stage = canvas.parentElement;
     var cameraGroup = stage.querySelector('.sim-cam-group');
@@ -2079,31 +2110,9 @@
       });
     }
     canvas.closest('.sim-shell').addEventListener('click', requestScene);
-    new MutationObserver(function () { readSceneTheme(); requestScene(); })
+    new MutationObserver(function () { readSceneTheme(); drawSceneNow(); requestScene(); })
       .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     motionPreference.addEventListener('change', requestScene);
-
-    // Start with immediate crisp dimensions (no initial jump)
-    var car = getCar();
-    anim.seatFold = state.seatsDown ? 1 : 0;
-    anim.curL = state.seatsDown ? car.lDown : car.lUp;
-    anim.curW = car.w;
-    anim.curH = car.h;
-    anim.curOW = car.ow;
-    anim.curOH = car.oh;
-    if (state.verdict) {
-      anim.curBoxX = state.verdict.across;
-      anim.curBoxY = state.verdict.up;
-      anim.curBoxZ = state.verdict.along;
-      anim.curBoxAngle = state.verdict.diagonal ? state.verdict.diagDeg : 0;
-    }
-
-    // Draw one crisp initial frame immediately so below-the-fold canvases on mobile are never blank.
-    if (ctx) {
-      updateCamera();
-      if (state.mode === 'boot') renderBootScene();
-      else renderDoorScene();
-    }
 
     window.WillItFitSim = {
       setItem: function (opts) {
