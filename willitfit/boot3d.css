@@ -381,9 +381,13 @@
 }
 
 .sim-shell .sim-btn--secondary {
-  background: var(--surface-raised);
+  background: transparent;
   color: var(--text);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+}
+.sim-shell .sim-btn--secondary:hover {
+  border-color: var(--text);
+  background: color-mix(in srgb, var(--text) 6%, transparent);
 }
 
 .sim-controls-col {

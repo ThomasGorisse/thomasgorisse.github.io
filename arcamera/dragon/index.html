@@ -82,7 +82,7 @@
       grid-template-columns: minmax(0, 360px) minmax(0, 1.18fr);
       gap: 36px 56px;
       align-items: center;
-      padding-block: clamp(28px, 4.5vw, 58px) clamp(48px, 6vw, 76px);
+      padding-block: clamp(36px, 5vw, 64px) clamp(48px, 6vw, 76px);
     }
     .hero > * { min-width: 0; }
     @media (max-width: 900px) {
@@ -160,8 +160,8 @@
       max-width: 19ch;
       font-size: clamp(2.1rem, 1.45rem + 2.5vw, 3.35rem);
       line-height: 1.06;
-      font-weight: 800;
-      letter-spacing: -0.035em;
+      font-weight: 600;
+      letter-spacing: var(--web-display-tracking);
       text-wrap: balance;
     }
 
@@ -208,7 +208,7 @@
     .btn-sec {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       min-height: 48px; padding: 0 20px; border-radius: 999px;
-      background: var(--surface); color: var(--text); border: 1px solid var(--line-strong);
+      background: transparent; color: var(--text); border: 1px solid var(--outline);
       text-decoration: none; font-size: 0.93rem; font-weight: 600;
       transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s ease;
     }

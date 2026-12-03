@@ -72,7 +72,8 @@
     .pill--warn { background:var(--warn-bg); color:var(--warn); }
     .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
     .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
+    .btn--sec { background:transparent; color:var(--text); border:1px solid var(--outline); }
+    .btn--sec:hover { border-color:var(--text); background:color-mix(in srgb, var(--text) 6%, transparent); }
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>

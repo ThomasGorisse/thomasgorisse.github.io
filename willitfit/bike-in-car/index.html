@@ -3,103 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will a Bicycle or E-Bike Fit in My Car Trunk? — Instant Fit Table &amp; Calculator</title>
-  <meta name="description" content="Heading to the trail or picking up a bike? Check instantly whether a road bike, gravel bike, 29er MTB, city Dutch bike, e-bike, or folding bike fits in 9 popular cars with both wheels on or front wheel removed.">
+  <title>Will a Bicycle or E-Bike Fit in My Car Trunk? — Instant Fit Table &amp; 3D Calculator</title>
+  <meta name="description" content="Check instantly whether a 29er MTB, road bike, gravel bike, city bike, commuter e-bike, or folding bike fits in 10 popular cars — with both wheels on or the front wheel removed.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/bike-in-car/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Will a Bicycle or E-Bike Fit in My Car Trunk?">
-  <meta property="og:description" content="Instant car boot fit matrix for road bikes, gravel bikes, 29er mountain bikes, city bikes, e-bikes, and folding bikes — toggle Both Wheels On vs Front Wheel Removed.">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:title" content="Will a bicycle or e-bike fit in my car trunk?">
+  <meta property="og:description" content="Check instantly whether a 29er MTB, road bike, gravel bike, city bike, commuter e-bike, or folding bike fits in 10 popular cars — with both wheels on or the front wheel removed.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/bike-in-car/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Will a Bicycle or E-Bike Fit in My Car Trunk? — Instant Boot Fit Checker",
-    "url": "https://thomasgorisse.github.io/willitfit/bike-in-car/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Web, Android",
-    "description": "Check whether a 700c road bike, gravel bike, 29er mountain bike, city bike, e-bike, or folding bike fits inside popular hatchbacks, SUVs, and compact vans with both wheels on or the front wheel removed.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Will an adult bicycle fit inside a hatchback or compact SUV with both wheels on?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A 700c road or gravel bike (about 170 to 174 cm long) fits flat with both wheels on in most compact SUVs (Peugeot 3008, RAV4, CR-V, BMW X3, Tesla Model Y) when rear seats are folded. In a compact hatchback like a VW Golf or Honda Civic, you typically need to slide the front passenger seat forward or pop off the front wheel."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How much length does removing the front wheel save?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Removing the front wheel shortens most road, gravel, and 29er mountain bikes by about 34 to 38 cm (13 to 15 inches), allowing almost any adult bike to fit flat inside a VW Golf, Honda Civic, or subcompact hatchback with the rear seats folded."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can an e-bike fit inside a regular car trunk?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A commuter or trekking e-bike measures roughly 190 x 110 cm with both wheels on, which usually requires a large SUV, estate car, or compact van unless the front wheel is removed. Removing the battery first also cuts 3 to 4 kg of weight when lifting it into the boot."
-        }
-      }
-    ]
-  }
-  </script>
-  <style>
-
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; }
-    .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
-    header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:inherit; }
-    .brand img { width:34px; height:34px; border-radius:9px; }
-    h1 { font-size:clamp(1.6rem, 4vw, 2.25rem); line-height:1.15; margin:0 0 8px; }
-    .sub { color:var(--muted); margin:0 0 20px; max-width:66ch; }
-    .panel { background:var(--surface); border:1px solid var(--outline); border-radius:18px; padding:18px; margin-bottom:18px; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 14px; }
-    .chip { border:1px solid var(--outline); background:var(--card); color:var(--text); font:inherit; font-size:.86rem; font-weight:600; padding:8px 13px; border-radius:999px; cursor:pointer; }
-    .chip[aria-pressed="true"] { background:var(--primary); color:var(--primary-ink); border-color:var(--primary); }
-    .mode-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:14px; }
-    .seg { display:inline-flex; background:var(--card); border:1px solid var(--outline); border-radius:999px; padding:3px; }
-    .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.82rem; font-weight:700; padding:6px 12px; border-radius:999px; cursor:pointer; }
-    .seg button[aria-pressed="true"] { background:var(--inverse); color:var(--on-inverse); }
-    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
-    table { width:100%; border-collapse:collapse; font-size:.92rem; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--outline); }
-    th { font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
-    .pill { display:inline-block; padding:3px 9px; border-radius:999px; font-size:.78rem; font-weight:700; }
-    .pill--ok { background:var(--ok-bg); color:var(--ok); }
-    .pill--warn { background:var(--warn-bg); color:var(--warn); }
-    .pill--no { background:var(--no-bg); color:var(--no); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
-    .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
-    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
-    footer a { color:inherit; }
-  </style>
   <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
-  <meta name="theme-color" content="#EEEBE5">
   <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/guide.css">
   <script src="/assets/eco/eco.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Will a bicycle or e-bike fit in my car trunk?",
+  "url": "https://thomasgorisse.github.io/willitfit/bike-in-car/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Check instantly whether a 29er MTB, road bike, gravel bike, city bike, commuter e-bike, or folding bike fits in 10 popular cars — with both wheels on or the front wheel removed.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will It Fit",
+      "item": "https://thomasgorisse.github.io/willitfit/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Will a bicycle or e-bike fit in my car trunk?",
+      "item": "https://thomasgorisse.github.io/willitfit/bike-in-car/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will an adult bike fit inside a hatchback or SUV without a bike rack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With rear seats folded and the front wheel removed, a 700c road bike (136 × 46 × 94 cm) fits flat inside a 2020 VW Golf (145 cm folded floor), 2021 Peugeot 3008 (168 cm), or 2021 Tesla Model Y (193.5 cm). Full 29er MTBs (192 cm) fit with both wheels on only in long SUVs/vans or with the front wheel removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which side should a bicycle lie on inside a car trunk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Always lay the bike on its non-drive side so the chain, cassette, and rear derailleur face upward. Insert a brake pad spacer if the bike has hydraulic disc brakes and the front wheel is removed."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="eco-masthead">
       <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
@@ -121,36 +108,74 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot&amp;preset=bike">Custom dimensions calculator →</a></div>
+    <div class="eco-context"><a href="/willitfit/?space=boot&amp;preset=bike">Open custom boot &amp; doorway calculator →</a></div>
 
+    <main id="main">
+    <p class="eyebrow">Bike cargo fit checker</p>
     <h1>Will a bicycle or e-bike fit in my car trunk?</h1>
-    <p class="sub">Pick your bike type below and toggle whether you leave both wheels on or pop the front wheel off for an instant cargo verdict across 9 common cars with rear seats folded.</p>
+    <p class="sub">Pick your bike type below and switch between both wheels on and front wheel removed for an instant cargo verdict across 10 popular cars with rear seats folded.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="bike" data-default-name="29er Mountain Bike" data-default-w="192" data-default-d="78" data-default-h="106" data-default-car="modely" data-default-seats="down" data-utm-medium="bike_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Bicycles"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="bike" data-default-name="29er Mountain Bike" data-default-w="192" data-default-d="78" data-default-h="106" data-default-car="modely" data-default-seats="down" data-utm-medium="bike_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
-    <div class="panel">
-      <strong>1. Pick bicycle type (medium/large frame):</strong>
-      <div class="chips" id="sizes"></div>
+    <section class="panel" data-matrix="item-in-car" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">1. Pick bicycle or e-bike type</h2>
+      <div class="chips" data-variants></div>
       <div class="mode-row">
-        <strong style="font-size:.88rem">2. Wheel setup:</strong>
-        <div class="seg" role="group" aria-label="Wheel setup">
-          <button type="button" data-mode="both" aria-pressed="true">Both Wheels On</button>
-          <button type="button" data-mode="frontoff" aria-pressed="false">Front Wheel Removed</button>
+        <div>
+          <strong style="font-size:.88rem;margin-right:8px">2. Front wheel:</strong>
+          <div class="seg" role="group" aria-label="2. Front wheel:">
+            <button type="button" data-mode-opt="both" aria-pressed="true">Both Wheels On</button><button type="button" data-mode-opt="frontOff" aria-pressed="false">Front Wheel Removed</button>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" data-unit-opt="cm" aria-pressed="true">cm</button>
+          <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div id="b-dim" style="font-size:.9rem;color:var(--muted);margin-bottom:14px"></div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">29er Mountain Bike: 192 × 78 × 106 cm — Wide 78 cm handlebars; popping front wheel cuts length to ~154 cm</div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Car (rear seats folded)</th><th>Typical cargo (L × W × H)</th><th>Verdict</th><th>Action</th></tr></thead>
-          <tbody id="rows"></tbody>
+          <thead><tr><th data-car-col>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
+          <tbody data-matrix-rows>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>129.5 × 97.4 × 74 cm</td><td><span class="pill pill--no">Won't fit (62.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>145 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (47 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--no">Won't fit (19 cm too wide)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>168 × 105 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (24 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>169 × 100.5 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (23 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--no">Won't fit (14.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--no">Won't fit (11.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>186 × 100.5 × 83 cm</td><td><span class="pill pill--no">Won't fit (6 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>193.5 × 95 × 69 cm</td><td><span class="pill pill--no">Won't fit (11 cm too wide)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--no">Won't fit (16 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          </tbody>
         </table>
       </div>
-      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Loading tips:</strong> Always lay your bike <strong>drive-side (chain &amp; derailleur) facing up</strong> so you never bend the derailleur hanger. Turn the front handlebar parallel to the floor, slip a plastic pad spacer into hydraulic disc calipers when the front wheel is off, and remove an e-bike battery before lifting.</p>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <div class="notice"><strong>Drivetrain protection tip:</strong> Always lay a bicycle flat with the <strong>rear derailleur facing up</strong> (chain side up) so the derailleur hanger does not bend. Remove the front wheel and lower the saddle to drop overall length by 32–38 cm and fit most compact hatchbacks.</div>
       <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dbike_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR</a>
-        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=bike">Open full boot &amp; doorway calculator</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dbike_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
+        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=bike">Open full custom calculator</a>
       </div>
-    </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Bicycle loading questions</h2>
+      <h3>Will an adult bike fit inside a hatchback or SUV without a bike rack?</h3>
+      <p>With rear seats folded and the front wheel removed, a 700c road bike (136 × 46 × 94 cm) fits flat inside a 2020 VW Golf (145 cm folded floor), 2021 Peugeot 3008 (168 cm), or 2021 Tesla Model Y (193.5 cm). Full 29er MTBs (192 cm) fit with both wheels on only in long SUVs/vans or with the front wheel removed.</p>
+      <h3>Which side should a bicycle lie on inside a car trunk?</h3>
+      <p>Always lay the bike on its non-drive side so the chain, cassette, and rear derailleur face upward. Insert a brake pad spacer if the bike has hydraulic disc brakes and the front wheel is removed.</p>
+    </section>
+
+    <section class="related-section" aria-labelledby="related-title">
+      <h2 id="related-title">Related fit guides</h2>
+      <ul class="related-grid">
+        <li><a href="/willitfit/will-it-fit-in-vw-golf/">What Fits in a VW Golf?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">What Fits in a Tesla Model Y?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-honda-crv/">What Fits in a Honda CR-V?</a></li>
+        <li><a href="/willitfit/stroller-in-car/">Stroller in Car</a></li>
+      </ul>
+    </section>
+    </main>
 
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
@@ -166,90 +191,9 @@
       </nav>
     </footer>
   </div>
-  <script>
-  (function () {
-    var BIKES = [
-      { id: 'road', label: 'Road Bike (700c)', both: { l: 170, h: 98, w: 46 }, frontoff: { l: 136, h: 94, w: 46 } },
-      { id: 'gravel', label: 'Gravel Bike', both: { l: 174, h: 100, w: 50 }, frontoff: { l: 140, h: 95, w: 50 } },
-      { id: 'mtb29', label: '29er Mountain Bike', both: { l: 192, h: 106, w: 78 }, frontoff: { l: 154, h: 100, w: 78 } },
-      { id: 'city', label: 'City / Dutch Bike', both: { l: 185, h: 110, w: 66 }, frontoff: { l: 152, h: 104, w: 66 } },
-      { id: 'ebike', label: 'E-Bike (Commuter)', both: { l: 190, h: 110, w: 68 }, frontoff: { l: 156, h: 105, w: 68 } },
-      { id: 'folding', label: 'Folding Bike (Folded)', both: { l: 65, h: 60, w: 32 }, frontoff: { l: 65, h: 60, w: 32 }, folded: true }
-    ];
-    var CARS = [
-      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3 },
-      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5 },
-      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2 },
-      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7 },
-      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5 },
-      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3 },
-      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5 },
-      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1 }
-    ];
-    var selected = BIKES[2];
-    var mode = 'both';
-
-    function render() {
-      var sizesEl = document.getElementById('sizes');
-      sizesEl.innerHTML = BIKES.map(function (b) {
-        return '<button type="button" class="chip" data-id="' + b.id + '" aria-pressed="' + String(b.id === selected.id) + '">' + b.label + '</button>';
-      }).join('');
-      sizesEl.querySelectorAll('button').forEach(function (btn) {
-        btn.onclick = function () { selected = BIKES.find(function (b) { return b.id === btn.dataset.id; }); render(); };
-      });
-
-      var d = selected[mode];
-      var note = selected.folded
-        ? ' (already folded — fits even with rear seats up)'
-        : (mode === 'both' ? ' (both wheels on)' : ' (front wheel removed)');
-      document.getElementById('b-dim').textContent =
-        'Bike envelope (Length × Height × Bar width): ' + d.l + ' × ' + d.h + ' × ' + d.w + ' cm (' +
-        Math.round(d.l / 2.54) + ' × ' + Math.round(d.h / 2.54) + ' × ' + Math.round(d.w / 2.54) + ' in)' + note;
-
-      document.getElementById('rows').innerHTML = CARS.map(function (c) {
-        var effW = Math.min(c.w, c.ow);
-        var effH = Math.min(c.h, c.oh);
-        var flatThickness = Math.min(d.w, 55);
-        var uprightOk = d.l <= c.l && d.h <= effH && d.w <= effW;
-        var flatOk = d.l <= c.l && d.h <= effW && flatThickness <= effH;
-        var angledOk = !flatOk && flatThickness <= effH && d.h <= effW && (function () {
-          for (var deg = 4; deg <= 36; deg += 2) {
-            var rad = deg * Math.PI / 180;
-            if (d.h * Math.cos(rad) + d.l * Math.sin(rad) <= c.w && d.h * Math.sin(rad) + d.l * Math.cos(rad) <= c.l) return true;
-          }
-          return false;
-        })();
-        var badge;
-
-        if (selected.folded) {
-          badge = '<span class="pill pill--ok">Likely fits (even seats up)</span>';
-        } else if (uprightOk) {
-          badge = '<span class="pill pill--ok">Likely fits upright or flat</span>';
-        } else if (flatOk) {
-          badge = '<span class="pill pill--ok">Likely fits flat inside</span>';
-        } else if (angledOk) {
-          badge = '<span class="pill pill--warn">Tight, measure first · angled inside bay</span>';
-        } else {
-          badge = mode === 'both'
-            ? '<span class="pill pill--no">Remove front wheel or use rack</span>'
-            : '<span class="pill pill--no">Exceeds bay — use rack or van</span>';
-        }
-        return '<tr><td><strong>' + c.name + '</strong></td><td>' + c.l + ' × ' + c.w + ' × ' + c.h + ' cm</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;preset=bike&amp;car=' + c.id + '">Adjust</a></td></tr>';
-      }).join('');
-    }
-
-    document.querySelectorAll('[data-mode]').forEach(function (btn) {
-      btn.onclick = function () {
-        mode = btn.dataset.mode;
-        document.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === btn)); });
-        render();
-      };
-    });
-    render();
-  })();
-  </script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"both","variants":[{"id":"mtb29","label":"29er Mountain Bike","w":192,"d":78,"h":106,"both":{"w":192,"d":78,"h":106},"frontOff":{"w":154,"d":78,"h":100},"preset":"bike","note":"Wide 78 cm handlebars; popping front wheel cuts length to ~154 cm"},{"id":"road","label":"Road Bike (700c)","w":170,"d":46,"h":98,"both":{"w":170,"d":46,"h":98},"frontOff":{"w":136,"d":46,"h":94},"preset":"bike","note":"Drop bars ~46 cm wide; fits flat in most hatchbacks with front wheel off"},{"id":"gravel","label":"Gravel Bike","w":174,"d":50,"h":100,"both":{"w":174,"d":50,"h":100},"frontOff":{"w":140,"d":50,"h":95},"preset":"bike","note":"Flared bars ~50 cm wide"},{"id":"city","label":"City / Dutch Bike","w":185,"d":66,"h":110,"both":{"w":185,"d":66,"h":110},"frontOff":{"w":152,"d":66,"h":104},"preset":"bike","note":"Upright frame and mudguards"},{"id":"ebike","label":"Commuter E-Bike","w":190,"d":68,"h":110,"both":{"w":190,"d":68,"h":110},"frontOff":{"w":156,"d":68,"h":105},"preset":"bike","note":"Remove battery first to cut weight before lifting"},{"id":"folding","label":"Folding Bike (Folded)","w":65,"d":32,"h":60,"both":{"w":65,"d":32,"h":60},"frontOff":{"w":65,"d":32,"h":60},"preset":"bike","note":"Brompton / compact 16″–20″ folded package"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
+  <script src="/willitfit/fit-matrix.js" defer></script>
 </body>
 </html>

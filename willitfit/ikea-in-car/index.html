@@ -3,93 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will IKEA Boxes Fit in My Car? — BILLY, PAX, KALLAX, FRIHETEN &amp; MALM Calculator</title>
-  <meta name="description" content="Check whether IKEA flat-pack boxes (BILLY, PAX 201 cm, KALLAX 4x4, FRIHETEN, KIVIK, MALM) fit in your car boot or through your doorway before skipping delivery.">
+  <title>Will IKEA Boxes Fit in My Car? — BILLY, KALLAX, PAX &amp; FRIHETEN Fit Table &amp; 3D Calculator</title>
+  <meta name="description" content="Before skipping delivery at the IKEA warehouse, check BILLY, KALLAX 4×4 (2 boxes), PAX 201, and FRIHETEN flat-pack cartons against 10 popular car boots.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/ikea-in-car/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Will IKEA Boxes Fit in My Car or Doorway?">
-  <meta property="og:description" content="Instant fit table for the longest IKEA flat-pack boxes (BILLY, PAX, KALLAX, FRIHETEN) across popular cars + Android AR camera check.">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:title" content="Will IKEA boxes fit in my car?">
+  <meta property="og:description" content="Before skipping delivery at the IKEA warehouse, check BILLY, KALLAX 4×4 (2 boxes), PAX 201, and FRIHETEN flat-pack cartons against 10 popular car boots.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/ikea-in-car/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Will IKEA Boxes Fit in My Car?",
-    "url": "https://thomasgorisse.github.io/willitfit/ikea-in-car/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Web, Android",
-    "description": "Check whether IKEA flat-pack boxes (BILLY, PAX 201 cm, KALLAX 4x4, FRIHETEN, KIVIK) fit in your car boot or through your doorway.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Will It Fit", "item": "https://thomasgorisse.github.io/willitfit/" },
-      { "@type": "ListItem", "position": 2, "name": "Will IKEA boxes fit in my car?", "item": "https://thomasgorisse.github.io/willitfit/ikea-in-car/" }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Will an IKEA BILLY bookcase box fit in a regular car?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The 202 cm white IKEA BILLY box (#002.638.50) is 206 × 30 × 13 cm (81 × 11.8 × 5.1 in). Because 206 cm exceeds typical SUV and hatchback folded boot floors (133–193.5 cm), fitting it inside a car usually requires resting the front end between or over the front passenger seat (verify clearance and safe driving visibility first)."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Will an IKEA PAX 201 cm frame or KALLAX 4×4 fit in an SUV?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "IKEA KALLAX 4×4 (#302.758.61) comes in two boxes: 151 × 41 × 17 cm and 144 × 40 × 11 cm — both fit inside most SUVs and estates with rear seats folded (162–193.5 cm floors). A 201 cm PAX frame box (#506.172.41, 210 × 61 × 8 cm) exceeds passenger SUV rear floor lengths (167–193.5 cm) and is too wide (61 cm) to sit between front seats."
-        }
-      }
-    ]
-  }
-  </script>
-  <style>
-
-    * { box-sizing:border-box; }
-    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; }
-    .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
-    header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:inherit; }
-    .brand img { width:34px; height:34px; border-radius:9px; }
-    h1 { font-size:clamp(1.6rem, 4vw, 2.25rem); line-height:1.15; margin:0 0 8px; }
-    .sub { color:var(--muted); margin:0 0 20px; max-width:66ch; }
-    .panel { background:var(--surface); border:1px solid var(--outline); border-radius:18px; padding:18px; margin-bottom:18px; }
-    table { width:100%; border-collapse:collapse; font-size:.92rem; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--outline); }
-    th { font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
-    .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
-    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
-    footer a { color:inherit; }
-  </style>
   <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
-  <meta name="theme-color" content="#EEEBE5">
   <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/guide.css">
   <script src="/assets/eco/eco.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Will IKEA boxes fit in my car?",
+  "url": "https://thomasgorisse.github.io/willitfit/ikea-in-car/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Before skipping delivery at the IKEA warehouse, check BILLY, KALLAX 4×4 (2 boxes), PAX 201, and FRIHETEN flat-pack cartons against 10 popular car boots.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will It Fit",
+      "item": "https://thomasgorisse.github.io/willitfit/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Will IKEA boxes fit in my car?",
+      "item": "https://thomasgorisse.github.io/willitfit/ikea-in-car/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will an IKEA BILLY bookcase box fit in an SUV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A BILLY 80×202 cm carton (#002.638.50) is 206 cm long, which exceeds standard rear cargo floors behind upright front seats (for example 193.5 cm in a 2021 Tesla Model Y or 186 cm in a 2024 Honda CR-V). You will need a van, roof rack, or verified front-passenger-seat pass-through."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will an IKEA KALLAX 4×4 fit in a hatchback or SUV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KALLAX 4×4 (#302.758.61) comes in two boxes (151 × 41 × 17 cm and 144 × 40 × 11 cm). With rear seats folded, both boxes fit cleanly in a 2021 Peugeot 3008 (168 cm), 2021 VW Tiguan (169 cm), 2019 Toyota RAV4 (180.5 cm), or 2021 Tesla Model Y (193.5 cm). In a 2020 VW Golf (145 cm floor), Box 1 requires tight ~30° angling."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="eco-masthead">
       <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
@@ -111,29 +108,74 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot&amp;preset=billy">Open Car Boot Calculator →</a></div>
+    <div class="eco-context"><a href="/willitfit/?space=boot&amp;preset=billy">Open custom boot &amp; doorway calculator →</a></div>
 
-    <h1>Will IKEA boxes fit in my car or through my door?</h1>
-    <p class="sub">Before skipping delivery at the IKEA warehouse, check the longest flat-pack carton against your trunk length, opening width, and hallway turn.</p>
+    <main id="main">
+    <p class="eyebrow">Flat-pack boot fit checker</p>
+    <h1>Will IKEA boxes fit in my car?</h1>
+    <p class="sub">Pick your IKEA flat-pack item below to compare published package dimensions against 10 popular cars with rear seats folded or upright.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="billy" data-default-car="modely" data-default-seats="down" data-utm-medium="ikea_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for IKEA Flat-Pack Boxes"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="billy" data-default-name="IKEA BILLY 80×202 (#002.638.50)" data-default-w="206" data-default-d="30" data-default-h="13" data-default-car="modely" data-default-seats="down" data-utm-medium="ikea_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
-    <div class="panel">
-      <table>
-        <thead><tr><th>Popular IKEA item</th><th>Package dimensions (article ref.)</th><th>Est. minimum vehicle</th><th>Check your car</th></tr></thead>
-        <tbody>
-          <tr><td><strong>BILLY Bookcase (80×28×202)</strong></td><td>206 × 30 × 13 cm (#002.638.50, 1 box)</td><td>Exceeds 133–193.5 cm rear boot floors; requires van/estate or front-cabin pass-through</td><td><a href="/willitfit/?space=boot&amp;preset=billy&amp;car=golf">Test BILLY →</a></td></tr>
-          <tr><td><strong>PAX Wardrobe Frame (100×58×201)</strong></td><td>210 × 61 × 8 cm (#506.172.41, 1 box)</td><td>Van or roof rack (exceeds 167–193.5 cm SUV rear floors)</td><td><a href="/willitfit/?space=boot&amp;preset=pax201&amp;car=modely">Test PAX →</a></td></tr>
-          <tr><td><strong>KALLAX 4×4 Shelf (147×147)</strong></td><td>2 boxes: 151×41×17 + 144×40×11 cm (#302.758.61)</td><td>Compact SUV / Estate (≥ 151 cm seats-down floor; tight angled in 147.5 cm Golf)</td><td><a href="/willitfit/?space=boot&amp;preset=kallax&amp;car=p3008">Test KALLAX →</a></td></tr>
-          <tr><td><strong>FRIHETEN Corner Sofa-Bed</strong></td><td>3 boxes: 207×65×28 + 146×74×40 + 139×82×42 cm</td><td>Van or trailer (Box 1 is 207 cm long)</td><td><a href="/willitfit/?space=door&amp;preset=friheten">Test door/hall →</a></td></tr>
-          <tr><td><strong>KIVIK 3-Seat Sofa (assembled)</strong></td><td>228 × 95 × 83 cm</td><td>Van; check 90° hallway turn before moving</td><td><a href="/willitfit/?space=hall&amp;preset=sofa3">Test hallway →</a></td></tr>
-        </tbody>
-      </table>
-      <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dikea_in_car%26utm_campaign%3Dparking_lot">Measure trunk &amp; doorway in Android AR (free)</a>
-        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=billy">Custom car dimensions</a>
+    <section class="panel" data-matrix="item-in-car" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">1. Pick IKEA flat-pack item</h2>
+      <div class="chips" data-variants></div>
+      <div class="mode-row">
+        <div>
+          <strong style="font-size:.88rem;margin-right:8px">2. Rear seats:</strong>
+          <div class="seg" role="group" aria-label="2. Rear seats:">
+            <button type="button" data-mode-opt="seatsDown" aria-pressed="true">Rear Seats Folded</button><button type="button" data-mode-opt="seatsUp" aria-pressed="false">Rear Seats Up</button>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" data-unit-opt="cm" aria-pressed="true">cm</button>
+          <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
+        </div>
       </div>
-    </div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">BILLY 80×202 (#002.638.50): 206 × 30 × 13 cm — 1 box: 206 × 30 × 13 cm</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-car-col>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
+          <tbody data-matrix-rows>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>129.5 × 97.4 × 74 cm</td><td><span class="pill pill--no">Won't fit (76.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>145 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (61 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--no">Won't fit (26 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>168 × 105 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (38 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>169 × 100.5 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (37 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--no">Won't fit (28.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--no">Won't fit (25.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>186 × 100.5 × 83 cm</td><td><span class="pill pill--no">Won't fit (20 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>193.5 × 95 × 69 cm</td><td><span class="pill pill--no">Won't fit (12.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--no">Won't fit (30 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <div class="notice"><strong>Warehouse pickup tip:</strong> BILLY (206 cm) and PAX 201 (210 cm) cartons exceed standard rear cargo floors (129.5–193.5 cm) behind normal front seats. KALLAX 4×4 ships in <strong>2 separate boxes</strong> (151 cm max) and fits flat in most mid-size SUVs.</div>
+      <div class="ctas">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dikea_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
+        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=billy">Open full custom calculator</a>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">IKEA flat-pack loading questions</h2>
+      <h3>Will an IKEA BILLY bookcase box fit in an SUV?</h3>
+      <p>A BILLY 80×202 cm carton (#002.638.50) is 206 cm long, which exceeds standard rear cargo floors behind upright front seats (for example 193.5 cm in a 2021 Tesla Model Y or 186 cm in a 2024 Honda CR-V). You will need a van, roof rack, or verified front-passenger-seat pass-through.</p>
+      <h3>Will an IKEA KALLAX 4×4 fit in a hatchback or SUV?</h3>
+      <p>KALLAX 4×4 (#302.758.61) comes in two boxes (151 × 41 × 17 cm and 144 × 40 × 11 cm). With rear seats folded, both boxes fit cleanly in a 2021 Peugeot 3008 (168 cm), 2021 VW Tiguan (169 cm), 2019 Toyota RAV4 (180.5 cm), or 2021 Tesla Model Y (193.5 cm). In a 2020 VW Golf (145 cm floor), Box 1 requires tight ~30° angling.</p>
+    </section>
+
+    <section class="related-section" aria-labelledby="related-title">
+      <h2 id="related-title">Related fit guides</h2>
+      <ul class="related-grid">
+        <li><a href="/willitfit/desk-in-car/">IKEA Desk or Tabletop in Car</a></li>
+        <li><a href="/willitfit/will-a-wardrobe-fit-through-the-door/">Wardrobe / PAX Through Door</a></li>
+        <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">What Fits in a Tesla Model Y?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-vw-golf/">What Fits in a VW Golf?</a></li>
+      </ul>
+    </section>
+    </main>
 
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
@@ -149,7 +191,9 @@
       </nav>
     </footer>
   </div>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsDown","variants":[{"id":"billy","label":"BILLY 80×202 (#002.638.50)","w":206,"d":30,"h":13,"preset":"billy","note":"1 box: 206 × 30 × 13 cm"},{"id":"kallax","label":"KALLAX 4×4 (#302.758.61)","w":151,"d":41,"h":28,"boxes":[{"w":151,"d":41,"h":17},{"w":144,"d":40,"h":11}],"preset":"kallax","note":"2 boxes: 151×41×17 + 144×40×11 cm"},{"id":"pax201","label":"PAX 201 cm Frame (#506.172.41)","w":210,"d":61,"h":8,"preset":"pax201","note":"1 box: 210 × 61 × 8 cm"},{"id":"friheten","label":"FRIHETEN Sofa-Bed (Box 1/3)","w":207,"d":65,"h":28,"preset":"friheten","note":"Longest of 3 boxes: 207 × 65 × 28 cm"},{"id":"kivik","label":"KIVIK 3-Seat Sofa (assembled)","w":228,"d":95,"h":83,"preset":"sofa3","note":"Assembled sofa — van required"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
+  <script src="/willitfit/fit-matrix.js" defer></script>
 </body>
 </html>

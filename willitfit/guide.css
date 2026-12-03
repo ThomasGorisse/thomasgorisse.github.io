@@ -204,9 +204,13 @@ th {
   cursor: pointer;
 }
 .btn--sec {
-  background: var(--surface-raised);
+  background: transparent;
   color: var(--text);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+}
+.btn--sec:hover {
+  border-color: var(--text);
+  background: color-mix(in srgb, var(--text) 6%, transparent);
 }
 .ctas {
   display: flex;
@@ -246,6 +250,19 @@ th {
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+@media (max-width: 760px) {
+  .seg {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    border-radius: var(--radius-card);
+  }
+  .seg button {
+    flex: 1 1 auto;
+    border-radius: var(--radius-media);
+    text-align: center;
+  }
 }
 @media (max-width: 640px) {
   .car-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }

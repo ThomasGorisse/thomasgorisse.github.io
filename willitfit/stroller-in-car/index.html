@@ -3,103 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will a Stroller or Pushchair Fit in My Car Boot? — Instant Fit Table &amp; Calculator</title>
-  <meta name="description" content="Checking if a folded stroller fits behind the back seats? Compare Cabin Compact (YOYO), Cybex Libelle, Bugaboo Butterfly, UPPAbaby Vista, all-terrain joggers, and double side-by-side pushchairs across 9 cars — rear seats up or folded.">
+  <title>Will a Stroller or Pushchair Fit in My Car Boot? — Instant Fit Table &amp; 3D Calculator</title>
+  <meta name="description" content="Check instantly whether a cabin compact, everyday mid-size, full-size reversible stroller, jogger, or double pushchair fits in 10 popular car boots with rear seats up or folded.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/stroller-in-car/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Will a Stroller or Pushchair Fit in My Car Boot?">
-  <meta property="og:description" content="Instant car boot fit table for 6 folded stroller classes across 9 popular cars — with Rear Seats Up (normal boot) vs Rear Seats Folded.">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:title" content="Will a stroller or pushchair fit in my car boot?">
+  <meta property="og:description" content="Check instantly whether a cabin compact, everyday mid-size, full-size reversible stroller, jogger, or double pushchair fits in 10 popular car boots with rear seats up or folded.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/stroller-in-car/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Will a Stroller or Pushchair Fit in My Car Boot? — Instant Boot Fit Checker",
-    "url": "https://thomasgorisse.github.io/willitfit/stroller-in-car/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Web, Android",
-    "description": "Check whether a cabin compact YOYO, Cybex Libelle, Bugaboo Butterfly, UPPAbaby Vista, all-terrain jogger, or double side-by-side stroller fits in 9 popular cars with rear seats up or folded.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Will a full-size stroller like an UPPAbaby Vista fit in a hatchback boot with rear seats up?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A folded full-size reversible stroller measures roughly 84 x 65 x 44 cm. It fits sideways in a VW Golf or Honda Civic boot with the rear seats up, though it fills most of the floor in a subcompact like a Renault Clio. Removing the toddler seat or popping off the rear wheels frees up extra space for bags."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Will a double side-by-side stroller fit in a normal car boot?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A folded side-by-side twin pushchair (roughly 86 x 76 x 40 cm) is too deep for subcompact boots like a Renault Clio with the rear seats up and is a very tight squeeze in a VW Golf. Compact and mid-size SUVs (Peugeot 3008, RAV4, CR-V, BMW X3, Tesla Model Y) fit most side-by-side doubles flat behind the rear seats."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which stroller size leaves room for groceries and luggage in a small car?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Cabin-approved compact strollers (such as YOYO at 52 x 44 x 18 cm, Cybex Libelle at 48 x 32 x 20 cm, or Bugaboo Butterfly at 54 x 45 x 23 cm) occupy less than a quarter of a hatchback boot, leaving plenty of space for suitcases and weekly shopping."
-        }
-      }
-    ]
-  }
-  </script>
-  <style>
-
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; }
-    .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
-    header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:inherit; }
-    .brand img { width:34px; height:34px; border-radius:9px; }
-    h1 { font-size:clamp(1.6rem, 4vw, 2.25rem); line-height:1.15; margin:0 0 8px; }
-    .sub { color:var(--muted); margin:0 0 20px; max-width:66ch; }
-    .panel { background:var(--surface); border:1px solid var(--outline); border-radius:18px; padding:18px; margin-bottom:18px; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 14px; }
-    .chip { border:1px solid var(--outline); background:var(--card); color:var(--text); font:inherit; font-size:.86rem; font-weight:600; padding:8px 13px; border-radius:999px; cursor:pointer; }
-    .chip[aria-pressed="true"] { background:var(--primary); color:var(--primary-ink); border-color:var(--primary); }
-    .mode-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:14px; }
-    .seg { display:inline-flex; background:var(--card); border:1px solid var(--outline); border-radius:999px; padding:3px; }
-    .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.82rem; font-weight:700; padding:6px 12px; border-radius:999px; cursor:pointer; }
-    .seg button[aria-pressed="true"] { background:var(--inverse); color:var(--on-inverse); }
-    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
-    table { width:100%; border-collapse:collapse; font-size:.92rem; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--outline); }
-    th { font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
-    .pill { display:inline-block; padding:3px 9px; border-radius:999px; font-size:.78rem; font-weight:700; }
-    .pill--ok { background:var(--ok-bg); color:var(--ok); }
-    .pill--warn { background:var(--warn-bg); color:var(--warn); }
-    .pill--no { background:var(--no-bg); color:var(--no); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
-    .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
-    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
-    footer a { color:inherit; }
-  </style>
   <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
-  <meta name="theme-color" content="#EEEBE5">
   <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/guide.css">
   <script src="/assets/eco/eco.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Will a stroller or pushchair fit in my car boot?",
+  "url": "https://thomasgorisse.github.io/willitfit/stroller-in-car/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Check instantly whether a cabin compact, everyday mid-size, full-size reversible stroller, jogger, or double pushchair fits in 10 popular car boots with rear seats up or folded.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will It Fit",
+      "item": "https://thomasgorisse.github.io/willitfit/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Will a stroller or pushchair fit in my car boot?",
+      "item": "https://thomasgorisse.github.io/willitfit/stroller-in-car/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will a full-size stroller fit in a hatchback boot with rear seats up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A full-size reversible stroller (84 × 65 × 44 cm) fits easily in a 2021 Tesla Model Y (111 × 95 × 69 cm seats-up boot, +25 cm margin) or 2020 VW Golf (75.5 × 101 × 77.5 cm, +10.5 cm margin turned sideways). In a subcompact 2020 Renault Clio (64.5 cm seats-up floor), a 65 cm deep stroller is 0.5 cm tight unless you remove a rear wheel or fold one seat back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I make a large stroller fit without folding the rear seats?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Remove the parcel shelf, pop off the quick-release rear wheels (typically saves 8–12 cm), and place the chassis sideways against the seat backs so the shortest edge faces the tailgate."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="eco-masthead">
       <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
@@ -121,36 +108,74 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot">Custom dimensions calculator →</a></div>
+    <div class="eco-context"><a href="/willitfit/?space=boot&amp;preset=stroller">Open custom boot &amp; doorway calculator →</a></div>
 
+    <main id="main">
+    <p class="eyebrow">Family boot fit checker</p>
     <h1>Will a stroller or pushchair fit in my car boot?</h1>
-    <p class="sub">Pick your folded stroller size below and toggle between normal daily driving (rear seats up for a car seat) and seats folded to check 9 popular cars instantly.</p>
+    <p class="sub">Pick your folded stroller size below and switch between normal daily driving (rear seats up for a child seat) and seats folded to check 10 popular cars instantly.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="stroller" data-default-name="Full-Size Reversible Stroller" data-default-w="84" data-default-d="65" data-default-h="44" data-default-car="modely" data-default-seats="up" data-utm-medium="stroller_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Folded Strollers"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="stroller" data-default-name="Full-Size Reversible (UPPAbaby Vista-style)" data-default-w="84" data-default-d="65" data-default-h="44" data-default-car="modely" data-default-seats="up" data-utm-medium="stroller_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
-    <div class="panel">
-      <strong>1. Pick folded stroller / pushchair size:</strong>
-      <div class="chips" id="sizes"></div>
+    <section class="panel" data-matrix="item-in-car" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">1. Pick folded stroller or pushchair size</h2>
+      <div class="chips" data-variants></div>
       <div class="mode-row">
-        <strong style="font-size:.88rem">2. Boot setup:</strong>
-        <div class="seg" role="group" aria-label="Boot setup">
-          <button type="button" data-seats="up" aria-pressed="true">Rear Seats Up (Normal Boot)</button>
-          <button type="button" data-seats="folded" aria-pressed="false">Seats Folded</button>
+        <div>
+          <strong style="font-size:.88rem;margin-right:8px">2. Boot setup:</strong>
+          <div class="seg" role="group" aria-label="2. Boot setup:">
+            <button type="button" data-mode-opt="seatsUp" aria-pressed="true">Rear Seats Up (Normal Boot)</button><button type="button" data-mode-opt="seatsDown" aria-pressed="false">Rear Seats Folded</button>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" data-unit-opt="cm" aria-pressed="true">cm</button>
+          <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div id="s-dim" style="font-size:.9rem;color:var(--muted);margin-bottom:14px"></div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">Full-Size Reversible (84×65×44): 84 × 65 × 44 cm — UPPAbaby Vista / Bugaboo Fox class folded frame + seat</div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th id="car-col">Car (rear seats up)</th><th>Typical boot (D × W × H)</th><th>Verdict</th><th>Action</th></tr></thead>
-          <tbody id="rows"></tbody>
+          <thead><tr><th data-car-col>Car (rear seats up)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
+          <tbody data-matrix-rows>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>64.5 × 97.4 × 74 cm</td><td><span class="pill pill--ok">Likely fits · Flat on its back (+9 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>75.5 × 101 × 77.5 cm</td><td><span class="pill pill--ok">Likely fits · Flat on its back (+12.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>92 × 87 × 74.6 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+8 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>92.5 × 105 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+21 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>90.5 × 100.5 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+16.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>95.2 × 109.6 × 78.7 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+25.6 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>101 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+17 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>88 × 100.5 × 83 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+16.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>111 × 95 × 69 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+25 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>102 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+35.4 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          </tbody>
         </table>
       </div>
-      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Parent boot tip:</strong> Boot heights above match the reference clear tailgate opening (with parcel shelf removed if needed). If you keep a rigid parcel shelf installed, subtract 8–15 cm of usable height. For full-size joggers and reversible prams, popping off the quick-release rear wheels shaves 8–12 cm off folded length and thickness.</p>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <div class="notice"><strong>Parent boot tip:</strong> Boot heights above use the clear tailgate opening with the parcel shelf removed if needed. If you keep a rigid parcel shelf installed, subtract 8–15 cm of usable height. Popping off quick-release rear wheels shaves 8–12 cm off full-size joggers and reversible prams.</div>
       <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dstroller_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR</a>
-        <a class="btn btn--sec" href="/willitfit/?space=boot">Open full boot &amp; doorway calculator</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dstroller_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
+        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=stroller">Open full custom calculator</a>
       </div>
-    </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Stroller boot loading questions</h2>
+      <h3>Will a full-size stroller fit in a hatchback boot with rear seats up?</h3>
+      <p>A full-size reversible stroller (84 × 65 × 44 cm) fits easily in a 2021 Tesla Model Y (111 × 95 × 69 cm seats-up boot, +25 cm margin) or 2020 VW Golf (75.5 × 101 × 77.5 cm, +10.5 cm margin turned sideways). In a subcompact 2020 Renault Clio (64.5 cm seats-up floor), a 65 cm deep stroller is 0.5 cm tight unless you remove a rear wheel or fold one seat back.</p>
+      <h3>How can I make a large stroller fit without folding the rear seats?</h3>
+      <p>Remove the parcel shelf, pop off the quick-release rear wheels (typically saves 8–12 cm), and place the chassis sideways against the seat backs so the shortest edge faces the tailgate.</p>
+    </section>
+
+    <section class="related-section" aria-labelledby="related-title">
+      <h2 id="related-title">Related fit guides</h2>
+      <ul class="related-grid">
+        <li><a href="/willitfit/will-it-fit-in-renault-clio/">What Fits in a Renault Clio?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-vw-golf/">What Fits in a VW Golf?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-peugeot-3008/">What Fits in a Peugeot 3008?</a></li>
+        <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">What Fits in a Tesla Model Y?</a></li>
+      </ul>
+    </section>
+    </main>
 
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
@@ -166,101 +191,9 @@
       </nav>
     </footer>
   </div>
-  <script>
-  (function () {
-    var STROLLERS = [
-      { id: 'yoyo', label: 'Cabin Compact (YOYO)', l: 52, w: 44, h: 18 },
-      { id: 'libelle', label: 'Travel Compact (Cybex Libelle)', l: 48, w: 32, h: 20 },
-      { id: 'butterfly', label: 'Everyday Mid-Size (Bugaboo Butterfly-style)', l: 54, w: 45, h: 23 },
-      { id: 'vista', label: 'Full-Size Reversible (UPPAbaby Vista-style)', l: 84, w: 65, h: 44 },
-      { id: 'jogger', label: 'All-Terrain Jogger (3-Wheel)', l: 90, w: 65, h: 42 },
-      { id: 'double', label: 'Double Side-by-Side', l: 86, w: 76, h: 40 }
-    ];
-    var CARS = [
-      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3, ul: 64.5, uw: 100.5, uh: 74.3 },
-      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5, ul: 75.5, uw: 101, uh: 77.5 },
-      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6, ul: 92, uw: 87, uh: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2, ul: 98.5, uw: 100.7, uh: 78.2 },
-      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7, ul: 95.2, uw: 109.6, uh: 78.7 },
-      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5, ul: 101, uw: 100, uh: 86.5 },
-      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3, ul: 88, uw: 100.5, uh: 82.3 },
-      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5, ul: 111, uw: 95, uh: 64.5 },
-      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1, ul: 102, uw: 119.4, uh: 111.1 }
-    ];
-    var selected = STROLLERS[3];
-    var seats = 'up';
-
-    function bestFit(st, bl, bw, bh) {
-      var perms = [
-        [st.l, st.w, st.h, 'lengthwise'],
-        [st.w, st.l, st.h, 'sideways'],
-        [st.l, st.h, st.w, 'on its side'],
-        [st.h, st.l, st.w, 'upright sideways'],
-        [st.w, st.h, st.l, 'upright'],
-        [st.h, st.w, st.l, 'upright']
-      ];
-      var best = null;
-      perms.forEach(function (p) {
-        var m = Math.min(bl - p[0], bw - p[1], bh - p[2]);
-        if (m >= 0 && (!best || m > best.margin)) {
-          best = { margin: m, mode: p[3], floorRatio: (p[0] * p[1]) / (bl * bw) };
-        }
-      });
-      return best;
-    }
-
-    function render() {
-      var sizesEl = document.getElementById('sizes');
-      sizesEl.innerHTML = STROLLERS.map(function (s) {
-        return '<button type="button" class="chip" data-id="' + s.id + '" aria-pressed="' + String(s.id === selected.id) + '">' + s.label + '</button>';
-      }).join('');
-      sizesEl.querySelectorAll('button').forEach(function (btn) {
-        btn.onclick = function () { selected = STROLLERS.find(function (s) { return s.id === btn.dataset.id; }); render(); };
-      });
-
-      document.getElementById('car-col').textContent = seats === 'up' ? 'Car (rear seats up)' : 'Car (rear seats folded)';
-      document.getElementById('s-dim').textContent =
-        'Typical folded size (L × W × H): ' + selected.l + ' × ' + selected.w + ' × ' + selected.h + ' cm (' +
-        Math.round(selected.l / 2.54) + ' × ' + Math.round(selected.w / 2.54) + ' × ' + Math.round(selected.h / 2.54) + ' in)';
-
-      document.getElementById('rows').innerHTML = CARS.map(function (c) {
-        var bl = seats === 'up' ? c.ul : c.l;
-        var bw = seats === 'up' ? Math.min(c.uw, c.ow) : Math.min(c.w, c.ow);
-        var bh = seats === 'up' ? Math.min(c.uh, c.oh) : Math.min(c.h, c.oh);
-        var fit = bestFit(selected, bl, bw, bh);
-        var noShelfFit = seats === 'up' && !fit ? bestFit(selected, c.ul, bw, Math.min(c.h, c.oh)) : null;
-        var badge;
-
-        if (fit) {
-          if (fit.margin < 5) {
-            badge = '<span class="pill pill--warn">Tight, measure first · fits ' + fit.mode + ' (' + fit.margin + ' cm)</span>';
-          } else if (fit.floorRatio < 0.45) {
-            badge = '<span class="pill pill--ok">Fits easily + luggage space</span>';
-          } else {
-            badge = '<span class="pill pill--ok">Fits ' + fit.mode + ' in boot</span>';
-          }
-        } else if (noShelfFit) {
-          badge = '<span class="pill pill--warn">Fits only with parcel shelf removed</span>';
-        } else {
-          badge = '<span class="pill pill--no">Won\'t fit — fold a seat or pop wheels</span>';
-        }
-
-        var dimStr = bl + ' × ' + (seats === 'up' ? c.uw : c.w) + ' × ' + (seats === 'up' ? c.uh : c.h) + ' cm';
-        return '<tr><td><strong>' + c.name + '</strong></td><td>' + dimStr + '</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;car=' + c.id + '">Adjust</a></td></tr>';
-      }).join('');
-    }
-
-    document.querySelectorAll('[data-seats]').forEach(function (btn) {
-      btn.onclick = function () {
-        seats = btn.dataset.seats;
-        document.querySelectorAll('[data-seats]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === btn)); });
-        render();
-      };
-    });
-    render();
-  })();
-  </script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsUp","variants":[{"id":"vista","label":"Full-Size Reversible (84×65×44)","w":84,"d":65,"h":44,"preset":"stroller","note":"UPPAbaby Vista / Bugaboo Fox class folded frame + seat"},{"id":"yoyo","label":"Cabin Compact (52×44×18)","w":52,"d":44,"h":18,"preset":"stroller","note":"BABYZEN YOYO class overhead-bin stroller"},{"id":"libelle","label":"Travel Compact (48×32×20)","w":48,"d":32,"h":20,"preset":"stroller","note":"Cybex Libelle ultra-compact travel fold"},{"id":"butterfly","label":"Everyday Mid-Size (54×45×23)","w":54,"d":45,"h":23,"preset":"stroller","note":"Bugaboo Butterfly / Joolz Aer class"},{"id":"jogger","label":"All-Terrain Jogger (90×65×42)","w":90,"d":65,"h":42,"preset":"stroller","note":"3-wheel jogger; removing rear wheels saves ~10 cm"},{"id":"double","label":"Double Side-by-Side (86×76×40)","w":86,"d":76,"h":40,"preset":"stroller","note":"Twin pushchair folded flat"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
+  <script src="/willitfit/fit-matrix.js" defer></script>
 </body>
 </html>

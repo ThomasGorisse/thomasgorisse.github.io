@@ -107,7 +107,8 @@
     .visual svg { width:100%; height:104px; display:block; }
     .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
     .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); font-size:.94rem; }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
+    .btn--sec { background:transparent; color:var(--text); border:1px solid var(--outline); }
+    .btn--sec:hover { border-color:var(--text); background:color-mix(in srgb, var(--text) 6%, transparent); }
     .table-wrap { overflow-x:auto; }
     table { width:100%; border-collapse:collapse; font-size:.88rem; }
     th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--outline); }

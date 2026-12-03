@@ -54,6 +54,20 @@
     viewer.setCameraOrbit({ target: [0, 0.15, 0], radius: base, height: 0.55, fov: 45, angle: 0.6 });
   }
 
+  function showPosterFallback() {
+    document.documentElement.classList.remove('is-webgl-ready');
+    canvas.hidden = true;
+    status.hidden = true;
+    var posterEl = document.getElementById('poster');
+    if (posterEl) posterEl.hidden = false;
+  }
+
+  var readyTimeout = setTimeout(function () {
+    if (!document.documentElement.classList.contains('is-webgl-ready')) {
+      showPosterFallback();
+    }
+  }, 8000);
+
   SceneView.modelViewer(canvas, entry.url, {
     transparent: true,
     autoRotate: !motion.matches && params.get('autorotate') !== 'false',
@@ -61,7 +75,7 @@
   }).then(async function (instance) {
     viewer = instance;
     viewer.setPixelRatio(1.5);
-    if (disposed) { viewer.dispose(); return; }
+    if (disposed) { clearTimeout(readyTimeout); viewer.dispose(); return; }
     await applyFraming(modelKey);
     observer = new ResizeObserver(function () { applyFraming(modelKey); });
     observer.observe(canvas);
@@ -69,14 +83,19 @@
       viewer.playAnimation(0, true);
     }
     await viewer.whenReady();
-    document.documentElement.classList.add('is-webgl-ready');
-    status.hidden = true;
-    var posterEl = document.getElementById('poster');
-    if (posterEl) posterEl.hidden = true;
+    clearTimeout(readyTimeout);
+    if (disposed || canvas.hidden) return;
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        if (disposed || canvas.hidden) return;
+        document.documentElement.classList.add('is-webgl-ready');
+        status.hidden = true;
+        var posterEl = document.getElementById('poster');
+        if (posterEl) posterEl.hidden = true;
+      });
+    });
   }).catch(function () {
-    canvas.hidden = true;
-    status.hidden = true;
-    var posterEl = document.getElementById('poster');
-    if (posterEl) posterEl.hidden = false;
+    clearTimeout(readyTimeout);
+    showPosterFallback();
   });
 })();

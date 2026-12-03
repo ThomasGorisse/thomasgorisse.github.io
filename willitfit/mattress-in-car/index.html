@@ -3,94 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will a Twin, Full, Queen, or King Mattress Fit in My Car? — Instant Fit Table &amp; Calculator</title>
-  <meta name="description" content="Buying or moving a mattress? Check instantly whether a Twin, Full, Queen, King, EU 140×190, EU 160×200, or boxed mattress-in-a-box fits in a Golf, Civic, RAV4, CR-V, Model Y, 3008, or compact van.">
+  <title>Will a Twin, Full, Queen, or King Mattress Fit in My Car? — Instant Fit Table &amp; 3D Calculator</title>
+  <meta name="description" content="Check instantly whether a Twin, Full, EU 140×190, Queen, EU 160×200, or King mattress fits in 10 popular cars — rolled in a box or unrolled flat.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/mattress-in-car/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Will a Twin, Full, Queen, or King Mattress Fit in My Car?">
-  <meta property="og:description" content="Instant car cargo fit table for unrolled, memory-foam, and boxed mattresses across 9 popular cars, plus offline Android AR boot measurement.">
+  <meta property="og:site_name" content="Will It Fit">
+  <meta property="og:title" content="Will a Twin, Full, Queen, or King mattress fit in my car?">
+  <meta property="og:description" content="Check instantly whether a Twin, Full, EU 140×190, Queen, EU 160×200, or King mattress fits in 10 popular cars — rolled in a box or unrolled flat.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/mattress-in-car/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Will a Mattress Fit in My Car? — Instant Boot Fit Checker",
-    "url": "https://thomasgorisse.github.io/willitfit/mattress-in-car/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Web, Android",
-    "description": "Check whether a Twin, Full, Queen, King, EU 140x190, EU 160x200, or rolled mattress-in-a-box fits inside popular hatchbacks, SUVs, and compact vans.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Will an unrolled Queen mattress fit inside an SUV?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "An unrolled US Queen mattress measures 152 × 203 cm (60 × 80 in), which is wider than SUV cargo bays between wheel arches (95 to 109.6 cm in RiDC/ADAC reference tests). A rigid innerspring or hybrid Queen will not lie flat inside a standard SUV; only a rolled mattress-in-a-box (roughly 43 × 43 × 110 cm) fits cleanly inside a hatchback or SUV."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Will a Twin mattress fit in a hatchback or compact SUV?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A US Twin (97 x 190 cm / 38 x 75 in) or EU Single (90 x 190 cm) clears the wheel-arch width of most hatchbacks and compact SUVs with the rear seats folded, though length (190 cm) requires sliding the front passenger seat forward or reclining it in vehicles shorter than a Tesla Model Y."
-        }
-      }
-    ]
-  }
-  </script>
-  <style>
-
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; }
-    .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
-    header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
-    .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:inherit; }
-    .brand img { width:34px; height:34px; border-radius:9px; }
-    h1 { font-size:clamp(1.6rem, 4vw, 2.25rem); line-height:1.15; margin:0 0 8px; }
-    .sub { color:var(--muted); margin:0 0 20px; max-width:66ch; }
-    .panel { background:var(--surface); border:1px solid var(--outline); border-radius:18px; padding:18px; margin-bottom:18px; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 14px; }
-    .chip { border:1px solid var(--outline); background:var(--card); color:var(--text); font:inherit; font-size:.86rem; font-weight:600; padding:8px 13px; border-radius:999px; cursor:pointer; }
-    .chip[aria-pressed="true"] { background:var(--primary); color:var(--primary-ink); border-color:var(--primary); }
-    .mode-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:14px; }
-    .seg { display:flex; flex-wrap:wrap; gap:4px; background:var(--card); border:1px solid var(--outline); border-radius:var(--radius-card); padding:4px; }
-    .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.84rem; font-weight:600; padding:8px 12px; line-height:1.3; border-radius:var(--radius-media); cursor:pointer; }
-    .seg button[aria-pressed="true"] { background:var(--inverse); color:var(--on-inverse); }
-    table { width:100%; border-collapse:collapse; font-size:.92rem; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--outline); }
-    th { font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
-    .pill { display:inline-block; padding:3px 9px; border-radius:999px; font-size:.78rem; font-weight:700; }
-    .pill--ok { background:var(--ok-bg); color:var(--ok); }
-    .pill--warn { background:var(--warn-bg); color:var(--warn); }
-    .pill--no { background:var(--no-bg); color:var(--no); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
-    .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
-    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
-    footer a { color:inherit; }
-  </style>
   <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
-  <meta name="theme-color" content="#EEEBE5">
   <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/willitfit/guide.css">
   <script src="/assets/eco/eco.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Will a Twin, Full, Queen, or King mattress fit in my car?",
+  "url": "https://thomasgorisse.github.io/willitfit/mattress-in-car/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Check instantly whether a Twin, Full, EU 140×190, Queen, EU 160×200, or King mattress fits in 10 popular cars — rolled in a box or unrolled flat.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will It Fit",
+      "item": "https://thomasgorisse.github.io/willitfit/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Will a Twin, Full, Queen, or King mattress fit in my car?",
+      "item": "https://thomasgorisse.github.io/willitfit/mattress-in-car/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will a rolled Queen mattress-in-a-box fit in a hatchback or SUV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A typical rolled US Queen or EU 160×200 mattress-in-a-box carton (about 112 × 46 × 46 cm) fits comfortably with rear seats folded in every car in the table, from a 2020 Renault Clio (129.5 cm floor, +17.5 cm margin) to a 2021 Tesla Model Y (193.5 cm floor)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you fit an unrolled Queen mattress inside an SUV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No as a rigid flat panel: an unrolled US Queen (152 × 203 cm) is wider than any passenger SUV wheel-arch width (95–109.6 cm) and longer than standard folded floors. Only rolled boxes or vans carry a Queen mattress flat inside."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="eco-masthead">
       <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
@@ -112,35 +108,74 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><a class="btn btn--sec" style="min-height:38px;font-size:.85rem" href="/willitfit/?space=boot&amp;preset=bed160">Custom dimensions calculator →</a></div>
+    <div class="eco-context"><a href="/willitfit/will-my-bed-fit-through-the-door/">Will the bed or mattress fit through your doorway? →</a></div>
 
+    <main id="main">
+    <p class="eyebrow">Bedroom cargo fit checker</p>
     <h1>Will a Twin, Full, Queen, or King mattress fit in my car?</h1>
-    <p class="sub">Pick your mattress size and construction below for an instant cargo-bay verdict across 9 common cars with rear seats folded. Moving a bed indoors too? Check the <a href="/willitfit/will-my-bed-fit-through-the-door/" style="color:inherit;font-weight:600">bed-through-doorway checker</a>.</p>
+    <p class="sub">Pick your mattress size and packaging below for an instant cargo-bay verdict across 10 popular cars with rear seats folded. Moving a bed indoors too? Check the <a href="/willitfit/will-my-bed-fit-through-the-door/">bed-through-doorway checker</a>.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="mattress" data-default-name="US Queen Rolled Mattress-in-a-Box" data-default-w="112" data-default-d="46" data-default-h="46" data-default-car="modely" data-default-seats="down" data-utm-medium="mattress_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Mattresses"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="mattress" data-default-name="US Queen Mattress" data-default-w="112" data-default-d="46" data-default-h="46" data-default-car="modely" data-default-seats="down" data-utm-medium="mattress_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
-    <div class="panel">
-      <strong>1. Pick mattress size (US &amp; EU):</strong>
-      <div class="chips" id="sizes"></div>
+    <section class="panel" data-matrix="item-in-car" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">1. Pick mattress size (US &amp; EU)</h2>
+      <div class="chips" data-variants></div>
       <div class="mode-row">
-        <strong style="font-size:.88rem">2. Mattress type:</strong>
-        <div class="seg" role="group" aria-label="Mattress type">
-          <button type="button" data-kind="boxed" aria-pressed="true">Rolled in a box</button>
-          <button type="button" data-kind="foam" aria-pressed="false">All-foam (slight curve)</button>
-          <button type="button" data-kind="spring" aria-pressed="false">Innerspring / hybrid (rigid)</button>
+        <div>
+          <strong style="font-size:.88rem;margin-right:8px">2. Packaging state:</strong>
+          <div class="seg" role="group" aria-label="2. Packaging state:">
+            <button type="button" data-mode-opt="boxed" aria-pressed="true">Rolled in a Box</button><button type="button" data-mode-opt="unrolled" aria-pressed="false">Unrolled Rigid Mattress</button>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="Units">
+          <button type="button" data-unit-opt="cm" aria-pressed="true">cm</button>
+          <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div id="m-dim" style="font-size:.9rem;color:var(--muted);margin-bottom:14px"></div>
-      <table>
-        <thead><tr><th>Car (rear seats folded)</th><th>Typical cargo (L × W × H)</th><th>Verdict</th><th>Action</th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Transport tip:</strong> Never fold an innerspring or hybrid mattress sharply — bent coils do not recover. All-foam mattresses tolerate a gentle U-curve for a short drive if secured, while a rolled mattress-in-a-box fits easily in almost any car boot.</p>
-      <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dmattress_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR</a>
-        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=bed160">Open full boot &amp; doorway calculator</a>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">US Queen (152×203): 112 × 46 × 46 cm — Boxed carton ~112×46×46 cm; unrolled 203×152×26 cm</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-car-col>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
+          <tbody data-matrix-rows>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>129.5 × 97.4 × 74 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+17.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>145 × 101 × 77.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+31.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+28.6 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>168 × 105 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+36.8 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>169 × 100.5 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+36.8 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+32.7 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+40.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>186 × 100.5 × 83 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+37 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>193.5 × 95 × 69 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+23 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright, turned sideways (+64 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          </tbody>
+        </table>
       </div>
-    </div>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <div class="notice"><strong>Transport tip:</strong> Never fold an innerspring or hybrid mattress sharply — bent coils do not recover. A rolled mattress-in-a-box fits easily in almost any car boot with seats folded; unrolled Queen and King mattresses exceed passenger-car interior widths and need a van or roof rack.</div>
+      <div class="ctas">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dmattress_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
+        <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=mattress">Open full custom calculator</a>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Mattress transport questions</h2>
+      <h3>Will a rolled Queen mattress-in-a-box fit in a hatchback or SUV?</h3>
+      <p>Yes. A typical rolled US Queen or EU 160×200 mattress-in-a-box carton (about 112 × 46 × 46 cm) fits comfortably with rear seats folded in every car in the table, from a 2020 Renault Clio (129.5 cm floor, +17.5 cm margin) to a 2021 Tesla Model Y (193.5 cm floor).</p>
+      <h3>Can you fit an unrolled Queen mattress inside an SUV?</h3>
+      <p>No as a rigid flat panel: an unrolled US Queen (152 × 203 cm) is wider than any passenger SUV wheel-arch width (95–109.6 cm) and longer than standard folded floors. Only rolled boxes or vans carry a Queen mattress flat inside.</p>
+    </section>
+
+    <section class="related-section" aria-labelledby="related-title">
+      <h2 id="related-title">Related fit guides</h2>
+      <ul class="related-grid">
+        <li><a href="/willitfit/will-my-bed-fit-through-the-door/">Bed &amp; Mattress Through Door</a></li>
+        <li><a href="/willitfit/will-my-mattress-fit-up-the-stairs/">Mattress Up the Stairs</a></li>
+        <li><a href="/willitfit/sofa-in-car/">Sofa in Car</a></li>
+        <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">What Fits in a Tesla Model Y?</a></li>
+      </ul>
+    </section>
+    </main>
 
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
@@ -156,74 +191,9 @@
       </nav>
     </footer>
   </div>
-  <script>
-  (function () {
-    var MATTRESSES = [
-      { id: 'twin', label: 'US Twin / EU Single', w: 97, l: 190, h: 24, box: [108, 42, 42] },
-      { id: 'full', label: 'US Full / Double', w: 137, l: 190, h: 25, box: [110, 44, 44] },
-      { id: 'eu140', label: 'EU 140 × 190', w: 140, l: 190, h: 24, box: [110, 44, 44] },
-      { id: 'queen', label: 'US Queen', w: 152, l: 203, h: 26, box: [112, 46, 46] },
-      { id: 'eu160', label: 'EU 160 × 200', w: 160, l: 200, h: 26, box: [112, 46, 46] },
-      { id: 'king', label: 'US King / EU 180', w: 193, l: 203, h: 28, box: [115, 48, 48] }
-    ];
-    var CARS = [
-      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3 },
-      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5 },
-      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2 },
-      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7 },
-      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5 },
-      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3 },
-      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5 },
-      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1 }
-    ];
-    var selected = MATTRESSES[3];
-    var kind = 'boxed';
-
-    function render() {
-      var sizesEl = document.getElementById('sizes');
-      sizesEl.innerHTML = MATTRESSES.map(function (m) {
-        return '<button type="button" class="chip" data-id="' + m.id + '" aria-pressed="' + String(m.id === selected.id) + '">' + m.label + '</button>';
-      }).join('');
-      sizesEl.querySelectorAll('button').forEach(function (b) {
-        b.onclick = function () { selected = MATTRESSES.find(function (m) { return m.id === b.dataset.id; }); render(); };
-      });
-
-      if (kind === 'boxed') {
-        var b = selected.box;
-        document.getElementById('m-dim').textContent = 'Typical mattress-in-a-box carton: ' + b[0] + ' × ' + b[1] + ' × ' + b[2] + ' cm (' + Math.round(b[0]/2.54) + ' × ' + Math.round(b[1]/2.54) + ' × ' + Math.round(b[2]/2.54) + ' in)';
-      } else {
-        document.getElementById('m-dim').textContent = 'Unrolled mattress size: ' + selected.w + ' × ' + selected.l + ' × ' + selected.h + ' cm (' + Math.round(selected.w/2.54) + ' × ' + Math.round(selected.l/2.54) + ' × ' + Math.round(selected.h/2.54) + ' in)';
-      }
-
-      document.getElementById('rows').innerHTML = CARS.map(function (c) {
-        var badge;
-        if (kind === 'boxed') {
-          var b = selected.box;
-          var fitsBox = b[0] <= c.l && b[1] <= Math.min(c.w, c.ow) && b[2] <= Math.min(c.h, c.oh);
-          badge = fitsBox ? '<span class="pill pill--ok">Likely fits in box</span>' : '<span class="pill pill--no">Exceeds measured bay</span>';
-        } else {
-          var flatOk = selected.w <= Math.min(c.w, c.ow) && selected.l <= c.l;
-          badge = flatOk ? '<span class="pill pill--ok">Likely fits flat inside</span>'
-                : (kind === 'foam' && selected.w <= Math.min(c.w, c.ow) + 45 && selected.l <= c.l && c.h >= 74)
-                ? '<span class="pill pill--warn">Tight, measure first · curved U-fold (foam only)</span>'
-                : '<span class="pill pill--no">Exceeds bay — needs van / roof rack</span>';
-        }
-        return '<tr><td><strong>' + c.name + '</strong></td><td>' + c.l + ' × ' + c.w + ' × ' + c.h + ' cm</td><td>' + badge + '</td><td><a href="/willitfit/?space=boot&amp;preset=bed160&amp;car=' + c.id + '">Adjust</a></td></tr>';
-      }).join('');
-    }
-
-    document.querySelectorAll('[data-kind]').forEach(function (btn) {
-      btn.onclick = function () {
-        kind = btn.dataset.kind;
-        document.querySelectorAll('[data-kind]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === btn)); });
-        render();
-      };
-    });
-    render();
-  })();
-  </script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"boxed","variants":[{"id":"queen","label":"US Queen (152×203)","w":112,"d":46,"h":46,"boxed":{"w":112,"d":46,"h":46},"unrolled":{"w":203,"d":152,"h":26},"preset":"mattress","note":"Boxed carton ~112×46×46 cm; unrolled 203×152×26 cm"},{"id":"twin","label":"US Twin / EU Single (97×190)","w":108,"d":42,"h":42,"boxed":{"w":108,"d":42,"h":42},"unrolled":{"w":190,"d":97,"h":24},"preset":"mattress","note":"Boxed ~108×42×42 cm; unrolled 190×97×24 cm"},{"id":"full","label":"US Full / Double (137×190)","w":110,"d":44,"h":44,"boxed":{"w":110,"d":44,"h":44},"unrolled":{"w":190,"d":137,"h":25},"preset":"mattress","note":"Boxed ~110×44×44 cm; unrolled 190×137×25 cm"},{"id":"eu140","label":"EU 140 × 190","w":110,"d":44,"h":44,"boxed":{"w":110,"d":44,"h":44},"unrolled":{"w":190,"d":140,"h":24},"preset":"mattress","note":"Boxed ~110×44×44 cm; unrolled 190×140×24 cm"},{"id":"eu160","label":"EU 160 × 200","w":112,"d":46,"h":46,"boxed":{"w":112,"d":46,"h":46},"unrolled":{"w":200,"d":160,"h":26},"preset":"mattress","note":"Boxed ~112×46×46 cm; unrolled 200×160×26 cm"},{"id":"king","label":"US King / EU 180 (193×203)","w":115,"d":48,"h":48,"boxed":{"w":115,"d":48,"h":48},"unrolled":{"w":203,"d":193,"h":28},"preset":"mattress","note":"Boxed ~115×48×48 cm; unrolled 203×193×28 cm"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
+  <script src="/willitfit/fit-matrix.js" defer></script>
 </body>
 </html>

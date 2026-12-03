@@ -7,85 +7,86 @@
   var CM_PER_IN = 2.54;
 
   // 10 reference vehicles used in item-in-car comparison tables.
+  // Aligned with the Will It Fit app catalog (RiDC measured trims).
   // ow: tailgate opening width, oh: vertical opening height,
   // lUp: floor length seats up, lDown: floor length seats folded,
   // w: narrowest floor width (between wheel arches), h: conservative clear height (= oh).
   var CARS = [
-    { id: 'clio',   name: 'Renault Clio (2024 TCe 90)',  source: 'RiDC',        ow: 99.5,  oh: 74.3,  lUp: 64.5,  lDown: 133,   w: 100.5, h: 74.3 },
-    { id: 'golf',   name: 'VW Golf (2024 1.5 TSI)',      source: 'RiDC',        ow: 103.5, oh: 77.5,  lUp: 75.5,  lDown: 147.5, w: 101,   h: 77.5 },
-    { id: 'civic',  name: 'Honda Civic (2022 Hybrid)',   source: 'RiDC',        ow: 95.6,  oh: 74.6,  lUp: 92,    lDown: 180,   w: 87,    h: 74.6 },
-    { id: 'p3008',  name: 'Peugeot 3008 (2025 Hybrid)',  source: 'RiDC',        ow: 102.1, oh: 78.2,  lUp: 98.5,  lDown: 167,   w: 100.7, h: 78.2 },
-    { id: 'tiguan', name: 'VW Tiguan (2024 eTSI)',       source: 'RiDC',        ow: 109.3, oh: 74,    lUp: 87.5,  lDown: 172,   w: 100.5, h: 74 },
-    { id: 'x3',     name: 'BMW X3 (2022 xDrive)',        source: 'RiDC',        ow: 112,   oh: 78.7,  lUp: 95.2,  lDown: 177.5, w: 109.6, h: 78.7 },
-    { id: 'rav4',   name: 'Toyota RAV4 (2024 Hybrid)',   source: 'RiDC',        ow: 104,   oh: 86.5,  lUp: 101,   lDown: 180.5, w: 100,   h: 86.5 },
-    { id: 'crv',    name: 'Honda CR-V (2025 e:PHEV)',    source: 'RiDC',        ow: 111.3, oh: 82.3,  lUp: 88,    lDown: 186,   w: 100.5, h: 82.3 },
-    { id: 'modely', name: 'Tesla Model Y (2021/2026)',   source: 'ADAC / RiDC', ow: 88,    oh: 64.5,  lUp: 111,   lDown: 193.5, w: 95,    h: 64.5 },
-    { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)',  source: 'RiDC',        ow: 119.6, oh: 111.1, lUp: 102,   lDown: 176,   w: 119.4, h: 111.1 }
+    { id: 'clio',   name: 'Renault Clio (2020 TCe)',         source: 'RiDC', ow: 101.2, oh: 74,    lUp: 64.5,  lDown: 129.5, w: 97.4,  h: 74 },
+    { id: 'golf',   name: 'VW Golf (2020 1.5 eTSI)',         source: 'RiDC', ow: 103.5, oh: 77.5,  lUp: 75.5,  lDown: 145,   w: 101,   h: 77.5 },
+    { id: 'civic',  name: 'Honda Civic (2022 Hybrid)',       source: 'RiDC', ow: 95.6,  oh: 74.6,  lUp: 92,    lDown: 180,   w: 87,    h: 74.6 },
+    { id: 'p3008',  name: 'Peugeot 3008 (2021 1.5)',         source: 'RiDC', ow: 105,   oh: 82.8,  lUp: 92.5,  lDown: 168,   w: 105,   h: 82.8 },
+    { id: 'tiguan', name: 'VW Tiguan (2021 2.0 TDI)',        source: 'RiDC', ow: 115,   oh: 82.8,  lUp: 90.5,  lDown: 169,   w: 100.5, h: 82.8 },
+    { id: 'x3',     name: 'BMW X3 (2022 xDrive)',            source: 'RiDC', ow: 112,   oh: 78.7,  lUp: 95.2,  lDown: 177.5, w: 109.6, h: 78.7 },
+    { id: 'rav4',   name: 'Toyota RAV4 (2019)',              source: 'RiDC', ow: 104,   oh: 86.5,  lUp: 101,   lDown: 180.5, w: 100,   h: 86.5 },
+    { id: 'crv',    name: 'Honda CR-V (2024 e:HEV Advance)', source: 'RiDC', ow: 111.3, oh: 83,    lUp: 88,    lDown: 186,   w: 100.5, h: 83 },
+    { id: 'modely', name: 'Tesla Model Y (2021 AWD)',        source: 'RiDC', ow: 100.5, oh: 69,    lUp: 111,   lDown: 193.5, w: 95,    h: 69 },
+    { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)',      source: 'RiDC', ow: 119.6, oh: 111.1, lUp: 102,   lDown: 176,   w: 119.4, h: 111.1 }
   ];
 
-  // Dedicated car landing page reference specs with explicit trim, year, and source attribution.
+  // Dedicated car landing page reference specs — aligned 1:1 with the Will It Fit app catalog.
   var CAR_DETAILS = {
     modely: {
       name: 'Tesla Model Y',
-      trim: '2021 Long Range AWD floor (RiDC) & 2026 RWD minimum opening (ADAC)',
-      source: 'ADAC / RiDC',
-      sourceNote: 'Floor length & narrowest width between wheel arches (95 cm) from RiDC (2021 AWD); conservative clear tailgate opening (88 × 64.5 cm) from ADAC 2026 RWD compilation (RiDC 2021 bottom opening: 100.5 × 69 cm).',
-      ow: 88, oh: 64.5, lUp: 111, lDown: 193.5, w: 95, h: 64.5
+      trim: '2021 Maximum Range AWD',
+      source: 'RiDC',
+      sourceNote: 'Measured on 2021 Tesla Model Y Maximum Range AWD (RiDC): tailgate opening 100.5 × 69 cm, narrowest floor width between wheel arches 95 cm, floor length 111 cm (seats up) to 193.5 cm (seats folded).',
+      ow: 100.5, oh: 69, lUp: 111, lDown: 193.5, w: 95, h: 69
     },
     golf: {
       name: 'VW Golf',
-      trim: '2024 1.5 TSI Life 5dr Hatchback',
+      trim: '2020 1.5 eTSI 5dr Hatchback',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 VW Golf 1.5 TSI 5dr Hatch (RiDC): bottom opening width 103.5 cm, vertical opening height 77.5 cm, narrowest wheel-arch width 101 cm. Upper/parcel-shelf openings on Mk8 hatches can be narrower depending on load height.',
-      ow: 103.5, oh: 77.5, lUp: 75.5, lDown: 147.5, w: 101, h: 77.5
+      sourceNote: 'Measured on 2020 VW Golf 1.5 eTSI 5dr Hatchback (RiDC): tailgate opening 103.5 × 77.5 cm, narrowest wheel-arch width 101 cm, floor length 75.5 cm (seats up) to 145 cm (seats folded).',
+      ow: 103.5, oh: 77.5, lUp: 75.5, lDown: 145, w: 101, h: 77.5
     },
     rav4: {
       name: 'Toyota RAV4',
-      trim: '2024 2.5 Hybrid 5dr',
+      trim: '2019 5dr SUV',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 Toyota RAV4 2.5 Hybrid (RiDC): bottom opening 104 × 86.5 cm, narrowest floor width 100 cm. Note: Plug-in Hybrid (2021) trims have a lower 77.6 cm opening height.',
+      sourceNote: 'Measured on 2019 Toyota RAV4 5dr (RiDC): tailgate opening 104 × 86.5 cm, narrowest floor width 100 cm, floor length 101 cm (seats up) to 180.5 cm (seats folded).',
       ow: 104, oh: 86.5, lUp: 101, lDown: 180.5, w: 100, h: 86.5
     },
     crv: {
       name: 'Honda CR-V',
-      trim: '2025 2.0 i-MMD e:PHEV 5dr',
+      trim: '2024 e:HEV Advance 5dr',
       source: 'RiDC',
-      sourceNote: 'Measured on 2025 Honda CR-V e:PHEV (RiDC): bottom opening 111.3 × 82.3 cm, narrowest wheel-arch width 100.5 cm. Hybrid/petrol trims and sliding rear bench positions vary.',
-      ow: 111.3, oh: 82.3, lUp: 88, lDown: 186, w: 100.5, h: 82.3
+      sourceNote: 'Measured on 2024 Honda CR-V e:HEV Advance (RiDC): tailgate opening 111.3 × 83 cm, narrowest wheel-arch width 100.5 cm, floor length 88 cm (seats up) to 186 cm (seats folded).',
+      ow: 111.3, oh: 83, lUp: 88, lDown: 186, w: 100.5, h: 83
     },
     p3008: {
       name: 'Peugeot 3008',
-      trim: '2025 1.2 Hybrid 136 5dr',
+      trim: '2021 1.5 5dr SUV',
       source: 'RiDC',
-      sourceNote: 'Measured on 2025 Peugeot 3008 1.2 Hybrid (RiDC): bottom opening 102.1 × 78.2 cm, narrowest wheel-arch width 100.7 cm. Previous-gen (2020) trims measure slightly wider at 105 cm floor width.',
-      ow: 102.1, oh: 78.2, lUp: 98.5, lDown: 167, w: 100.7, h: 78.2
+      sourceNote: 'Measured on 2021 Peugeot 3008 1.5 5dr (RiDC): tailgate opening 105 × 82.8 cm, narrowest floor width 105 cm, floor length 92.5 cm (seats up) to 168 cm (seats folded).',
+      ow: 105, oh: 82.8, lUp: 92.5, lDown: 168, w: 105, h: 82.8
     },
     clio: {
       name: 'Renault Clio',
-      trim: '2024 TCe 90 Techno 5dr Hatchback',
+      trim: '2020 TCe 5dr Hatchback',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 Renault Clio TCe 90 5dr (RiDC): bottom opening 99.5 × 74.3 cm, narrowest wheel-arch width 100.5 cm, with a 24.3 cm boot sill drop to floor.',
-      ow: 99.5, oh: 74.3, lUp: 64.5, lDown: 133, w: 100.5, h: 74.3
+      sourceNote: 'Measured on 2020 Renault Clio TCe 5dr (RiDC): tailgate opening 101.2 × 74 cm, narrowest floor width 97.4 cm, floor length 64.5 cm (seats up) to 129.5 cm (seats folded).',
+      ow: 101.2, oh: 74, lUp: 64.5, lDown: 129.5, w: 97.4, h: 74
     },
     duster: {
       name: 'Dacia Duster',
       trim: '2024 Hybrid 140 5dr',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 Dacia Duster Hybrid 140 (RiDC): bottom opening 98.2 × 84.5 cm, narrowest floor width 99.5 cm. Non-hybrid 4×2/4×4 trims differ slightly in boot floor height.',
+      sourceNote: 'Measured on 2024 Dacia Duster Hybrid 140 (RiDC): tailgate opening 98.2 × 84.5 cm, narrowest floor width 99.5 cm, floor length 93 cm (seats up) to 162 cm (seats folded).',
       ow: 98.2, oh: 84.5, lUp: 93, lDown: 162, w: 99.5, h: 84.5
     },
     tiguan: {
       name: 'VW Tiguan',
-      trim: '2024 1.5 eTSI Elegance 5dr',
+      trim: '2021 2.0 TDI 5dr SUV',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 VW Tiguan 1.5 eTSI (RiDC): bottom opening 109.3 × 74 cm, narrowest floor width 100.5 cm. Sliding rear bench and dual-height floor trims vary.',
-      ow: 109.3, oh: 74, lUp: 87.5, lDown: 172, w: 100.5, h: 74
+      sourceNote: 'Measured on 2021 VW Tiguan 2.0 TDI 5dr (RiDC): tailgate opening 115 × 82.8 cm, narrowest floor width 100.5 cm, floor length 90.5 cm (seats up) to 169 cm (seats folded).',
+      ow: 115, oh: 82.8, lUp: 90.5, lDown: 169, w: 100.5, h: 82.8
     },
     model3: {
       name: 'Tesla Model 3',
-      trim: '2024 Refresh (Highland) Saloon',
+      trim: '2024 Saloon',
       source: 'RiDC',
-      sourceNote: 'Measured on 2024 Tesla Model 3 (RiDC): bottom opening 99.5 × 51.5 cm, narrowest floor width 94.5 cm. Saloon pass-through aperture height (~46–51.5 cm) is the primary gate.',
+      sourceNote: 'Measured on 2024 Tesla Model 3 (RiDC): boot opening 99.5 × 51.5 cm, narrowest floor width 94.5 cm, floor length 106.5 cm (seats up) to 186.5 cm (seats folded).',
       ow: 99.5, oh: 51.5, lUp: 106.5, lDown: 186.5, w: 94.5, h: 51.5
     }
   };
@@ -114,12 +115,12 @@
   ];
 
   var CARRIES = [
-    { id: 'UPRIGHT',              label: 'Upright',          upright: true,  across: 'w', up: 'h', along: 'd' },
-    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright turned',   upright: true,  across: 'd', up: 'h', along: 'w' },
-    { id: 'ON_ITS_SIDE',          label: 'On its side',      upright: false, across: 'h', up: 'w', along: 'd' },
-    { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'On side, length',  upright: false, across: 'd', up: 'w', along: 'h' },
-    { id: 'ON_ITS_BACK',          label: 'Flat on back',     upright: false, across: 'w', up: 'd', along: 'h' },
-    { id: 'ON_ITS_BACK_SIDEWAYS', label: 'Flat, lengthwise', upright: false, across: 'h', up: 'd', along: 'w' }
+    { id: 'UPRIGHT',              label: 'Upright',                  upright: true,  across: 'w', up: 'h', along: 'd' },
+    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright, turned sideways', upright: true,  across: 'd', up: 'h', along: 'w' },
+    { id: 'ON_ITS_SIDE',          label: 'On its side',              upright: false, across: 'h', up: 'w', along: 'd' },
+    { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'On its side, lengthwise',  upright: false, across: 'd', up: 'w', along: 'h' },
+    { id: 'ON_ITS_BACK',          label: 'Flat on its back',         upright: false, across: 'w', up: 'd', along: 'h' },
+    { id: 'ON_ITS_BACK_SIDEWAYS', label: 'Flat, lengthwise',         upright: false, across: 'h', up: 'd', along: 'w' }
   ];
 
   function fmtNumCm(cm) {
@@ -300,6 +301,10 @@
       var activeDims = selected[mode] || selected;
       var seatsDown = mode !== 'seatsUp';
       var allowFlat = mode !== 'upright';
+      var carColEl = root.querySelector('[data-car-col]');
+      if (carColEl) {
+        carColEl.textContent = seatsDown ? 'Car (rear seats folded)' : 'Car (rear seats up)';
+      }
       if (dimEl) {
         dimEl.textContent = selected.label + ': ' + fmtItemDims(activeDims, unit) + (selected.note ? ' — ' + selected.note : '');
       }

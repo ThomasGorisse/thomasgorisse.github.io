@@ -52,17 +52,20 @@
     .viewer-poster {
       position: absolute;
       inset: 0;
-      z-index: 1;
+      z-index: 3;
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center 22%;
       pointer-events: none;
     }
+    html.is-webgl-ready .viewer-poster {
+      display: none;
+    }
     #status {
       position: absolute;
       inset: auto var(--space-16) var(--space-16);
-      z-index: 3;
+      z-index: 4;
       text-align: center;
       pointer-events: none;
       font: var(--web-small);
@@ -70,7 +73,7 @@
     }
     .viewer-load-btn {
       position: relative;
-      z-index: 3;
+      z-index: 4;
       display: flex;
       flex-direction: column;
       align-items: center;

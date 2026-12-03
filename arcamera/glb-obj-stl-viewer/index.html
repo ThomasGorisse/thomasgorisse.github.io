@@ -111,11 +111,15 @@
     .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:.78rem; font-weight:700; background:var(--card); color:var(--muted); border:1px solid var(--outline); }
     .ctas { display:grid; gap:10px; }
     .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 18px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); text-align:center; font-size:.94rem; }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
-    .thresholds { display:grid; gap:10px; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); margin-top:10px; }
-    .tcard { border-radius:14px; padding:12px; }
-    .tcard b { display:block; font-size:.9rem; margin-bottom:3px; }
-    .tcard p { margin:0; font-size:.84rem; }
+    .btn--sec { background:transparent; color:var(--text); border:1px solid var(--outline); }
+    .btn--sec:hover { border-color:var(--text); background:color-mix(in srgb, var(--text) 6%, transparent); }
+    .thresholds { display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); margin-top:12px; }
+    .tcard { border-radius:var(--radius-media); padding:14px; background:var(--surface-raised); border:1px solid var(--hairline); color:var(--text); }
+    .tcard b { display:block; font-size:.9rem; margin-bottom:4px; }
+    .tcard--ok b { color:var(--ok); }
+    .tcard--warn b { color:var(--warn); }
+    .tcard--bad b { color:var(--bad); }
+    .tcard p { margin:0; font-size:.84rem; color:var(--text-dim); }
     details { border-top:1px solid var(--outline); padding:10px 0; }
     details:first-of-type { border-top:0; }
     summary { font-weight:700; cursor:pointer; }
@@ -209,9 +213,9 @@
         </div>
 
         <div class="dims">
-          <div class="kpi"><small>Width (X)</small><b id="dim-x">740 mm</b><span class="sub-val" id="dim-x-alt">74.0 cm · 29.1 in</span></div>
-          <div class="kpi"><small>Height (Y)</small><b id="dim-y">820 mm</b><span class="sub-val" id="dim-y-alt">82.0 cm · 32.3 in</span></div>
-          <div class="kpi"><small>Depth (Z)</small><b id="dim-z">680 mm</b><span class="sub-val" id="dim-z-alt">68.0 cm · 26.8 in</span></div>
+          <div class="kpi"><small>Width (X)</small><b id="dim-x">0.74 m</b><span class="sub-val" id="dim-x-alt">740 mm · 29.1 in</span></div>
+          <div class="kpi"><small>Height (Y)</small><b id="dim-y">0.82 m</b><span class="sub-val" id="dim-y-alt">820 mm · 32.3 in</span></div>
+          <div class="kpi"><small>Depth (Z)</small><b id="dim-z">0.68 m</b><span class="sub-val" id="dim-z-alt">680 mm · 26.8 in</span></div>
         </div>
 
         <div class="meta-tags" id="meta-tags">
@@ -230,16 +234,16 @@
     <div class="panel">
       <h2>Recommended limits for mobile AR</h2>
       <div class="thresholds">
-        <div class="tcard verdict-box--ok">
-          <b>Green · &lt; 50,000 tris &amp; &lt; 15 MB</b>
+        <div class="tcard tcard--ok">
+          <b>Smooth · &lt; 50,000 tris &amp; &lt; 15 MB</b>
           <p>Smooth 60 fps on Android &amp; iOS AR. Fast load times, crisp real-time lighting, and low thermal load on mid-range phones.</p>
         </div>
-        <div class="tcard verdict-box--warn">
-          <b>Amber · 50k–150k tris (or 15–30 MB)</b>
+        <div class="tcard tcard--warn">
+          <b>Caution · 50k–150k tris (or 15–30 MB)</b>
           <p>Decimate for older phones. Runs well on recent flagships, but reducing polycount or resizing 4K textures to 2K improves stability.</p>
         </div>
-        <div class="tcard verdict-box--bad">
-          <b>Red · &gt; 150,000 tris (or &gt; 30 MB)</b>
+        <div class="tcard tcard--bad">
+          <b>Heavy · &gt; 150,000 tris (or &gt; 30 MB)</b>
           <p>Too heavy for mobile AR — optimize mesh first. Use Blender Decimate modifier, bake normal maps, or export compressed GLB.</p>
         </div>
       </div>
@@ -318,7 +322,7 @@
       addBoxEdges(edges, 0.32, 0.19, 0.29, 0.05, 0.38, 0.05);
       return {
         name: 'AR-Ready Lounge Chair (sample.glb)',
-        format: 'GLB (binary glTF 2.0)',
+        format: 'GLB (binary glTF)',
         defaultUnit: 'm',
         rawMin: [-0.37, 0, -0.34],
         rawMax: [0.37, 0.82, 0.34],
@@ -603,7 +607,7 @@
 
       return {
         name: name,
-        format: 'GLB (binary glTF 2.0)',
+        format: 'GLB (binary glTF)',
         defaultUnit: 'm',
         rawMin: min,
         rawMax: max,
@@ -621,14 +625,21 @@
       return v * 1000;
     }
 
-    function fmtMm(mm) {
+    function fmtPrimary(mm) {
+      if (fileUnit === 'm') return (mm / 1000).toFixed(2) + ' m';
+      if (fileUnit === 'cm') return (mm / 10).toFixed(mm < 100 ? 1 : 0) + ' cm';
+      if (fileUnit === 'in') return (mm / 25.4).toFixed(1) + ' in';
       return mm < 10 ? mm.toFixed(1) + ' mm' : Math.round(mm).toLocaleString() + ' mm';
     }
 
     function fmtAlt(mm) {
-      var cm = (mm / 10).toFixed(mm < 100 ? 1 : 0);
-      var inch = (mm / 25.4).toFixed(1);
-      return cm + ' cm · ' + inch + ' in';
+      var mmStr = mm < 10 ? mm.toFixed(1) + ' mm' : Math.round(mm).toLocaleString() + ' mm';
+      var cmStr = (mm / 10).toFixed(mm < 100 ? 1 : 0) + ' cm';
+      var inStr = (mm / 25.4).toFixed(1) + ' in';
+      if (fileUnit === 'm') return mmStr + ' · ' + inStr;
+      if (fileUnit === 'cm') return mmStr + ' · ' + inStr;
+      if (fileUnit === 'in') return mmStr + ' · ' + cmStr;
+      return cmStr + ' · ' + inStr;
     }
 
     function updateUI() {
@@ -642,9 +653,9 @@
       var dy = Math.abs(toMm(current.rawMax[1] - current.rawMin[1]));
       var dz = Math.abs(toMm(current.rawMax[2] - current.rawMin[2]));
 
-      document.getElementById('dim-x').textContent = fmtMm(dx);
-      document.getElementById('dim-y').textContent = fmtMm(dy);
-      document.getElementById('dim-z').textContent = fmtMm(dz);
+      document.getElementById('dim-x').textContent = fmtPrimary(dx);
+      document.getElementById('dim-y').textContent = fmtPrimary(dy);
+      document.getElementById('dim-z').textContent = fmtPrimary(dz);
       document.getElementById('dim-x-alt').textContent = fmtAlt(dx);
       document.getElementById('dim-y-alt').textContent = fmtAlt(dy);
       document.getElementById('dim-z-alt').textContent = fmtAlt(dz);

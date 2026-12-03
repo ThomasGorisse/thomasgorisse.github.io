@@ -112,11 +112,14 @@
       color: var(--on-primary);
     }
     .btn--secondary {
-      background: var(--surface-raised);
+      background: transparent;
       color: var(--text);
-      border: 1px solid var(--hairline);
+      border: 1px solid var(--outline);
     }
-    .btn--secondary:hover { border-color: var(--outline); }
+    .btn--secondary:hover {
+      border-color: var(--text);
+      background: color-mix(in srgb, var(--text) 6%, transparent);
+    }
 
     /* Showcase card */
     .ar-showcase {
@@ -128,29 +131,21 @@
     }
     .ar-showcase-video {
       position: relative;
-      border-radius: var(--radius-card);
+      border-radius: var(--radius-sheet);
       overflow: hidden;
       background: var(--stage);
       border: 1px solid var(--hairline);
-      aspect-ratio: 9 / 15.5;
-      max-height: 390px;
-      max-width: 232px;
+      aspect-ratio: 9 / 18;
+      max-height: 440px;
+      max-width: 220px;
       margin: 0 auto;
       width: 100%;
     }
-    .ar-showcase-video video {
+    .ar-showcase-video img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-    }
-    .demo-badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      padding: 4px 10px;
-      border-radius: var(--radius-full);
-      font: 600 0.75rem/1 var(--font-web);
     }
     .ar-showcase-kicker {
       display: inline-block;
@@ -425,16 +420,15 @@
       </div>
     </section>
 
-    <!-- ANDROID REAL 3D FILAMENT + AR TAPE MEASURE SHOWCASE -->
+    <!-- ANDROID REAL 3D + AR ROOM & TAPE MEASURE SHOWCASE -->
     <section class="panel ar-showcase">
       <div class="ar-showcase-video">
-        <video src="/willitfit/willitfit-3d-demo.mp4" poster="/willitfit/og-willitfit.png" data-eco-autoplay muted loop playsinline></video>
-        <div class="demo-badge">Real 3D Filament · On-Device</div>
+        <img src="/willitfit/img/2-bed.jpg" width="720" height="1440" decoding="sync" alt="Will It Fit Android app placing a 170 × 215 × 95 cm Bed 160 at true 1:1 scale in a bedroom">
       </div>
       <div>
-        <span class="ar-showcase-kicker">Live 3D Simulation + AR Tape Measure</span>
-        <h2>Watch it tilt, turn &amp; clear your real doorway in AR</h2>
-        <p>Built on open-source <strong>SceneView</strong> and Google Filament: measure any real door, hallway, lift, or car boot with your phone camera offline, rotate the 3D scene around your furniture, and get an instant YES / NO verdict before you carry it.</p>
+        <span class="ar-showcase-kicker">Android &amp; iOS · Offline AR Room Placement</span>
+        <h2>See your furniture at true 1:1 scale in your room</h2>
+        <p>Measure any real doorway, hallway, lift, or car boot with your phone camera offline, place your furniture at real scale in your room, and check clearance before you carry it.</p>
         <div class="ctas">
           <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero%26utm_medium%3Dvideo_demo%26utm_campaign%3Dreal_3d">Get Will It Fit on Google Play</a>
           <a class="btn btn--secondary" href="#calculator">Open Hallway Turn &amp; Elevator Calculator ↓</a>
@@ -625,13 +619,13 @@
       { id: 'bike', name: 'Bike', w: 178, d: 60, h: 105 }
     ];
     var CARS = [
-      { id: 'golf', name: 'VW Golf 2024 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 147.5, w: 101, h: 77.5 },
-      { id: 'clio', name: 'Renault Clio 2024 (seats down, RiDC)', ow: 99.5, oh: 74.3, l: 133, w: 100.5, h: 74.3 },
+      { id: 'golf', name: 'VW Golf 2020 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 145, w: 101, h: 77.5 },
+      { id: 'clio', name: 'Renault Clio 2020 (seats down, RiDC)', ow: 101.2, oh: 74, l: 129.5, w: 97.4, h: 74 },
       { id: 'civic', name: 'Honda Civic 2022 (RiDC)', ow: 95.6, oh: 74.6, l: 180, w: 87, h: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 2025 (RiDC)', ow: 102.1, oh: 78.2, l: 167, w: 100.7, h: 78.2 },
-      { id: 'rav4', name: 'Toyota RAV4 2024 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
-      { id: 'crv', name: 'Honda CR-V 2025 (RiDC)', ow: 111.3, oh: 82.3, l: 186, w: 100.5, h: 82.3 },
-      { id: 'modely', name: 'Tesla Model Y (ADAC/RiDC)', ow: 88, oh: 64.5, l: 193.5, w: 95, h: 64.5 },
+      { id: 'p3008', name: 'Peugeot 3008 2021 (RiDC)', ow: 105, oh: 82.8, l: 168, w: 105, h: 82.8 },
+      { id: 'rav4', name: 'Toyota RAV4 2019 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
+      { id: 'crv', name: 'Honda CR-V 2024 (RiDC)', ow: 111.3, oh: 83, l: 186, w: 100.5, h: 83 },
+      { id: 'modely', name: 'Tesla Model Y 2021 (RiDC)', ow: 100.5, oh: 69, l: 193.5, w: 95, h: 69 },
       { id: 'x3', name: 'BMW X3 2022 (RiDC)', ow: 112, oh: 78.7, l: 177.5, w: 109.6, h: 78.7 },
       { id: 'kangoo', name: 'Renault Kangoo 2023 (RiDC)', ow: 119.6, oh: 111.1, l: 176, w: 119.4, h: 111.1 }
     ];
@@ -846,14 +840,36 @@
       if (state.space === 'door' || state.space === 'boot') {
         var fw = state.space === 'door' ? state.door.w : state.boot.ow;
         var fh = state.space === 'door' ? state.door.h : state.boot.oh;
-        var scale = Math.min(240 / Math.max(fw, v.across), 165 / Math.max(fh, v.up));
-        var rw = fw * scale, rh = fh * scale, ox = (360 - rw) / 2, oy = 185 - rh;
-        var ow = v.across * scale, oh = v.up * scale, bx = (360 - ow) / 2, by = 185 - oh;
+        var maxW = Math.max(fw, v.across);
+        var maxH = Math.max(fh, v.up);
+        var scaleX = Math.min(200 / maxW, 1.8);
+        var scaleY = Math.min(136 / maxH, 1.8);
+        var rw = fw * scaleX, rh = fh * scaleY, ox = (360 - rw) / 2, oy = 168 - rh;
+        var ow = v.across * scaleX, oh = v.up * scaleY, bx = (360 - ow) / 2, by = 168 - oh;
+        var openLbl = (state.space === 'door' ? 'Door ' : 'Opening ') + fmt(fw) + ' × ' + fmt(fh);
+        var itemLbl = 'Object ' + fmt(v.across) + ' × ' + fmt(v.up);
+        var overflowSvg = '';
+        if (!v.fits && v.across > fw) {
+          var ov = (ow - rw) / 2;
+          overflowSvg =
+            '<rect x="' + bx + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<rect x="' + (ox + rw) + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + col + '">Overlaps frame by ' + fmt(v.across - fw) + ' (' + itemLbl + ')</text>';
+        } else if (!v.fits && v.up > fh) {
+          overflowSvg =
+            '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + (oy - by) + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + col + '">Exceeds top by ' + fmt(v.up - fh) + ' (' + itemLbl + ')</text>';
+        } else {
+          overflowSvg =
+            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor" fill-opacity=".75">' + itemLbl + '</text>';
+        }
         if (cap) cap.textContent = state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object';
         svg.innerHTML =
-          '<line x1="20" y1="185" x2="340" y2="185" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
-          '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="3" stroke-dasharray="6 4"/>' +
-          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>';
+          '<text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor" fill-opacity=".75">' + openLbl + '</text>' +
+          '<line x1="20" y1="168" x2="340" y2="168" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
+          '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="2.5" stroke-dasharray="6 4"/>' +
+          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>' +
+          overflowSvg;
       } else if (state.space === 'hall') {
         var a = state.hall.w, b = state.hall.t;
         var sc = Math.min(110 / Math.max(a, b, 60), 0.75);

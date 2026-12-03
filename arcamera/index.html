@@ -157,12 +157,12 @@
       box-shadow: 0 14px 32px color-mix(in srgb, var(--primary) 36%, transparent);
     }
     .btn--secondary {
-      background: var(--surface);
+      background: transparent;
       color: var(--text);
-      border: 1px solid var(--line-strong);
+      border: 1px solid var(--outline);
     }
     .btn--secondary:hover {
-      background: var(--surface-2);
+      background: color-mix(in srgb, var(--text) 6%, transparent);
       border-color: var(--text);
       transform: translateY(-1px);
     }
@@ -1310,9 +1310,9 @@
     var MOODS = {
       'real-room': {
         label: 'Real Room',
-        hud: 'Real Room · 5400K ARCore HDR',
-        telemetry: 'Key 5400K · Room IBL 1.0× · Ground Shadow Soft',
-        caption: '<strong>Real Room:</strong> Matches your live ARCore Environmental HDR lighting so placed models blend naturally with your floor and room reflections.',
+        hud: 'Real Room · Natural Daylight',
+        telemetry: 'Neutral Room Light · Balanced Exposure · Soft Ground Shadow',
+        caption: '<strong>Real Room:</strong> Matches your real room lighting so placed models blend naturally with your floor and reflections.',
         accent: '#34D399',
         glowA: 'rgba(52, 211, 153, 0.22)',
         glowB: 'rgba(56, 189, 248, 0.18)',
@@ -1435,7 +1435,7 @@
       armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.46 },
       dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200, fakeFactor: 0.62 },
       table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.38 },
-      figurine: { name: 'Desk Figurine Print', w: 11, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30, fakeFactor: 2.15 }
+      figurine: { name: 'Desk Figurine Print', w: 12, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30, fakeFactor: 2.15 }
     };
     var rsPresetKey = 'armchair';
     var rsMode = 'real';
@@ -1532,7 +1532,7 @@
      * --------------------------------------------------------------------- */
     var fileUnit = 'mm';
     var bedMm = 220;
-    var current = { name: '', rawMin: [0,0,0], rawMax: [110,150,95], tris: 0, rawVol: 0, exactVol: false, edges: [] };
+    var current = { name: '', rawMin: [0,0,0], rawMax: [120,150,95], tris: 0, rawVol: 0, exactVol: false, edges: [] };
     var yaw = 0.65, pitch = 0.35, dragging = false, lx = 0, ly = 0;
 
     function signedTriVol(a, b, c) {
@@ -1551,10 +1551,16 @@
     }
 
     var SAMPLES = {
-      benchy: makeBoxSample('Desk figurine (sample)', 110, 150, 95, function (v, e) {
-        v.push([-35, 150, -30], [35, 150, -30], [35, 150, 30], [-35, 150, 30], [0, 180, 0]);
-        e.push([8,9],[9,10],[10,11],[11,8],[8,12],[9,12],[10,12],[11,12]);
-      }),
+      benchy: (function () {
+        var s = makeBoxSample('Desk figurine (sample)', 120, 150, 95, function (v, e) {
+          v.push([-35, 150, -30], [35, 150, -30], [35, 150, 30], [-35, 150, 30], [0, 180, 0]);
+          e.push([8,9],[9,10],[10,11],[11,8],[8,12],[9,12],[10,12],[11,12]);
+        });
+        s.tris = 4200;
+        s.rawVol = 185000;
+        s.exactVol = true;
+        return s;
+      })(),
       mini: makeBoxSample('Tabletop mini (sample)', 28, 38, 28),
       bracket: makeBoxSample('Wall bracket (sample)', 185, 62, 120),
       vase: makeBoxSample('Geometric planter (sample)', 160, 240, 160)
