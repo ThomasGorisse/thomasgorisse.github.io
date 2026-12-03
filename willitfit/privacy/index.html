@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,68 +8,67 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/privacy/" />
   <style>
-    :root {
-      --bg: #ffffff; --surface: #f6f8fc; --border: #e4e9f2;
-      --text: #1c2536; --text-2: #4a5670; --muted: #7b879e;
-      --accent: #2f6fe0; --accent-soft: #eaf1fd;
-      --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      --radius: 12px;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1120; --surface: #131c2e; --border: rgba(255,255,255,0.09);
-        --text: #e6ecf7; --text-2: #a9b6ce; --muted: #6f7d97;
-        --accent: #5c94f5; --accent-soft: rgba(92,148,245,0.12);
-      }
-    }
     * , *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: var(--sans); background: var(--bg); color: var(--text);
+      font-family: var(--font-web); background: var(--page); color: var(--text);
       line-height: 1.7; -webkit-font-smoothing: antialiased;
-      padding: 0 20px; overflow-x: hidden;
+      padding: 0 var(--gutter); overflow-x: clip;
     }
-    .wrap { max-width: 780px; margin: 0 auto; padding: 56px 0 80px; }
-    header.masthead { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 8px; }
-    .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-    h1 { font-size: clamp(28px, 5vw, 38px); font-weight: 800; line-height: 1.15; margin: 10px 0 6px; letter-spacing: -0.02em; }
-    .sub { color: var(--text-2); font-size: 16px; }
-    .updated { color: var(--muted); font-size: 14px; margin-top: 12px; }
-    h2 { font-size: 21px; font-weight: 700; margin: 40px 0 12px; letter-spacing: -0.01em; }
-    h3 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; color: var(--text); }
-    p { color: var(--text-2); margin: 12px 0; }
-    ul { margin: 12px 0 12px 4px; padding-left: 22px; color: var(--text-2); }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 0 var(--space-48); }
+    .policy-heading { margin-block: var(--space-24) var(--space-32); }
+    .eyebrow { font: var(--web-small); color: var(--text-dim); }
+    h1 { font-size: clamp(28px, 5vw, 38px); font-weight: 600; line-height: 1.15; margin: 10px 0 6px; letter-spacing: var(--web-display-tracking); }
+    .sub { color: var(--text-dim); font-size: 16px; }
+    .updated { color: var(--text-dim); font-size: 14px; margin-top: 12px; }
+    h2 { font-size: 21px; font-weight: 600; margin: 40px 0 12px; letter-spacing: var(--web-title-tracking); }
+    h3 { font-size: 16px; font-weight: 600; margin: 22px 0 6px; color: var(--text); }
+    p { color: var(--text-dim); margin: 12px 0; }
+    ul { margin: 12px 0 12px 4px; padding-left: 22px; color: var(--text-dim); }
     li { margin: 7px 0; }
-    strong { color: var(--text); font-weight: 650; }
-    a { color: var(--accent); text-decoration: none; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--brand-text); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .callout {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 18px 20px; margin: 20px 0;
-    }
-    .callout.accent { background: var(--accent-soft); border-color: transparent; }
-    .tldr { font-size: 15px; }
-    .tldr li { color: var(--text); }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; display: block; overflow-x: auto; }
-    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { color: var(--text); font-weight: 650; white-space: nowrap; }
-    td { color: var(--text-2); }
-    .contact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin: 28px 0; }
-    footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; }
-    footer a { color: var(--muted); text-decoration: underline; }
+    code { font-family: var(--font-code); overflow-wrap: anywhere; word-break: break-word; }
+    .contact { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-card); padding: var(--space-24); margin: var(--space-32) 0; }
   </style>
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/assets/eco/fonts.css">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="masthead">
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/">3D AR Viewer</a>
+            <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
+    </header>
+    <main class="policy-main">
+    <div class="policy-heading">
       <div class="eyebrow">Will It Fit</div>
       <h1>Privacy Policy</h1>
       <p class="sub">Will It Fit measures whether an object fits in your room, on your phone. The app itself collects nothing. On Android, Google's AR service collects a few technical details, described below; the iPhone and iPad app has <a href="#ios">its own section</a>.</p>
-      <p class="updated">Last updated: 27 November 2026 · applies to Will It Fit 3.0 and later (Android, <code>com.gorisse.thomas.willitfit</code>)<br>iPhone and iPad section added 2 December 2026</p>
-    </header>
+      <p class="updated">Last updated: 27 November 2026 · applies to Will It Fit for Android (<code>com.gorisse.thomas.willitfit</code>)<br>iPhone and iPad section added 2 December 2026</p>
+    </div>
 
     <h2>What the app collects</h2>
     <p><strong>Nothing, for our part.</strong> The app has no account, no ads, no analytics and no crash reporting. It
@@ -80,7 +79,7 @@
     <ul>
       <li>The last dimensions you entered and your unit (centimetres or inches), so the app opens where you left it.
       They are stored in the app's private storage and removed when you clear the app's data or uninstall it.</li>
-      <li>From version 3.1.0, what you keep in <strong>My home</strong> (the sizes of your doors, hallway, car boot and
+      <li>What you keep in <strong>My home</strong> (the sizes of your doors, hallway, car boot and
       lift, and the things you named), and whether Premium is active on this phone. These stay in the same private
       storage, under the same rules.</li>
       <li>The camera image is used live to place the object in augmented reality. The app does not record,
@@ -88,7 +87,7 @@
     </ul>
 
     <h2>Sharing a check</h2>
-    <p>From version 3.0.9, when you share a door, boot or hallway check, the message carries a link such as
+    <p>When you share a door, boot or hallway check, the message carries a link such as
     <code>thomasgorisse.github.io/willitfit/check/#o=220x95x85&amp;door=80x204</code>: the object's and the space's
     sizes, and nothing else. You choose where it goes. The sizes sit after the <code>#</code>, a part of a link that
     browsers never send to a server: whoever opens it, in the app or on that page, reads them on their own phone.
@@ -106,12 +105,12 @@
       parties and encrypts it in transit. This collection is required by ARCore and is not optional. See
       <a href="https://support.google.com/ar/answer/12148145">how Google Play Services for AR handles your data</a>.
       Will It Fit does not use Cloud Anchors or the Geospatial API, so no location or camera video is sent.</li>
-      <li><strong>Google Play Install Referrer</strong> (from version 3.0.9): on its first launch the app asks Google
+      <li><strong>Google Play Install Referrer</strong>: on its first launch the app asks Google
       Play, on the phone, which link it was installed from. When that link was a check someone shared with you, the
       app opens that check. The answer comes from the Play Store app on your phone; Will It Fit sends nothing.</li>
       <li><strong>Google Play In-App Review</strong> may ask whether you want to rate the app. The rating, if you give
       one, goes to Google Play under Google's terms; the app never sees it.</li>
-      <li><strong>Google Play Billing</strong> (from version 3.1.0): Premium is a subscription bought, renewed and
+      <li><strong>Google Play Billing</strong>: Premium is a subscription bought, renewed and
       cancelled in Google Play, under Google's terms. The app asks the Play Store app on your phone which plans it
       offers and whether you own one; it never sees your payment details, and it still sends nothing itself.</li>
     </ul>
@@ -125,7 +124,7 @@
 
 <section id="ios" lang="en">
   <h2>Will It Fit for iPhone and iPad — Privacy Policy</h2>
-  <p>Last updated: 2 December 2026. Applies to the iOS app, version 3.2.0,
+  <p>Last updated: 2 December 2026. Applies to the iOS app,
     published by Thomas Gorisse, bundle ID com.gorisse.thomas.willitfit.</p>
   <p><strong>Data Not Collected.</strong> The iOS app has no account, ads, analytics,
     tracking or crash-reporting service. It makes no network requests and sends no
@@ -151,46 +150,26 @@
     Google Play Billing or the Android install-referrer service described above.</p>
   <p>The app does not collect children's data or target children. If the app's
     practices change, this policy and its App Store privacy answers will be updated.</p>
-  <p>Contact: <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a>.</p>
-</section>
-<section id="ios-fr" lang="fr">
-  <h2>Will It Fit pour iPhone et iPad — Confidentialité</h2>
-  <p>Mise à jour : 2 décembre 2026. Application iOS 3.2.0 publiée par Thomas Gorisse,
-    identifiant com.gorisse.thomas.willitfit.</p>
-  <p><strong>Aucune donnée collectée.</strong> Sans compte, publicité, statistiques,
-    suivi ni service de rapport de plantage. L’app ne fait aucun appel réseau et
-    n’envoie aucune donnée au développeur ou à ses partenaires. Calculs et modèles
-    3D fonctionnent hors ligne. Aucun achat ni abonnement n’est activé.</p>
-  <p>L’unité choisie est conservée dans le stockage privé de l’app. Cotes et noms
-    servent à la vérification en cours sur l’appareil. Aucun accès aux contacts,
-    à la localisation ou à un identifiant publicitaire.</p>
-  <p>La caméra est facultative : placement AR, mètre à deux points et détection
-    d’ouvertures sur les appareils LiDAR compatibles, avec ARKit et RoomPlan
-    d’Apple. Images, scans et mesures restent traités sur l’appareil et ne sont
-    pas envoyés par l’app. La saisie manuelle reste disponible en cas de refus.</p>
-  <p>Photo et Partager créent une image locale puis ouvrent la feuille de partage
-    système. Seule la destination que vous choisissez reçoit le contenu choisi,
-    selon ses propres conditions. Un lien d’objet importé peut aussi contenir son
-    nom et ses cotes. Rien n’est partagé automatiquement.</p>
-  <p>Ouvrir un lien de vérification partagé (<code>thomasgorisse.github.io/willitfit/check/#…</code>) dans l’app
-    lit les cotes situées après le <code>#</code> sur l’appareil ; rien n’est envoyé.</p>
-  <p>Les liens vers la confidentialité, les conditions et les sources automobiles
-    ouvrent un navigateur externe. Ces sites ont leurs propres règles. L’app iOS
-    n’utilise ni ARCore, ni Google Play Billing, ni le service de provenance
-    d’installation Android présentés dans la section Android.</p>
-  <p>L’app ne cible pas les enfants et ne collecte aucune donnée les concernant.
-    Toute évolution sera reflétée dans cette politique et dans la fiche App Store.</p>
-  <p>Contact : <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a>.</p>
 </section>
 
     <div class="contact">
       <h3>Contact</h3>
       <p>Questions about this policy: <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a>.</p>
     </div>
+    </main>
 
-    <footer>
-      Will It Fit · Published by Thomas Gorisse ·
-      <a href="https://thomasgorisse.github.io/">thomasgorisse.github.io</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/willitfit/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
 </body>

@@ -1,29 +1,16 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Will It Fit — Interactive 3D Boot Embed</title>
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
   <style>
-    :root {
-      --sv-stage-bg: #ebe8df;
-      --sv-fg: #141517;
-      --sv-accent-text: #ea580c;
-      --sv-fit-pass: #15803d;
-      --sv-fit-pass-bg: rgba(21, 128, 61, 0.12);
-      --sv-fit-tight: #b45309;
-      --sv-fit-tight-bg: rgba(180, 83, 9, 0.12);
-      --sv-fit-fail: #dc2626;
-      --sv-fit-fail-bg: rgba(220, 38, 38, 0.12);
-      --accent: #ea580c;
-      --ink: #141517;
-      --bg: #ebe8df;
-      --surface: #f4f3ef;
-      --line: rgba(20, 21, 23, 0.12);
-      --muted: #57534e;
-    }
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
@@ -31,46 +18,45 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background: #ebe8df;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
-      color: #141517;
+      background: var(--page);
+      font-family: var(--font-web);
+      color: var(--text);
     }
     .embed-root {
       display: grid;
       grid-template-rows: auto 1fr auto;
       height: 100%;
       width: 100%;
-      padding: 12px;
-      gap: 10px;
+      padding: var(--space-12);
+      gap: var(--space-12);
     }
     .embed-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: var(--space-8);
       z-index: 4;
     }
     .embed-pills {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: var(--space-8);
     }
     .embed-pill {
       appearance: none;
-      border: 1px solid rgba(20, 21, 23, 0.12);
-      background: rgba(244, 243, 239, 0.92);
-      color: #141517;
+      border: 1px solid var(--hairline);
+      background: var(--surface);
+      color: var(--text);
       padding: 5px 11px;
-      border-radius: 999px;
-      font: 600 12px/1.2 inherit;
+      border-radius: var(--radius-full);
+      font: 600 12px/1.2 var(--font-web);
       cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
     .embed-pill[aria-pressed="true"] {
-      background: #ea580c;
-      color: #ffffff;
-      border-color: #ea580c;
+      background: var(--inverse);
+      color: var(--on-inverse);
+      border-color: transparent;
     }
     .sim-shell, #boot3d-mount {
       display: flex;
@@ -78,7 +64,7 @@
       flex: 1 1 auto;
       min-height: 0;
       height: 100%;
-      gap: 8px;
+      gap: var(--space-8);
     }
     .sim-layout {
       display: block !important;
@@ -91,30 +77,29 @@
       flex-direction: column;
       height: 100%;
       min-height: 0;
-      gap: 8px;
+      gap: var(--space-8);
     }
     .sim-stage {
       flex: 1 1 auto;
       min-height: 220px !important;
       height: auto !important;
-      border-radius: 16px;
-      background: #ebe8df;
-      border: 1px solid rgba(20, 21, 23, 0.08);
+      border-radius: var(--radius-card);
+      background: var(--surface-raised);
+      border: 1px solid var(--hairline);
     }
     .sim-controls-col, .sim-cta-row, .sim-topbar, .sim-v-tip, .sim-fold-fix {
       display: none !important;
     }
     .sim-verdict {
       margin: 0 !important;
-      padding: 8px 14px !important;
-      border-radius: 12px !important;
+      padding: var(--space-8) var(--space-16) !important;
+      border-radius: var(--radius-media) !important;
     }
     .sim-v-title { font-size: 13px !important; margin: 0 !important; }
     .sim-v-detail { font-size: 12px !important; margin: 2px 0 0 !important; }
-    .sim-hud-top { padding: 8px 10px !important; }
+    .sim-hud-top { padding: var(--space-8) !important; }
     .sim-hud-pill { font-size: 11px !important; }
   </style>
-  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
   <div class="embed-root">

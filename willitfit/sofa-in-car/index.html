@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="willitfit" data-theme="light">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,10 +14,11 @@
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
-  <meta name="theme-color" content="#F4F3EF">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <link rel="stylesheet" href="/willitfit/guide.css">
@@ -68,7 +69,7 @@
       "name": "Can a 2-seat sofa fit in an SUV like a Tesla Model Y or Toyota RAV4?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An assembled 170 × 90 × 85 cm 2-seater is too tall for most SUV openings (64.5 cm on Model Y ADAC test; 74–82.3 cm on Tiguan/3008/CR-V; 86.5 cm tight on RAV4 2024 Hybrid). Unscrewing the legs (~72 cm height) helps it clear taller SUVs like the RAV4, CR-V, Tiguan and 3008, though it still exceeds the Model Y’s 64.5 cm ADAC opening height."
+        "text": "An assembled 170 × 90 × 85 cm 2-seater is too tall for most SUV openings (69 cm on the 2021 Tesla Model Y; 78.7 cm on BMW X3; 82.8–83 cm on Tiguan/3008/CR-V; 86.5 cm tight on the 2019 Toyota RAV4). Unscrewing the legs (~72 cm height) lets it clear longer SUVs like the 2019 RAV4 (180.5 cm floor), 2024 CR-V (186 cm) and BMW X3 (177.5 cm), whereas the Tiguan (169 cm) and 3008 (168 cm) are 1–2 cm too short in length and the Model Y’s 69 cm opening is still 3 cm too low."
       }
     },
     {
@@ -76,7 +77,7 @@
       "name": "Will a 3-seat couch fit inside any SUV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standard 210–225 cm 3-seat sofas exceed the measured rear floor length of passenger SUVs (167–193.5 cm). Rent a compact cargo van or trailer for assembled 3-seaters."
+        "text": "Standard 210–225 cm 3-seat sofas exceed the measured rear floor length of passenger SUVs (168–193.5 cm). Rent a compact cargo van or trailer for assembled 3-seaters."
       }
     }
   ]
@@ -87,21 +88,22 @@
 <body>
   <div class="wrap">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
-        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
             <a href="https://sceneview.dev/">SceneView</a>
             <a href="/arcamera/">3D AR Viewer</a>
             <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
@@ -128,25 +130,25 @@
           <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">Compact Loveseat (145×85×78): 145 × 85 × 78 cm — Typical loveseat with feet</div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">2-Seat Sofa (170×90×85): 170 × 90 × 85 cm — Typical 2-seater with feet on</div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
           <tbody data-matrix-rows>
-          <tr><td><strong>Renault Clio (2024 TCe 90)</strong></td><td>133 × 100.5 × 74.3 cm</td><td><span class="pill pill--no">Won't fit (12 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
-          <tr><td><strong>VW Golf (2024 1.5 TSI)</strong></td><td>147.5 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (0.5 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
-          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--no">Won't fit (3.4 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
-          <tr><td><strong>Peugeot 3008 (2025 Hybrid)</strong></td><td>167 × 100.7 × 78.2 cm</td><td><span class="pill pill--warn">Tight, measure first · Upright turned · +0.2 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
-          <tr><td><strong>VW Tiguan (2024 eTSI)</strong></td><td>172 × 100.5 × 74 cm</td><td><span class="pill pill--no">Won't fit (4 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
-          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--warn">Tight, measure first · Upright turned · +0.7 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
-          <tr><td><strong>Toyota RAV4 (2024 Hybrid)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+8.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
-          <tr><td><strong>Honda CR-V (2025 e:PHEV)</strong></td><td>186 × 100.5 × 82.3 cm</td><td><span class="pill pill--warn">Tight, measure first · Upright turned · +4.3 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
-          <tr><td><strong>Tesla Model Y (2021/2026)</strong></td><td>193.5 × 95 × 64.5 cm</td><td><span class="pill pill--no">Won't fit (13.5 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
-          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+31 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>129.5 × 97.4 × 74 cm</td><td><span class="pill pill--no">Won't fit (40.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>145 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (25 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--no">Won't fit (10.4 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>168 × 105 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (2.2 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>169 × 100.5 × 82.8 cm</td><td><span class="pill pill--no">Won't fit (2.2 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--no">Won't fit (6.3 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--warn">Tight, measure first · Upright, lengthwise · +1.5 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>186 × 100.5 × 83 cm</td><td><span class="pill pill--no">Won't fit (2 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>193.5 × 95 × 69 cm</td><td><span class="pill pill--no">Won't fit (16 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright, lengthwise (+6 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a> (2022–2025 trims) &amp; ADAC Model Y RWD compilation (2026); trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
       <div class="notice"><strong>Before loading a sofa:</strong> Unscrew all four feet (recovers 8–15 cm of height!), pull off loose seat and back cushions, and check the tailgate opening height (often 4–6 cm lower than the interior roof).</div>
       <div class="ctas">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dsofa_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
@@ -156,8 +158,8 @@
 
     <section class="faq-section" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
-            <h3>Can a 2-seat sofa fit in an SUV like a Tesla Model Y or Toyota RAV4?</h3><p>An assembled 170 × 90 × 85 cm 2-seater is too tall for most SUV openings (64.5 cm on Model Y ADAC test; 74–82.3 cm on Tiguan/3008/CR-V; 86.5 cm tight on RAV4 2024 Hybrid). Unscrewing the legs (~72 cm height) helps it clear taller SUVs like the RAV4, CR-V, Tiguan and 3008, though it still exceeds the Model Y’s 64.5 cm ADAC opening height.</p>
-      <h3>Will a 3-seat couch fit inside any SUV?</h3><p>Standard 210–225 cm 3-seat sofas exceed the measured rear floor length of passenger SUVs (167–193.5 cm). Rent a compact cargo van or trailer for assembled 3-seaters.</p>
+            <h3>Can a 2-seat sofa fit in an SUV like a Tesla Model Y or Toyota RAV4?</h3><p>An assembled 170 × 90 × 85 cm 2-seater is too tall for most SUV openings (69 cm on the 2021 Tesla Model Y; 78.7 cm on BMW X3; 82.8–83 cm on Tiguan/3008/CR-V; 86.5 cm tight on the 2019 Toyota RAV4). Unscrewing the legs (~72 cm height) lets it clear longer SUVs like the 2019 RAV4 (180.5 cm floor), 2024 CR-V (186 cm) and BMW X3 (177.5 cm), whereas the Tiguan (169 cm) and 3008 (168 cm) are 1–2 cm too short in length and the Model Y’s 69 cm opening is still 3 cm too low.</p>
+      <h3>Will a 3-seat couch fit inside any SUV?</h3><p>Standard 210–225 cm 3-seat sofas exceed the measured rear floor length of passenger SUVs (168–193.5 cm). Rent a compact cargo van or trailer for assembled 3-seaters.</p>
     </section>
 
     <section class="related-section" aria-labelledby="related-title">
@@ -170,16 +172,21 @@
       </ul>
     </section>
 
-    <footer>
-      <a href="/willitfit/">Main Calculator</a>
-      <a href="/willitfit/tv-in-car/">TV Box in Car</a>
-      <a href="/willitfit/ikea-in-car/">IKEA Box in Car</a>
-      <a href="/willitfit/will-my-couch-fit-through-the-door/">Doorway Checker</a>
-      <a href="/arcamera/">3D AR Viewer</a>
-      <a href="/willitfit/privacy/">Privacy</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/willitfit/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
-  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsDown","variants":[{"id":"loveseat","label":"Compact Loveseat (145×85×78)","w":145,"d":85,"h":78,"preset":"sofa2","note":"Typical loveseat with feet"},{"id":"sofa2","label":"2-Seat Sofa (170×90×85)","w":170,"d":90,"h":85,"preset":"sofa2","note":"Typical 2-seater with feet on"},{"id":"sofa2nolegs","label":"2-Seat Sofa, legs off (170×90×72)","w":170,"d":90,"h":72,"preset":"sofa2","note":"Unscrewing legs recovers ~13 cm height"},{"id":"klippan","label":"IKEA KLIPPAN (2 boxes)","w":180,"d":89,"h":41,"boxes":[{"w":180,"d":89,"h":37},{"w":57,"d":37,"h":4}],"preset":"sofa2","note":"Frame box 180×89×37 + cover 57×37×4 cm"},{"id":"sofa3","label":"3-Seat Sofa (220×95×85)","w":220,"d":95,"h":85,"preset":"sofa3","note":"Needs a van or roof rack"}]};</script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsDown","variants":[{"id":"sofa2","label":"2-Seat Sofa (170×90×85)","w":170,"d":90,"h":85,"preset":"sofa2","note":"Typical 2-seater with feet on"},{"id":"loveseat","label":"Compact Loveseat (145×85×78)","w":145,"d":85,"h":78,"preset":"sofa2","note":"Typical loveseat with feet"},{"id":"sofa2nolegs","label":"2-Seat Sofa, legs off (170×90×72)","w":170,"d":90,"h":72,"preset":"sofa2","note":"Unscrewing legs recovers ~13 cm height"},{"id":"klippan","label":"IKEA KLIPPAN (2 boxes)","w":180,"d":89,"h":41,"boxes":[{"w":180,"d":89,"h":37},{"w":57,"d":37,"h":4}],"preset":"sofa2","note":"Frame box 180×89×37 + cover 57×37×4 cm"},{"id":"sofa3","label":"3-Seat Sofa (220×95×85)","w":220,"d":95,"h":85,"preset":"sofa3","note":"Needs a van or roof rack"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script src="/willitfit/fit-matrix.js" defer></script>

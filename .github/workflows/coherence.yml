@@ -1,0 +1,18 @@
+name: Design coherence
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  coherence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check design coherence
+        run: node tools/check-coherence.mjs
+      - name: Run Will It Fit tests
+        run: node --test willitfit/tests/*.test.mjs

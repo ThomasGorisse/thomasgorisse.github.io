@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="willitfit" data-theme="light">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -53,602 +53,41 @@
   }
   </script>
   <style>
-
     *, *::before, *::after { box-sizing: border-box; }
     [hidden] { display: none !important; }
     html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       margin: 0;
-      font-family: var(--sans);
-      background: var(--bg);
+      font-family: var(--font-web);
+      background: var(--page);
       color: var(--text);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       overflow-x: clip;
     }
     .wrap {
-      max-width: 1120px;
+      width: min(100% - 2 * var(--gutter), 1216px);
+      max-width: 1216px;
       margin: 0 auto;
-      padding: 18px 16px 64px;
+      padding: 0 0 var(--space-48);
     }
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      font-weight: 800;
-      font-size: 1.04rem;
-      letter-spacing: -0.02em;
-      text-decoration: none;
-      color: inherit;
-    }
-    .brand img { width: 34px; height: 34px; border-radius: 10px; }
-    .nav-pill {
-      font-size: .8rem;
-      font-weight: 600;
-      color: var(--muted);
-      text-decoration: none;
-      padding: 6px 11px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--outline);
-      transition: border-color .16s ease, color .16s ease;
-    }
-    .nav-pill:hover { border-color: var(--outline-strong); color: var(--text); }
-    .unit-toggle {
-      display: inline-flex;
-      background: var(--card);
-      border: 1px solid var(--outline);
-      border-radius: 999px;
-      padding: 3px;
-    }
-    .unit-toggle button {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: .82rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background .15s ease, color .15s ease;
-    }
-    .unit-toggle button[aria-pressed="true"] {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: var(--shadow-sm);
-    }
-
     .hero-head {
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 12px 20px;
-      margin-bottom: 16px;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: .03em;
-      text-transform: uppercase;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: var(--ok-bg);
-      color: var(--ok);
-      border: 1px solid var(--ok-border);
-      margin-bottom: 8px;
-    }
-    .hero-badge::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: currentColor;
-      box-shadow: 0 0 8px currentColor;
+      gap: var(--space-12) var(--space-24);
+      margin-bottom: var(--space-24);
     }
     h1 {
-      font-size: clamp(1.65rem, 3.6vw, 2.45rem);
+      font-size: clamp(1.75rem, 3.6vw, 2.65rem);
       line-height: 1.1;
-      letter-spacing: -.03em;
-      margin: 0 0 6px;
+      margin: 0 0 var(--space-8);
     }
     .sub {
-      color: var(--muted);
+      color: var(--text-dim);
       margin: 0;
       max-width: 66ch;
-      font-size: .96rem;
-    }
-
-    /* =====================================================================
-     * Live 3D Simulator Shell (Studio Grade)
-     * ===================================================================== */
-    .sim-shell {
-      background: var(--surface);
-      border: 1px solid var(--outline);
-      border-radius: 24px;
-      padding: 16px;
-      box-shadow: var(--shadow-md);
-      margin-bottom: 24px;
-    }
-    @media (min-width: 760px) { .sim-shell { padding: 20px; } }
-
-    .sim-topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-    .sim-mode-tabs {
-      display: inline-flex;
-      gap: 4px;
-      padding: 4px;
-      border-radius: 14px;
-      background: var(--card);
-      border: 1px solid var(--outline);
-    }
-    .sim-mode-tab {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: .86rem;
-      font-weight: 700;
-      padding: 7px 14px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: background .16s ease, color .16s ease, box-shadow .16s ease;
-    }
-    .sim-mode-tab[aria-selected="true"] {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .sim-layout {
-      display: grid;
-      gap: 18px;
-      grid-template-columns: minmax(0, 1fr);
-    }
-    @media (min-width: 920px) {
-      .sim-layout {
-        grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
-        align-items: start;
-      }
-    }
-
-    .sim-viewport-col {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      min-width: 0;
-    }
-
-    .sim-stage {
-      position: relative;
-      width: 100%;
-      height: 350px;
-      border-radius: 20px;
-      overflow: hidden;
-      background: var(--sv-stage-bg);
-      border: 1px solid rgba(148, 163, 184, 0.24);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 36px -14px rgba(0, 0, 0, 0.55);
-      touch-action: none;
-      cursor: grab;
-    }
-    .sim-stage:active { cursor: grabbing; }
-    @media (min-width: 640px) { .sim-stage { height: 430px; } }
-    @media (min-width: 1024px) { .sim-stage { height: 465px; } }
-
-    #boot3d-canvas {
-      display: block;
-      width: 100%;
-      height: 100%;
-    }
-
-    .sim-hud-top {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      right: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      pointer-events: none;
-      flex-wrap: wrap;
-    }
-    .sim-hud-pill {
-      pointer-events: auto;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: rgba(10, 15, 24, 0.78);
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      color: #e2e8f0;
-      font-size: .74rem;
-      font-weight: 700;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      font-variant-numeric: tabular-nums;
-      max-width: 100%;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .sim-cam-group {
-      display: inline-flex;
-      gap: 4px;
-      pointer-events: auto;
-      background: rgba(10, 15, 24, 0.74);
-      border: 1px solid rgba(148, 163, 184, 0.26);
-      border-radius: 999px;
-      padding: 3px;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-    }
-    .sim-cam-btn {
-      border: 0;
-      background: transparent;
-      color: #cbd5e1;
-      font: inherit;
-      font-size: .72rem;
-      font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background .14s ease, color .14s ease;
-    }
-    .sim-cam-btn:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
-
-    .sim-hud-bottom {
-      position: absolute;
-      bottom: 10px;
-      left: 10px;
-      right: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-      pointer-events: none;
-    }
-    .sim-drag-hint {
-      font-size: .72rem;
-      font-weight: 600;
-      color: rgba(203, 213, 225, 0.78);
-      background: rgba(10, 15, 24, 0.65);
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      backdrop-filter: blur(8px);
-    }
-    .sim-stage-actions {
-      display: inline-flex;
-      gap: 6px;
-      pointer-events: auto;
-      flex-wrap: wrap;
-    }
-    .sim-stage-btn {
-      border: 1px solid rgba(148, 163, 184, 0.3);
-      background: rgba(15, 23, 42, 0.8);
-      color: #f1f5f9;
-      font: inherit;
-      font-size: .74rem;
-      font-weight: 700;
-      padding: 6px 11px;
-      border-radius: 999px;
-      cursor: pointer;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      transition: background .15s ease, border-color .15s ease, transform .12s ease;
-    }
-    .sim-stage-btn:hover {
-      background: rgba(30, 41, 59, 0.95);
-      border-color: rgba(226, 232, 240, 0.55);
-      transform: translateY(-1px);
-    }
-
-    /* Verdict Banner with Emerald / Amber / Crimson Glow */
-    .sim-verdict {
-      border-radius: 18px;
-      padding: 15px 16px;
-      border: 1px solid transparent;
-      transition: background .25s ease, border-color .25s ease, box-shadow .25s ease;
-    }
-    .sim-verdict--ok {
-      background: var(--ok-bg);
-      border-color: var(--ok-border);
-      color: var(--ok);
-      box-shadow: 0 0 28px -8px rgba(16, 185, 129, 0.42);
-    }
-    .sim-verdict--tight {
-      background: var(--warn-bg);
-      border-color: var(--warn-border);
-      color: var(--warn);
-      box-shadow: 0 0 28px -8px rgba(245, 158, 11, 0.42);
-    }
-    .sim-verdict--no {
-      background: var(--no-bg);
-      border-color: var(--no-border);
-      color: var(--no);
-      box-shadow: 0 0 28px -8px rgba(239, 68, 68, 0.45);
-    }
-    .sim-verdict-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .sim-v-title {
-      font-size: clamp(1.05rem, 2.2vw, 1.28rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin: 0 0 4px;
-    }
-    .sim-v-detail {
-      font-size: .88rem;
-      font-weight: 600;
-      margin: 0 0 4px;
-      color: var(--text);
-      opacity: .92;
-    }
-    .sim-v-tip {
-      font-size: .82rem;
-      margin: 0;
-      color: var(--muted);
-    }
-    .sim-fold-fix {
-      display: none;
-      align-items: center;
-      gap: 6px;
-      border: 0;
-      background: #10b981;
-      color: #022c22;
-      font: inherit;
-      font-size: .82rem;
-      font-weight: 800;
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.35);
-      transition: transform .14s ease, filter .14s ease;
-    }
-    .sim-fold-fix:hover { transform: translateY(-1px); filter: brightness(1.06); }
-
-    .sim-cta-row {
-      display: grid;
-      gap: 10px;
-      grid-template-columns: 1fr;
-    }
-    @media (min-width: 560px) {
-      .sim-cta-row { grid-template-columns: auto 1fr; }
-    }
-
-    /* Controls Column */
-    .sim-controls-col {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      min-width: 0;
-    }
-    .sim-group {
-      background: var(--card);
-      border: 1px solid var(--outline);
-      border-radius: 18px;
-      padding: 14px;
-    }
-    .sim-label {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: .74rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      color: var(--muted);
-      margin: 0 0 9px;
-    }
-    .sim-select {
-      width: 100%;
-      appearance: none;
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--outline-strong);
-      border-radius: 12px;
-      padding: 11px 36px 11px 12px;
-      font: inherit;
-      font-size: .92rem;
-      font-weight: 700;
-      cursor: pointer;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 12px center;
-      margin-bottom: 10px;
-    }
-    .sim-select:focus {
-      outline: 2px solid color-mix(in srgb, var(--teal) 35%, transparent);
-      border-color: var(--teal);
-    }
-
-    .sim-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-    .sim-pill {
-      border: 1px solid var(--outline);
-      background: var(--surface);
-      color: var(--muted);
-      font: inherit;
-      font-size: .76rem;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all .14s ease;
-    }
-    .sim-pill:hover { color: var(--text); border-color: var(--outline-strong); }
-    .sim-pill[aria-pressed="true"] {
-      background: var(--teal-soft);
-      border-color: var(--teal);
-      color: var(--teal);
-      font-weight: 700;
-    }
-
-    .sim-seat-toggle {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      background: var(--surface);
-      border: 1px solid var(--outline);
-      border-radius: 14px;
-      padding: 4px;
-      margin-bottom: 10px;
-    }
-    .sim-seat-btn {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: .84rem;
-      font-weight: 700;
-      padding: 9px 10px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: all .16s ease;
-    }
-    .sim-seat-btn[aria-pressed="true"] {
-      background: var(--text);
-      color: var(--surface);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .sim-spec-strip {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 6px 10px;
-      font-size: .76rem;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-      padding-top: 4px;
-    }
-    .sim-spec-strip strong { color: var(--text); font-weight: 700; margin-left: 3px; }
-
-    /* Item preset pills */
-    .sim-item-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 7px;
-      margin-bottom: 12px;
-    }
-    .sim-item-pill {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      text-align: left;
-      gap: 2px;
-      border: 1px solid var(--outline);
-      background: var(--surface);
-      color: var(--text);
-      font: inherit;
-      padding: 8px 10px;
-      border-radius: 12px;
-      cursor: pointer;
-      transition: border-color .15s ease, background .15s ease, transform .12s ease;
-      min-width: 0;
-    }
-    .sim-item-pill span {
-      font-size: .8rem;
-      font-weight: 700;
-      line-height: 1.2;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 100%;
-    }
-    .sim-item-pill small {
-      font-size: .7rem;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }
-    .sim-item-pill:hover { border-color: var(--outline-strong); transform: translateY(-1px); }
-    .sim-item-pill[aria-pressed="true"] {
-      background: var(--teal-soft);
-      border-color: var(--teal);
-    }
-    .sim-item-pill[aria-pressed="true"] span { color: var(--teal); }
-
-    /* Live Dimension Sliders */
-    .sim-sliders {
-      display: grid;
-      gap: 10px;
-    }
-    .sim-slider-row {
-      display: grid;
-      gap: 4px;
-    }
-    .sim-slider-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: .78rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .sim-slider-val {
-      font-weight: 800;
-      color: var(--text);
-      font-variant-numeric: tabular-nums;
-      background: var(--surface);
-      border: 1px solid var(--outline);
-      border-radius: 8px;
-      padding: 2px 8px;
-      font-size: .78rem;
-    }
-    .sim-range {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 6px;
-      border-radius: 999px;
-      background: var(--outline-strong);
-      outline: none;
-      cursor: pointer;
-    }
-    .sim-range::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--primary);
-      border: 2px solid var(--surface);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-      cursor: pointer;
-    }
-    .sim-range::-moz-range-thumb {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--primary);
-      border: 2px solid var(--surface);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-      cursor: pointer;
     }
 
     /* Buttons */
@@ -656,143 +95,211 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: var(--space-8);
       min-height: 48px;
-      padding: 0 18px;
-      border-radius: 999px;
+      padding: 0 var(--space-24);
+      border-radius: var(--radius-full);
       font: inherit;
-      font-size: .92rem;
-      font-weight: 700;
+      font-size: 0.9375rem;
+      font-weight: 600;
       text-decoration: none;
       cursor: pointer;
       border: 0;
       text-align: center;
-      transition: transform .14s ease, filter .14s ease, border-color .14s ease;
     }
-    .btn:hover { transform: translateY(-1px); }
     .btn--primary {
-      background: var(--primary);
-      color: var(--primary-ink);
-      box-shadow: 0 8px 22px -8px color-mix(in srgb, var(--primary) 65%, transparent);
+      background: var(--brand-wif-text);
+      color: var(--on-primary);
     }
-    .btn--primary:hover { background: var(--primary-hover); }
     .btn--secondary {
-      background: var(--card);
+      background: transparent;
       color: var(--text);
-      border: 1px solid var(--outline-strong);
+      border: 1px solid var(--outline);
     }
-    .btn--secondary:hover { border-color: var(--text); }
+    .btn--secondary:hover {
+      border-color: var(--text);
+      background: color-mix(in srgb, var(--text) 6%, transparent);
+    }
 
-    /* =====================================================================
-     * Classic Multi-Space Calculator + Android AR Video Showcase + FAQ
-     * ===================================================================== */
+    /* Showcase card */
+    .ar-showcase {
+      margin-bottom: var(--space-32);
+      display: grid;
+      gap: var(--space-24);
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      align-items: center;
+    }
+    .ar-showcase-video {
+      position: relative;
+      border-radius: var(--radius-sheet);
+      overflow: hidden;
+      background: var(--stage);
+      border: 1px solid var(--hairline);
+      aspect-ratio: 9 / 18;
+      max-height: 440px;
+      max-width: 220px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .ar-showcase-video img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ar-showcase-kicker {
+      display: inline-block;
+      margin-bottom: var(--space-8);
+      font: var(--web-small);
+      color: var(--text-dim);
+    }
+    .ar-showcase h2 {
+      margin: 0 0 var(--space-8);
+    }
+    .ar-showcase p {
+      margin: 0 0 var(--space-16);
+      color: var(--text-dim);
+    }
+
+    /* Multi-space calculator */
     .section-heading {
-      margin: 34px 0 14px;
+      margin: var(--space-32) 0 var(--space-16);
     }
     .section-heading h2 {
-      font-size: clamp(1.25rem, 2.6vw, 1.6rem);
-      letter-spacing: -0.02em;
-      margin: 0 0 4px;
+      margin: 0 0 var(--space-4);
     }
     .section-heading p {
       margin: 0;
-      color: var(--muted);
-      font-size: .92rem;
+      color: var(--text-dim);
     }
-
-    .grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+    .grid { display: grid; gap: var(--space-16); grid-template-columns: minmax(0, 1fr); }
     @media (min-width: 820px) { .grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); align-items: start; } }
     .panel {
       background: var(--surface);
-      border: 1px solid var(--outline);
-      border-radius: 20px;
-      padding: 18px;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-card);
+      padding: var(--space-24);
       min-width: 0;
     }
-    .section-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .chip { border: 1px solid var(--outline); background: var(--card); color: var(--text); font: inherit; font-size: .83rem; font-weight: 500; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
-    .chip[aria-pressed="true"] { background: var(--teal-soft); border-color: var(--teal); color: var(--teal); font-weight: 700; }
-    .fields { display: grid; gap: 10px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 18px; }
+    .section-label { font: var(--web-small); color: var(--text-dim); margin: 0 0 var(--space-12); }
+    .chips { display: flex; flex-wrap: wrap; gap: var(--space-8); margin-bottom: var(--space-16); }
+    .chip { border: 1px solid var(--hairline); background: var(--surface-raised); color: var(--text); font: inherit; font-size: 0.875rem; font-weight: 500; padding: 6px var(--space-12); border-radius: var(--radius-full); cursor: pointer; }
+    .chip[aria-pressed="true"] { background: var(--inverse); border-color: transparent; color: var(--on-inverse); font-weight: 600; }
+    .fields { display: grid; gap: var(--space-12); grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: var(--space-16); }
     .fields--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .shared-item-banner { font-size: .85rem; overflow-wrap: anywhere; color: var(--teal); }
-    .shared-item-fields { padding: 12px; border: 1px solid var(--outline-strong); border-radius: 12px; background: var(--card); }
-    .shared-item-fields input { font-weight: 700; }
-    .seller-block { margin-bottom: 24px; }
-    .seller-block h2 { font-size: 1.1rem; margin: 0 0 8px; }
-    .seller-block .hint { margin: 8px 0 12px; }
-    .seller-block .seller-name { margin-bottom: 12px; }
-    .seller-block textarea { box-sizing: border-box; width: 100%; min-height: 96px; padding: 10px; border: 1px solid var(--outline); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; font-size: .85rem; resize: vertical; }
-    .seller-block button:disabled { opacity: .55; cursor: default; }
-    .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-    .field label { font-size: .78rem; color: var(--muted); font-weight: 600; }
-    .input-wrap { display: flex; align-items: center; background: var(--card); border: 1px solid var(--outline); border-radius: 12px; padding: 0 10px; }
-    .input-wrap:focus-within { border-color: var(--teal); outline: 2px solid color-mix(in srgb, var(--teal) 25%, transparent); }
+    .shared-item-banner { font-size: 0.875rem; overflow-wrap: anywhere; color: var(--brand-text); }
+    .shared-item-fields { padding: var(--space-12); border: 1px solid var(--outline); border-radius: var(--radius-media); background: var(--surface-raised); }
+    .shared-item-fields input { font-weight: 600; }
+    .field { display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; }
+    .field label { font-size: 0.8125rem; color: var(--text-dim); font-weight: 500; }
+    .input-wrap { display: flex; align-items: center; background: var(--page); border: 1px solid var(--outline); border-radius: var(--radius-media); padding: 0 10px; }
+    .input-wrap:focus-within { border-color: var(--text); }
     .input-wrap input { width: 100%; border: 0; background: transparent; color: var(--text); font: inherit; font-size: 1rem; font-weight: 600; padding: 10px 0; min-width: 0; outline: none; }
-    .input-wrap span { font-size: .8rem; color: var(--muted); font-weight: 600; margin-left: 4px; }
-    .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: var(--card); padding: 4px; border-radius: 14px; margin-bottom: 14px; }
-    .tab { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: .84rem; font-weight: 600; padding: 9px 6px; border-radius: 10px; cursor: pointer; }
-    .tab[aria-selected="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
-    .verdict { border-radius: 16px; padding: 16px; margin-bottom: 14px; }
+    .input-wrap span { font-size: 0.8125rem; color: var(--text-dim); font-weight: 500; margin-left: var(--space-4); }
+    .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); background: var(--surface-raised); padding: var(--space-4); border-radius: var(--radius-full); margin-bottom: var(--space-16); }
+    .tab { border: 0; background: transparent; color: var(--text-dim); font: inherit; font-size: 0.875rem; font-weight: 600; padding: 8px 6px; border-radius: var(--radius-full); cursor: pointer; }
+    .tab[aria-selected="true"] { background: var(--inverse); color: var(--on-inverse); }
+    .verdict { border-radius: var(--radius-media); padding: var(--space-16); margin-bottom: var(--space-16); border: 1px solid var(--hairline); }
     .verdict--ok { background: var(--ok-bg); color: var(--ok); }
     .verdict--tight { background: var(--warn-bg); color: var(--warn); }
     .verdict--no { background: var(--no-bg); color: var(--no); }
-    .verdict__title { font-size: 1.3rem; font-weight: 800; margin: 0 0 4px; letter-spacing: -.01em; }
-    .verdict__detail { font-size: .92rem; font-weight: 600; margin: 0 0 6px; }
-    .verdict__tip { font-size: .84rem; color: var(--text); opacity: .88; margin: 0; }
-    .diagram { background: var(--card); border: 1px solid var(--outline); border-radius: 16px; padding: 12px; margin-bottom: 16px; }
-    .diagram svg { width: 100%; height: 220px; display: block; }
-    .ctas { display: grid; gap: 10px; }
-    .hint { font-size: .82rem; color: var(--muted); margin: 10px 0 0; }
+    .verdict__title { font-size: 1.25rem; font-weight: 600; margin: 0 0 var(--space-4); }
+    .verdict__detail { font-size: 0.9375rem; font-weight: 600; margin: 0 0 var(--space-4); color: var(--text); }
+    .verdict__tip { font-size: 0.875rem; color: var(--text-dim); margin: 0; }
+    .diagram { background: var(--surface-raised); border: 1px solid var(--hairline); border-radius: var(--radius-media); padding: var(--space-12); margin-bottom: var(--space-16); }
+    .diagram__caption { margin: 0 0 var(--space-8); font-size: 0.8125rem; font-weight: 500; color: var(--text-dim); text-align: center; }
+    .diagram svg { width: 100%; height: 200px; display: block; }
+    .ctas { display: grid; gap: var(--space-12); }
+    .hint { font-size: 0.875rem; color: var(--text-dim); margin: var(--space-12) 0 0; }
 
-    .faq { margin-top: 32px; display: grid; gap: 12px; }
-    .faq details { background: var(--surface); border: 1px solid var(--outline); border-radius: 14px; padding: 14px 16px; }
-    .faq summary { font-weight: 700; cursor: pointer; }
-    .faq p { margin: 8px 0 0; color: var(--muted); font-size: .92rem; }
-    .guides-dir { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--outline); }
-    .guides-dir h2 { font-size: 1.35rem; margin: 0 0 8px; }
-    .guides-dir > p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; }
-    .guides-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-    .guides-cols h3 { font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
-    .guides-cols ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-    .guides-cols a { display: inline-block; padding: 4px 0; font-size: .92rem; }
-    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--outline); display: flex; flex-wrap: wrap; gap: 12px 16px; font-size: .85rem; color: var(--muted); }
-    footer a { color: inherit; }
-
-    @media (max-width: 420px) {
-      .sim-item-grid { grid-template-columns: 1fr; }
-      .sim-stage { height: 320px; }
-      .sim-drag-hint { display: none; }
+    /* Optional seller link generator (collapsed cleanly below calculator) */
+    .seller-disclosure { margin-top: var(--space-24); }
+    .seller-disclosure > summary {
+      font: var(--web-headline);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-12);
     }
+    .seller-disclosure > summary::-webkit-details-marker { display: none; }
+    .seller-disclosure > summary::after { content: '+'; font-size: 1.25rem; color: var(--text-dim); }
+    .seller-disclosure[open] > summary::after { content: '−'; }
+    .seller-body { margin-top: var(--space-16); }
+    .seller-body .seller-name { margin-bottom: var(--space-12); }
+    .seller-body textarea { box-sizing: border-box; width: 100%; min-height: 96px; padding: 10px; border: 1px solid var(--outline); border-radius: var(--radius-media); background: var(--page); color: var(--text); font: inherit; font-size: 0.875rem; resize: vertical; }
+
+    .faq { margin-top: var(--space-32); display: grid; gap: var(--space-8); }
+    .faq summary { font-weight: 600; cursor: pointer; }
+    .faq p { margin: var(--space-8) 0 0; color: var(--text-dim); font-size: 0.9375rem; }
+
+    /* Tidy collapsible directory for the 34 fit guides */
+    .guides-dir { margin-top: var(--space-48); padding-top: var(--space-32); border-top: 1px solid var(--hairline); }
+    .guides-dir h2 { margin: 0 0 var(--space-8); }
+    .guides-dir > p { margin: 0 0 var(--space-16); color: var(--text-dim); }
+    .guides-groups { display: grid; gap: var(--space-12); }
+    .guides-group {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-card);
+      padding: var(--space-16) var(--space-24);
+    }
+    .guides-group > summary {
+      font: var(--web-headline);
+      font-size: 1rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-12);
+    }
+    .guides-group > summary::-webkit-details-marker { display: none; }
+    .guides-group > summary::after { content: '+'; font-size: 1.25rem; color: var(--text-dim); }
+    .guides-group[open] > summary::after { content: '−'; }
+    .guides-group ul {
+      list-style: none;
+      padding: var(--space-16) 0 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: var(--space-8) var(--space-16);
+    }
+    .guides-group a { display: inline-block; padding: 4px 0; font-size: 0.9375rem; }
   </style>
-  <meta name="theme-color" content="#F4F3EF">
+  <meta name="theme-color" content="#EEEBE5">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
-  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
-        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
-          <a href="https://sceneview.dev/">SceneView</a>
-          <a href="/arcamera/">3D AR Viewer</a>
-          <a href="/willitfit/" aria-current="page">Will It Fit</a>
-            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/">3D AR Viewer</a>
+            <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
+
+    <main id="main">
 
     <div class="hero-head">
       <div>
@@ -854,8 +361,8 @@
           </div>
 
           <div class="sim-cta-row">
-            <button type="button" class="btn btn--secondary" id="sim-png-btn">📸 Share Verdict Card (PNG)</button>
-            <a class="btn btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_sim3d">Scan your real room &amp; doorway in AR — Free on Android</a>
+            <button type="button" class="btn btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>
+            <a class="btn btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_sim3d">Scan your room &amp; doorway in AR — Free on Android</a>
           </div>
         </div>
 
@@ -913,42 +420,17 @@
       </div>
     </section>
 
-    <section class="panel seller-block" aria-labelledby="seller-title">
-      <h2 id="seller-title">Selling it? Share a fit-check link</h2>
-      <p class="hint">Enter the item size for your listing. Buyers choose their own car or measure their doorway. Only the item name and size go in the link.</p>
-      <form id="seller-form">
-        <div class="field seller-name"><label for="seller-name">Item name (optional, 60 characters)</label><div class="input-wrap"><input id="seller-name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Bookshelf"></div></div>
-        <div class="fields">
-          <div class="field"><label for="seller-w">Width</label><div class="input-wrap"><input id="seller-w" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
-          <div class="field"><label for="seller-d">Depth</label><div class="input-wrap"><input id="seller-d" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
-          <div class="field"><label for="seller-h">Height</label><div class="input-wrap"><input id="seller-h" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
-        </div>
-        <div id="seller-result" hidden>
-          <label class="hint" for="seller-line">Ready to paste in your listing</label>
-          <textarea id="seller-line" readonly></textarea>
-        </div>
-        <div class="ctas">
-          <button class="btn btn--secondary" type="submit" id="seller-copy" disabled>Copy listing text</button>
-          <button class="btn btn--secondary" type="button" id="seller-share" hidden disabled>Share…</button>
-        </div>
-        <p class="hint" id="seller-status" role="status">Enter all three sizes (1–1000 cm each, or equivalent in inches).</p>
-      </form>
-    </section>
-
-    <!-- =================================================================== -->
-    <!-- ANDROID REAL 3D FILAMENT + AR TAPE MEASURE SHOWCASE                 -->
-    <!-- =================================================================== -->
-    <section class="panel" style="margin-bottom:24px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:center;">
-      <div style="position:relative;border-radius:20px;overflow:hidden;background:#0a0d12;border:1px solid var(--outline);aspect-ratio:9/15.5;max-height:390px;max-width:232px;margin:0 auto;width:100%;box-shadow:none;">
-        <video src="/willitfit/willitfit-3d-demo.mp4" poster="/willitfit/og-willitfit.png" data-eco-autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
-        <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,0.82);border:1px solid rgba(255,255,255,0.18);color:#86efac;font:700 0.72rem/1 system-ui,sans-serif;backdrop-filter:blur(8px);">● Real 3D Filament · On-Device</div>
+    <!-- ANDROID REAL 3D + AR ROOM & TAPE MEASURE SHOWCASE -->
+    <section class="panel ar-showcase">
+      <div class="ar-showcase-video">
+        <img src="/willitfit/img/2-bed.jpg" width="720" height="1440" decoding="sync" alt="Will It Fit Android app placing a 170 × 215 × 95 cm Bed 160 at true 1:1 scale in a bedroom">
       </div>
       <div>
-        <span style="display:inline-block;margin-bottom:10px;padding:5px 11px;border-radius:999px;background:var(--ok-bg);color:var(--ok);font-size:.78rem;font-weight:700;">Live 3D Simulation + AR Tape Measure</span>
-        <h2 style="margin:0 0 8px;font-size:1.45rem;line-height:1.18;letter-spacing:-0.02em">Watch it tilt, turn &amp; clear your real doorway in AR</h2>
-        <p style="margin:0 0 14px;color:var(--muted);font-size:.95rem">Built on open-source <strong>SceneView</strong> and Google Filament: measure any real door, hallway, lift, or car boot with your phone camera offline, rotate the 3D scene around your furniture, and get an instant YES / NO verdict before you carry it.</p>
+        <span class="ar-showcase-kicker">Android &amp; iOS · Offline AR Room Placement</span>
+        <h2>See your furniture at true 1:1 scale in your room</h2>
+        <p>Measure any real doorway, hallway, lift, or car boot with your phone camera offline, place your furniture at real scale in your room, and check clearance before you carry it.</p>
         <div class="ctas">
-          <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero%26utm_medium%3Dvideo_demo%26utm_campaign%3Dreal_3d">Scan your real room &amp; doorway in AR — Free on Android</a>
+          <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero%26utm_medium%3Dvideo_demo%26utm_campaign%3Dreal_3d">Get Will It Fit on Google Play</a>
           <a class="btn btn--secondary" href="#calculator">Open Hallway Turn &amp; Elevator Calculator ↓</a>
         </div>
       </div>
@@ -958,7 +440,7 @@
     <!-- PRECISION DOOR / 90° HALLWAY TURN / ELEVATOR / BOOT CALCULATOR      -->
     <!-- =================================================================== -->
     <div class="section-heading" id="calculator">
-      <h2>Door, 90° Hallway Corner, Elevator &amp; Custom Boot Calculator</h2>
+      <h2>Check a door, hallway, lift, or custom car boot</h2>
       <p>Need exact millimeter math for an L-shaped hallway corner turn or diagonal elevator cabin? Enter exact numbers below.</p>
     </div>
 
@@ -991,7 +473,8 @@
         </div>
 
         <div class="diagram">
-          <svg id="svg" viewBox="0 0 360 220" role="img" aria-label="Clearance diagram"></svg>
+          <p class="diagram__caption" id="svg-caption">Front view · door opening vs furniture</p>
+          <svg id="svg" viewBox="0 0 360 205" role="img" aria-labelledby="svg-caption"></svg>
         </div>
 
         <div class="ctas">
@@ -1001,6 +484,30 @@
         <p class="hint" id="cta-hint">Opens Will It Fit on Google Play (free, offline, no account) with your exact measurements pre-loaded, plus an AR tape measure and 3D room placement.</p>
       </section>
     </div>
+
+    <details class="panel seller-disclosure">
+      <summary id="seller-title">Selling an item? Share a fit-check link</summary>
+      <div class="seller-body">
+        <p class="hint">Enter the item size for your listing. Buyers choose their own car or measure their doorway. Only the item name and size go in the link.</p>
+        <form id="seller-form">
+          <div class="field seller-name"><label for="seller-name">Item name (optional, 60 characters)</label><div class="input-wrap"><input id="seller-name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Bookshelf"></div></div>
+          <div class="fields">
+            <div class="field"><label for="seller-w">Width</label><div class="input-wrap"><input id="seller-w" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+            <div class="field"><label for="seller-d">Depth</label><div class="input-wrap"><input id="seller-d" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+            <div class="field"><label for="seller-h">Height</label><div class="input-wrap"><input id="seller-h" type="number" inputmode="decimal" step="any" required><span class="u-lbl">cm</span></div></div>
+          </div>
+          <div id="seller-result" hidden>
+            <label class="hint" for="seller-line">Ready to paste in your listing</label>
+            <textarea id="seller-line" readonly></textarea>
+          </div>
+          <div class="ctas">
+            <button class="btn btn--secondary" type="submit" id="seller-copy" disabled>Copy listing text</button>
+            <button class="btn btn--secondary" type="button" id="seller-share" hidden disabled>Share…</button>
+          </div>
+          <p class="hint" id="seller-status" role="status">Enter all three sizes (1–1000 cm each, or equivalent in inches).</p>
+        </form>
+      </div>
+    </details>
 
     <section class="faq" aria-label="Frequently asked questions">
       <details>
@@ -1019,10 +526,10 @@
 
     <section class="guides-dir" aria-labelledby="guides-dir-title">
       <h2 id="guides-dir-title">Fit guides by item, room &amp; vehicle</h2>
-      <p>Instant size tables and pre-configured 3D checks for common moving and parking-lot situations.</p>
-      <div class="guides-cols">
-        <div>
-          <h3>Car boot by item</h3>
+      <p>Expand a category for pre-configured 3D checks and dimension tables.</p>
+      <div class="guides-groups">
+        <details class="guides-group">
+          <summary>Car boot by item (13 guides)</summary>
           <ul>
             <li><a href="/willitfit/tv-in-car/">55″, 65″, 75″ &amp; 85″ TV box in car</a></li>
             <li><a href="/willitfit/ikea-in-car/">IKEA BILLY, PAX &amp; KALLAX in car</a></li>
@@ -1038,9 +545,9 @@
             <li><a href="/willitfit/stroller-in-car/">Folded stroller in car</a></li>
             <li><a href="/willitfit/christmas-tree-in-car/">6ft–8ft Christmas tree in car</a></li>
           </ul>
-        </div>
-        <div>
-          <h3>Doors, hallways, stairs &amp; lifts</h3>
+        </details>
+        <details class="guides-group">
+          <summary>Doors, hallways, stairs &amp; lifts (12 guides)</summary>
           <ul>
             <li><a href="/willitfit/will-my-couch-fit-through-the-door/">Couch through the door</a></li>
             <li><a href="/willitfit/will-my-sectional-sofa-fit-through-the-door/">Sectional L-sofa through the door</a></li>
@@ -1055,9 +562,9 @@
             <li><a href="/willitfit/will-a-dishwasher-fit-through-the-door/">Dishwasher through the door</a></li>
             <li><a href="/willitfit/will-my-dining-table-fit-through-the-door/">Dining table through the door</a></li>
           </ul>
-        </div>
-        <div>
-          <h3>Car boot by vehicle</h3>
+        </details>
+        <details class="guides-group">
+          <summary>Car boot by vehicle (9 guides)</summary>
           <ul>
             <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">Tesla Model Y boot fit guide</a></li>
             <li><a href="/willitfit/will-it-fit-in-tesla-model-3/">Tesla Model 3 trunk fit guide</a></li>
@@ -1069,23 +576,23 @@
             <li><a href="/willitfit/will-it-fit-in-renault-clio/">Renault Clio boot fit guide</a></li>
             <li><a href="/willitfit/will-it-fit-in-dacia-duster/">Dacia Duster boot fit guide</a></li>
           </ul>
-        </div>
+        </details>
       </div>
     </section>
+    </main>
 
-    <footer>
-      <a href="/willitfit/tv-in-car/">TV Box in Car</a>
-      <a href="/willitfit/ikea-in-car/">IKEA Box in Car</a>
-      <a href="/willitfit/mattress-in-car/">Mattress in Car</a>
-      <a href="/willitfit/fridge-in-car/">Fridge in Car</a>
-      <a href="/willitfit/washer-in-car/">Washer in Car</a>
-      <a href="/willitfit/bike-in-car/">Bike in Car</a>
-      <a href="/willitfit/stroller-in-car/">Stroller in Car</a>
-      <a href="/willitfit/will-my-couch-fit-through-the-door/">Sofa Door &amp; Hallway Guide</a>
-      <a href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_calc%26utm_medium%3Dfooter">Google Play</a>
-      <a href="/arcamera/">3D AR Viewer (STL / GLB in AR)</a>
-      <a href="https://github.com/sceneview/sceneview">Built with SceneView</a>
-      <a href="/willitfit/privacy/">Privacy</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/willitfit/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
 
@@ -1107,18 +614,18 @@
       { id: 'kallax', name: 'IKEA KALLAX 4×4 (2 boxes)', w: 151, d: 41, h: 28 },
       { id: 'friheten', name: 'IKEA FRIHETEN (Box 1/3)', w: 207, d: 65, h: 28 },
       { id: 'bed160', name: 'Queen bed', w: 170, d: 215, h: 95 },
-      { id: 'fridge', name: 'Fridge', w: 60, d: 66, h: 186 },
+      { id: 'fridge', name: 'Fridge', w: 60, d: 65, h: 185 },
       { id: 'washer', name: 'Washer', w: 60, d: 60, h: 85 },
       { id: 'bike', name: 'Bike', w: 178, d: 60, h: 105 }
     ];
     var CARS = [
-      { id: 'golf', name: 'VW Golf 2024 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 147.5, w: 101, h: 77.5 },
-      { id: 'clio', name: 'Renault Clio 2024 (seats down, RiDC)', ow: 99.5, oh: 74.3, l: 133, w: 100.5, h: 74.3 },
+      { id: 'golf', name: 'VW Golf 2020 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 145, w: 101, h: 77.5 },
+      { id: 'clio', name: 'Renault Clio 2020 (seats down, RiDC)', ow: 101.2, oh: 74, l: 129.5, w: 97.4, h: 74 },
       { id: 'civic', name: 'Honda Civic 2022 (RiDC)', ow: 95.6, oh: 74.6, l: 180, w: 87, h: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 2025 (RiDC)', ow: 102.1, oh: 78.2, l: 167, w: 100.7, h: 78.2 },
-      { id: 'rav4', name: 'Toyota RAV4 2024 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
-      { id: 'crv', name: 'Honda CR-V 2025 (RiDC)', ow: 111.3, oh: 82.3, l: 186, w: 100.5, h: 82.3 },
-      { id: 'modely', name: 'Tesla Model Y (ADAC/RiDC)', ow: 88, oh: 64.5, l: 193.5, w: 95, h: 64.5 },
+      { id: 'p3008', name: 'Peugeot 3008 2021 (RiDC)', ow: 105, oh: 82.8, l: 168, w: 105, h: 82.8 },
+      { id: 'rav4', name: 'Toyota RAV4 2019 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
+      { id: 'crv', name: 'Honda CR-V 2024 (RiDC)', ow: 111.3, oh: 83, l: 186, w: 100.5, h: 83 },
+      { id: 'modely', name: 'Tesla Model Y 2021 (RiDC)', ow: 100.5, oh: 69, l: 193.5, w: 95, h: 69 },
       { id: 'x3', name: 'BMW X3 2022 (RiDC)', ow: 112, oh: 78.7, l: 177.5, w: 109.6, h: 78.7 },
       { id: 'kangoo', name: 'Renault Kangoo 2023 (RiDC)', ow: 119.6, oh: 111.1, l: 176, w: 119.4, h: 111.1 }
     ];
@@ -1327,41 +834,63 @@
 
     function drawDiagram(v) {
       var svg = document.getElementById('svg');
-      var col = v.fits ? (v.margin < 2 ? '#d97706' : '#137333') : '#b3261e';
-      var fill = v.fits ? (v.margin < 2 ? 'rgba(217,119,6,.22)' : 'rgba(19,115,51,.22)') : 'rgba(179,38,30,.22)';
+      var cap = document.getElementById('svg-caption');
+      var col = v.fits ? (v.margin < 2 ? 'var(--warning)' : 'var(--success)') : 'var(--danger)';
       if (state.space === 'door' || state.space === 'boot') {
         var fw = state.space === 'door' ? state.door.w : state.boot.ow;
         var fh = state.space === 'door' ? state.door.h : state.boot.oh;
-        var scale = Math.min(240 / Math.max(fw, v.across), 170 / Math.max(fh, v.up));
-        var rw = fw * scale, rh = fh * scale, ox = (360 - rw) / 2, oy = 195 - rh;
-        var ow = v.across * scale, oh = v.up * scale, bx = (360 - ow) / 2, by = 195 - oh;
+        var maxW = Math.max(fw, v.across);
+        var maxH = Math.max(fh, v.up);
+        var scaleX = Math.min(200 / maxW, 1.8);
+        var scaleY = Math.min(136 / maxH, 1.8);
+        var rw = fw * scaleX, rh = fh * scaleY, ox = (360 - rw) / 2, oy = 168 - rh;
+        var ow = v.across * scaleX, oh = v.up * scaleY, bx = (360 - ow) / 2, by = 168 - oh;
+        var openLbl = (state.space === 'door' ? 'Door ' : 'Opening ') + fmt(fw) + ' × ' + fmt(fh);
+        var itemLbl = 'Object ' + fmt(v.across) + ' × ' + fmt(v.up);
+        var overflowSvg = '';
+        if (!v.fits && v.across > fw) {
+          var ov = (ow - rw) / 2;
+          overflowSvg =
+            '<rect x="' + bx + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<rect x="' + (ox + rw) + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="' + col + '">Overlaps frame by ' + fmt(v.across - fw) + ' (' + itemLbl + ')</text>';
+        } else if (!v.fits && v.up > fh) {
+          overflowSvg =
+            '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + (oy - by) + '" fill="' + col + '" fill-opacity=".35"/>' +
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="' + col + '">Exceeds top by ' + fmt(v.up - fh) + ' (' + itemLbl + ')</text>';
+        } else {
+          overflowSvg =
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor" fill-opacity=".75">' + itemLbl + '</text>';
+        }
+        if (cap) cap.textContent = state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object';
         svg.innerHTML =
-          '<line x1="20" y1="195" x2="340" y2="195" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
-          '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="3" stroke-dasharray="6 4"/>' +
-          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">' + (state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object') + '</text>';
+          '<text x="180" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor" fill-opacity=".75">' + openLbl + '</text>' +
+          '<line x1="20" y1="168" x2="340" y2="168" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
+          '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="2.5" stroke-dasharray="6 4"/>' +
+          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/>' +
+          overflowSvg;
       } else if (state.space === 'hall') {
         var a = state.hall.w, b = state.hall.t;
         var sc = Math.min(110 / Math.max(a, b, 60), 0.75);
         var aw = a * sc, bw = b * sc;
-        var cx = 190, cy = 115;
+        var cx = 190, cy = 105;
         var ow = v.along * sc, oh = v.across * sc;
         var rot = -(90 - v.deg);
+        if (cap) cap.textContent = 'Top-down 90° corner turn · tightest angle ' + Math.round(v.deg) + '°';
         svg.innerHTML =
-          '<path d="M 30 ' + (cy - bw) + ' H ' + (cx + aw) + ' V 205 H ' + cx + ' V ' + cy + ' H 30 Z" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".55" stroke-width="2.5"/>' +
+          '<path d="M 30 ' + (cy - bw) + ' H ' + (cx + aw) + ' V 192 H ' + cx + ' V ' + cy + ' H 30 Z" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".55" stroke-width="2.5"/>' +
           '<g transform="translate(' + (cx + aw * 0.25) + ',' + (cy - bw * 0.25) + ') rotate(' + rot + ')">' +
-          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">Top-down 90° corner turn · tightest angle ' + Math.round(v.deg) + '°</text>';
+          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/></g>';
       } else {
         var cw = state.lift.cw, cd = state.lift.cd;
         var s = Math.min(220 / Math.max(cw, v.across, v.along), 155 / Math.max(cd, v.across, v.along));
-        var rw2 = cw * s, rh2 = cd * s, x0 = (360 - rw2) / 2, y0 = (220 - rh2) / 2 + 8;
+        var rw2 = cw * s, rh2 = cd * s, x0 = (360 - rw2) / 2, y0 = (205 - rh2) / 2;
         var pw = v.across * s, ph = v.along * s;
+        if (cap) cap.textContent = 'Top-down elevator cabin floor' + (v.diagonal ? ' · diagonal ' + Math.round(v.deg) + '°' : '');
         svg.innerHTML =
           '<rect x="' + x0 + '" y="' + y0 + '" width="' + rw2 + '" height="' + rh2 + '" rx="4" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-opacity=".6" stroke-width="2.5"/>' +
           '<g transform="translate(180,' + (y0 + rh2 / 2) + ') rotate(' + v.deg + ')">' +
-          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">Top-down elevator cabin floor' + (v.diagonal ? ' · diagonal ' + Math.round(v.deg) + '°' : '') + '</text>';
+          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/></g>';
       }
     }
 

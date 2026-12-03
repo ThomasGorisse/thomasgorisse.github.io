@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="armv" data-theme="dark">
+<html lang="en" data-brand="armv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -50,7 +50,7 @@
   <style>
 
     * { box-sizing:border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; }
     .wrap { max-width:920px; margin:0 auto; padding:20px 16px 56px; }
     header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
     .brand { font-weight:800; text-decoration:none; color:inherit; }
@@ -66,13 +66,15 @@
     .kpis { display:grid; gap:10px; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); margin:16px 0; }
     .kpi { background:var(--card); border:1px solid var(--outline); border-radius:14px; padding:12px; }
     .kpi small { display:block; font-size:.75rem; color:var(--muted); font-weight:600; }
-    .kpi b { font-size:1.15rem; font-family:ui-monospace, Menlo, monospace; }
-    .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:.82rem; font-weight:700; }
-    .pill--ok { background:var(--ok-bg); color:var(--ok); }
-    .pill--warn { background:var(--warn-bg); color:var(--warn); }
+    .kpi b { font-size:1.15rem; font-family:var(--font-code); }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:7px 12px; border-radius:var(--radius-media); font-size:.84rem; font-weight:600; background:var(--surface-raised); border:1px solid var(--hairline); color:var(--text); }
+    .pill::before { content:""; width:8px; height:8px; border-radius:50%; flex:none; background:var(--outline); }
+    .pill--ok::before { background:var(--ok); }
+    .pill--warn::before { background:var(--warn); }
     .ctas { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
     .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; font-weight:700; text-decoration:none; background:var(--primary); color:var(--primary-ink); }
-    .btn--sec { background:var(--card); color:var(--text); border:1px solid var(--outline); }
+    .btn--sec { background:transparent; color:var(--text); border:1px solid var(--outline); }
+    .btn--sec:hover { border-color:var(--text); background:color-mix(in srgb, var(--text) 6%, transparent); }
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
@@ -81,43 +83,44 @@
   <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
-  <meta name="theme-color" content="#0D0E12">
+  <meta name="theme-color" content="#EEEBE5">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
-  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
   <div class="wrap">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/arcamera/" aria-label="3D AR Viewer home">
-        <img src="/arcamera/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">3D AR Viewer</span><span class="eco-subtitle">Spatial studio</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
-          <a href="https://sceneview.dev/">SceneView</a>
-          <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
-          <a href="/willitfit/">Will It Fit</a>
-            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+            <a href="/willitfit/">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
-    <div class="eco-context"><span class="badge">100% offline in browser · zero upload</span></div>
+    <div class="eco-context"><span class="badge">Runs locally in your browser</span></div>
 
-    <h1>STL Volume, Filament Weight &amp; Print Bed Calculator</h1>
-    <p class="sub">Drop any binary or ASCII <code>.stl</code> file to compute exact mesh volume, PLA / PETG / ABS filament weight in grams, spool usage, and Bambu Lab / Prusa / Ender 3 build-plate clearance — completely locally.</p>
+    <h1>STL filament weight and print bed check</h1>
+    <p class="sub">Drop a binary or ASCII <code>.stl</code> file to compute mesh volume, estimated filament weight, filament length, and build-plate clearance locally in your browser.</p>
 
     <div class="panel">
       <label class="drop" id="drop">
         <input type="file" id="file" accept=".stl" hidden>
         <strong style="display:block;font-size:1.05rem;margin-bottom:4px">Drop an .STL file here (or tap to pick)</strong>
-        <span style="font-size:.86rem;color:var(--muted)" id="fname">Sample loaded: 120 × 95 × 150 mm desk figurine (185 cm³ solid)</span>
+        <span style="font-size:.86rem;color:var(--muted)" id="fname">Sample loaded: 120 × 95 × 150 mm (W × D × H) desk figurine (185 cm³ solid)</span>
       </label>
 
       <div class="controls">
@@ -140,16 +143,16 @@
         </label>
         <label class="ctrl">Printer build plate
           <select id="plate">
-            <option value="180">Bambu Lab A1 Mini (180×180 mm)</option>
-            <option value="220" selected>Ender 3 / Prusa MK4 (220×220 mm)</option>
-            <option value="256">Bambu Lab A1 / P1S / X1C (256×256 mm)</option>
-            <option value="300">Large Format (300×300 mm)</option>
+            <option value="180">Bambu A1 Mini (180 mm)</option>
+            <option value="220" selected>Ender 3 / Prusa MK4 (220 mm)</option>
+            <option value="256">Bambu A1 / P1S / X1C (256 mm)</option>
+            <option value="300">Large format (300 mm)</option>
           </select>
         </label>
       </div>
 
       <div class="kpis">
-        <div class="kpi"><small>Bounding box (mm)</small><b id="bbox">120 × 95 × 150</b></div>
+        <div class="kpi"><small>Bounding box (W × D × H, mm)</small><b id="bbox">120 × 95 × 150</b></div>
         <div class="kpi"><small>Mesh volume</small><b id="vol">185 cm³</b></div>
         <div class="kpi"><small>Estimated weight</small><b id="grams">80 g</b></div>
         <div class="kpi"><small>1.75 mm filament length</small><b id="meters">26.8 m</b></div>
@@ -160,21 +163,28 @@
       <div class="ctas">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_stl_calc%26utm_medium%3Dfilament_seo%26utm_campaign%3Dmakers">Preview 1:1 on your desk in AR (Android)</a>
         <a class="btn btn--sec" href="https://apps.apple.com/app/id6790808866">Preview 1:1 in AR (iOS App Store)</a>
-        <a class="btn btn--sec" href="/arcamera/">Open 3D Wireframe Inspector</a>
+        <a class="btn btn--sec" href="/arcamera/">Open 3D model inspector</a>
       </div>
     </div>
 
-    <footer>
-      <a href="/arcamera/">3D AR Viewer &amp; Wireframe Inspector</a>
-      <a href="/arcamera/dragon/">Living AR Dragon Showcase</a>
-      <a href="/willitfit/">Will It Fit Calculator</a>
-      <a href="https://github.com/sceneview/sceneview">Built with SceneView (Apache 2.0)</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/arcamera/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
 
   <script>
   (function () {
-    var model = { name: 'Sample desk figurine', dx: 120, dy: 150, dz: 95, volCm3: 185, tris: 4200 };
+    var model = { name: 'Sample desk figurine', dx: 120, dy: 95, dz: 150, volCm3: 185, tris: 4200 };
 
     function signedVol(a, b, c) {
       return (a[0]*(b[1]*c[2]-b[2]*c[1]) + a[1]*(b[2]*c[0]-b[0]*c[2]) + a[2]*(b[0]*c[1]-b[1]*c[0])) / 6;

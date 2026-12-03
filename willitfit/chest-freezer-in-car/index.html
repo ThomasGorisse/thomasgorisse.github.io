@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="willitfit" data-theme="light">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,10 +14,11 @@
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
-  <meta name="theme-color" content="#F4F3EF">
+  <meta name="theme-color" content="#EEEBE5">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/willitfit/boot3d.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <link rel="stylesheet" href="/willitfit/guide.css">
@@ -68,7 +69,7 @@
       "name": "Can a 200L / 7 cu ft chest freezer fit in an SUV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 95 × 62 × 85 cm, a 200L chest freezer fits inside most SUVs with seats down if laid gently on its side (check opening height ≥ 62 cm), and fits upright inside vehicles with ≥ 86 cm tailgate opening height such as a 2024 Toyota RAV4 Hybrid (86.5 cm tight) or Renault Kangoo (111.1 cm)."
+        "text": "At 95 × 62 × 85 cm, a 200L chest freezer fits inside most SUVs with seats down if laid gently on its side (check opening height ≥ 62 cm), and fits upright inside vehicles with ≥ 86 cm tailgate opening height such as a 2019 Toyota RAV4 (86.5 cm tight) or Renault Kangoo (111.1 cm)."
       }
     },
     {
@@ -87,21 +88,22 @@
 <body>
   <div class="wrap">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/willitfit/" aria-label="Will It Fit home">
-        <img src="/willitfit/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">Will It Fit</span><span class="eco-subtitle">Real-world fit</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
             <a href="https://sceneview.dev/">SceneView</a>
             <a href="/arcamera/">3D AR Viewer</a>
             <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
@@ -120,7 +122,7 @@
         <div>
           <strong style="font-size:.88rem;margin-right:8px">2. Transport orientation:</strong>
           <div class="seg" role="group" aria-label="2. Transport orientation:">
-            <button type="button" data-mode-opt="upright" aria-pressed="true">Upright (recommended)</button><button type="button" data-mode-opt="flat" aria-pressed="false">Tilted / Flat (wait 24 h)</button>
+            <button type="button" data-mode-opt="upright" aria-pressed="false">Upright (recommended)</button><button type="button" data-mode-opt="flat" aria-pressed="true">Tilted / Flat (wait 24 h)</button>
           </div>
         </div>
         <div class="seg" role="group" aria-label="Units">
@@ -128,25 +130,25 @@
           <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">100L Compact (56×56×85): 56 × 56 × 85 cm — Small utility chest freezer</div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">200L Standard (95×62×85): 95 × 62 × 85 cm — Most common 7 cu ft size</div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
           <tbody data-matrix-rows>
-          <tr><td><strong>Renault Clio (2024 TCe 90)</strong></td><td>133 × 100.5 × 74.3 cm</td><td><span class="pill pill--no">Won't fit (10.7 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
-          <tr><td><strong>VW Golf (2024 1.5 TSI)</strong></td><td>147.5 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (7.5 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
-          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--no">Won't fit (10.4 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
-          <tr><td><strong>Peugeot 3008 (2025 Hybrid)</strong></td><td>167 × 100.7 × 78.2 cm</td><td><span class="pill pill--no">Won't fit (6.8 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
-          <tr><td><strong>VW Tiguan (2024 eTSI)</strong></td><td>172 × 100.5 × 74 cm</td><td><span class="pill pill--no">Won't fit (11 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
-          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--no">Won't fit (6.3 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
-          <tr><td><strong>Toyota RAV4 (2024 Hybrid)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--warn">Tight, measure first · Upright · +1.5 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
-          <tr><td><strong>Honda CR-V (2025 e:PHEV)</strong></td><td>186 × 100.5 × 82.3 cm</td><td><span class="pill pill--no">Won't fit (2.7 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
-          <tr><td><strong>Tesla Model Y (2021/2026)</strong></td><td>193.5 × 95 × 64.5 cm</td><td><span class="pill pill--no">Won't fit (20.5 cm too tall)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
-          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright (+26.1 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          <tr><td><strong>Renault Clio (2020 TCe)</strong></td><td>129.5 × 97.4 × 74 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+12 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2020 1.5 eTSI)</strong></td><td>145 × 101 × 77.5 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+15.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--warn">Tight, measure first · Flat, lengthwise · +2 cm</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2021 1.5)</strong></td><td>168 × 105 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+20 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2021 2.0 TDI)</strong></td><td>169 × 100.5 × 82.8 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+15.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+16.7 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2019)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+15 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2024 e:HEV Advance)</strong></td><td>186 × 100.5 × 83 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+15.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021 AWD)</strong></td><td>193.5 × 95 × 69 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+7 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Flat, lengthwise (+34.4 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a> (2022–2025 trims) &amp; ADAC Model Y RWD compilation (2026); trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
+      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
       <div class="notice"><strong>Compressor rule:</strong> Chest freezers are designed to ride <strong>upright</strong> with the lid taped shut. If you must tilt one past 45° or lay it flat to clear a hatchback tailgate, leave it upright unplugged for <strong>at least 12–24 hours</strong> before switching on.</div>
       <div class="ctas">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dchest_freezer_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR (free)</a>
@@ -156,7 +158,7 @@
 
     <section class="faq-section" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
-            <h3>Can a 200L / 7 cu ft chest freezer fit in an SUV?</h3><p>At 95 × 62 × 85 cm, a 200L chest freezer fits inside most SUVs with seats down if laid gently on its side (check opening height ≥ 62 cm), and fits upright inside vehicles with ≥ 86 cm tailgate opening height such as a 2024 Toyota RAV4 Hybrid (86.5 cm tight) or Renault Kangoo (111.1 cm).</p>
+            <h3>Can a 200L / 7 cu ft chest freezer fit in an SUV?</h3><p>At 95 × 62 × 85 cm, a 200L chest freezer fits inside most SUVs with seats down if laid gently on its side (check opening height ≥ 62 cm), and fits upright inside vehicles with ≥ 86 cm tailgate opening height such as a 2019 Toyota RAV4 (86.5 cm tight) or Renault Kangoo (111.1 cm).</p>
       <h3>Can you lay a chest freezer on its side in a car?</h3><p>It is possible for short trips if defrosted and dried completely, though manufacturers advise keeping it upright. After any tilted transport, let it sit upright unplugged for 12–24 hours.</p>
     </section>
 
@@ -170,16 +172,21 @@
       </ul>
     </section>
 
-    <footer>
-      <a href="/willitfit/">Main Calculator</a>
-      <a href="/willitfit/tv-in-car/">TV Box in Car</a>
-      <a href="/willitfit/ikea-in-car/">IKEA Box in Car</a>
-      <a href="/willitfit/will-my-couch-fit-through-the-door/">Doorway Checker</a>
-      <a href="/arcamera/">3D AR Viewer</a>
-      <a href="/willitfit/privacy/">Privacy</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/willitfit/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
-  <script>window.WillItFitMatrixConfig = {"defaultMode":"upright","variants":[{"id":"cf100","label":"100L Compact (56×56×85)","w":56,"d":56,"h":85,"preset":"chestfreezer","note":"Small utility chest freezer"},{"id":"cf200","label":"200L Standard (95×62×85)","w":95,"d":62,"h":85,"preset":"chestfreezer","note":"Most common 7 cu ft size"},{"id":"cf300","label":"300L Family (112×68×85)","w":112,"d":68,"h":85,"preset":"chestfreezer","note":"10–11 cu ft garage freezer"},{"id":"cf400","label":"400L Large (141×74×86)","w":141,"d":74,"h":86,"preset":"chestfreezer","note":"14 cu ft — wide van/pickup load"}]};</script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"flat","variants":[{"id":"cf200","label":"200L Standard (95×62×85)","w":95,"d":62,"h":85,"preset":"chestfreezer","note":"Most common 7 cu ft size"},{"id":"cf100","label":"100L Compact (56×56×85)","w":56,"d":56,"h":85,"preset":"chestfreezer","note":"Small utility chest freezer"},{"id":"cf300","label":"300L Family (112×68×85)","w":112,"d":68,"h":85,"preset":"chestfreezer","note":"10–11 cu ft garage freezer"},{"id":"cf400","label":"400L Large (141×74×86)","w":141,"d":74,"h":86,"preset":"chestfreezer","note":"14 cu ft — wide van/pickup load"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script src="/willitfit/fit-matrix.js" defer></script>

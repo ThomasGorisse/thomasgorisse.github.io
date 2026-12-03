@@ -1,24 +1,309 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-brand="armv">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Interactive 3D Dragon</title>
+  <title>3D Model Viewer — 3D AR Viewer</title>
+  <meta name="description" content="Interactive WebGL2 3D model viewer powered by SceneView and Google Filament. Pick an example model or inspect your own STL, OBJ, or GLB files.">
+  <meta name="theme-color" content="#EEEBE5">
+  <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
   <style>
-    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
-    body { background: radial-gradient(ellipse at 50% 42%, rgba(245,158,11,0.06), transparent 72%), #0D0E12; color: #E2E8F0; font: 14px system-ui, sans-serif; }
-    [hidden] { display: none !important; }
-    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-    #status { position: absolute; inset: 45% 12px auto; text-align: center; pointer-events: none; }
-    a { position: absolute; right: 12px; bottom: 10px; color: inherit; font-size: 11px; }
+    .wrap {
+      width: min(100% - 2 * var(--gutter), 1216px);
+      max-width: 1216px;
+      margin: 0 auto;
+      padding: 0 0 var(--space-48);
+    }
+    .viewer-head {
+      margin-block: var(--space-24);
+    }
+    .viewer-head h1 {
+      margin: 0 0 var(--space-12);
+    }
+    .viewer-head p {
+      margin: 0;
+      max-width: 62ch;
+      color: var(--text-dim);
+    }
+    .viewer-stage {
+      position: relative;
+      width: 100%;
+      height: clamp(340px, 56vh, 520px);
+      border-radius: var(--radius-card);
+      background: var(--surface-raised);
+      border: 1px solid var(--hairline);
+      overflow: hidden;
+      margin-bottom: var(--space-24);
+    }
+    .viewer-stage canvas {
+      position: relative;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+    .viewer-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      pointer-events: none;
+    }
+    html.is-webgl-ready .viewer-poster {
+      display: none;
+    }
+    #status {
+      position: absolute;
+      inset: auto var(--space-16) var(--space-16);
+      z-index: 4;
+      text-align: center;
+      pointer-events: none;
+      font: var(--web-small);
+      color: var(--on-ar);
+    }
+    .viewer-load-btn {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: var(--space-12);
+      width: 100%;
+      height: 100%;
+      padding: var(--space-24);
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .viewer-load-btn .eco-load-cta {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--hairline);
+    }
+    .viewer-load-btn:hover .eco-load-cta {
+      opacity: 0.92;
+    }
+    .viewer-load-btn:focus-visible {
+      outline: none;
+    }
+    .viewer-load-btn:focus-visible .eco-load-cta {
+      outline: 2px solid var(--on-ar);
+      outline-offset: 3px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .viewer-load-btn .eco-load-cta {
+        background: var(--inverse);
+        color: var(--on-inverse);
+        border-color: transparent;
+      }
+    }
+    :root[data-theme="dark"] .viewer-load-btn .eco-load-cta {
+      background: var(--inverse);
+      color: var(--on-inverse);
+      border-color: transparent;
+    }
+    .viewer-credit {
+      position: absolute;
+      right: var(--space-12);
+      bottom: var(--space-8);
+      font: var(--web-small);
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      text-decoration: none;
+    }
+    .viewer-credit:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+    .examples-section {
+      margin-top: var(--space-32);
+    }
+    .examples-section h2 {
+      margin: 0 0 var(--space-8);
+    }
+    .examples-section > p {
+      margin: 0 0 var(--space-16);
+      color: var(--text-dim);
+    }
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: var(--space-12);
+      list-style: none;
+      margin: 0 0 var(--space-24);
+      padding: 0;
+    }
+    .examples-grid li {
+      display: flex;
+    }
+    .examples-grid a {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: var(--space-4);
+      padding: var(--space-16);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-card);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .examples-grid a:hover {
+      border-color: var(--outline);
+    }
+    .examples-grid a[aria-current="page"] {
+      background: var(--inverse);
+      color: var(--on-inverse);
+      border-color: transparent;
+    }
+    .examples-grid a[aria-current="page"] span {
+      color: var(--on-inverse);
+    }
+    .examples-grid strong {
+      font: var(--web-headline);
+      font-size: 1rem;
+    }
+    .examples-grid span {
+      font: var(--web-small);
+      color: var(--text-dim);
+    }
+    .viewer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-12);
+    }
+    .viewer-actions .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 var(--space-24);
+    }
+
+    /* Embedded iframe mode: full-bleed canvas without outer masthead/footer. */
+    html.is-embedded,
+    html.is-embedded body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: transparent;
+    }
+    html.is-embedded.is-webgl-ready,
+    html.is-embedded.is-webgl-ready body {
+      background: var(--surface-raised);
+    }
+    html.is-embedded .wrap,
+    html.is-embedded main {
+      max-width: none;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+    }
+    html.is-embedded .standalone-chrome,
+    html.is-embedded .viewer-load-btn {
+      display: none !important;
+    }
+    html.is-embedded .viewer-stage {
+      width: 100%;
+      height: 100%;
+      min-height: 100%;
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
   </style>
+  <script>
+    (function () {
+      var embedded = false;
+      try { embedded = window.self !== window.top; } catch (e) { embedded = true; }
+      if (embedded) document.documentElement.classList.add('is-embedded');
+    })();
+  </script>
   <script src="loader.js" defer></script>
 </head>
 <body>
-  <canvas hidden id="viewer" aria-label="Interactive animated 3D dragon"></canvas>
-  <div hidden id="status" role="status">Loading 3D model…</div>
-  <button id="load-model" type="button" style="border:0;background:transparent;color:inherit;width:100%;height:100%;cursor:pointer"><img src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" style="display:block;width:100%;height:85%;object-fit:contain">View in 3D</button>
-  <a href="https://sceneview.github.io/" target="_blank" rel="noopener">Powered by SceneView</a>
+  <a class="skip standalone-chrome" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="eco-masthead standalone-chrome">
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+            <a href="/willitfit/">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="viewer-head standalone-chrome">
+        <h1>Interactive 3D model viewer</h1>
+        <p>Preview GLB models in your browser. Choose an example below, or measure your own 3D file in the local inspector.</p>
+      </div>
+
+      <div class="viewer-stage">
+        <img id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
+        <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
+        <div hidden id="status" role="status"></div>
+        <button id="load-model" type="button" class="viewer-load-btn">
+          <span class="eco-load-cta">View in 3D</span>
+        </button>
+      </div>
+
+      <section class="examples-section standalone-chrome" aria-labelledby="examples-title">
+        <h2 id="examples-title">Example 3D models</h2>
+        <p>Pick an example model to load it in the 3D viewer above.</p>
+        <ul class="examples-grid">
+          <li><a href="/arcamera/viewer/?model=dragon&amp;interactive=1" data-model-link="dragon"><strong>Animated Dragon</strong><span>Rigged GLB · neutral studio light</span></a></li>
+          <li><a href="/arcamera/viewer/?model=rover&amp;interactive=1" data-model-link="rover"><strong>Perseverance Rover</strong><span>Mechanical assembly · PBR materials</span></a></li>
+          <li><a href="/arcamera/viewer/?model=mavic&amp;interactive=1" data-model-link="mavic"><strong>DJI Mavic 3</strong><span>Product mesh · reflective surfaces</span></a></li>
+          <li><a href="/arcamera/viewer/?model=vespa&amp;interactive=1" data-model-link="vespa"><strong>Vespa ET3</strong><span>Painted metal and chrome surfaces</span></a></li>
+          <li><a href="/arcamera/viewer/?model=canon&amp;interactive=1" data-model-link="canon"><strong>Canon EOS RP</strong><span>Camera body and glass lens</span></a></li>
+        </ul>
+        <div class="viewer-actions">
+          <a class="btn btn--primary" href="/arcamera/#inspector">Inspect your own STL, OBJ, or GLB</a>
+          <a class="btn btn--secondary" href="/arcamera/">Back to 3D AR Viewer</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="eco-footer standalone-chrome">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/arcamera/privacy/">Privacy</a>
+      </nav>
+    </footer>
+  </div>
 </body>
 </html>

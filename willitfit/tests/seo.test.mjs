@@ -123,11 +123,11 @@ const modelY = fm.CAR_DETAILS.modely;
 const tv65 = fm.CAR_CHECK_ITEMS.find(x => x.id === 'tv65');
 const billy = fm.CAR_CHECK_ITEMS.find(x => x.id === 'billy');
 const kallax = fm.CAR_CHECK_ITEMS.find(x => x.id === 'kallax');
-assert.equal(fm.checkBoxInCar(tv65, modelY, true, true).status, 'no', 'Model Y 65" TV must not pass against 95cm/88cm specs');
+assert.equal(fm.checkBoxInCar(tv65, modelY, true, true).status, 'no', 'Model Y 65" TV must not pass against 95cm floor width');
 assert.equal(fm.checkBoxInCar(billy, modelY, true, true).status, 'no', 'BILLY 206cm must not pass via invented 16cm seat slide');
 assert.equal(kallax.boxes.length, 2, 'KALLAX 4x4 #302.758.61 must specify 2 boxes');
 assert.equal(fm.checkBoxInCar(kallax, modelY, true, true).status, 'ok', 'KALLAX 4x4 2 boxes fit in Model Y');
-assert.equal(fm.checkBoxInCar(kallax, fm.CAR_DETAILS.clio, true, true).status, 'no', 'KALLAX 4x4 151cm box exceeds Clio 133cm floor');
+assert.equal(fm.checkBoxInCar(kallax, fm.CAR_DETAILS.clio, true, true).status, 'no', 'KALLAX 4x4 151cm box exceeds Clio 129.5cm floor');
 
 // Verify boot3d.js contains all 12 reference cars with matching dimensions
 const allRefCars = new Map([...fm.CARS.map(c => [c.id, c]), ...Object.entries(fm.CAR_DETAILS)]);
