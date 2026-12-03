@@ -107,11 +107,11 @@
       <ul>
         <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (it stays the same if you reinstall the App), in version 3 never by your name or email.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
-        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
-        <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
+        <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>.</li>
         <li>Anonymous usage events are always sent. <strong>No ads, no location permission, no analytics or crash-reporting SDK</strong> in version 3. Traffic is encrypted (HTTPS).</li>
         <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
@@ -414,11 +414,11 @@
       <li><strong>November 4, 2026</strong> — we now keep an anonymous, cleaned record of AI generation
       text prompts, deleted after 90 days, to improve the models the App proposes. Updated the summary,
       section 2 "AI 3D generation" and "3D model catalog", and the section 3 table. Photos and generated
-      models are still not stored. Renamed the App to 3D AR Viewer, and listed every AI provider that
+      models are still not stored (not accurate: corrected on December 3, 2026). Renamed the App to 3D AR Viewer, and listed every AI provider that
       receives a prompt or an image (OpenAI, Tripo3D, fal.ai, and Anthropic for full scenes); the previous version named Tripo3D only.</li>
       <li><strong>September 19, 2026</strong> — we now keep an anonymous record of catalog search terms,
       deleted after 180 days, to decide which models to add. Updated section 2 "3D model catalog" and
-      added a row to the section 3 table. AI generation prompts and photos are still not stored.</li>
+      added a row to the section 3 table. AI generation prompts and photos are still not stored (not accurate: corrected on December 3, 2026).</li>
       <li><strong>September 2, 2026</strong> — the App gained an optional "Sign in with Google" and in-app
       account deletion. Added section 2 "Account and sign-in", rewrote section 1 and section 5, and listed
       the account data in the section 3 table. The previous version stated the App had no account.</li>
