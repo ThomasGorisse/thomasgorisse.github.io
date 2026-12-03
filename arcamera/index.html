@@ -711,7 +711,6 @@
     #scale-compare-svg {
       width: 100%;
       height: auto;
-      aspect-ratio: 360 / 184;
       display: block;
     }
     .scale-metrics {
@@ -1498,30 +1497,41 @@
           '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Contact shadows:</b> Draws a soft floor shadow under the object to help judge distance and size.</span></li>';
       }
 
-      /* Draw isotropic 1:1 SVG room-scale schematic (identical X/Y scale) */
+      /* Draw isotropic 1:1 SVG room-scale schematic at 1:1 CSS pixels so labels stay >= 14px on mobile */
       var svg = document.getElementById('scale-compare-svg');
       if (!svg) return;
+      var rect = svg.getBoundingClientRect();
+      var vbW = Math.max(240, Math.round(rect.width || svg.clientWidth || 360));
+      var vbH = Math.round(Math.max(204, Math.min(252, vbW * 0.44)));
+      svg.setAttribute('viewBox', '0 0 ' + vbW + ' ' + vbH);
+      svg.style.height = vbH + 'px';
+
+      var topPad = 34;
+      var floorY = vbH - 38;
+      var availW = vbW - 20;
+      var availH = Math.max(64, floorY - topPad);
       var maxW = Math.max(p.refCm, p.w, 1);
-      var pxPerCm = Math.min(280 / maxW, 108 / Math.max(p.h, 1));
-      var floorY = 148;
+      var pxPerCm = Math.min(availW / maxW, availH / Math.max(p.h, 1));
       var refPx = p.refCm * pxPerCm;
-      var refX = 180 - refPx / 2;
+      var refX = (vbW - refPx) / 2;
 
       var curW = p.w * pxPerCm;
       var curH = p.h * pxPerCm;
-      var curX = 160 - curW / 2;
+      var rightLabelSpace = 86;
+      var curX = Math.max(12, Math.min((vbW - curW) / 2, vbW - curW - rightLabelSpace));
       var curY = floorY - curH;
+      var topLabelX = Math.max(80, Math.min(vbW - 80, curX + curW / 2));
 
       var strokeCol = 'var(--sv-accent-text)';
       var fillCol = 'var(--surface)';
 
       svg.innerHTML =
         '<rect x="' + refX.toFixed(1) + '" y="' + floorY + '" width="' + refPx.toFixed(1) + '" height="8" rx="4" fill="var(--hairline)" stroke="var(--outline)" stroke-width="1"/>' +
-        '<text x="180" y="174" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">Reference: ' + p.refLabel + '</text>' +
+        '<text x="' + (vbW / 2).toFixed(1) + '" y="' + (floorY + 28) + '" text-anchor="middle" fill="var(--text)" font-size="14" font-family="var(--font-code)">Reference: ' + p.refLabel + '</text>' +
         '<rect x="' + curX.toFixed(1) + '" y="' + curY.toFixed(1) + '" width="' + curW.toFixed(1) + '" height="' + curH.toFixed(1) + '" rx="8" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
         '<line x1="' + curX.toFixed(1) + '" y1="' + (curY - 8).toFixed(1) + '" x2="' + (curX + curW).toFixed(1) + '" y2="' + (curY - 8).toFixed(1) + '" stroke="' + strokeCol + '" stroke-width="1.4"/>' +
-        '<text x="' + (curX + curW / 2).toFixed(1) + '" y="' + Math.max(16, curY - 14).toFixed(1) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="13" font-weight="700" font-family="var(--font-code)">W ' + p.w + ' × D ' + p.d + ' cm</text>' +
-        '<text x="' + Math.min(352, curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>' +
+        '<text x="' + topLabelX.toFixed(1) + '" y="' + Math.max(16, curY - 15).toFixed(1) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="14" font-weight="700" font-family="var(--font-code)">W ' + p.w + ' × D ' + p.d + ' cm</text>' +
+        '<text x="' + (curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="14" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>' +
         '<text x="' + (curX + curW / 2).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">1:1</text>';
     }
 
@@ -1693,18 +1703,23 @@
         ' · Est. PLA (15% infill): ~' + plaGrams + ' g' +
         ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits ✓' : 'Needs scaling or splitting');
 
+      var refSvg = document.getElementById('ref-svg');
+      var refW = Math.max(240, Math.round(refSvg.getBoundingClientRect().width || refSvg.clientWidth || 340));
+      var refH = 122;
       var canMm = 122, maxH = Math.max(dy, canMm, 1);
       var canPx = Math.max(16, (canMm / maxH) * 68);
       var modPx = Math.max(16, (dy / maxH) * 68);
-      var modW = Math.min(120, Math.max(24, (dx / maxH) * 68));
-      var refSvg = document.getElementById('ref-svg');
-      refSvg.setAttribute('viewBox', '0 0 340 116');
+      var modW = Math.min(110, Math.max(24, (dx / maxH) * 68));
+      var canCx = Math.round(refW * 0.27);
+      var modCx = Math.round(refW * 0.72);
+      refSvg.setAttribute('viewBox', '0 0 ' + refW + ' ' + refH);
+      refSvg.style.height = refH + 'px';
       refSvg.innerHTML =
-        '<line x1="16" y1="86" x2="324" y2="86" stroke="var(--outline)" stroke-width="1.5"/>' +
-        '<rect x="68" y="' + (86 - canPx) + '" width="34" height="' + canPx + '" rx="5" fill="var(--surface)" stroke="var(--outline)" stroke-width="1.5"/>' +
-        '<text x="85" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">Can (122 mm)</text>' +
-        '<rect x="' + (236 - modW / 2) + '" y="' + (86 - modPx) + '" width="' + modW + '" height="' + modPx + '" rx="5" fill="var(--surface)" stroke="var(--sv-accent-text)" stroke-width="2"/>' +
-        '<text x="236" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">Model (' + Math.round(dy) + ' mm)</text>';
+        '<line x1="12" y1="88" x2="' + (refW - 12) + '" y2="88" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<rect x="' + (canCx - 17) + '" y="' + (88 - canPx).toFixed(1) + '" width="34" height="' + canPx.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<text x="' + canCx + '" y="110" text-anchor="middle" fill="var(--text)" font-size="13.5" font-family="var(--font-code)">Can (122 mm)</text>' +
+        '<rect x="' + (modCx - modW / 2).toFixed(1) + '" y="' + (88 - modPx).toFixed(1) + '" width="' + modW.toFixed(1) + '" height="' + modPx.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--sv-accent-text)" stroke-width="2"/>' +
+        '<text x="' + modCx + '" y="110" text-anchor="middle" fill="var(--text)" font-size="13.5" font-weight="600" font-family="var(--font-code)">Model (' + Math.round(dy) + ' mm)</text>';
     }
 
     function draw3D() {
@@ -1809,7 +1824,7 @@
     cv.onpointerup = function () { dragging = false; };
     cv.onpointercancel = function () { dragging = false; };
 
-    window.addEventListener('resize', draw3D);
+    window.addEventListener('resize', function () { draw3D(); renderRealScaleCard(); updateInfo(); });
     applyMood('real-room');
     renderRealScaleCard();
     loadSample('benchy');
