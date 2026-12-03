@@ -181,6 +181,8 @@ assert.ok(sofaInCar.includes('168â€“193.5 cm'), 'sofa-in-car FAQ must list 168â€
 
 const strollerInCar = readFileSync(join(WIF, 'stroller-in-car', 'index.html'), 'utf8');
 assert.equal(strollerInCar.includes('+10.5 cm margin turned sideways'), false, 'stroller-in-car FAQ must not contradict Golf +12.5 cm verdict');
+assert.equal(strollerInCar.includes('+25 cm upright turned sideways'), false, 'stroller-in-car FAQ must not contradict Model Y upright, lengthwise (+25 cm) verdict');
+assert.ok(strollerInCar.includes('+25 cm upright, lengthwise'), 'stroller-in-car FAQ must match Model Y upright, lengthwise (+25 cm) verdict');
 assert.ok(strollerInCar.includes('+12.5 cm flat on its back'), 'stroller-in-car FAQ must match Golf +12.5 cm verdict');
 assert.ok(strollerInCar.includes('+9 cm flat on its back'), 'stroller-in-car FAQ must match Clio +9 cm verdict');
 
