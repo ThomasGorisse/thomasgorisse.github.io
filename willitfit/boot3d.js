@@ -76,7 +76,7 @@
 
   // Quick 1-click item presets (core 6 shown on /willitfit/index.html)
   var ITEMS = [
-    { id: 'tv65',     name: '65" TV Box (typical)',           dimsLabel: '158×96×19 cm',         w: 158, d: 19, h: 96,  kind: 'box' },
+    { id: 'tv65',     name: '65" TV Box (typical)',           dimsLabel: '158×19×96 cm',         w: 158, d: 19, h: 96,  kind: 'box' },
     { id: 'billy',    name: 'IKEA BILLY (#002.638.50)',       dimsLabel: '206×30×13 cm',         w: 206, d: 30, h: 13,  kind: 'flatpack' },
     { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes stacked)', dimsLabel: 'stacked 151×41×28 cm',w: 151, d: 41, h: 28,  kind: 'flatpack' },
     { id: 'washer',   name: 'Washing Machine',                dimsLabel: '60×60×85 cm',          w: 60,  d: 60, h: 85,  kind: 'appliance' },
@@ -97,8 +97,8 @@
     { id: 'pax201',       name: 'IKEA PAX 201 (#506.172.41)', dimsLabel: '210×61×8 cm',          w: 210, d: 61, h: 8,   kind: 'flatpack' },
     { id: 'friheten',     name: 'IKEA FRIHETEN (Box 1/3)',    dimsLabel: '207×65×28 cm',         w: 207, d: 65, h: 28,  kind: 'flatpack' },
     { id: 'tree7ft',      name: '7 ft Christmas Tree',        dimsLabel: '210×48×48 cm',         w: 210, d: 48, h: 48,  kind: 'roll' },
-    { id: 'tv55',         name: '55" TV Box',                 dimsLabel: '138×84×17 cm',         w: 138, d: 17, h: 84,  kind: 'box' },
-    { id: 'tv75',         name: '75" TV Box',                 dimsLabel: '184×112×21 cm',        w: 184, d: 21, h: 112, kind: 'box' }
+    { id: 'tv55',         name: '55" TV Box',                 dimsLabel: '138×17×84 cm',         w: 138, d: 17, h: 84,  kind: 'box' },
+    { id: 'tv75',         name: '75" TV Box',                 dimsLabel: '184×21×112 cm',        w: 184, d: 21, h: 112, kind: 'box' }
   ];
 
   var ITEM_ALIASES = {
@@ -125,8 +125,8 @@
   }
 
   var CARRIES = [
-    { id: 'UPRIGHT',              label: 'upright',                   upright: true,  across: 'w', up: 'h', along: 'd' },
-    { id: 'UPRIGHT_SIDEWAYS',     label: 'upright, turned sideways',  upright: true,  across: 'd', up: 'h', along: 'w' },
+    { id: 'UPRIGHT',              label: 'upright, across',           upright: true,  across: 'w', up: 'h', along: 'd' },
+    { id: 'UPRIGHT_SIDEWAYS',     label: 'upright, lengthwise',       upright: true,  across: 'd', up: 'h', along: 'w' },
     { id: 'ON_ITS_SIDE',          label: 'on its side',               upright: false, across: 'h', up: 'w', along: 'd' },
     { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'on its side, lengthwise',   upright: false, across: 'd', up: 'w', along: 'h' },
     { id: 'ON_ITS_BACK',          label: 'flat on its back',          upright: false, across: 'w', up: 'd', along: 'h' },

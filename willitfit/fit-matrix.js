@@ -115,8 +115,8 @@
   ];
 
   var CARRIES = [
-    { id: 'UPRIGHT',              label: 'Upright',                  upright: true,  across: 'w', up: 'h', along: 'd' },
-    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright, turned sideways', upright: true,  across: 'd', up: 'h', along: 'w' },
+    { id: 'UPRIGHT',              label: 'Upright, across',          upright: true,  across: 'w', up: 'h', along: 'd' },
+    { id: 'UPRIGHT_SIDEWAYS',     label: 'Upright, lengthwise',      upright: true,  across: 'd', up: 'h', along: 'w' },
     { id: 'ON_ITS_SIDE',          label: 'On its side',              upright: false, across: 'h', up: 'w', along: 'd' },
     { id: 'ON_ITS_SIDE_SIDEWAYS', label: 'On its side, lengthwise',  upright: false, across: 'd', up: 'w', along: 'h' },
     { id: 'ON_ITS_BACK',          label: 'Flat on its back',         upright: false, across: 'w', up: 'd', along: 'h' },
@@ -378,8 +378,9 @@
 
       var cargoL = seatsDown ? car.lDown : car.lUp;
       if (dimEl) {
+        var openWord = carId === 'model3' ? 'boot opening ' : 'tailgate opening ';
         dimEl.textContent = car.name + ' · ' + car.trim + ' (' + (seatsDown ? 'rear seats folded' : 'rear seats up') + '): ' +
-          fmtDims(cargoL, car.w, car.h, unit) + ' · tailgate opening ' +
+          fmtDims(cargoL, car.w, car.h, unit) + ' · ' + openWord +
           (unit === 'in' ? Math.round(car.ow / CM_PER_IN) + ' × ' + Math.round(car.oh / CM_PER_IN) + ' in' : fmtNumCm(car.ow) + ' × ' + fmtNumCm(car.oh) + ' cm') +
           ' [' + car.source + ']';
       }
