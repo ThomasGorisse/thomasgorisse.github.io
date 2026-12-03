@@ -699,6 +699,11 @@
     function draw3D() {
       if (!current) return;
       var cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+      var rect = cv.getBoundingClientRect();
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var tw = Math.max(1, Math.round((rect.width || cv.clientWidth || 640) * dpr));
+      var th = Math.max(1, Math.round((rect.height || cv.clientHeight || 400) * dpr));
+      if (cv.width !== tw || cv.height !== th) { cv.width = tw; cv.height = th; }
       var w = cv.width, h = cv.height;
       ctx.clearRect(0, 0, w, h);
       var cx = (current.rawMin[0] + current.rawMax[0]) / 2;
@@ -722,7 +727,7 @@
       }
 
       ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--brand-armv-text').trim();
-      ctx.lineWidth = current.edges.length > 800 ? 0.9 : 1.35;
+      ctx.lineWidth = (current.edges.length > 800 ? 0.9 : 1.35) * dpr;
       ctx.beginPath();
       for (var i = 0; i < current.edges.length; i++) {
         var a = proj(current.edges[i][0]);
@@ -825,6 +830,7 @@
     new IntersectionObserver(function (entries) { spinVisible = entries[0].isIntersecting; requestSpin(); }).observe(cv);
     document.addEventListener('visibilitychange', requestSpin);
     document.addEventListener('eco:themechange', draw3D);
+    window.addEventListener('resize', draw3D);
     loadSample('chair');
     requestSpin();
   })();
