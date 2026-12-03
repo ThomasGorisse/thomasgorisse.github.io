@@ -107,7 +107,8 @@
       <ul>
         <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (it stays the same if you reinstall the App), in version 3 never by your name or email.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
-        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
+        <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
         <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
@@ -206,9 +207,9 @@
     or photos.</p>
     <p><strong>What our server keeps, and for how long:</strong></p>
     <ul>
-      <li><strong>Working copies, up to 7 days.</strong> To run and bill a generation, the server keeps the prompt
-      sent to the provider together with your install's credit record, the rewritten prompt, preview images, and
-      full scenes (their plan and 3D file) for up to 7 days, then deletes them. Preview images and scenes can be
+      <li><strong>Working copies, up to 7 days.</strong> To run and bill a generation, the server keeps, linked to
+      your install's credit record, the prompt sent to the provider, the rewritten prompt, preview images, and
+      full scenes (their plan and 3D file) for up to 7 days, then deletes these copies (the credit record itself stays). Preview images and scenes can be
       fetched during that time by anyone who has their link, a random identifier that cannot be guessed. Bring to
       Life is the exception: its prompt (the model's name and the motion) is erased when its job ends.</li>
       <li><strong>Photos and images: stored only while a job needs them.</strong> A photo for photo → 3D passes through our server to the
@@ -318,6 +319,7 @@
     delete that account (section 5).</p>
 
     <h2 id="glance">3. Data we handle — at a glance</h2>
+    <p>"Us" means our server, which runs on Cloudflare's infrastructure (section 2).</p>
     <table class="glance">
       <thead>
         <tr><th>Data</th><th>Why</th><th>Leaves device?</th><th>Who receives it</th><th>Kept by us</th></tr>
@@ -327,13 +329,13 @@
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
-        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance Seedance, or Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: no set end date yet, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
+        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance's Seedance, or Kuaishou's Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: no set end date yet, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
         <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
         <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
         <tr><td data-label="Data">Shared model link</td><td data-label="Why">Let people you share with view the model</td><td data-label="Leaves device">When you share it</td><td data-label="Who receives it">Anyone with the link; our server serves the page and counts its openings</td><td data-label="Kept by us">Opening counts, no visitor identity, 90 days</td></tr>
         <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
-        <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us; Sketchfab and Poly Haven for downloads and thumbnails</td><td data-label="Kept by us">Mostly up to 48 hours; 40 days for creator codes; hashed with a trial, no set end date; server logs (content reports) not stored by default, at most 7 days</td></tr>
+        <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us; Sketchfab and Poly Haven for downloads and thumbnails; the site an <code>/open</code> link points to</td><td data-label="Kept by us">Mostly up to 48 hours; 40 days for creator codes; hashed with a trial, no set end date; server logs (content reports) not stored by default, at most 7 days</td></tr>
         <tr><td data-label="Data">Purchase token or transaction ID</td><td data-label="Why">Verify the purchase</td><td data-label="Leaves device">After a purchase</td><td data-label="Who receives it">Us; Google or Apple, to confirm it</td><td data-label="Kept by us">With the verified purchase: accounting records, no set end date</td></tr>
         <tr><td data-label="Data">Credit balance, history and generation costs</td><td data-label="Why">Run credits, accounting</td><td data-label="Leaves device">— (kept by our server)</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Accounting records, no set end date</td></tr>
         <tr><td data-label="Data">Play Integrity token / App Attest key</td><td data-label="Why">Protect free trials</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us and Google (Android); us, with Apple's attestation (iOS)</td><td data-label="Kept by us">Play Integrity token: not kept; iOS public key: no set end date</td></tr>
@@ -359,9 +361,10 @@
     <p>Version 3 has no account to delete in the App. To have the records of your install deleted, email
     <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a>. We will ask only for what lets us find
     them (for example the date and order number of a purchase, or when you made a video), and we answer within 30 days.
-    The App does not show its identifiers: if you have made no purchase and no video, tell us your device model and
-    roughly when you used the App, and we will delete what we can match with certainty. What we cannot match stays
-    with no name attached, under the durations of section 3. We then delete your Bring to Life videos and their job records, your trial record and, on iOS, your device's App Attest key, and
+    The App does not show its identifiers, and our records hold no name, email or device model: if you have made no
+    purchase and no video, we may not be able to find your install's records. Tell us roughly when and on which
+    platform you used the App, and we will delete what we can match with certainty; what we cannot match stays with
+    no name attached, under the durations of section 3. For the records we find, we delete your Bring to Life videos and their job records, your trial record and, on iOS, your device's App Attest key, and
     remove the install identifier and the device key from your credit record. Working copies expire on their own
     within 7 days. The credit history, balances and verified
     purchases themselves are kept as <strong>financial and accounting records</strong> (for tax, audit, refunds and
