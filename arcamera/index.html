@@ -400,6 +400,22 @@
       white-space: nowrap;
     }
     .dock-clip-btn:hover { border-color: var(--on-ar); }
+    @media (max-width: 480px) {
+      .ar-dock-preview {
+        top: 10px;
+        left: 10px;
+        max-width: calc(100% - 20px);
+        gap: 4px;
+        padding: 4px 6px;
+        border-radius: 16px;
+      }
+      .ar-dock-preview .dock-pill,
+      [data-brand="armv"] .ar-dock-preview button.dock-clip-btn {
+        min-height: 26px;
+        padding: 4px 8px;
+        font-size: 0.72rem;
+      }
+    }
     .ar-phone-foot {
       padding: 10px 14px;
       background: var(--surface);
