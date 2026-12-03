@@ -191,4 +191,9 @@ assert.ok(tvInCar.includes('176 cm folded floor length of a passenger 2023 Renau
 const checkerJs = readFileSync(join(WIF, 'checker.js'), 'utf8');
 assert.ok(checkerJs.includes('fieldSideName'), 'checker.js must derive sideNames from form field labels');
 
+// 14. eco.css must keep .stage-iframe transparent so /arcamera/'s underlying .stage-poster is never occluded.
+const ecoCss = readFileSync(join(ROOT, 'assets', 'eco', 'eco.css'), 'utf8');
+assert.match(ecoCss, /\[data-brand\]\s+\.stage-iframe\s*\{\s*background:\s*transparent;\s*\}/, 'eco.css must keep [data-brand] .stage-iframe transparent');
+assert.equal(/\[data-brand\]\s+\.stage-iframe,\s*\n\[data-brand\]\s+\.ar-video-box\s*\{\s*background:\s*var\(--surface-raised\)/.test(ecoCss), false, 'eco.css must not paint opaque var(--surface-raised) on .stage-iframe');
+
 console.log('PASS Will It Fit & ARMV cross-page, sources.json parity, unified template, and screenshot consistency checks.');

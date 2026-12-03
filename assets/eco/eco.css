@@ -653,9 +653,11 @@ footer.eco-footer a:hover {
   background: var(--surface-raised);
 }
 [data-brand] .stage-iframe-wrap,
-[data-brand] .stage-iframe,
 [data-brand] .ar-video-box {
   background: var(--surface-raised);
+}
+[data-brand] .stage-iframe {
+  background: transparent;
 }
 [data-brand] .ar-phone-foot {
   background: var(--surface);
