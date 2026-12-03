@@ -247,8 +247,12 @@
       border: 0;
       display: block;
       background: transparent;
+      opacity: 0;
       filter: var(--mood-filter);
-      transition: filter 0.35s ease;
+      transition: filter 0.35s ease, opacity 0.25s ease;
+    }
+    .stage-iframe.is-ready {
+      opacity: 1;
     }
     .stage-light-overlay {
       display: none;
@@ -1045,7 +1049,7 @@
 
             <div class="stage-hud-bottom">
               <span class="hud-glass">Drag to orbit 360°</span>
-              <a class="hud-glass hud-link" href="/arcamera/dragon/">Full AR Dragon Story →</a>
+              <a class="hud-glass hud-link" href="/arcamera/dragon/">See the dragon demo →</a>
             </div>
           </div>
         </div>
@@ -1066,7 +1070,7 @@
             <div class="ar-video-rim" aria-hidden="true"></div>
 
             <div class="stage-hud-top">
-              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>ARCore + Filament · 1:1</span></span>
+              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR floor placement · 1:1</span></span>
             </div>
 
             <!-- VisionOS-Style Frosted AR Studio Dock Preview -->
@@ -1090,7 +1094,7 @@
             <span id="relight-heading">Studio lighting</span>
             <span class="relight-tag" id="relight-tag">5 lighting presets</span>
           </div>
-          <span class="relight-telemetry" id="relight-telemetry">Natural daylight · soft floor shadow</span>
+          <span class="relight-telemetry" id="relight-telemetry">Real Room · matches your room lighting</span>
         </div>
 
         <div class="relight-chips" role="group" aria-label="Studio lighting presets">
@@ -1160,7 +1164,7 @@
             <button type="button" class="chip" data-rs="armchair" aria-pressed="true">Accent Armchair · 78×82×86 cm</button>
             <button type="button" class="chip" data-rs="dragon" aria-pressed="false">AR Dragon · 120×145×110 cm</button>
             <button type="button" class="chip" data-rs="table" aria-pressed="false">Coffee Table · 110×60×45 cm</button>
-            <button type="button" class="chip" data-rs="figurine" aria-pressed="false">Desk Print · 11×9.5×15 cm</button>
+            <button type="button" class="chip" data-rs="figurine" aria-pressed="false">Desk Print · 12×9.5×15 cm</button>
           </div>
         </div>
 
@@ -1194,10 +1198,10 @@
     <section class="section-block" id="inspector" aria-labelledby="inspector-title">
       <div class="section-head">
         <div>
-          <p class="section-eyebrow">100% Local Browser Tool · Zero Upload</p>
-          <h2 id="inspector-title">Inspect your own STL, OBJ, or GLB file right now</h2>
+          <p class="section-eyebrow">Runs locally in your browser</p>
+          <h2 id="inspector-title">Inspect an STL, OBJ, or GLB file</h2>
         </div>
-        <p class="section-note">Parsed privately in browser memory — check exact bounding box, volume, PLA weight, and build plate fit.</p>
+        <p class="section-note">Parsed locally in browser memory — check bounding box, volume, PLA weight, and build plate fit.</p>
       </div>
 
       <div class="grid">
@@ -1261,30 +1265,30 @@
     <section class="section-block" aria-labelledby="tools-title">
       <div class="section-head">
         <div>
-          <p class="section-eyebrow">More Free Browser 3D Tools</p>
-          <h2 id="tools-title">Inspect, convert, and check clearance before you print or buy</h2>
+          <p class="section-eyebrow">Browser tools</p>
+          <h2 id="tools-title">Other 3D tools in this browser</h2>
         </div>
       </div>
       <div class="tools-grid">
         <a class="tool-link" href="/arcamera/dragon/">
-          <span>Spatial AR Showcase</span>
-          <strong>Living AR Dragon</strong>
-          <small>Watch a 1:1 floor-anchored AR dragon brought to life + spin the live Filament mesh.</small>
+          <span>AR demo</span>
+          <strong>Animated dragon in AR</strong>
+          <small>Watch a 3D dragon placed at 1:1 scale on a wooden floor and orbit the mesh.</small>
         </a>
         <a class="tool-link" href="/arcamera/glb-obj-stl-viewer/">
-          <span>Format Readiness</span>
-          <strong>GLB / STL / OBJ AR Checker</strong>
-          <small>Validate texture size, triangle budget, and AR compatibility locally in your browser.</small>
+          <span>Mesh check</span>
+          <strong>GLB, STL &amp; OBJ inspector</strong>
+          <small>Check dimensions, triangle count, file size, and mobile AR limits locally.</small>
         </a>
         <a class="tool-link" href="/arcamera/3d-model-scale-converter/">
-          <span>Scale Math</span>
-          <strong>3D Model Scale Converter</strong>
-          <small>Convert miniature ratios (1:64, 28 mm, HO) and exact mm/inch scaling percentages.</small>
+          <span>Scale</span>
+          <strong>3D model scale converter</strong>
+          <small>Convert real-world dimensions to a scale ratio or slicer resize percentage.</small>
         </a>
         <a class="tool-link" href="/arcamera/stl-filament-calculator/">
-          <span>3D Printing</span>
-          <strong>STL Filament Calculator</strong>
-          <small>Estimate PLA, PETG, or resin mass, spool cost, and mesh volume from any local STL.</small>
+          <span>3D printing</span>
+          <strong>STL filament calculator</strong>
+          <small>Estimate mesh volume, PLA or PETG weight, filament length, and print-bed fit.</small>
         </a>
       </div>
     </section>
@@ -1309,14 +1313,21 @@
     var root = document.documentElement;
     document.addEventListener('eco:themechange', function () { draw3D(); renderRealScaleCard(); });
 
+    window.addEventListener('message', function (e) {
+      if (e.data && e.data.type === 'sv-webgl-ready') {
+        var f = document.getElementById('filament-embed');
+        if (f) f.classList.add('is-ready');
+      }
+    });
+
     /* ---------------------------------------------------------------------
-     * 1. Interactive "Studio Relight" 5-Mood Switcher (ARMV 3.7 #381 + #382)
+     * 1. Interactive lighting presets
      * --------------------------------------------------------------------- */
     var MOODS = {
       'real-room': {
         label: 'Real Room',
-        hud: 'Real Room · Natural Daylight',
-        telemetry: 'Neutral Room Light · Balanced Exposure · Soft Ground Shadow',
+        hud: 'Real Room lighting',
+        telemetry: 'Real Room · matches your room lighting',
         caption: '<strong>Real Room:</strong> Matches your real room lighting so placed models blend naturally with your floor and reflections.',
         accent: '#34D399',
         glowA: 'rgba(52, 211, 153, 0.22)',
@@ -1329,9 +1340,9 @@
       },
       'golden-hour': {
         label: 'Golden Hour',
-        hud: 'Golden Hour · 3200K Sunset Rim',
-        telemetry: 'Key 3200K Low Sun · Warm Fill 1.35× · Amber Rim',
-        caption: '<strong>Golden Hour:</strong> Low-angle 3200K sunset directional light with warm specular highlights and rich amber floor bounce.',
+        hud: 'Golden Hour lighting',
+        telemetry: 'Golden Hour · warm low-angle sunlight',
+        caption: '<strong>Golden Hour:</strong> Warm low-angle sunset light with amber highlights and floor bounce.',
         accent: '#FBBF24',
         glowA: 'rgba(251, 191, 36, 0.30)',
         glowB: 'rgba(249, 115, 22, 0.26)',
@@ -1343,9 +1354,9 @@
       },
       'gallery-spotlight': {
         label: 'Gallery Spotlight',
-        hud: 'Gallery Spotlight · 4400K Overhead',
-        telemetry: 'Zenith Spot 4400K · Ambient 0.45× · Deep Shadow',
-        caption: '<strong>Gallery Spotlight:</strong> High-contrast museum overhead cone that sculpts fine mesh normals and deepens contact shadows.',
+        hud: 'Gallery Spotlight',
+        telemetry: 'Gallery Spotlight · focused overhead light',
+        caption: '<strong>Gallery Spotlight:</strong> Overhead cone light that highlights surface detail and deepens floor shadows.',
         accent: '#F8FAFC',
         glowA: 'rgba(248, 250, 252, 0.20)',
         glowB: 'rgba(148, 163, 184, 0.14)',
@@ -1357,9 +1368,9 @@
       },
       'neon-rim': {
         label: 'Neon Rim',
-        hud: 'Neon Rim · Cyan × Magenta Key',
-        telemetry: 'Dual Rim 190°/310° · Studio Dark · Specular Pop',
-        caption: '<strong>Neon Rim:</strong> Cyber dual-tone cyan and magenta edge lights that pop silhouettes and metallic roughness on dark scenes.',
+        hud: 'Neon Rim lighting',
+        telemetry: 'Neon Rim · cyan and magenta edge light',
+        caption: '<strong>Neon Rim:</strong> Cyan and magenta edge lighting that brings out silhouettes and reflective surfaces.',
         accent: '#22D3EE',
         glowA: 'rgba(34, 211, 238, 0.30)',
         glowB: 'rgba(232, 121, 249, 0.28)',
@@ -1371,9 +1382,9 @@
       },
       'soft-daylight': {
         label: 'Soft Daylight',
-        hud: 'Soft Daylight · 6500K Softbox',
-        telemetry: 'Diffused 6500K · Shadow Fill +0.4 EV · Clean Color',
-        caption: '<strong>Soft Daylight:</strong> Even 6500K overcast studio softbox for true-color furniture inspection without harsh shadows.',
+        hud: 'Soft Daylight',
+        telemetry: 'Soft Daylight · even diffused light',
+        caption: '<strong>Soft Daylight:</strong> Even diffused light for checking true colors without harsh shadows.',
         accent: '#60A5FA',
         glowA: 'rgba(96, 165, 250, 0.26)',
         glowB: 'rgba(186, 230, 253, 0.22)',

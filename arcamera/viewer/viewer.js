@@ -92,6 +92,9 @@
         status.hidden = true;
         var posterEl = document.getElementById('poster');
         if (posterEl) posterEl.hidden = true;
+        if (window.parent && window.parent !== window) {
+          try { window.parent.postMessage({ type: 'sv-webgl-ready' }, '*'); } catch (e) {}
+        }
       });
     });
   }).catch(function () {
