@@ -219,10 +219,13 @@
     var gH  = car.h - up;
     var gL  = activeL - along;
 
+    var openPrefix = car.body === 'sedan' ? 'boot opening' : 'tailgate opening';
+    var widthLabel = gOW < gW ? (openPrefix + ' width') : 'boot floor width';
+    var heightLabel = gOH <= gH ? (openPrefix + ' height') : 'boot ceiling height';
     var gaps = [
       { key: 'length', label: 'boot length', gap: gL },
-      { key: 'width',  label: 'boot width',  gap: Math.min(gOW, gW) },
-      { key: 'height', label: 'boot height', gap: Math.min(gOH, gH) }
+      { key: 'width',  label: widthLabel,    gap: Math.min(gOW, gW) },
+      { key: 'height', label: heightLabel,   gap: Math.min(gOH, gH) }
     ];
     gaps.sort(function (a, b) { return a.gap - b.gap; });
     var minGap = gaps[0].gap;

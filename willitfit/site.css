@@ -142,7 +142,20 @@ input[aria-invalid="true"] { border-color: var(--danger); box-shadow: inset 0 0 
 .verdict[data-state="yes"] h3 { color: var(--success); }
 .verdict[data-state="no"] h3 { color: var(--danger); }
 .verdict[data-state="tight"] h3 { color: var(--warning); }
-.stair-results .verdict + .verdict { margin-top: var(--space-12); }
+.stair-results .verdict { min-height: 0; }
+.stair-detail {
+  border-top: 1px solid var(--hairline);
+  padding-top: var(--space-12);
+  margin-top: var(--space-12);
+}
+.stair-detail h4 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 var(--space-4);
+}
+.stair-detail p { margin: 0 0 var(--space-4); color: var(--text); }
+.stair-detail p.small { color: var(--text-dim); margin: 0; }
 .more-checks { border-top: 1px solid var(--hairline); padding-top: var(--space-24); }
 .more-checks ul { padding-left: 20px; margin-bottom: 0; }
 .more-checks li { margin-block: var(--space-8); }

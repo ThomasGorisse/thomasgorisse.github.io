@@ -136,13 +136,18 @@
             </fieldset>
           </form>
           <div class="stair-results">
-            <div class="verdict" id="width-verdict" role="status" aria-live="polite" aria-atomic="true" data-state="empty">
-              <h3 id="width-title">Stair width only</h3>
+            <div class="verdict verdict--overall" id="overall-verdict" role="status" aria-live="polite" aria-atomic="true" data-state="empty">
+              <h3 id="overall-title">Overall stair verdict</h3>
+              <p id="overall-margin">Enter your sizes to check both the stair flight and the landing turn.</p>
+              <p class="small" id="overall-detail">Both checks below must pass for the mattress to clear the staircase.</p>
+            </div>
+            <div class="stair-detail" id="width-verdict" aria-live="polite" aria-atomic="true">
+              <h4 id="width-title">Stair flight width</h4>
               <p id="width-margin">Enter your sizes to compare the narrowest side.</p>
               <p class="small" id="width-carry">Flight headroom and tilting are not checked.</p>
             </div>
-            <div class="verdict" id="verdict" role="status" aria-live="polite" aria-atomic="true" data-state="empty">
-              <h3 id="verdict-title">Landing turn only</h3>
+            <div class="stair-detail" id="verdict" aria-live="polite" aria-atomic="true">
+              <h4 id="verdict-title">90° landing turn</h4>
               <p id="verdict-margin">Enter your sizes to check one right-angle turn.</p>
               <p class="small" id="verdict-carry">The geometric orientation will appear here.</p>
             </div>
