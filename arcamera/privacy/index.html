@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — 3D AR Viewer</title>
-  <meta name="description" content="Privacy Policy for the 3D AR Viewer (formerly AR Model Viewer) Android and iOS app by Thomas Gorisse. Local-first, optional account, in-app account deletion, HTTPS everywhere." />
+  <meta name="description" content="Privacy Policy for the 3D AR Viewer (formerly AR Model Viewer) Android and iOS app by Thomas Gorisse. Local-first, no account, every AI provider and retention period listed, HTTPS everywhere." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/privacy/" />
   <style>
@@ -58,9 +58,7 @@
         overflow-wrap: break-word;
       }
       tbody td:nth-child(1) { font-weight: 600; color: var(--text); padding-bottom: 6px; }
-      tbody td:nth-child(2)::before { content: "Why: "; font-weight: 600; color: var(--text); }
-      tbody td:nth-child(3)::before { content: "Leaves device: "; font-weight: 600; color: var(--text); }
-      tbody td:nth-child(4)::before { content: "Shared with: "; font-weight: 600; color: var(--text); }
+      tbody td + td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--text); }
     }
     .contact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin: 28px 0; }
     footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; }
@@ -101,74 +99,66 @@
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
-      <p class="updated">Last updated: November 19, 2026</p>
+      <p class="updated">Last updated: December 3, 2026</p>
     </div>
 
     <div class="callout accent tldr">
       <strong>The short version</strong>
       <ul>
-        <li>An account is <strong>optional</strong>. Everything works without signing in — we never ask for a password.</li>
-        <li>If you <strong>sign in with Google</strong>, we store your Google user ID, the email address Google gives us, and a hashed session credential — so your credits survive a change of phone.</li>
-        <li>You can <strong>delete your account inside the app</strong>, in one tap: <em>Account → Delete account</em>. Or email us and we do it for you.</li>
-        <li>Your models, captures, and settings stay <strong>on your device</strong>. Uninstalling the app erases them.</li>
-        <li>A photo or text prompt is sent off your device <strong>only when you choose to generate a 3D model</strong> — and only to the AI service that fulfils that request.</li>
-        <li>We keep an <strong>anonymous, cleaned copy of the text prompts</strong> people type to generate a model, for <strong>90 days</strong>, to improve the models we propose. It is never linked to you, and we never keep your photos.</li>
-        <li>We use Google Firebase for <strong>crash reports and anonymous usage analytics</strong> to keep the app stable.</li>
-        <li>All network traffic is <strong>encrypted (HTTPS)</strong>. We show no ads and use no location data.</li>
+        <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (on iOS, it survives reinstalling), in version 3 never by your name or email.</li>
+        <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
+        <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and the system backup copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
+        <li>Kept with no link to you: cleaned prompts and usage events, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
+        <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
+        <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>.</li>
+        <li>Anonymous usage events are always sent. <strong>No ads, no location permission, no analytics or crash-reporting SDK.</strong> Traffic is encrypted (HTTPS).</li>
+        <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
       </ul>
     </div>
 
     <p>This Privacy Policy explains what information the <strong>3D AR Viewer</strong> (formerly <em>AR Model Viewer — 3D &amp; AI</em>)
-    mobile application (the "App") handles, why, and with whom. The App is published by
-    <strong>Thomas Gorisse</strong> ("we", "our", "us"). By using the App you agree to this policy.</p>
+    mobile application (the "App") handles, why, with whom, and for how long. The App is published by
+    <strong>Thomas Gorisse</strong> ("we", "our", "us"). By using the App you agree to this policy. It describes
+    version 3 of the App, the one on Google Play and the App Store; where an older version still in use behaves
+    differently, we say so.</p>
 
-    <h2>1. Local-first by design, with an optional account</h2>
-    <p>Models you download, files you import, photos you capture, and your settings are stored
-    <strong>locally on your device</strong>. If you uninstall the App, that local data is removed with
-    it. You can use every feature of the App <strong>without an account</strong>.</p>
-    <p>The App also offers an <strong>optional</strong> "Sign in with Google". Its only purpose is to
-    attach your generation credits to an account rather than to a handset, so they survive a new phone
-    or a reinstall. Signing in is never required, we never ask you to create a password, and we never
-    ask for your name, phone number, or postal address. What signing in stores on our side, and how to
-    delete it, is described in <a href="#account">section 2 — Account and sign-in</a> and
-    <a href="#deletion">section 5 — Your choices and data deletion</a>.</p>
-    <p><strong>Sign-in is offered in the Android app only.</strong> The iOS app has no sign-in and no
-    account: it creates no account, and there is therefore nothing to delete on our side for iOS users.</p>
-
-    <h2>2. Information handled when you use the App</h2>
-
-    <h3 id="account">Account and sign-in (optional, Android)</h3>
-    <p>If — and only if — you tap <strong>Sign in with Google</strong>, Google returns a signed identity
-    token to the App, which sends it to our endpoint. We verify it and store, in our own database, the
-    following:</p>
+    <h2>1. Local-first by design, no account</h2>
+    <p>Models you download, files you import, photos and clips you capture, and your settings are stored
+    <strong>locally on your device</strong>. If you uninstall the App, that local data is removed with it. Android's
+    own backup may copy the App's settings, including the two identifiers below, to your Google account, as it
+    does for other apps. On iOS, the device key below stays in the iPhone's Keychain after you uninstall the App.</p>
+    <p>The App has <strong>no sign-in and no account</strong>: we never ask for a name, an email address, a phone
+    number, a postal address or a password. To keep your credits, your purchases and your free allowances working,
+    our server links them to:</p>
     <ul>
-      <li>Your <strong>Google user ID</strong> (the stable <code>sub</code> identifier Google issues for
-      our app). This is the identity — nothing else identifies you to us.</li>
-      <li>Your <strong>email address</strong>, when Google includes one in that token. We use it to
-      recognise the account and to answer you if you write to us; we never send you marketing.</li>
-      <li>A <strong>hashed session credential</strong> — we keep only a SHA-256 fingerprint of the
-      session token your device holds, never the token itself, plus its expiry date. Sessions expire
-      <strong>90 days</strong> after they are issued and are renewed silently while you keep using the
-      App.</li>
-      <li>Your <strong>credit balance and credit history</strong>, and a record of each store purchase
-      that was verified for that account (product, store transaction identifier, dates, status). These
-      are accounting records, not a profile.</li>
+      <li>a <strong>random install identifier</strong> created by the App the first time it runs;</li>
+      <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID; on iOS, a
+      random key kept in the iPhone's Keychain, which survives uninstalling and reinstalling the App. It lets a free trial be given once per device.</li>
     </ul>
-    <p>We <strong>never</strong> store the Google identity token itself, your Google password, your
-    profile picture, your contacts, or anything else Google may hold about you. This data lives in a
-    <strong>Cloudflare D1</strong> database operated by us on Cloudflare's infrastructure, provisioned
-    in Cloudflare's <strong>Western Europe (WEUR)</strong> region, reachable only by our own endpoint
-    over HTTPS. It is not sold, not shared with advertisers, and not used for advertising or profiling.</p>
-    <p>We keep it for as long as the account exists. <strong>You can delete the account from inside the
-    App at any time</strong> — see <a href="#deletion">section 5</a>. Signing out (without deleting) simply
-    forgets the session on that device; your credits stay on the account and come back when you sign in
-    again.</p>
+    <p>Both are sent with the App's requests to our server (anonymous usage events carry neither). Neither tells us who you are. The records they point to are described in <a href="#info">section 2</a>, and how to have
+    them deleted in <a href="#deletion">section 5</a>.</p>
 
-    <h3>Camera and photos</h3>
-    <p>The App uses your device camera for <strong>augmented-reality placement</strong> and to let you
-    <strong>capture photos</strong> of models in your space. AR camera frames and photos you capture are
-    processed <strong>on your device</strong> and are not sent anywhere — unless you explicitly use the
-    <strong>AI "image → 3D" feature</strong> (see below).</p>
+    <h2 id="info">2. Information handled when you use the App</h2>
+
+    <h3>Our server</h3>
+    <p>Every request goes over HTTPS to our own endpoint, a Cloudflare Worker at <code>ar.sceneview.dev</code>
+    (older versions use <code>arcamera-api.mcp-tools-lab.workers.dev</code>). Its databases and files live on
+    <strong>Cloudflare</strong>'s infrastructure; the databases are provisioned in Cloudflare's
+    <strong>Western Europe (WEUR)</strong> region. Nothing we hold is sold, shared with advertisers, or used for
+    advertising or profiling.</p>
+
+    <h3>Camera, photos and microphone</h3>
+    <p>The App uses the camera for <strong>augmented-reality placement</strong> and to capture photos and clips of
+    models in your space. Camera frames, photos and clips stay <strong>on your device</strong>, except in two cases
+    you start yourself: <strong>photo → 3D</strong> sends the photo you pick or take, and <strong>Bring to Life</strong>,
+    in the Android App only, sends a still image of your scene (in AR, a camera image of your room with the model
+    in it). Photos are
+    re-encoded before they leave, so they carry no location or camera metadata.</p>
+    <p>On Android, the App asks for the <strong>microphone</strong> only for <strong>dictation</strong> in text fields.
+    The audio goes to your phone's speech-recognition service (Google's on most Android phones), which may process
+    it online; the App receives only the text, and never records audio or sends it to us. The iOS App does not use
+    the microphone.</p>
 
     <h3 id="face-data">Face data (TrueDepth camera)</h3>
     <p><strong>The App does not collect, use, store or share any face data.</strong> Augmented reality in
@@ -178,117 +168,131 @@
     sent to our servers or to any third party, and there is nothing to retain or delete. The 3D library the
     App is built on contains face-tracking code for other apps; the App does not call it.</p>
 
-    <h3>AI 3D generation (optional)</h3>
-    <p>When — and only when — you choose to generate a 3D model, the App sends your input to our
-    generation service:</p>
+    <h3>AI generation (optional)</h3>
+    <p>When — and only when — you use one of these features, the App sends what it needs to our server, which
+    forwards to third-party AI providers <strong>only what each step needs</strong>:</p>
     <ul>
-      <li><strong>Text → 3D:</strong> the <strong>text prompt</strong> you type is sent.</li>
-      <li><strong>Image → 3D:</strong> the <strong>photo</strong> you select or capture is sent.</li>
+      <li><strong>Text → 3D and preview images:</strong> the text you type. <strong>OpenAI</strong> rewrites it into
+      a clear generation prompt, estimates the object's real size, and draws the preview image (with the previous
+      image when you edit one). <strong>Runware</strong> (TRELLIS.2) or <strong>Tripo3D</strong> builds the 3D model
+      from the preview image or the prompt; Tripo3D can also draw or edit the preview instead of OpenAI. During the free trial, <strong>Runware</strong> may draw the preview (with the FLUX model).</li>
+      <li><strong>Photo → 3D:</strong> the photo. <strong>Runware</strong> (TRELLIS.2 model) builds the Quick and
+      Standard results; <strong>Tripo3D</strong> builds the Detailed ones, and redraws children's drawings and pets
+      first. <strong>fal.ai</strong> (TRELLIS, Hunyuan3D) can replace them; it is not used with the current settings.</li>
+      <li><strong>Full scenes:</strong> the text you type, and the style you pick. <strong>Anthropic</strong> (Claude)
+      plans the scene from that text and style only — no photo, no image; each object is then generated as above or taken
+      from the catalog.</li>
+      <li><strong>Bring to Life (Android):</strong> the still image described above, the model's name and the motion you pick or
+      type. <strong>Runware</strong> turns it into a 5-second video with <strong>ByteDance's Seedance</strong> model
+      (or Kuaishou's Kling, as a fallback); depending on the model, Runware may have it run by the model's maker,
+      under Runware's own policy.</li>
     </ul>
-    <p>The request goes over HTTPS to our processing endpoint (a Cloudflare Worker at
-    <code>ar.sceneview.dev</code>; older versions of the App use
-    <code>arcamera-api.mcp-tools-lab.workers.dev</code>), which forwards to third-party AI providers
-    only what each step needs:</p>
+    <p>Provider privacy policies:
+    <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a> ·
+    <a href="https://www.tripo3d.ai/privacy" target="_blank" rel="noopener">Tripo3D</a> ·
+    <a href="https://runware.ai/privacy" target="_blank" rel="noopener">Runware</a> ·
+    <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic</a> ·
+    <a href="https://sketchfab.com/privacy" target="_blank" rel="noopener">Sketchfab</a> ·
+    <a href="https://icosa.gallery/privacy-policy" target="_blank" rel="noopener">Icosa Gallery</a> ·
+    <a href="https://polyhaven.com/privacy" target="_blank" rel="noopener">Poly Haven</a> ·
+    <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a>, which runs our server; and, not used with
+    the current settings, <a href="https://fal.ai/legal/privacy-policy" target="_blank" rel="noopener">fal.ai</a>.
+    Google Gemini is no longer used since November 3, 2026.
+    <strong>Nothing that identifies you is forwarded to these providers</strong> — no install identifier, no device
+    key, no name or email. Each provider processes the input to return its result and keeps its own copy of the
+    result for a while; that is governed by its own policy. Do not include personal or sensitive content in prompts
+    or photos.</p>
+    <p><strong>What our server keeps, and for how long:</strong></p>
     <ul>
-      <li><strong>OpenAI</strong> (<a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a>)
-      receives the <strong>text you type</strong>, to rewrite it into a clear generation prompt and
-      estimate the object's real-world size, and, when you pick its image engine, that prompt (and the
-      image being edited) to draw a preview image.</li>
-      <li><strong>Tripo3D</strong> (<a href="https://www.tripo3d.ai/privacy" target="_blank" rel="noopener">tripo3d.ai/privacy</a>)
-      receives the <strong>prompt</strong> and/or the <strong>image</strong> (your photo or the preview
-      image), to draw the preview image and to build the 3D model.</li>
-      <li><strong>Runware</strong> (<a href="https://runware.ai/privacy" target="_blank" rel="noopener">runware.ai/privacy</a>),
-      which runs the TRELLIS.2 model, receives <strong>only the image</strong> (your photo or the
-      preview image), when it builds the 3D model for the Quick and Standard results.</li>
-      <li><strong>fal.ai</strong> (<a href="https://fal.ai/legal/privacy-policy" target="_blank" rel="noopener">fal.ai/legal/privacy-policy</a>),
-      which runs the TRELLIS and Hunyuan3D models, receives <strong>only the image</strong>, when it
-      builds the 3D model instead of Tripo3D.</li>
-      <li><strong>Anthropic</strong>, when you generate a full scene, receives the prompt to plan that
-      scene — see "AI assistant" below.</li>
+      <li><strong>Working copies, up to 7 days.</strong> To run and bill a generation, the server keeps the prompt
+      sent to the provider together with your install's credit record, the rewritten prompt, preview images, and
+      full scenes (their plan and 3D file) for up to 7 days, then deletes them. Preview images and scenes can be
+      fetched during that time by anyone who has their link, a random identifier that cannot be guessed. Bring to
+      Life is the exception: its prompt (the model's name and the motion) is erased when its job ends.</li>
+      <li><strong>Photos and images: stored only while a job needs them.</strong> A photo for photo → 3D passes through our server to the
+      provider without being stored.
+      The image for Bring to Life, and the previous image when you edit a preview, are stored only while that job
+      runs, then deleted.</li>
+      <li><strong>Bring to Life videos: kept, with no set end date yet.</strong> The video you make is stored in our
+      private Cloudflare R2 storage and is served only through links that expire after 15 minutes. A record that the
+      job ran for your install (its status, cost and a fingerprint of the request, without the image or the prompt)
+      is also kept with no set end date. To have yours deleted, email us (section 5).</li>
+      <li><strong>An anonymous, cleaned record of prompts, 90 days.</strong> So that we can see what people want to
+      create and improve what the App proposes, we keep one line per request. Before it is written, email
+      addresses, phone numbers, @handles, web links and any run of more than six digits are replaced by a
+      placeholder, and the text is cut to 200 characters. A line holds that text (for a request that started, the
+      clearer prompt our rewriting step produced; for a request refused by our safety checks, your cleaned words and
+      a short reason code such as "weapons"; for photo → 3D, no text and no image, only the fact that one was
+      requested), whether it started, was refused or failed, the platform and App version, the two-letter country of
+      the request, and the day (not the time). <strong>It contains nothing that identifies you</strong> — no install
+      identifier, device key, IP address or session — and nothing ties one line to another. Lines are
+      <strong>deleted automatically after 90 days</strong> and are only looked at as totals and as prompts that at
+      least three requests share.</li>
+      <li><strong>Cost records.</strong> Each generation leaves a ledger line (date, cost, the generation's reference)
+      on your install's credit record, kept as an accounting record with no set end date.</li>
     </ul>
-    <p>Earlier versions of this policy also listed Google Gemini for preview images; it is no longer
-    used for that since November 3, 2026.
-    <strong>Nothing that identifies you is ever forwarded to these providers</strong> — they receive
-    only the text or the image needed for their step, never your account, your email or a device
-    identifier. Our own endpoint <strong>does not store your photos or the generated models</strong>,
-    and keeps only the anonymous, cleaned record of text prompts described just below; when credits
-    are counted on our side, a generation request additionally carries your session credential and/or
-    a random per-install identifier so the credit is debited from the right account, and what we keep
-    of it is a ledger line (a date, a cost, the generation's reference), not your content. Each
-    provider processes the input to return its result; its handling of that input is governed by its
-    own privacy policy, linked above. Do not include personal or sensitive content in prompts or
-    photos you submit for generation.</p>
-    <p>We also <strong>keep an anonymous record of what people ask to generate</strong>, so that we can
-    see which kinds of models people want and improve the ones the App proposes. Before a line is
-    written, the text prompt is <strong>cleaned</strong>: email addresses, phone numbers, @handles, web
-    links and any run of more than six digits are replaced by a placeholder, and the text is cut to 200 characters. Each
-    stored line contains that cleaned text (when a request starts, the clearer prompt our rewriting step
-    produced from what you typed; for image → 3D, no text and no image at all — only the fact that one
-    was requested), whether the request started, was refused by our safety checks (stored as a short
-    reason code such as "weapons", with the cleaned text that was refused, never the message shown to
-    you) or failed, the platform (Android or iOS) and app version,
-    the two-letter country code of the request, and the day (not the time).
-    <strong>It contains nothing that identifies you</strong>: no account, no email address, no device or
-    installation identifier, no IP address and no session — there is no field that ties a prompt to you,
-    or one prompt to another. These lines live in the same separate database as catalog searches (below),
-    are <strong>deleted automatically after 90 days</strong>, are only ever looked at as totals and as
-    prompts that at least three requests share, and are never sold, never shared with advertisers, and never used for advertising or
-    profiling.</p>
 
-    <h3>AI assistant (Anthropic Claude)</h3>
-    <p>Some features let you ask an AI assistant to work on your scene, for example to describe, arrange
-    or reconstruct it. When — and only when — you use one of them, the App sends what that request needs:
-    the <strong>text you type</strong>, a <strong>description of the scene</strong> (object names, sizes
-    and positions, room measurements) and, when the feature uses one, the <strong>photos</strong> you take
-    or select. The request goes over HTTPS to our processing endpoint, which forwards it to
-    <strong>Anthropic</strong>, the provider of the Claude models
-    (<a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a>),
-    and returns the answer to the App. <strong>Nothing that identifies you is ever forwarded to
-    Anthropic</strong>. Our endpoint <strong>does not store or log your prompts, your photos or the
-    answers</strong>; it keeps only the number of tokens used and the credits debited, so the cost lands on
-    the right account. Anthropic's handling of that input is governed by its own privacy policy, linked
-    above. Do not include personal or sensitive content in what you send to the assistant.</p>
+    <h3>3D model catalog (Sketchfab, Icosa Gallery, Poly Haven)</h3>
+    <p>Searching the catalog sends your <strong>search words</strong> through our server to
+    <strong>Sketchfab</strong>, and to <strong>Icosa Gallery</strong> when Sketchfab finds nothing or refuses the request.
+    Downloading a model, and showing thumbnails, fetches files directly from Sketchfab's or Poly Haven's servers,
+    which see your IP address like any website. Opening an <code>ar.sceneview.dev/open</code> link someone sent you
+    downloads the model from the site that link points to.</p>
+    <p>We also <strong>keep a record of catalog searches</strong>, to see what people look for, notice searches that
+    come back empty and decide which models to add. Each line holds the words searched for <strong>as typed</strong>
+    (cut to 200 characters, and not cleaned like generation prompts), how many results they returned, whether the search succeeded, the platform and App
+    version, the two-letter country of the request, and the date and time. Browsing a category without typing
+    anything is not recorded. <strong>It contains nothing that identifies you</strong> — no install identifier,
+    device key, IP address or session. These lines are stored in a separate database that holds no account or
+    credit data and are <strong>deleted automatically after 180 days</strong>.</p>
 
-    <h3>3D model catalog (Sketchfab)</h3>
-    <p>Browsing and downloading catalog models sends your <strong>search terms and the public model
-    identifier</strong> through the same HTTPS endpoint to the <strong>Sketchfab</strong> community API.
-    No personal data is sent — this is an anonymous catalog request.</p>
-    <p>We also <strong>keep an anonymous record of the catalog search terms themselves</strong>, so that
-    we can see what people are looking for, notice searches that come back empty, and decide which
-    models to add next. Each stored line contains the words searched for, how many results they
-    returned, whether the search succeeded, the platform (Android or iOS) and app version the request
-    came from, the two-letter country code of the request, and the date and time.
-    <strong>It contains nothing that identifies you</strong>: no account, no email address, no device or
-    installation identifier, no IP address and no session — there is no field that ties a search to you,
-    or one search to another. These lines are stored in a <strong>separate Cloudflare D1 database</strong>
-    (<strong>Western Europe, WEUR</strong>) that holds no account data, are
-    <strong>deleted automatically after 180 days</strong>, and are never sold, never shared with
-    advertisers, and never used for advertising or profiling. Catalog search terms are kept for 180 days; AI generation
-    prompts follow the shorter 90-day rule described under "AI 3D generation" above, and photos and
-    generated models are never stored.</p>
+    <h3>Sharing</h3>
+    <p>Photos and clips you share go wherever you send them through your phone's share sheet; we do not receive
+    them. When you share a model you generated, the message includes a <strong>public link</strong>
+    (<code>ar.sceneview.dev/m/…</code>): anyone who has it can view that model in a browser for as long as the
+    AI provider still hosts the file. We count each opening of such a page (country, type of referring site, age
+    of the model), without identifying the visitor, and keep those counts for 90 days.</p>
 
-    <h3>Crash reports and analytics (Firebase)</h3>
-    <p>The App uses <strong>Google Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong>
-    to understand stability and general usage. These collect:</p>
+    <h3>Usage statistics</h3>
+    <p>The App sends <strong>anonymous usage events</strong> to our server — an event name from a fixed list (for
+    example "model placed"), where it started from, the platform and App version, how long ago the App was
+    installed (on Android, the install date), and the country and European Economic Area flag derived from the
+    request. They contain <strong>no install identifier, device key, prompt, photo or IP address</strong>. They are
+    kept for <strong>90 days</strong> in Cloudflare Analytics Engine; daily totals with no identifier at all are
+    kept with no set end date. The App has no setting to turn them off.</p>
+    <p><strong>Version 3 contains no Firebase, no analytics or crash-reporting SDK and no advertising SDK.</strong>
+    Some older versions (Android 2.x, iOS 1.x) used Google Firebase Crashlytics and Analytics, with Google acting as our
+    processor; if you still run one, that applies until you update.</p>
+
+    <h3>Network address, limits and abuse prevention</h3>
+    <p>Our server sees the <strong>IP address</strong> of each request, as every server does. We use it to enforce
+    free daily limits and to stop abuse:</p>
     <ul>
-      <li><strong>Crash logs and diagnostics</strong> — e.g. stack traces, performance data — if the App crashes or misbehaves.</li>
-      <li><strong>Anonymous app-interaction events</strong> — e.g. app opens, screen views, session length (collected automatically by the SDK).</li>
-      <li>A <strong>Firebase installation ID</strong> — a random per-install identifier. It is not your name or account, and it resets if you reinstall the App.</li>
+      <li>daily counters per address (IPv6 shortened to its /64 network prefix) are deleted at the end of the day
+      (UTC); short-lived counters for prompt rewriting and failed shared links last 25 to 48 hours;</li>
+      <li>when a creator code is redeemed, the address is kept with it for 40 days;</li>
+      <li>when a free trial is granted, a <strong>hash of the address</strong> and the device key are kept with that
+      trial record, with no set end date, so the same network or device cannot claim it again;</li>
+      <li>when you report a generated result as inappropriate, the report (its reference, the reason and any note you
+      write) is written to our server logs with the address.</li>
     </ul>
-    <p>This data is collected via Google acting as our data processor and is used only to operate and
-    improve the App. It is not sold and not used for advertising. See
-    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's privacy information</a>.</p>
+    <p>Our server does not store its logs: they can be read live, and if log storage is switched on in Cloudflare, it keeps them for at most 7 days.</p>
 
-    <h3>Purchases (Google Play Billing)</h3>
-    <p>Subscriptions and one-time purchases are handled entirely by <strong>Google Play's billing
-    system</strong> (and by <strong>Apple's App Store</strong> on iOS). <strong>We never see your card
-    or payment details.</strong> The App unlocks features by checking your purchase <strong>on your
-    device</strong>. When credits are counted on our side, the App additionally sends the
-    <strong>purchase token issued by the store</strong> to our endpoint, which asks Google (or Apple) to
-    confirm it and then credits the corresponding account; we keep a record of that verified purchase —
-    the product, the store's transaction identifier, the dates and the status — as an accounting record.
-    Google's handling of the transaction is governed by
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <h3>Purchases (Google Play and App Store)</h3>
+    <p>Purchases are handled by <strong>Google Play's billing system</strong> on Android and by <strong>Apple's App
+    Store</strong> on iOS. <strong>We never see your card or payment details.</strong> After a purchase, the App sends
+    the <strong>purchase token</strong> (Android) or <strong>transaction identifier</strong> (iOS) issued by the store to
+    our server, which asks Google or Apple to confirm it and then credits your install. We keep that verified
+    purchase — the product, the store's identifier and token, the dates and the status — with your credit balance
+    and credit history, as <strong>accounting records</strong>, with no set end date. See
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's</a> and
+    <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's</a> privacy policies.</p>
+
+    <h3>Device checks (Play Integrity, App Attest)</h3>
+    <p>To protect free trials from abuse, the Android App asks <strong>Google Play Integrity</strong> for a token on the
+    first launch of a new install and when a trial pays for a generation; our server sends that token to Google to
+    check it comes from a genuine App on a genuine device. On iOS, the App uses <strong>Apple's App Attest</strong>:
+    our server checks the attestation itself and keeps the device's public key, with no set end date.</p>
 
     <h3>Augmented reality on Android (Google Play Services for AR)</h3>
     <p>On Android, this application runs on <strong>Google Play Services for AR (ARCore)</strong>, which is
@@ -301,78 +305,100 @@
     it in transit. This collection is required by ARCore. The App does not use Cloud Anchors or the
     Geospatial API, so no location or camera video is sent for AR. See
     <a href="https://support.google.com/ar/answer/12148145" target="_blank" rel="noopener">how Google Play
-    Services for AR handles your data</a>. On iPhone, AR runs on Apple's ARKit, on the device.</p>
+    Services for AR handles your data</a>. On iPhone, AR runs on Apple's ARKit, on the device.
+    The Android App also uses Google Play's in-app review and in-app update prompts.</p>
 
-    <h2>3. Data we collect and share — at a glance</h2>
-    <table>
+    <h3 id="account">Accounts from older Android versions</h3>
+    <p>Android versions 2.x offered an optional <strong>Sign in with Google</strong>; version 3 does not. If you signed
+    in with an older version, we still hold your <strong>Google user ID</strong> and the <strong>email address</strong>
+    Google gave us, with a hashed session credential (never the token itself) that expires after 90 days, until you
+    delete that account (section 5).</p>
+
+    <h2 id="glance">3. Data we handle — at a glance</h2>
+    <table class="glance">
       <thead>
-        <tr><th>Data</th><th>Why</th><th>Leaves device?</th><th>Shared with</th></tr>
+        <tr><th>Data</th><th>Why</th><th>Leaves device?</th><th>Who receives it</th><th>Kept by us</th></tr>
       </thead>
       <tbody>
-        <tr><td>Google user ID</td><td>Identify your optional account so credits follow you</td><td>Only if you sign in</td><td>— (stored by us)</td></tr>
-        <tr><td>Email address (from Google)</td><td>Recognise the account, answer your requests</td><td>Only if you sign in</td><td>— (stored by us)</td></tr>
-        <tr><td>Hashed session credential</td><td>Keep you signed in securely for up to 90 days</td><td>Only if you sign in</td><td>— (stored by us)</td></tr>
-        <tr><td>Credit balance, credit history, verified purchases</td><td>Run the credit system, accounting</td><td>Only if credits are counted server-side</td><td>— (stored by us)</td></tr>
-        <tr><td>Photo (for image → 3D)</td><td>Generate a 3D model you asked for</td><td>Only on that action</td><td>Runware, Tripo3D or fal.ai (AI providers); OpenAI when you edit an image with its engine</td></tr>
-        <tr><td>Text prompt (for text → 3D)</td><td>Generate a 3D model you asked for; understand what people want to create</td><td>Only on that action</td><td>OpenAI and Tripo3D (AI providers) — anonymous cleaned copy kept by us, deleted after 90 days</td></tr>
-        <tr><td>Text, scene description and photos sent to the AI assistant</td><td>Answer the AI request you made</td><td>Only on that action</td><td>Anthropic (AI provider)</td></tr>
-        <tr><td>Catalog search terms</td><td>Return catalog results; understand what people look for and which models to add</td><td>Yes, on each search</td><td>Sketchfab (to run the search) — anonymous copy kept by us, deleted after 180 days</td></tr>
-        <tr><td>Crash logs &amp; diagnostics</td><td>Keep the App stable</td><td>Yes</td><td>Google Firebase (processor)</td></tr>
-        <tr><td>Anonymous usage events</td><td>Understand feature usage</td><td>Yes</td><td>Google Firebase (processor)</td></tr>
-        <tr><td>Firebase installation ID</td><td>Group analytics/crashes per install</td><td>Yes</td><td>Google Firebase (processor)</td></tr>
-        <tr><td>Account or device identifier, AR performance and ARCore usage (Android)</td><td>Collected by Google for ARCore's analytics and quality, not by us</td><td>Yes, while AR is used</td><td>Google (Google Play Services for AR)</td></tr>
-        <tr><td>Downloaded / imported models, captures, settings</td><td>Core app features</td><td>No — stays on device</td><td>—</td></tr>
+        <tr><td data-label="Data">Install identifier and device key</td><td data-label="Why">Keep your credits, purchases and free allowances</td><td data-label="Leaves device">Yes, with requests to our server (not with anonymous usage events)</td><td data-label="Who receives it">Us; Google, if Android backup is on</td><td data-label="Kept by us">While the App uses its credit record; the device key also stays with a trial record, no set end date. On request (section 5), both are removed from the credit record and the trial record is deleted</td></tr>
+        <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
+        <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
+        <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
+        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance Seedance, or Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: no set end date yet, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
+        <tr><td data-label="Data">Preview images, scenes</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">—</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Up to 7 days</td></tr>
+        <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
+        <tr><td data-label="Data">Shared model link</td><td data-label="Why">Let people you share with view the model</td><td data-label="Leaves device">When you share it</td><td data-label="Who receives it">Anyone with the link; our server serves the page and counts its openings</td><td data-label="Kept by us">Opening counts, no visitor identity, 90 days</td></tr>
+        <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only (Cloudflare)</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
+        <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us; Sketchfab and Poly Haven for downloads and thumbnails</td><td data-label="Kept by us">Mostly up to 48 hours; 40 days for creator codes; hashed with a trial, no set end date; server logs (content reports) not stored by default, at most 7 days</td></tr>
+        <tr><td data-label="Data">Purchase token or transaction ID</td><td data-label="Why">Verify the purchase</td><td data-label="Leaves device">After a purchase</td><td data-label="Who receives it">Us; Google or Apple, to confirm it</td><td data-label="Kept by us">With the verified purchase: accounting records, no set end date</td></tr>
+        <tr><td data-label="Data">Credit balance, history and generation costs</td><td data-label="Why">Run credits, accounting</td><td data-label="Leaves device">— (kept by our server)</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Accounting records, no set end date</td></tr>
+        <tr><td data-label="Data">Play Integrity token / App Attest key</td><td data-label="Why">Protect free trials</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us and Google (Android); us, with Apple's attestation (iOS)</td><td data-label="Kept by us">Play Integrity token: not kept; iOS public key: no set end date</td></tr>
+        <tr><td data-label="Data">Dictation audio (Android)</td><td data-label="Why">Turn speech into text</td><td data-label="Leaves device">Only while dictating</td><td data-label="Who receives it">Your phone's speech service (usually Google)</td><td data-label="Kept by us">Never received by us</td></tr>
+        <tr><td data-label="Data">Account or device identifier, AR performance (Android)</td><td data-label="Why">Collected by Google for ARCore, not by us</td><td data-label="Leaves device">Yes, while AR is used</td><td data-label="Who receives it">Google (Play Services for AR)</td><td data-label="Kept by us">—</td></tr>
+        <tr><td data-label="Data">Content report</td><td data-label="Why">Review a result you reported</td><td data-label="Leaves device">When you report</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Server logs, with the IP address: not stored by default, at most 7 days</td></tr>
+        <tr><td data-label="Data">Google user ID, email and hashed session (older Android versions only)</td><td data-label="Why">The optional account those versions offered</td><td data-label="Leaves device">Only if you signed in</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Until the account is deleted; each session expires after 90 days</td></tr>
+        <tr><td data-label="Data">Models, photos and clips you save</td><td data-label="Why">Core app features</td><td data-label="Leaves device">No — stays on device</td><td data-label="Who receives it">—</td><td data-label="Kept by us">—</td></tr>
+        <tr><td data-label="Data">App settings (Android)</td><td data-label="Why">Restore your settings on a new phone</td><td data-label="Leaves device">Only through Android backup, if it is on</td><td data-label="Who receives it">Google (your backup)</td><td data-label="Kept by us">—</td></tr>
       </tbody>
     </table>
-    <p>We do <strong>not</strong> collect location, contacts, calendar, messages, microphone/audio, health,
-    or web-browsing data. We show <strong>no advertising</strong>.</p>
+    <p>We do <strong>not</strong> collect precise location (only the two-letter country of a request, as described
+    above), contacts, calendar, messages, health or web-browsing data, and we
+    show <strong>no advertising</strong>.</p>
 
     <h2>4. Children</h2>
     <p>The App is not directed to children under 13 and does not knowingly collect personal data from
-    them. Signing in requires an existing Google account, which Google itself gates by age. If you
-    believe a child has signed in, email us and we will delete the account.</p>
+    them. If you believe a child has sent us personal data, email us and we will delete it.</p>
 
     <h2 id="deletion">5. Your choices and data deletion</h2>
 
-    <h3>Deleting your account and the data attached to it</h3>
-    <p>If you signed in, you can <strong>delete your account from inside the App</strong>, with no need
-    to write to anyone:</p>
-    <ul>
-      <li><strong>Android:</strong> open the <strong>Account</strong> section, tap <strong>Delete
-      account</strong>, and confirm.</li>
-      <li><strong>iOS:</strong> the iOS app has no sign-in and creates no account, so there is nothing
-      to delete on our side.</li>
-    </ul>
-    <p>Deleting the account is immediate and cannot be undone. It <strong>erases the personal data we
-    hold about you</strong>: your Google user ID and your email address are deleted from our database,
-    every session is revoked (you are signed out on every device), and the link between the account and
-    your installs is removed.</p>
-    <p>What we <strong>keep</strong>, and why: the credit history, the credit balances and the record of
-    verified purchases attached to that account are retained as <strong>financial and accounting
-    records</strong>, which we are required to keep for tax and audit purposes and to handle refunds and
-    chargebacks. Once your identity is deleted they no longer point at a person — they are kept against
-    an anonymous account identifier that we can no longer connect back to you or to any Google account.
-    Any credits left on the account stay with it: they are not refunded and do not return to your phone.
-    The App tells you this before you confirm.</p>
-    <p><strong>Deletion by request.</strong> If you cannot use the in-app path — for example you have
-    lost access to the phone or to the Google account — email
-    <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a> from the address attached to
-    the account and we will delete it for you. We answer deletion requests within 30 days.</p>
+    <h3>Deleting what our server holds</h3>
+    <p>Version 3 has no account to delete in the App. To have the records of your install deleted, email
+    <a href="mailto:thomas.gorisse@gmail.com">thomas.gorisse@gmail.com</a>. We will ask only for what lets us find
+    them (for example the date and order number of a purchase, or when you made a video), and we answer within 30 days.
+    The App does not show its identifiers: if you have made no purchase and no video, tell us your device model and
+    roughly when you used the App, and we will delete what we can match with certainty. What we cannot match stays
+    with no name attached, under the durations of section 3. We then delete your Bring to Life videos and their job records, your trial record and, on iOS, your device's App Attest key, and
+    remove the install identifier and the device key from your credit record. Working copies expire on their own
+    within 7 days. The credit history, balances and verified
+    purchases themselves are kept as <strong>financial and accounting records</strong> (for tax, audit, refunds and
+    chargebacks), against an anonymous identifier we can no longer connect to you. The anonymous prompt and search lines cannot be deleted on request:
+    nothing in them points to you, and they are deleted automatically after 90 and 180 days.</p>
+    <p>Uninstalling the App erases what it holds on the device, but not the credit record on our server. Two copies
+    outlive it: on iOS, the device key kept in the Keychain; on Android, the App's settings and identifiers, which the system's backup put in your
+    Google account.</p>
+    <p><strong>Accounts from older Android versions.</strong> In those versions, open the <strong>Account</strong>
+    section, tap <strong>Delete account</strong> and confirm; or email us from the address attached to the account.
+    Deletion is immediate: your Google user ID and email address are erased, every session is revoked and the link
+    to your installs is removed. Credit history, balances and verified purchases are kept as
+    <strong>financial and accounting records</strong> (for tax, audit, refunds and chargebacks), against an anonymous
+    identifier we can no longer connect to you or to a Google account. Credits left on the account are not refunded.</p>
 
     <h3>Your other choices</h3>
     <ul>
-      <li><strong>The account is optional.</strong> If you never sign in, we hold no account, no email address and no user ID for you at all.</li>
-      <li><strong>Signing out is not deletion.</strong> Sign out to forget the session on a device while keeping the account and its credits; delete the account to erase it.</li>
-      <li><strong>App data is local.</strong> You can remove everything the App holds on the device by uninstalling it.</li>
-      <li><strong>Analytics.</strong> You can limit Google-level data collection through your device's Google settings.</li>
-      <li><strong>AI generation is opt-in.</strong> If you never use text/image → 3D, no prompt or photo ever leaves your device through the App.</li>
-      <li><strong>Any other request.</strong> For access, correction, portability or any privacy question, email us at the address below.</li>
+      <li><strong>AI features are opt-in.</strong> If you never use AI generation or Bring to Life, no prompt, photo or scene image
+      leaves your device through the App.</li>
+      <li><strong>Search is optional.</strong> Browsing categories sends no search words; typing a search sends them.</li>
+      <li><strong>Usage events</strong> have no setting in the App to turn them off; they carry nothing that identifies you.</li>
+      <li><strong>Dictation is optional.</strong> Type instead, or refuse the microphone permission.</li>
+      <li><strong>App data is local.</strong> Uninstalling the App removes what it holds on the device, apart from the
+      two copies named above (the iOS Keychain key and the Android backup).</li>
+      <li><strong>AR data.</strong> You can limit Google-level data collection through your device's Google settings.</li>
+      <li><strong>Any other request.</strong> For access, correction, portability or any privacy question, email us at
+      the address below.</li>
     </ul>
 
     <h2>6. Changes to this policy</h2>
-    <p>We may update this policy as the App evolves (for example, if the AI generation feature changes).
-    Material changes will be reflected here with a new "Last updated" date.</p>
+    <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
+    "Last updated" date.</p>
     <ul>
+      <li><strong>December 3, 2026</strong> — checked against the code of version 3 and of our server, and corrected.
+      The summary said photos and prompts go to a single AI service; they go to several, listed in the summary and section 2. Added
+      Bring to Life (ByteDance Seedance, or Kling, via Runware) and its stored videos, Icosa Gallery and Poly Haven,
+      dictation, shared model links, Android backup and the iOS Keychain key, usage statistics, IP-based limits, content reports, device checks and the
+      7-day working copies. Corrected: version 3 has
+      no sign-in and no Firebase (they belonged to older versions); Anthropic receives only the text and style of a full scene,
+      not photos (the "AI assistant" section was wrong); fal.ai is not used with the current settings. Nothing new is
+      collected: this version describes what the App already did.</li>
       <li><strong>November 19, 2026</strong> — added section 2 "Augmented reality on Android" and a row to the
       section 3 table: what Google Play Services for AR (ARCore) collects, in Google's own terms. Will It Fit is no longer listed as a former name: it is a separate app
       with <a href="/willitfit/privacy/">its own policy</a>. Nothing changed in what we collect.</li>
