@@ -1019,13 +1019,13 @@
             <div class="stage-hud-top">
               <div class="hud-glass" id="relight-hud-pill">
                 <span class="hud-dot" aria-hidden="true"></span>
-                <span id="relight-hud-text">Real Room · 5400K ARCore HDR</span>
+                <span id="relight-hud-text">Real Room lighting</span>
               </div>
-              <div class="hud-glass">SceneView WebGL2 · Filament PBR</div>
+              <div class="hud-glass">Interactive 3D preview</div>
             </div>
 
             <div class="stage-hud-bottom">
-              <span class="hud-glass">Drag to orbit 360° · Animated .GLB</span>
+              <span class="hud-glass">Drag to orbit 360°</span>
               <a class="hud-glass hud-link" href="/arcamera/dragon/">Full AR Dragon Story →</a>
             </div>
           </div>
@@ -1069,9 +1069,9 @@
         <div class="relight-head">
           <div class="relight-title">
             <span id="relight-heading">Studio lighting</span>
-            <span class="relight-tag" id="relight-tag">5 IBL presets</span>
+            <span class="relight-tag" id="relight-tag">5 lighting presets</span>
           </div>
-          <span class="relight-telemetry" id="relight-telemetry">Key 5400K · Room IBL 1.0× · Ground Shadow Soft</span>
+          <span class="relight-telemetry" id="relight-telemetry">Natural daylight · soft floor shadow</span>
         </div>
 
         <div class="relight-chips" role="group" aria-label="Studio lighting presets">
@@ -1129,47 +1129,42 @@
     <section class="section-block" aria-labelledby="realscale-title">
       <div class="section-head">
         <div>
-          <p class="section-eyebrow">Metric AR placement</p>
+          <p class="section-eyebrow">Real-size AR placement</p>
           <h2 id="realscale-title">True 1:1 scale on your floor</h2>
         </div>
-        <p class="section-note">Compare calibrated ARCore / ARKit metric footprints (<code>W × D × H cm</code>) against uncalibrated pinch-to-zoom viewers.</p>
+        <p class="section-note">3D AR Viewer anchors models at their real physical dimensions (<code>W × D × H cm</code>) on your floor so you can check clearance before buying or printing.</p>
       </div>
 
       <div class="scale-card">
         <div class="scale-controls">
           <div class="scale-presets" role="group" aria-label="Real-scale 3D model presets">
-            <button type="button" class="chip" data-rs="armchair" aria-pressed="true">Accent Chair · 78×82×86 cm</button>
+            <button type="button" class="chip" data-rs="armchair" aria-pressed="true">Accent Armchair · 78×82×86 cm</button>
             <button type="button" class="chip" data-rs="dragon" aria-pressed="false">AR Dragon · 120×145×110 cm</button>
             <button type="button" class="chip" data-rs="table" aria-pressed="false">Coffee Table · 110×60×45 cm</button>
             <button type="button" class="chip" data-rs="figurine" aria-pressed="false">Desk Print · 11×9.5×15 cm</button>
-          </div>
-
-          <div class="scale-mode-seg" role="group" aria-label="Scale verification mode">
-            <button type="button" data-scale-mode="real" aria-pressed="true">ARMV 1:1 Real Scale</button>
-            <button type="button" data-scale-mode="fake" aria-pressed="false">Generic Fake-Scale</button>
           </div>
         </div>
 
         <div class="scale-body">
           <div class="scale-stage">
             <div class="scale-stage-top">
-              <span class="scale-status-pill is-real" id="rs-status-pill">1:1 locked · ARCore metric floor</span>
-              <span class="scale-grid-label" id="rs-grid-label">200 cm floor reference grid · ±1.5 cm</span>
+              <span class="scale-status-pill is-real" id="rs-status-pill">3D AR Viewer · 1:1 floor scale</span>
+              <span class="scale-grid-label" id="rs-grid-label">200 cm rug reference · metric floor</span>
             </div>
-            <svg id="scale-compare-svg" viewBox="0 0 540 190" role="img" aria-label="Interactive 1:1 real-world footprint comparison diagram"></svg>
+            <svg id="scale-compare-svg" viewBox="0 0 360 164" role="img" aria-label="Interactive 1:1 real-world footprint comparison diagram"></svg>
           </div>
 
           <div class="scale-metrics" aria-live="polite">
             <div>
-              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Measured W × D × H footprint</small>
+              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Accent Armchair — Measured W × D × H</small>
               <div class="footprint-readout" id="rs-dims">78 × 82 × 86 cm</div>
               <div class="footprint-sub" id="rs-imperial">30.7 × 32.3 × 33.9 in · Floor area 0.64 m²</div>
             </div>
 
             <ul class="compare-list" id="rs-bullets">
               <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Locked 1:1 physical units:</b> Reads glTF meter bounds directly onto detected floor planes.</span></li>
-              <li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H laser check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>
-              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded Filament shadows:</b> Real contact occlusion instead of floating sticker overlays.</span></li>
+              <li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded floor shadows:</b> Contact shadows keep depth and proportion readable on real rooms.</span></li>
             </ul>
           </div>
         </div>
@@ -1446,87 +1441,57 @@
       var rsBullets = document.getElementById('rs-bullets');
 
       if (pill) {
-        pill.className = 'scale-status-pill ' + (isReal ? 'is-real' : 'is-fake');
-        pill.textContent = isReal
-          ? '1:1 locked · ARCore metric floor'
-          : 'Uncalibrated · ' + Math.round(p.fakeFactor * 100) + '% pinch-zoom drift';
+        pill.className = 'scale-status-pill is-real';
+        pill.textContent = '3D AR Viewer · 1:1 floor scale';
       }
       if (gridLabel) {
-        gridLabel.textContent = isReal
-          ? p.refLabel + ' · True metric ±1.5 cm'
-          : 'No floor plane lock · Arbitrary screen size';
+        gridLabel.textContent = p.refLabel + ' · real-world scale';
       }
       if (rsLabel) {
-        rsLabel.textContent = isReal
-          ? p.name + ' — Verified W × D × H'
-          : p.name + ' — Generic Viewer Guess';
+        rsLabel.textContent = p.name + ' — Measured W × D × H';
       }
       if (rsDims) {
-        rsDims.textContent = isReal
-          ? p.w + ' × ' + p.d + ' × ' + p.h + ' cm'
-          : '~' + dispW + ' × ' + dispD + ' × ' + dispH + ' cm?';
-        rsDims.style.color = isReal ? '' : 'var(--rose)';
+        rsDims.textContent = p.w + ' × ' + p.d + ' × ' + p.h + ' cm';
+        rsDims.style.color = '';
       }
       if (rsImp) {
-        var wi = (dispW / 2.54).toFixed(1);
-        var di = (dispD / 2.54).toFixed(1);
-        var hi = (dispH / 2.54).toFixed(1);
-        var area = ((dispW * dispD) / 10000).toFixed(2);
-        rsImp.textContent = isReal
-          ? wi + ' × ' + di + ' × ' + hi + ' in · Floor footprint ' + area + ' m²'
-          : 'Off by ' + Math.abs(Math.round((p.fakeFactor - 1) * 100)) + '% — cannot verify rug, desk, or doorway fit';
+        var wi = (p.w / 2.54).toFixed(1);
+        var di = (p.d / 2.54).toFixed(1);
+        var hi = (p.h / 2.54).toFixed(1);
+        var area = ((p.w * p.d) / 10000).toFixed(2);
+        rsImp.textContent = wi + ' × ' + di + ' × ' + hi + ' in · Floor footprint ' + area + ' m²';
       }
       if (rsBullets) {
-        rsBullets.innerHTML = isReal
-          ? '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Locked 1:1 physical units:</b> Reads glTF meter bounds directly onto detected floor planes.</span></li>' +
-            '<li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H laser check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>' +
-            '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded Filament shadows:</b> Real contact occlusion instead of floating sticker overlays.</span></li>'
-          : '<li><span class="cmp-dot" style="background:var(--rose);"></span><span><b>Pinch-to-zoom scale drift:</b> Users accidentally resize models 40–200% off true size.</span></li>' +
-            '<li><span class="cmp-dot" style="background:var(--rose);"></span><span><b>No W × D × H footprint:</b> Cannot tell whether furniture actually fits your floor space.</span></li>' +
-            '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Floating sticker effect:</b> Missing calibrated plane shadows make distance unreadable.</span></li>';
+        rsBullets.innerHTML =
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Locked 1:1 physical units:</b> Reads glTF meter bounds directly onto detected floor planes.</span></li>' +
+          '<li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Live W × D × H check:</b> Verify rug clearance and door fit before ordering or printing.</span></li>' +
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Grounded floor shadows:</b> Contact shadows keep depth and proportion readable on real rooms.</span></li>';
       }
 
-      /* Draw crisp SVG room-scale schematic */
+      /* Draw crisp, high-legibility SVG room-scale schematic (readable at 375 px) */
       var svg = document.getElementById('scale-compare-svg');
       if (!svg) return;
-      var maxDim = Math.max(p.refCm, p.w, p.h, dispW, dispH, 1);
-      var floorY = 152;
-      var refPx = Math.min(440, Math.max(180, (p.refCm / maxDim) * 380));
-      var refX = 270 - refPx / 2;
+      var maxDim = Math.max(p.refCm, p.w, p.h, 1);
+      var floorY = 126;
+      var refPx = Math.min(310, Math.max(150, (p.refCm / maxDim) * 280));
+      var refX = 180 - refPx / 2;
 
-      var trueW = Math.max(26, (p.w / maxDim) * 380);
-      var trueH = Math.max(26, (p.h / maxDim) * 108);
-      var curW = Math.min(460, Math.max(24, (dispW / maxDim) * 380));
-      var curH = Math.min(118, Math.max(24, (dispH / maxDim) * 108));
-      var curX = 270 - curW / 2;
-      var floatOffset = isReal ? 0 : 14;
-      var curY = floorY - curH - floatOffset;
+      var curW = Math.min(240, Math.max(58, (p.w / maxDim) * 250));
+      var curH = Math.min(82, Math.max(38, (p.h / maxDim) * 86));
+      var curX = 160 - curW / 2;
+      var curY = floorY - curH;
 
       var strokeCol = 'var(--sv-accent-text)';
-      var fillCol = 'var(--sv-surface-2)';
-      var ghostHtml = !isReal
-        ? '<rect x="' + (270 - trueW / 2) + '" y="' + (floorY - trueH) + '" width="' + trueW + '" height="' + trueH + '" rx="6" fill="none" stroke="var(--sv-muted)" stroke-dasharray="5 4" stroke-width="1.5"/>' +
-          '<text x="270" y="' + (floorY - trueH - 5) + '" text-anchor="middle" fill="var(--sv-muted)" font-size="10" font-family="ui-monospace,monospace">True 1:1 (' + p.w + '×' + p.h + ' cm)</text>'
-        : '';
+      var fillCol = 'var(--surface)';
 
       svg.innerHTML =
         '<rect x="' + refX + '" y="' + floorY + '" width="' + refPx + '" height="8" rx="4" fill="var(--hairline)" stroke="var(--outline)" stroke-width="1"/>' +
-        '<text x="270" y="177" text-anchor="middle" fill="var(--text-dim)" font-size="11" font-family="var(--font-code)">Calibrated reference: ' + p.refLabel + '</text>' +
-        (isReal
-          ? '<ellipse cx="270" cy="' + (floorY + 2) + '" rx="' + (curW * 0.52) + '" ry="6" fill="var(--hairline)"/>'
-          : '<ellipse cx="270" cy="' + (floorY + 2) + '" rx="' + (curW * 0.25) + '" ry="3" fill="var(--no-bg)"/>') +
-        ghostHtml +
+        '<text x="180" y="152" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">Reference: ' + p.refLabel + '</text>' +
         '<rect x="' + curX + '" y="' + curY + '" width="' + curW + '" height="' + curH + '" rx="8" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
-        '<line x1="' + curX + '" y1="' + (curY - 10) + '" x2="' + (curX + curW) + '" y2="' + (curY - 10) + '" stroke="' + strokeCol + '" stroke-width="1.2" stroke-opacity="0.8"/>' +
-        '<text x="270" y="' + Math.max(15, curY - 15) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="11" font-weight="700" font-family="var(--font-code)">' +
-          (isReal ? 'W ' + p.w + ' cm × D ' + p.d + ' cm' : 'Drifted ~' + dispW + ' cm wide (no scale lock)') +
-        '</text>' +
-        '<text x="' + Math.min(520, curX + curW + 10) + '" y="' + (curY + curH / 2 + 4) + '" fill="var(--text)" font-size="10.5" font-family="var(--font-code)">' +
-          'H ' + dispH + ' cm' +
-        '</text>' +
-        '<text x="270" y="' + (curY + curH / 2 + 4) + '" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="700">' +
-          (isReal ? '1:1' : Math.round(p.fakeFactor * 100) + '%') +
-        '</text>';
+        '<line x1="' + curX + '" y1="' + (curY - 8) + '" x2="' + (curX + curW) + '" y2="' + (curY - 8) + '" stroke="' + strokeCol + '" stroke-width="1.4"/>' +
+        '<text x="' + (curX + curW / 2) + '" y="' + Math.max(16, curY - 14) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="13" font-weight="700" font-family="var(--font-code)">W ' + p.w + ' × D ' + p.d + ' cm</text>' +
+        '<text x="' + Math.min(352, curX + curW + 10) + '" y="' + (curY + curH / 2 + 5) + '" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>' +
+        '<text x="' + (curX + curW / 2) + '" y="' + (curY + curH / 2 + 5) + '" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">1:1</text>';
     }
 
     document.querySelectorAll('[data-rs]').forEach(function (btn) {
@@ -1692,15 +1657,17 @@
         ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits ✓' : 'Needs scaling or splitting');
 
       var canMm = 122, maxH = Math.max(dy, canMm, 1);
-      var canPx = Math.max(14, (canMm / maxH) * 76);
-      var modPx = Math.max(14, (dy / maxH) * 76);
-      var modW = Math.min(140, Math.max(20, (dx / maxH) * 76));
-      document.getElementById('ref-svg').innerHTML =
-        '<line x1="20" y1="92" x2="320" y2="92" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
-        '<rect x="65" y="' + (92 - canPx) + '" width="34" height="' + canPx + '" rx="5" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-opacity=".5"/>' +
-        '<text x="82" y="106" text-anchor="middle" fill="currentColor" font-size="10" opacity=".7">Soda can (122 mm)</text>' +
-        '<rect x="' + (225 - modW / 2) + '" y="' + (92 - modPx) + '" width="' + modW + '" height="' + modPx + '" rx="5" fill="var(--sv-surface-2)" stroke="var(--sv-accent-text)" stroke-width="2"/>' +
-        '<text x="225" y="106" text-anchor="middle" fill="currentColor" font-size="10" opacity=".85">Your model (' + Math.round(dy) + ' mm tall)</text>';
+      var canPx = Math.max(16, (canMm / maxH) * 68);
+      var modPx = Math.max(16, (dy / maxH) * 68);
+      var modW = Math.min(120, Math.max(24, (dx / maxH) * 68));
+      var refSvg = document.getElementById('ref-svg');
+      refSvg.setAttribute('viewBox', '0 0 340 116');
+      refSvg.innerHTML =
+        '<line x1="16" y1="86" x2="324" y2="86" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<rect x="68" y="' + (86 - canPx) + '" width="34" height="' + canPx + '" rx="5" fill="var(--surface)" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<text x="85" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">Can (122 mm)</text>' +
+        '<rect x="' + (236 - modW / 2) + '" y="' + (86 - modPx) + '" width="' + modW + '" height="' + modPx + '" rx="5" fill="var(--surface)" stroke="var(--sv-accent-text)" stroke-width="2"/>' +
+        '<text x="236" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">Model (' + Math.round(dy) + ' mm)</text>';
     }
 
     function draw3D() {

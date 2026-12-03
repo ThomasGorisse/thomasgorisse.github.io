@@ -70,7 +70,12 @@
     }
     await viewer.whenReady();
     status.hidden = true;
+    var posterEl = document.getElementById('poster');
+    if (posterEl) posterEl.hidden = true;
   }).catch(function () {
-    status.textContent = 'The model could not load. Check WebGL2 support and the model URL.';
+    canvas.hidden = true;
+    status.hidden = true;
+    var posterEl = document.getElementById('poster');
+    if (posterEl) posterEl.hidden = false;
   });
 })();

@@ -156,8 +156,8 @@
     </header>
     <div class="eco-context"><span class="badge">100% local in browser · zero upload</span></div>
 
-    <h1>3D Model Scale &amp; Miniature Resizer Calculator</h1>
-    <p class="sub">Convert any real-world measurement into exact <code>1:12</code>, <code>1:24</code>, <code>1:35</code>, <code>1:64</code>, HO, or N scale dimensions, or calculate exact Bambu Studio, PrusaSlicer, Cura, and Chitubox resize percentages between <code>15mm</code>, <code>28mm</code>, <code>32mm</code>, <code>54mm</code>, and <code>75mm</code> miniatures — including the resin/PLA volume multiplier (k³).</p>
+    <h1>3D model scale converter</h1>
+    <p class="sub">Convert real-world dimensions to a target model scale, or compute the exact slicer resize percentage and material volume multiplier (k³) for 3D printing.</p>
 
     <div class="panel">
       <div class="tabs" role="tablist" aria-label="Scale calculator modes">
@@ -205,7 +205,7 @@
             </select>
           </label>
           <label class="ctrl" id="custom-wrap">Custom ratio (1 : X)
-            <input type="number" id="custom-ratio" value="50" min="0.1" step="any" inputmode="decimal" disabled>
+            <input type="number" id="custom-ratio" value="12" min="0.1" step="any" inputmode="decimal" disabled>
           </label>
         </div>
 
@@ -219,7 +219,7 @@
         <div class="verdict" id="real-verdict"></div>
 
         <div class="visual">
-          <svg id="real-svg" viewBox="0 0 360 104" role="img" aria-label="Visual scale comparison against a 122 mm soda can"></svg>
+          <svg id="real-svg" viewBox="0 0 340 116" role="img" aria-label="Visual scale comparison against a 122 mm soda can"></svg>
         </div>
       </div>
 
@@ -278,7 +278,7 @@
         <div class="verdict" id="mini-verdict"></div>
 
         <div class="visual">
-          <svg id="mini-svg" viewBox="0 0 360 104" role="img" aria-label="Before and after miniature scale visual comparison"></svg>
+          <svg id="mini-svg" viewBox="0 0 340 116" role="img" aria-label="Before and after miniature scale visual comparison"></svg>
         </div>
       </div>
 
@@ -290,7 +290,7 @@
     </div>
 
     <div class="panel">
-      <h2>Popular Scale Model &amp; Miniature Reference Chart</h2>
+      <h2>Common scale reference</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -428,15 +428,15 @@
 
       var refMm = 122;
       var maxMm = Math.max(modelMm, refMm, 1);
-      var refH = Math.max(12, (refMm / maxMm) * 68);
-      var modH = Math.max(12, (modelMm / maxMm) * 68);
-      var modW = Math.min(110, Math.max(22, modH * 0.65));
+      var refH = Math.max(14, (refMm / maxMm) * 68);
+      var modH = Math.max(14, (modelMm / maxMm) * 68);
+      var modW = Math.min(100, Math.max(24, modH * 0.65));
       document.getElementById('real-svg').innerHTML =
-        '<line x1="18" y1="84" x2="342" y2="84" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
-        '<rect x="74" y="' + (84 - refH).toFixed(1) + '" width="34" height="' + refH.toFixed(1) + '" rx="5" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-opacity=".45"/>' +
-        '<text x="91" y="98" text-anchor="middle" fill="currentColor" font-size="10" opacity=".72">Soda can (122 mm)</text>' +
-        '<rect x="' + (248 - modW / 2).toFixed(1) + '" y="' + (84 - modH).toFixed(1) + '" width="' + modW.toFixed(1) + '" height="' + modH.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--brand-armv-text)" stroke-width="2"/>' +
-        '<text x="248" y="98" text-anchor="middle" fill="currentColor" font-size="10" opacity=".9">Scaled model (' + fmtNum(modelMm, modelMm < 10 ? 1 : 0) + ' mm)</text>';
+        '<line x1="16" y1="86" x2="324" y2="86" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<rect x="70" y="' + (86 - refH).toFixed(1) + '" width="34" height="' + refH.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<text x="87" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">Can (122 mm)</text>' +
+        '<rect x="' + (238 - modW / 2).toFixed(1) + '" y="' + (86 - modH).toFixed(1) + '" width="' + modW.toFixed(1) + '" height="' + modH.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--brand-armv-text)" stroke-width="2"/>' +
+        '<text x="238" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">Model (' + fmtNum(modelMm, modelMm < 10 ? 1 : 0) + ' mm)</text>';
     }
 
     function updateMini() {
@@ -468,17 +468,17 @@
       }
 
       var maxH = Math.max(curH, newH, 1);
-      var h1 = Math.max(12, (curH / maxH) * 68);
-      var h2 = Math.max(12, (newH / maxH) * 68);
-      var w1 = Math.min(72, Math.max(18, h1 * 0.48));
-      var w2 = Math.min(92, Math.max(18, h2 * 0.48));
+      var h1 = Math.max(14, (curH / maxH) * 68);
+      var h2 = Math.max(14, (newH / maxH) * 68);
+      var w1 = Math.min(72, Math.max(20, h1 * 0.48));
+      var w2 = Math.min(90, Math.max(20, h2 * 0.48));
       document.getElementById('mini-svg').innerHTML =
-        '<line x1="18" y1="84" x2="342" y2="84" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
-        '<rect x="' + (102 - w1 / 2).toFixed(1) + '" y="' + (84 - h1).toFixed(1) + '" width="' + w1.toFixed(1) + '" height="' + h1.toFixed(1) + '" rx="5" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-opacity=".45"/>' +
-        '<text x="102" y="98" text-anchor="middle" fill="currentColor" font-size="10" opacity=".72">From ' + src.label + ' (' + fmtNum(curH, 0) + ' mm)</text>' +
-        '<text x="180" y="54" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700" opacity=".8">→ ' + fmtNum(pct, 1) + '%</text>' +
-        '<rect x="' + (258 - w2 / 2).toFixed(1) + '" y="' + (84 - h2).toFixed(1) + '" width="' + w2.toFixed(1) + '" height="' + h2.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--brand-armv-text)" stroke-width="2"/>' +
-        '<text x="258" y="98" text-anchor="middle" fill="currentColor" font-size="10" opacity=".9">To ' + dst.label + ' (' + fmtNum(newH, 0) + ' mm)</text>';
+        '<line x1="16" y1="86" x2="324" y2="86" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<rect x="' + (88 - w1 / 2).toFixed(1) + '" y="' + (86 - h1).toFixed(1) + '" width="' + w1.toFixed(1) + '" height="' + h1.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--outline)" stroke-width="1.5"/>' +
+        '<text x="88" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-family="var(--font-code)">' + fmtNum(curH, 0) + ' mm</text>' +
+        '<text x="170" y="54" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">→ ' + fmtNum(pct, 1) + '%</text>' +
+        '<rect x="' + (252 - w2 / 2).toFixed(1) + '" y="' + (86 - h2).toFixed(1) + '" width="' + w2.toFixed(1) + '" height="' + h2.toFixed(1) + '" rx="5" fill="var(--surface)" stroke="var(--brand-armv-text)" stroke-width="2"/>' +
+        '<text x="252" y="106" text-anchor="middle" fill="var(--text)" font-size="13" font-weight="600" font-family="var(--font-code)">' + fmtNum(newH, 0) + ' mm</text>';
     }
 
     function clearPresetHighlight() {

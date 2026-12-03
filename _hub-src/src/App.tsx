@@ -35,21 +35,19 @@ interface HubProductCard {
   external: boolean;
   cta: string;
   icon: string;
-  brandText: string;
 }
 
 const HUB_PRODUCTS: HubProductCard[] = [
   {
     id: 'sceneview',
     name: 'SceneView',
-    meta: 'Android SDK · Open source (Apache 2.0)',
+    meta: 'Open-source Android SDK',
     description:
       'Open-source 3D and AR SDK for Jetpack Compose, powered by Google Filament PBR rendering and ARCore.',
     href: 'https://sceneview.dev/',
     external: true,
     cta: 'Open sceneview.dev',
     icon: asset('icons/sceneview.png'),
-    brandText: 'var(--brand-sceneview-text)',
   },
   {
     id: 'armv',
@@ -61,7 +59,6 @@ const HUB_PRODUCTS: HubProductCard[] = [
     external: false,
     cta: 'Open 3D AR Viewer',
     icon: asset('icons/armv.png'),
-    brandText: 'var(--brand-armv-text)',
   },
   {
     id: 'willitfit',
@@ -73,19 +70,17 @@ const HUB_PRODUCTS: HubProductCard[] = [
     external: false,
     cta: 'Open Will It Fit',
     icon: asset('icons/willitfit.png'),
-    brandText: 'var(--brand-wif-text)',
   },
   {
     id: 'shopify',
     name: 'Shopify 3D',
-    meta: 'Shopify Online Store 2.0',
+    meta: 'Shopify theme app',
     description:
       'Free theme block restoring Android WebXR and iOS Quick Look on product pages, plus photo-to-3D generation.',
     href: 'https://sceneview.dev/shopify/',
     external: true,
     cta: 'Open Shopify 3D',
     icon: asset('icons/shopify3d.svg'),
-    brandText: 'var(--brand-shopify-text)',
   },
 ];
 
@@ -95,21 +90,18 @@ const BROWSER_TOOLS = [
     detail: 'Test 20 measured car boots, doorways, 90° hallway turns and elevators before you lift.',
     href: '/willitfit/',
     cta: 'Launch Will It Fit simulator',
-    brandText: 'var(--brand-wif-text)',
   },
   {
     title: 'STL, OBJ & GLB real-size inspector',
     detail: 'Drop any 3D file locally in browser memory to read its exact bounding box, volume and build plate fit.',
     href: '/arcamera/#inspector',
     cta: 'Open 3D file inspector',
-    brandText: 'var(--brand-armv-text)',
   },
   {
     title: 'Filament & scale calculators',
     detail: 'Estimate PLA, PETG or resin mass from an STL mesh and compute exact miniature slicer percentages.',
     href: '/arcamera/stl-filament-calculator/',
     cta: 'Open printing tools',
-    brandText: 'var(--brand-armv-text)',
   },
 ] as const;
 
@@ -289,9 +281,9 @@ export function App() {
                 >
                   <div>
                     <div className="hub-card-top">
-                      <img src={p.icon} width={32} height={32} alt="" loading="lazy" />
+                      <img src={p.icon} width={32} height={32} alt="" />
                       <div>
-                        <span className="hub-card-name" style={{ color: p.brandText }}>
+                        <span className="hub-card-name">
                           {p.name}
                         </span>
                         <span className="hub-card-meta">{p.meta}</span>
@@ -299,7 +291,7 @@ export function App() {
                     </div>
                     <p className="hub-card-desc">{p.description}</p>
                   </div>
-                  <span className="hub-card-cta" style={{ color: p.brandText }}>
+                  <span className="hub-card-cta">
                     <span>{p.cta}</span>
                     {p.external ? <ArrowUpRight className="hub-icon-sm" /> : <ArrowRight className="hub-icon-sm" />}
                   </span>
@@ -321,7 +313,7 @@ export function App() {
                   <h3>{tool.title}</h3>
                   <p>{tool.detail}</p>
                 </div>
-                <span className="hub-tool-link" style={{ color: tool.brandText }}>
+                <span className="hub-tool-link">
                   <span>{tool.cta}</span>
                   <ArrowRight className="hub-icon-sm" />
                 </span>

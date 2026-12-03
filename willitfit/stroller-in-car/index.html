@@ -126,7 +126,7 @@
     <h1>Will a stroller or pushchair fit in my car boot?</h1>
     <p class="sub">Pick your folded stroller size below and toggle between normal daily driving (rear seats up for a car seat) and seats folded to check 9 popular cars instantly.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="stroller" data-default-name="Folded Stroller" data-default-w="85" data-default-d="58" data-default-h="35" data-default-car="modely" data-default-seats="up" data-utm-medium="stroller_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Folded Strollers"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="stroller" data-default-name="Full-Size Reversible Stroller" data-default-w="84" data-default-d="65" data-default-h="44" data-default-car="modely" data-default-seats="up" data-utm-medium="stroller_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Folded Strollers"></section>
 
     <div class="panel">
       <strong>1. Pick folded stroller / pushchair size:</strong>
@@ -145,7 +145,7 @@
           <tbody id="rows"></tbody>
         </table>
       </div>
-      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Parent boot tip:</strong> Rear-seats-up height above assumes the parcel shelf is in place — removing the parcel shelf adds 12–18 cm of vertical clearance. For full-size joggers and reversible prams, popping off the quick-release rear wheels shaves 8–12 cm off folded length and thickness.</p>
+      <p style="font-size:.84rem;color:var(--muted);margin:14px 0 0"><strong>Parent boot tip:</strong> Boot heights above match the reference clear tailgate opening (with parcel shelf removed if needed). If you keep a rigid parcel shelf installed, subtract 8–15 cm of usable height. For full-size joggers and reversible prams, popping off the quick-release rear wheels shaves 8–12 cm off folded length and thickness.</p>
       <div class="ctas">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dstroller_in_car%26utm_campaign%3Dparking_lot">Measure my exact boot in Android AR</a>
         <a class="btn btn--sec" href="/willitfit/?space=boot">Open full boot &amp; doorway calculator</a>
@@ -177,15 +177,15 @@
       { id: 'double', label: 'Double Side-by-Side', l: 86, w: 76, h: 40 }
     ];
     var CARS = [
-      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3, ul: 64.5, uw: 100.5, uh: 54 },
-      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5, ul: 75.5, uw: 101, uh: 56 },
-      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6, ul: 92, uw: 87, uh: 52 },
-      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2, ul: 98.5, uw: 100.7, uh: 60 },
-      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7, ul: 95.2, uw: 109.6, uh: 62 },
-      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5, ul: 101, uw: 100, uh: 64 },
-      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3, ul: 88, uw: 100.5, uh: 66 },
-      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5, ul: 111, uw: 95, uh: 56 },
-      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1, ul: 102, uw: 119.4, uh: 95 }
+      { id: 'clio', name: 'Renault Clio (2024 TCe 90)', l: 133, w: 100.5, h: 74.3, ow: 99.5, oh: 74.3, ul: 64.5, uw: 100.5, uh: 74.3 },
+      { id: 'golf', name: 'VW Golf (2024 1.5 TSI)', l: 147.5, w: 101, h: 77.5, ow: 103.5, oh: 77.5, ul: 75.5, uw: 101, uh: 77.5 },
+      { id: 'civic', name: 'Honda Civic (2022 Hybrid)', l: 180, w: 87, h: 74.6, ow: 95.6, oh: 74.6, ul: 92, uw: 87, uh: 74.6 },
+      { id: 'p3008', name: 'Peugeot 3008 (2025 Hybrid)', l: 167, w: 100.7, h: 78.2, ow: 102.1, oh: 78.2, ul: 98.5, uw: 100.7, uh: 78.2 },
+      { id: 'x3', name: 'BMW X3 (2022 xDrive)', l: 177.5, w: 109.6, h: 78.7, ow: 112, oh: 78.7, ul: 95.2, uw: 109.6, uh: 78.7 },
+      { id: 'rav4', name: 'Toyota RAV4 (2024 Hybrid)', l: 180.5, w: 100, h: 86.5, ow: 104, oh: 86.5, ul: 101, uw: 100, uh: 86.5 },
+      { id: 'crv', name: 'Honda CR-V (2025 e:PHEV)', l: 186, w: 100.5, h: 82.3, ow: 111.3, oh: 82.3, ul: 88, uw: 100.5, uh: 82.3 },
+      { id: 'modely', name: 'Tesla Model Y (2021/2026)', l: 193.5, w: 95, h: 64.5, ow: 88, oh: 64.5, ul: 111, uw: 95, uh: 64.5 },
+      { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1, ul: 102, uw: 119.4, uh: 111.1 }
     ];
     var selected = STROLLERS[3];
     var seats = 'up';

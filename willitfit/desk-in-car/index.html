@@ -113,7 +113,7 @@
     <h1>Will an IKEA desk or tabletop fit in my car?</h1>
     <p class="sub">Desktops are thin enough to rest across a reclined front passenger seat — the real bottleneck is width between wheel arches (96–108 cm) and total length to the dashboard.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="desk" data-default-name="IKEA Desk 160×80" data-default-w="162" data-default-d="82" data-default-h="10" data-default-car="modely" data-default-seats="down" data-utm-medium="desk_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="desk" data-default-name="IKEA Desk 160×80" data-default-w="162" data-default-d="82" data-default-h="6" data-default-car="modely" data-default-seats="down" data-utm-medium="desk_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
     <section class="panel" data-matrix="item-in-car" aria-labelledby="matrix-title">
       <h2 id="matrix-title">1. Pick item size</h2>
@@ -130,21 +130,21 @@
           <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">LAGKAPTEN 140×60 (#505.961.87): 141 × 61 × 4 cm — 1 box: 141 × 61 × 4 cm</div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">Desk Top 160×80 cm: 162 × 82 × 6 cm — 82 cm wide — cannot slide between front seats</div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
           <tbody data-matrix-rows>
-          <tr><td><strong>Renault Clio (2024 TCe 90)</strong></td><td>133 × 100.5 × 74.3 cm</td><td><span class="pill pill--warn">Tight, measure first · Angled load (22°)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
-          <tr><td><strong>VW Golf (2024 1.5 TSI)</strong></td><td>147.5 × 101 × 77.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+6.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
-          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+26 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
-          <tr><td><strong>Peugeot 3008 (2025 Hybrid)</strong></td><td>167 × 100.7 × 78.2 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+26 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
-          <tr><td><strong>VW Tiguan (2024 eTSI)</strong></td><td>172 × 100.5 × 74 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+31 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
-          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+36.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
-          <tr><td><strong>Toyota RAV4 (2024 Hybrid)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+39 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
-          <tr><td><strong>Honda CR-V (2025 e:PHEV)</strong></td><td>186 × 100.5 × 82.3 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+39.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
-          <tr><td><strong>Tesla Model Y (2021/2026)</strong></td><td>193.5 × 95 × 64.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+27 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
-          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+35 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
+          <tr><td><strong>Renault Clio (2024 TCe 90)</strong></td><td>133 × 100.5 × 74.3 cm</td><td><span class="pill pill--no">Won't fit (29 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="clio">3D check</button></td></tr>
+          <tr><td><strong>VW Golf (2024 1.5 TSI)</strong></td><td>147.5 × 101 × 77.5 cm</td><td><span class="pill pill--no">Won't fit (14.5 cm too long)</span></td><td><button type="button" class="load-3d-btn" data-load-car="golf">3D check</button></td></tr>
+          <tr><td><strong>Honda Civic (2022 Hybrid)</strong></td><td>180 × 87 × 74.6 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="civic">3D check</button></td></tr>
+          <tr><td><strong>Peugeot 3008 (2025 Hybrid)</strong></td><td>167 × 100.7 × 78.2 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="p3008">3D check</button></td></tr>
+          <tr><td><strong>VW Tiguan (2024 eTSI)</strong></td><td>172 × 100.5 × 74 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+10 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="tiguan">3D check</button></td></tr>
+          <tr><td><strong>BMW X3 (2022 xDrive)</strong></td><td>177.5 × 109.6 × 78.7 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+15.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="x3">3D check</button></td></tr>
+          <tr><td><strong>Toyota RAV4 (2024 Hybrid)</strong></td><td>180.5 × 100 × 86.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+18 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="rav4">3D check</button></td></tr>
+          <tr><td><strong>Honda CR-V (2025 e:PHEV)</strong></td><td>186 × 100.5 × 82.3 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+18.5 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="crv">3D check</button></td></tr>
+          <tr><td><strong>Tesla Model Y (2021/2026)</strong></td><td>193.5 × 95 × 64.5 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+6 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="modely">3D check</button></td></tr>
+          <tr><td><strong>Renault Kangoo (2023 EV45)</strong></td><td>176 × 119.4 × 111.1 cm</td><td><span class="pill pill--ok">Likely fits · Upright turned (+14 cm)</span></td><td><button type="button" class="load-3d-btn" data-load-car="kangoo">3D check</button></td></tr>
           </tbody>
         </table>
       </div>
@@ -186,7 +186,7 @@
       </nav>
     </footer>
   </div>
-  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsDown","variants":[{"id":"lag140","label":"LAGKAPTEN 140×60 (#505.961.87)","w":141,"d":61,"h":4,"preset":"desk","note":"1 box: 141 × 61 × 4 cm"},{"id":"desk160","label":"Desk Top 160×80 cm","w":162,"d":82,"h":6,"preset":"desk","note":"82 cm wide — cannot slide between front seats"},{"id":"karlby186","label":"KARLBY 186×63.5 cm","w":193,"d":65,"h":5,"preset":"desk","note":"IKEA package: 193 × 65 × 5 cm (~29.6 kg)"},{"id":"karlby246","label":"KARLBY 246×63.5 cm","w":253,"d":65,"h":5,"preset":"desk","note":"IKEA package: 253 × 65 × 5 cm — van or roof bars needed"},{"id":"standingBox","label":"Standing Desk Frame Box","w":112,"d":28,"h":18,"preset":"desk","note":"Typical frame carton (~28 kg)"}]};</script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"seatsDown","variants":[{"id":"desk160","label":"Desk Top 160×80 cm","w":162,"d":82,"h":6,"preset":"desk","note":"82 cm wide — cannot slide between front seats"},{"id":"lag140","label":"LAGKAPTEN 140×60 (#505.961.87)","w":141,"d":61,"h":4,"preset":"desk","note":"1 box: 141 × 61 × 4 cm"},{"id":"karlby186","label":"KARLBY 186×63.5 cm","w":193,"d":65,"h":5,"preset":"desk","note":"IKEA package: 193 × 65 × 5 cm (~29.6 kg)"},{"id":"karlby246","label":"KARLBY 246×63.5 cm","w":253,"d":65,"h":5,"preset":"desk","note":"IKEA package: 253 × 65 × 5 cm — van or roof bars needed"},{"id":"standingBox","label":"Standing Desk Frame Box","w":112,"d":28,"h":18,"preset":"desk","note":"Typical frame carton (~28 kg)"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script src="/willitfit/fit-matrix.js" defer></script>

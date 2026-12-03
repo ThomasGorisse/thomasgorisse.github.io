@@ -67,8 +67,8 @@
     .chip { border:1px solid var(--outline); background:var(--card); color:var(--text); font:inherit; font-size:.86rem; font-weight:600; padding:8px 13px; border-radius:999px; cursor:pointer; }
     .chip[aria-pressed="true"] { background:var(--primary); color:var(--primary-ink); border-color:var(--primary); }
     .mode-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:14px; }
-    .seg { display:inline-flex; background:var(--card); border:1px solid var(--outline); border-radius:999px; padding:3px; }
-    .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.82rem; font-weight:700; padding:6px 12px; border-radius:999px; cursor:pointer; }
+    .seg { display:flex; flex-wrap:wrap; gap:4px; background:var(--card); border:1px solid var(--outline); border-radius:var(--radius-card); padding:4px; }
+    .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.84rem; font-weight:600; padding:8px 12px; line-height:1.3; border-radius:var(--radius-media); cursor:pointer; }
     .seg button[aria-pressed="true"] { background:var(--inverse); color:var(--on-inverse); }
     table { width:100%; border-collapse:collapse; font-size:.92rem; }
     th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--outline); }
@@ -117,7 +117,7 @@
     <h1>Will a Twin, Full, Queen, or King mattress fit in my car?</h1>
     <p class="sub">Pick your mattress size and construction below for an instant cargo-bay verdict across 9 common cars with rear seats folded. Moving a bed indoors too? Check the <a href="/willitfit/will-my-bed-fit-through-the-door/" style="color:inherit;font-weight:600">bed-through-doorway checker</a>.</p>
 
-    <section id="boot3d-mount" class="sim-shell" data-default-preset="mattress" data-default-car="modely" data-default-seats="down" data-utm-medium="mattress_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Mattresses"></section>
+    <section id="boot3d-mount" class="sim-shell" data-default-preset="mattress" data-default-name="US Queen Rolled Mattress-in-a-Box" data-default-w="112" data-default-d="46" data-default-h="46" data-default-car="modely" data-default-seats="down" data-utm-medium="mattress_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator for Mattresses"></section>
 
     <div class="panel">
       <strong>1. Pick mattress size (US &amp; EU):</strong>
@@ -125,9 +125,9 @@
       <div class="mode-row">
         <strong style="font-size:.88rem">2. Mattress type:</strong>
         <div class="seg" role="group" aria-label="Mattress type">
-          <button type="button" data-kind="spring" aria-pressed="true">Innerspring / Hybrid (rigid)</button>
-          <button type="button" data-kind="foam" aria-pressed="false">All-Foam (can curve slightly)</button>
-          <button type="button" data-kind="boxed" aria-pressed="false">Rolled Mattress-in-a-Box</button>
+          <button type="button" data-kind="boxed" aria-pressed="true">Rolled in a box</button>
+          <button type="button" data-kind="foam" aria-pressed="false">All-foam (slight curve)</button>
+          <button type="button" data-kind="spring" aria-pressed="false">Innerspring / hybrid (rigid)</button>
         </div>
       </div>
       <div id="m-dim" style="font-size:.9rem;color:var(--muted);margin-bottom:14px"></div>
@@ -178,7 +178,7 @@
       { id: 'kangoo', name: 'Renault Kangoo (2023 EV45)', l: 176, w: 119.4, h: 111.1, ow: 119.6, oh: 111.1 }
     ];
     var selected = MATTRESSES[3];
-    var kind = 'spring';
+    var kind = 'boxed';
 
     function render() {
       var sizesEl = document.getElementById('sizes');

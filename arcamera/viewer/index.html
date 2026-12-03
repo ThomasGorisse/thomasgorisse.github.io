@@ -15,9 +15,10 @@
   <script src="/assets/eco/eco.js"></script>
   <style>
     .wrap {
-      max-width: var(--size-page-max);
+      width: min(100% - 2 * var(--gutter), 1216px);
+      max-width: 1216px;
       margin: 0 auto;
-      padding: 0 var(--gutter) var(--space-48);
+      padding: 0 0 var(--space-48);
     }
     .viewer-head {
       margin-block: var(--space-24);
@@ -35,44 +36,52 @@
       width: 100%;
       height: clamp(340px, 56vh, 520px);
       border-radius: var(--radius-card);
-      background: var(--surface);
+      background: var(--surface-raised);
       border: 1px solid var(--hairline);
       overflow: hidden;
       margin-bottom: var(--space-24);
     }
     .viewer-stage canvas {
+      position: relative;
+      z-index: 2;
       display: block;
       width: 100%;
       height: 100%;
       touch-action: none;
     }
+    .viewer-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
     #status {
       position: absolute;
-      inset: 45% var(--space-16) auto;
+      inset: auto var(--space-16) var(--space-16);
+      z-index: 3;
       text-align: center;
       pointer-events: none;
       font: var(--web-small);
-      color: var(--text-dim);
+      color: var(--on-ar);
     }
     .viewer-load-btn {
+      position: relative;
+      z-index: 3;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
+      justify-content: flex-end;
       gap: var(--space-12);
       width: 100%;
       height: 100%;
-      padding: var(--space-16);
+      padding: var(--space-24);
       border: 0;
       background: transparent;
       color: var(--text);
       cursor: pointer;
-    }
-    .viewer-load-btn img {
-      display: block;
-      width: 100%;
-      max-height: 78%;
-      object-fit: contain;
     }
     .viewer-credit {
       position: absolute;
@@ -105,9 +114,13 @@
       margin: 0 0 var(--space-24);
       padding: 0;
     }
+    .examples-grid li {
+      display: flex;
+    }
     .examples-grid a {
       display: flex;
       flex-direction: column;
+      width: 100%;
       gap: var(--space-4);
       padding: var(--space-16);
       background: var(--surface);
@@ -214,13 +227,12 @@
       </div>
 
       <div class="viewer-stage">
+        <img id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700">
         <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
-        <div hidden id="status" role="status">Loading 3D model…</div>
+        <div hidden id="status" role="status"></div>
         <button id="load-model" type="button" class="viewer-load-btn">
-          <img src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700">
           <span class="eco-load-cta">View in 3D</span>
         </button>
-        <a class="viewer-credit" href="https://sceneview.dev/" target="_blank" rel="noopener">Powered by SceneView</a>
       </div>
 
       <section class="examples-section standalone-chrome" aria-labelledby="examples-title">

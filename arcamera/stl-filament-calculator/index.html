@@ -111,14 +111,14 @@
     </header>
     <div class="eco-context"><span class="badge">100% offline in browser · zero upload</span></div>
 
-    <h1>STL Volume, Filament Weight &amp; Print Bed Calculator</h1>
-    <p class="sub">Drop any binary or ASCII <code>.stl</code> file to compute exact mesh volume, PLA / PETG / ABS filament weight in grams, spool usage, and Bambu Lab / Prusa / Ender 3 build-plate clearance — completely locally.</p>
+    <h1>STL filament weight and print bed check</h1>
+    <p class="sub">Drop a binary or ASCII <code>.stl</code> file to compute mesh volume, estimated filament weight in grams, spool usage, and build-plate clearance locally in your browser.</p>
 
     <div class="panel">
       <label class="drop" id="drop">
         <input type="file" id="file" accept=".stl" hidden>
         <strong style="display:block;font-size:1.05rem;margin-bottom:4px">Drop an .STL file here (or tap to pick)</strong>
-        <span style="font-size:.86rem;color:var(--muted)" id="fname">Sample loaded: 120 × 95 × 150 mm desk figurine (185 cm³ solid)</span>
+        <span style="font-size:.86rem;color:var(--muted)" id="fname">Sample loaded: 120 × 150 × 95 mm desk figurine (185 cm³ solid)</span>
       </label>
 
       <div class="controls">
@@ -141,10 +141,10 @@
         </label>
         <label class="ctrl">Printer build plate
           <select id="plate">
-            <option value="180">Bambu Lab A1 Mini (180×180 mm)</option>
-            <option value="220" selected>Ender 3 / Prusa MK4 (220×220 mm)</option>
-            <option value="256">Bambu Lab A1 / P1S / X1C (256×256 mm)</option>
-            <option value="300">Large Format (300×300 mm)</option>
+            <option value="180">Bambu A1 Mini (180 mm)</option>
+            <option value="220" selected>Ender 3 / Prusa MK4 (220 mm)</option>
+            <option value="256">Bambu A1 / P1S / X1C (256 mm)</option>
+            <option value="300">Large format (300 mm)</option>
           </select>
         </label>
       </div>

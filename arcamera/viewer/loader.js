@@ -4,7 +4,8 @@
   var embedded = document.documentElement.classList.contains('is-embedded');
   var restricted = matchMedia('(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
   var button = document.getElementById('load-model');
-  var activeModel = params.get('model');
+  var activeModel = params.get('model') || (embedded ? '' : 'dragon');
+  var poster = document.getElementById('poster');
 
   if (activeModel) {
     document.querySelectorAll('[data-model-link]').forEach(function (link) {
@@ -18,7 +19,6 @@
     started = true;
     button.hidden = true;
     document.getElementById('viewer').hidden = false;
-    document.getElementById('status').hidden = false;
     try {
       for (var url of ['https://sceneview.github.io/js/filament/filament.js', 'https://sceneview.github.io/js/sceneview.js?v=4.76.0', 'https://sceneview.github.io/assets/hero-fit.js', 'viewer.js']) {
         await new Promise(function (resolve, reject) {
@@ -29,7 +29,8 @@
     } catch (error) {
       document.getElementById('viewer').hidden = true;
       document.getElementById('status').hidden = true;
-      button.hidden = false;
+      if (poster) poster.hidden = false;
+      button.hidden = embedded;
       started = false;
     }
   }

@@ -10,10 +10,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 .wrap {
-  width: 100%;
-  max-width: var(--size-page-max);
+  width: min(100% - 2 * var(--gutter), 1216px);
+  max-width: 1216px;
   margin: 0 auto;
-  padding: 0 var(--space-16) var(--space-48);
+  padding: 0 0 var(--space-48);
 }
 h1 {
   font: var(--web-display);

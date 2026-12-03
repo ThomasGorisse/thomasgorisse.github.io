@@ -155,15 +155,7 @@
       bike: { en: 'Bike', fr: 'Vélo', de: 'Fahrrad', es: 'Bici', it: 'Bici', pt: 'Bicicleta' },
       stroller: { en: 'Stroller', fr: 'Poussette', de: 'Kinderwagen', es: 'Carrito', it: 'Passeggino', pt: 'Carrinho de bebê' }
     };
-    var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
-    if (!T[lang]) lang = 'en';
-    var t = T[lang];
-    document.documentElement.lang = lang;
-
-    function $(id) { return document.getElementById(id); }
-    function setText(id, text) { $(id).textContent = text; }
-
-    // The same reading as the app's (SharedCheck.parse): sizes in cm to the tenth, "x" between.
+    // Read query/hash first so an explicit ?lang=fr works, while keeping English default on this English site.
     var raw = (location.hash || location.search).replace(/^[#?]/, '').slice(0, 512);
     var params = {};
     raw.split('&').forEach(function (pair) {
@@ -171,6 +163,14 @@
       if (i <= 0) return;
       try { params[pair.slice(0, i)] = decodeURIComponent(pair.slice(i + 1)); } catch (e) { /* not ours */ }
     });
+    var lang = (params.lang && T[params.lang]) ? params.lang : 'en';
+    var t = T[lang];
+    document.documentElement.lang = lang;
+
+    function $(id) { return document.getElementById(id); }
+    function setText(id, text) { $(id).textContent = text; }
+
+    // The same reading as the app's (SharedCheck.parse): sizes in cm to the tenth, "x" between.
     function numbers(text, count) {
       if (!text) return null;
       var parts = text.split('x');

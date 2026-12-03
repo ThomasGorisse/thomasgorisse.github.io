@@ -29,8 +29,12 @@ const fitprintRedirect = readFileSync(join(ROOT, 'fitprint/index.html'), 'utf8')
 if (!/name="robots"\s+content="noindex/i.test(fitprintRedirect)) {
   fail('fitprint/index.html', 'FitPrint redirect must be noindex');
 }
-if (!/http-equiv="refresh"[^>]*url=https:\/\/thomasgorisse\.github\.io\//i.test(fitprintRedirect)) {
-  fail('fitprint/index.html', 'FitPrint must redirect to https://thomasgorisse.github.io/');
+if (!/http-equiv="refresh"[^>]*url=\//i.test(fitprintRedirect) || /http-equiv="refresh"[^>]*https?:\/\//i.test(fitprintRedirect)) {
+  fail('fitprint/index.html', 'FitPrint must use a relative redirect to /');
+}
+const appPrivacyRedirect = readFileSync(join(ROOT, 'app/privacy/index.html'), 'utf8');
+if (!/http-equiv="refresh"[^>]*url=\/arcamera\/privacy\//i.test(appPrivacyRedirect) || /http-equiv="refresh"[^>]*https?:\/\//i.test(appPrivacyRedirect)) {
+  fail('app/privacy/index.html', 'app/privacy must use a relative redirect to /arcamera/privacy/');
 }
 for (const idxFile of ['sitemap.xml', 'llms.txt']) {
   const txt = readFileSync(join(ROOT, idxFile), 'utf8');

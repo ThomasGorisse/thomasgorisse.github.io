@@ -80,7 +80,7 @@
     { id: 'billy',    name: 'IKEA BILLY (#002.638.50)',       dimsLabel: '206×30×13 cm',         w: 206, d: 30, h: 13,  kind: 'flatpack' },
     { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes stacked)', dimsLabel: 'stacked 151×41×28 cm',w: 151, d: 41, h: 28,  kind: 'flatpack' },
     { id: 'washer',   name: 'Washing Machine',                dimsLabel: '60×60×85 cm',          w: 60,  d: 60, h: 85,  kind: 'appliance' },
-    { id: 'sofa3',    name: '3-Seat Sofa',                    dimsLabel: '220×90×85 cm',         w: 220, d: 90, h: 85,  kind: 'sofa' },
+    { id: 'sofa3',    name: '3-Seat Sofa',                    dimsLabel: '220×95×85 cm',         w: 220, d: 95, h: 85,  kind: 'sofa' },
     { id: 'mattress', name: 'Mattress 160×200 rolled',        dimsLabel: '165×42×42 cm',         w: 165, d: 42, h: 42,  kind: 'roll' }
   ];
 
@@ -619,15 +619,64 @@
     }
   }
 
-  // Draw floating pill label at 3D point
+  // Draw floating pill label at 3D point with 2D collision avoidance so labels never overlap.
+  var placedCallouts = [];
+  function calloutOverlaps(x, y, w, h) {
+    var pad = 6;
+    for (var i = 0; i < placedCallouts.length; i++) {
+      var r = placedCallouts[i];
+      if (x < r.x + r.w + pad && x + w + pad > r.x && y < r.y + r.h + pad && y + h + pad > r.y) {
+        return true;
+      }
+    }
+    return false;
+  }
   function drawCallout3D(x, y, z, text, bg, fg, border) {
     var p = project(x, y, z);
     ctx.save();
     ctx.font = '700 11px system-ui, -apple-system, sans-serif';
     var tw = ctx.measureText(text).width;
     var padX = 8, h = 21, w = tw + padX * 2;
-    var bx = clamp(p.x - w / 2, 8, cw - w - 8);
-    var by = clamp(p.y - h / 2, 8, ch - h - 8);
+    var minX = 8, maxX = Math.max(minX, cw - w - 8);
+    var minY = 44, maxY = Math.max(minY, ch - h - 52);
+    var baseBx = clamp(p.x - w / 2, minX, maxX);
+    var baseBy = clamp(p.y - h / 2, minY, maxY);
+    var bx = baseBx, by = baseBy;
+
+    if (calloutOverlaps(bx, by, w, h)) {
+      var offsets = [
+        [0, -28], [0, 28], [0, -56], [0, 56],
+        [-w * 0.55, -28], [w * 0.55, -28], [-w * 0.55, 28], [w * 0.55, 28],
+        [0, -84], [0, 84], [-w * 0.85, 0], [w * 0.85, 0],
+        [-w * 0.65, -56], [w * 0.65, -56], [-w * 0.65, 56], [w * 0.65, 56],
+        [0, -112], [0, 112]
+      ];
+      for (var k = 0; k < offsets.length; k++) {
+        var cxTry = clamp(baseBx + offsets[k][0], minX, maxX);
+        var cyTry = clamp(baseBy + offsets[k][1], minY, maxY);
+        if (!calloutOverlaps(cxTry, cyTry, w, h)) {
+          bx = cxTry;
+          by = cyTry;
+          break;
+        }
+      }
+    }
+    placedCallouts.push({ x: bx, y: by, w: w, h: h });
+
+    var anchorX = clamp(p.x, 8, cw - 8);
+    var anchorY = clamp(p.y, 44, ch - 52);
+    var centerX = bx + w / 2;
+    var centerY = by + h / 2;
+    if (Math.hypot(centerX - anchorX, centerY - anchorY) > 16) {
+      ctx.beginPath();
+      ctx.moveTo(anchorX, anchorY);
+      ctx.lineTo(centerX, centerY);
+      ctx.strokeStyle = border || scene.line;
+      ctx.globalAlpha = 0.55;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
 
     ctx.beginPath();
     roundRect(ctx, bx, by, w, h, 999);
@@ -920,6 +969,7 @@
   }
 
   function renderBootScene() {
+    placedCallouts = [];
     var car = getCar();
     var v = state.verdict;
     var pal = getStatusPalette(v.status);
@@ -1055,6 +1105,7 @@
   }
 
   function renderDoorScene() {
+    placedCallouts = [];
     var v = state.verdict;
     var pal = getStatusPalette(v.status);
     var dw = state.door.w;

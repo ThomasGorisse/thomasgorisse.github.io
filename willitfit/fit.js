@@ -19,7 +19,7 @@ export const CARRIES = Object.freeze([
 export const PRESETS = Object.freeze({
   sofa2: Object.freeze([170, 90, 85]),
   sofa3: Object.freeze([220, 95, 85]),
-  fridge: Object.freeze([60, 66, 186]),
+  fridge: Object.freeze([60, 65, 185]),
   wardrobe: Object.freeze([100, 60, 201]),
   bed140: Object.freeze([150, 205, 95]),
   bed160: Object.freeze([170, 215, 95]),

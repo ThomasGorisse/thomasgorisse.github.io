@@ -15,9 +15,10 @@
   <script src="/assets/eco/eco.js"></script>
   <style>
     .wrap {
-      max-width: var(--size-page-max);
+      width: min(100% - 2 * var(--gutter), 1216px);
+      max-width: 1216px;
       margin: 0 auto;
-      padding: 0 var(--gutter) var(--space-48);
+      padding: 0 0 var(--space-48);
     }
     .not-found {
       max-width: 640px;
@@ -56,8 +57,13 @@
       margin: 0;
       padding: 0;
     }
+    .not-found-links li {
+      display: flex;
+    }
     .not-found-links a {
-      display: block;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
       padding: var(--space-16);
       background: var(--surface);
       border: 1px solid var(--hairline);
