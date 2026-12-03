@@ -10,9 +10,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 .wrap {
-  width: min(100% - 32px, 980px);
+  width: 100%;
+  max-width: var(--size-page-max);
   margin: 0 auto;
-  padding: 0 0 var(--space-48);
+  padding: 0 var(--space-16) var(--space-48);
 }
 h1 {
   font: var(--web-display);
@@ -270,6 +271,5 @@ th {
   .load-3d-btn { white-space: nowrap; font-size: 0.84rem; padding: 6px 2px; }
 }
 @media (max-width: 420px) {
-  .wrap { width: calc(100% - 24px); }
   .ctas .btn { width: 100%; }
 }

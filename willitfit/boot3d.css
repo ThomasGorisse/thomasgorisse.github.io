@@ -4,6 +4,7 @@
  * ============================================================================ */
 
 .wrap:has(.sim-shell) {
+  width: 100%;
   max-width: var(--size-page-max);
 }
 
@@ -524,9 +525,7 @@
   font-size: 0.8125rem;
   font-weight: 600;
   line-height: 1.25;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: break-word;
   max-width: 100%;
 }
 
