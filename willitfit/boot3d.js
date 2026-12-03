@@ -81,7 +81,7 @@
     { id: 'kallax',   name: 'IKEA KALLAX 4×4 (2 boxes stacked)', dimsLabel: 'stacked 151×41×28 cm',w: 151, d: 41, h: 28,  kind: 'flatpack' },
     { id: 'washer',   name: 'Washing Machine',                dimsLabel: '60×60×85 cm',          w: 60,  d: 60, h: 85,  kind: 'appliance' },
     { id: 'sofa3',    name: '3-Seat Sofa',                    dimsLabel: '220×95×85 cm',         w: 220, d: 95, h: 85,  kind: 'sofa' },
-    { id: 'mattress', name: 'Mattress 160×200 rolled',        dimsLabel: '165×42×42 cm',         w: 165, d: 42, h: 42,  kind: 'roll' }
+    { id: 'mattress', name: 'Mattress 160×200 rolled',        dimsLabel: '112×46×46 cm',         w: 112, d: 46, h: 46,  kind: 'roll' }
   ];
 
   // Extended presets for satellite SEO landing pages & deep links

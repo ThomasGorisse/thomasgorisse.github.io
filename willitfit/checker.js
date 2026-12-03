@@ -22,7 +22,17 @@ const carries = {
   ON_ITS_BACK: 'on its back',
   ON_ITS_BACK_SIDEWAYS: 'on its back, turned',
 };
-const sideNames = { widthCm: 'width', depthCm: 'depth', heightCm: 'height' };
+function fieldSideName(id, fallback) {
+  const label = form.querySelector(`label[for="${id}"]`);
+  if (!label) return fallback;
+  const text = (label.textContent || '').split('(')[0].trim().toLowerCase();
+  return text || fallback;
+}
+const sideNames = {
+  widthCm: fieldSideName('object-width', 'width'),
+  depthCm: fieldSideName('object-depth', 'depth'),
+  heightCm: fieldSideName('object-height', 'height'),
+};
 const axes = {
   UPRIGHT: ['widthCm', 'heightCm'], UPRIGHT_SIDEWAYS: ['depthCm', 'heightCm'],
   ON_ITS_SIDE: ['heightCm', 'widthCm'], ON_ITS_SIDE_SIDEWAYS: ['depthCm', 'widthCm'],

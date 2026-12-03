@@ -161,4 +161,34 @@ assert.ok(arcIndex.includes("makeBoxSample('Desk figurine (sample)', 120, 150, 9
 assert.ok(arcIndex.includes('s.rawVol = 185000'), 'arcamera/index.html Desk figurine volume must be 185 cm3');
 assert.ok(arcStl.includes('dx: 120, dy: 150, dz: 95, volCm3: 185'), 'stl-filament-calculator Desk figurine must be 120x150x95, 185 cm3');
 
+// 10. Rolled 160x200 mattress preset in boot3d.js must match mattress-in-car (112x46x46).
+assert.match(boot3d, /id:\s*'mattress'[^\n]*dimsLabel:\s*'112×46×46 cm'[^\n]*w:\s*112,\s*d:\s*46,\s*h:\s*46/, 'boot3d.js mattress preset must be 112x46x46');
+
+// 11. SVG diagram on /willitfit/ must use design tokens (no literal #b3261e/#137333/#d97706).
+assert.equal(/#b3261e|#137333|#d97706/i.test(wifIndex), false, 'willitfit/index.html SVG diagram must use CSS tokens, not literal hex');
+assert.ok(wifIndex.includes("var(--danger)"), 'willitfit/index.html SVG diagram must use var(--danger)');
+
+// 12. Item-in-car FAQ copy must match the comparison table specs and verdicts.
+assert.equal(deskInCar.includes('Tiguan (172 cm)'), false, 'desk-in-car FAQ must not keep stale Tiguan 172 cm');
+assert.equal(deskInCar.includes('3008 (167 cm)'), false, 'desk-in-car FAQ must not keep stale 3008 167 cm');
+assert.ok(deskInCar.includes('Tiguan (169 cm) or 3008 (168 cm)'), 'desk-in-car FAQ must match table 169 / 168 cm');
+
+const sofaInCar = readFileSync(join(WIF, 'sofa-in-car', 'index.html'), 'utf8');
+for (const bad of ['64.5 cm', '74–83 cm', 'RAV4 2024 Hybrid', '167–193.5 cm']) {
+  assert.equal(sofaInCar.includes(bad), false, `sofa-in-car FAQ must not contain stale "${bad}"`);
+}
+assert.ok(sofaInCar.includes('168–193.5 cm'), 'sofa-in-car FAQ must list 168–193.5 cm SUV range');
+
+const strollerInCar = readFileSync(join(WIF, 'stroller-in-car', 'index.html'), 'utf8');
+assert.equal(strollerInCar.includes('+10.5 cm margin turned sideways'), false, 'stroller-in-car FAQ must not contradict Golf +12.5 cm verdict');
+assert.ok(strollerInCar.includes('+12.5 cm flat on its back'), 'stroller-in-car FAQ must match Golf +12.5 cm verdict');
+assert.ok(strollerInCar.includes('+9 cm flat on its back'), 'stroller-in-car FAQ must match Clio +9 cm verdict');
+
+const tvInCar = readFileSync(join(WIF, 'tv-in-car', 'index.html'), 'utf8');
+assert.ok(tvInCar.includes('176 cm folded floor length of a passenger 2023 Renault Kangoo (8 cm too short'), 'tv-in-car FAQ must note Kangoo 176 cm floor is 8 cm too short for 184 cm 75" TV box');
+
+// 13. checker.js must derive orientation side names from the form labels (e.g. width/length/thickness).
+const checkerJs = readFileSync(join(WIF, 'checker.js'), 'utf8');
+assert.ok(checkerJs.includes('fieldSideName'), 'checker.js must derive sideNames from form field labels');
+
 console.log('PASS Will It Fit & ARMV cross-page, sources.json parity, unified template, and screenshot consistency checks.');

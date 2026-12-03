@@ -835,8 +835,7 @@
     function drawDiagram(v) {
       var svg = document.getElementById('svg');
       var cap = document.getElementById('svg-caption');
-      var col = v.fits ? (v.margin < 2 ? '#d97706' : '#137333') : '#b3261e';
-      var fill = v.fits ? (v.margin < 2 ? 'rgba(217,119,6,.22)' : 'rgba(19,115,51,.22)') : 'rgba(179,38,30,.22)';
+      var col = v.fits ? (v.margin < 2 ? 'var(--warning)' : 'var(--success)') : 'var(--danger)';
       if (state.space === 'door' || state.space === 'boot') {
         var fw = state.space === 'door' ? state.door.w : state.boot.ow;
         var fh = state.space === 'door' ? state.door.h : state.boot.oh;
@@ -854,21 +853,21 @@
           overflowSvg =
             '<rect x="' + bx + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
             '<rect x="' + (ox + rw) + '" y="' + by + '" width="' + ov + '" height="' + oh + '" fill="' + col + '" fill-opacity=".35"/>' +
-            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + col + '">Overlaps frame by ' + fmt(v.across - fw) + ' (' + itemLbl + ')</text>';
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="' + col + '">Overlaps frame by ' + fmt(v.across - fw) + ' (' + itemLbl + ')</text>';
         } else if (!v.fits && v.up > fh) {
           overflowSvg =
             '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + (oy - by) + '" fill="' + col + '" fill-opacity=".35"/>' +
-            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + col + '">Exceeds top by ' + fmt(v.up - fh) + ' (' + itemLbl + ')</text>';
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="' + col + '">Exceeds top by ' + fmt(v.up - fh) + ' (' + itemLbl + ')</text>';
         } else {
           overflowSvg =
-            '<text x="180" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor" fill-opacity=".75">' + itemLbl + '</text>';
+            '<text x="180" y="196" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor" fill-opacity=".75">' + itemLbl + '</text>';
         }
         if (cap) cap.textContent = state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object';
         svg.innerHTML =
-          '<text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor" fill-opacity=".75">' + openLbl + '</text>' +
+          '<text x="180" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor" fill-opacity=".75">' + openLbl + '</text>' +
           '<line x1="20" y1="168" x2="340" y2="168" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
           '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="2.5" stroke-dasharray="6 4"/>' +
-          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>' +
+          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/>' +
           overflowSvg;
       } else if (state.space === 'hall') {
         var a = state.hall.w, b = state.hall.t;
@@ -881,7 +880,7 @@
         svg.innerHTML =
           '<path d="M 30 ' + (cy - bw) + ' H ' + (cx + aw) + ' V 192 H ' + cx + ' V ' + cy + ' H 30 Z" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".55" stroke-width="2.5"/>' +
           '<g transform="translate(' + (cx + aw * 0.25) + ',' + (cy - bw * 0.25) + ') rotate(' + rot + ')">' +
-          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>';
+          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/></g>';
       } else {
         var cw = state.lift.cw, cd = state.lift.cd;
         var s = Math.min(220 / Math.max(cw, v.across, v.along), 155 / Math.max(cd, v.across, v.along));
@@ -891,7 +890,7 @@
         svg.innerHTML =
           '<rect x="' + x0 + '" y="' + y0 + '" width="' + rw2 + '" height="' + rh2 + '" rx="4" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-opacity=".6" stroke-width="2.5"/>' +
           '<g transform="translate(180,' + (y0 + rh2 / 2) + ') rotate(' + v.deg + ')">' +
-          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>';
+          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.5"/></g>';
       }
     }
 
