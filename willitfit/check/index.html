@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-brand="willitfit">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,72 +10,91 @@
   <meta property="og:title" content="Will it fit?" />
   <meta property="og:description" content="Open the same check in Will It Fit: the object, and the door, boot, hallway or lift it has to get through." />
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/icon-192.png" />
-  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0e1415" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#EEEBE5" />
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/willitfit/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="/willitfit/apple-touch-icon.png">
-  <style>
-    /* The app's own Material 3 colours. */
-    :root {
-      --bg: #faf7f2; --card: #f2ede6; --on-bg: #1c1b1a; --on-variant: #3f4949; --outline: #bec8c9;
-      --primary: #00696f; --on-primary: #ffffff;
-      --sans: 'Google Sans Text', Roboto, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0e1415; --card: #1b2122; --on-bg: #dee4e4; --on-variant: #bec8c9; --outline: #3f4949;
-        --primary: #80d4db; --on-primary: #00363a;
-      }
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: var(--sans); background: var(--bg); color: var(--on-bg);
-      line-height: 1.5; -webkit-font-smoothing: antialiased; padding: 0 16px; overflow-x: hidden;
-    }
-    main { max-width: 480px; margin: 0 auto; padding: 40px 0 48px; }
-    .app { display: flex; align-items: center; gap: 12px; color: var(--on-variant); font-weight: 500; }
-    .app img { width: 40px; height: 40px; border-radius: 12px; }
-    h1 { font-size: 32px; line-height: 40px; font-weight: 500; margin: 28px 0 20px; letter-spacing: -0.01em; }
-    .card { background: var(--card); border-radius: 16px; padding: 4px 20px; }
-    .row { padding: 16px 0; }
-    .row + .row { border-top: 1px solid var(--outline); }
-    .label { font-size: 14px; color: var(--on-variant); }
-    .value { font-size: 20px; line-height: 28px; font-weight: 500; overflow-wrap: anywhere; }
-    .detail { font-size: 16px; color: var(--on-variant); overflow-wrap: anywhere; }
-    .cta {
-      display: flex; align-items: center; justify-content: center; min-height: 56px; margin: 24px 0 12px;
-      border-radius: 28px; background: var(--primary); color: var(--on-primary);
-      font-size: 16px; font-weight: 500; text-decoration: none; padding: 0 24px; text-align: center;
-    }
-    .cta:focus-visible { outline: 3px solid var(--on-bg); outline-offset: 3px; }
-    .note { font-size: 14px; color: var(--on-variant); margin-top: 12px; }
-    .note a { color: var(--primary); }
-    [hidden] { display: none !important; }
-  </style>
+  <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/assets/eco/fonts.css">
+  <link rel="stylesheet" href="/assets/eco/eco.css">
+  <script src="/assets/eco/eco.js"></script>
+  <style>
+    .wrap { max-width: var(--size-page-max); margin: 0 auto; padding: 0 var(--gutter) var(--space-48); }
+    main { max-width: var(--size-content-max); margin: 0 auto; padding: var(--space-24) 0 var(--space-32); }
+    .app { display: flex; align-items: center; gap: var(--space-12); color: var(--text-dim); font-weight: 500; }
+    .app img { width: 32px; height: 32px; border-radius: var(--radius-media); }
+    h1 { margin: var(--space-24) 0 var(--space-16); }
+    .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-card); padding: var(--space-4) var(--space-24); }
+    .row { padding: var(--space-16) 0; }
+    .row + .row { border-top: 1px solid var(--hairline); }
+    .label { font-size: 0.875rem; color: var(--text-dim); }
+    .value { font-size: 1.25rem; line-height: 1.4; font-weight: 600; overflow-wrap: anywhere; }
+    .detail { font-size: 1rem; color: var(--text-dim); overflow-wrap: anywhere; }
+    .cta {
+      display: flex; align-items: center; justify-content: center; min-height: 52px; margin: var(--space-24) 0 var(--space-12);
+      border-radius: var(--radius-full); background: var(--brand-wif-text); color: var(--on-primary);
+      font-size: 1rem; font-weight: 600; text-decoration: none; padding: 0 var(--space-24); text-align: center;
+    }
+    .note { font-size: 0.875rem; color: var(--text-dim); margin-top: var(--space-12); }
+    .note a { color: var(--brand-wif-text); }
+  </style>
 </head>
 <body>
-  <main>
-    <div class="app"><img src="/willitfit/icon-192.png" alt="" /> Will It Fit</div>
-    <h1 id="title">Will it fit?</h1>
-    <div class="card" id="check" hidden>
-      <div class="row">
-        <div class="label" id="object-label">Object</div>
-        <div class="value" id="object"></div>
-        <div class="detail" id="object-size"></div>
+  <div class="wrap">
+    <header class="eco-masthead">
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
+      </a>
+      <div class="eco-tools">
+        <details class="eco-switcher" open>
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/">3D AR Viewer</a>
+            <a href="/willitfit/" aria-current="page">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+          </nav>
+        </details>
+        <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
       </div>
-      <div class="row" id="space-row" hidden>
-        <div class="label" id="space-label"></div>
-        <div class="value" id="space"></div>
-        <div class="detail" id="space-detail"></div>
+    </header>
+    <main>
+      <div class="app"><img src="/willitfit/icon-192.png" alt="" /> Will It Fit</div>
+      <h1 id="title">Will it fit?</h1>
+      <div class="card" id="check" hidden>
+        <div class="row">
+          <div class="label" id="object-label">Object</div>
+          <div class="value" id="object"></div>
+          <div class="detail" id="object-size"></div>
+        </div>
+        <div class="row" id="space-row" hidden>
+          <div class="label" id="space-label"></div>
+          <div class="value" id="space"></div>
+          <div class="detail" id="space-detail"></div>
+        </div>
       </div>
-    </div>
-    <p class="detail" id="empty" hidden>This link has no sizes in it. Ask for the link again, or measure it yourself.</p>
-    <a class="cta" id="cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dshare">See the answer in Will It Fit</a>
-    <p class="note" id="platform">Free on Google Play, for Android phones.</p>
-    <p class="note" id="privacy">The sizes stay in the link: this page reads them in your browser and sends them nowhere. <a href="/willitfit/privacy/">Privacy</a></p>
-  </main>
+      <p class="detail" id="empty" hidden>This link has no sizes in it. Ask for the link again, or measure it yourself.</p>
+      <a class="cta" id="cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dshare">See the answer in Will It Fit</a>
+      <p class="note" id="platform">Free on Google Play, for Android phones.</p>
+      <p class="note" id="privacy">The sizes stay in the link: this page reads them in your browser and sends them nowhere. <a href="/willitfit/privacy/">Privacy</a></p>
+    </main>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/willitfit/privacy/">Privacy</a>
+      </nav>
+    </footer>
+  </div>
   <script>
   (function () {
     var PKG = 'com.gorisse.thomas.willitfit';
