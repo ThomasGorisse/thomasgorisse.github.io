@@ -107,12 +107,12 @@
       <ul>
         <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (on iOS, it survives reinstalling), in version 3 never by your name or email.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
-        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and the system backup copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts and usage events, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
-        <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
+        <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>.</li>
-        <li>Anonymous usage events are always sent. <strong>No ads, no location permission, no analytics or crash-reporting SDK.</strong> Traffic is encrypted (HTTPS).</li>
+        <li>Anonymous usage events are always sent. <strong>No ads, no location permission, no analytics or crash-reporting SDK</strong> in version 3. Traffic is encrypted (HTTPS).</li>
         <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
       </ul>
     </div>
@@ -250,7 +250,8 @@
     <p>Photos and clips you share go wherever you send them through your phone's share sheet; we do not receive
     them. When you share a model you generated, the message includes a <strong>public link</strong>
     (<code>ar.sceneview.dev/m/…</code>): anyone who has it can view that model in a browser for as long as the
-    AI provider still hosts the file. We count each opening of such a page (country, type of referring site, age
+    AI provider still hosts the file; we store nothing for that page, which reads the model from the provider each
+    time. We count each opening of such a page (country, type of referring site, age
     of the model), without identifying the visitor, and keep those counts for 90 days.</p>
 
     <h3>Usage statistics</h3>
