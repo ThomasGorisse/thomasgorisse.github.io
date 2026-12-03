@@ -126,6 +126,11 @@
         document.querySelectorAll('video').forEach(function (video) { video.pause(); });
       }
     });
+
+    // Eagerly decode synchronous page visuals so below-the-fold screenshots never flash blank.
+    document.querySelectorAll('img[decoding="sync"]').forEach(function (img) {
+      if (typeof img.decode === 'function') img.decode().catch(function () {});
+    });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
