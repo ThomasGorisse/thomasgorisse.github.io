@@ -174,9 +174,9 @@
         </label>
 
         <div class="samples" role="group" aria-label="Sample 3D models">
-          <button class="chip" type="button" data-sample="chair" aria-pressed="true">AR-Ready Chair (GLB · 18.4k)</button>
-          <button class="chip" type="button" data-sample="bust" aria-pressed="false">Detailed Bust (STL · 92.5k)</button>
-          <button class="chip" type="button" data-sample="scan" aria-pressed="false">Raw 3D Scan (OBJ · 284k)</button>
+          <button class="chip" type="button" data-sample="chair" aria-pressed="true">Lounge chair (GLB · 18.4k)</button>
+          <button class="chip" type="button" data-sample="bust" aria-pressed="false">Sculpted bust (STL · 92.5k)</button>
+          <button class="chip" type="button" data-sample="scan" aria-pressed="false">3D scan (OBJ · 284k)</button>
         </div>
 
         <div class="canvas-wrap">
@@ -193,7 +193,7 @@
 
       <section class="panel" aria-live="polite">
         <div class="unit-row">
-          <strong id="model-name" style="word-break:break-word">AR-Ready Lounge Chair (sample.glb)</strong>
+          <strong id="model-name" style="word-break:break-word">Lounge chair (sample.glb)</strong>
           <div class="seg" role="group" aria-label="Source file units">
             <button type="button" data-u="mm" aria-pressed="false">mm</button>
             <button type="button" data-u="cm" aria-pressed="false">cm</button>
@@ -203,8 +203,8 @@
         </div>
 
         <div class="verdict-box verdict-box--ok" id="verdict-box">
-          <strong id="verdict-title">Smooth 60 fps on Android &amp; iOS AR</strong>
-          <span id="verdict-tip">Under 50,000 triangles and 15 MB — ideal for instant mobile AR placement.</span>
+          <strong id="verdict-title">Within mobile AR guidelines</strong>
+          <span id="verdict-tip">Under 50,000 triangles and 15 MB — within the usual size range for mobile AR apps.</span>
         </div>
 
         <div class="kpis">
@@ -235,16 +235,16 @@
       <h2>Recommended limits for mobile AR</h2>
       <div class="thresholds">
         <div class="tcard tcard--ok">
-          <b>Smooth · &lt; 50,000 tris &amp; &lt; 15 MB</b>
-          <p>Smooth 60 fps on Android &amp; iOS AR. Fast load times, crisp real-time lighting, and low thermal load on mid-range phones.</p>
+          <b>Under 50,000 tris &amp; under 15 MB</b>
+          <p>Compact mesh size suited to most Android and iOS phones without heavy memory use.</p>
         </div>
         <div class="tcard tcard--warn">
-          <b>Caution · 50k–150k tris (or 15–30 MB)</b>
-          <p>Decimate for older phones. Runs well on recent flagships, but reducing polycount or resizing 4K textures to 2K improves stability.</p>
+          <b>50,000–150,000 tris (or 15–30 MB)</b>
+          <p>Works on recent phones, though reducing triangle count or resizing 4K textures to 2K helps older devices.</p>
         </div>
         <div class="tcard tcard--bad">
-          <b>Heavy · &gt; 150,000 tris (or &gt; 30 MB)</b>
-          <p>Too heavy for mobile AR — optimize mesh first. Use Blender Decimate modifier, bake normal maps, or export compressed GLB.</p>
+          <b>Over 150,000 tris (or over 30 MB)</b>
+          <p>Heavy for mobile AR. Simplify the mesh with a Decimate modifier, bake normal maps, or compress textures before importing.</p>
         </div>
       </div>
     </div>
@@ -252,8 +252,8 @@
     <div class="panel">
       <h2>Frequently asked questions</h2>
       <details open>
-        <summary>How many triangles should a GLB, STL, or OBJ have for smooth mobile AR?</summary>
-        <p>Aim for <strong>under 50,000 triangles</strong> and <strong>under 15 MB</strong> for consistent 60 fps tracking on both Android and iOS. For raw 3D scans or high-poly sculpts above 150,000 triangles, apply a Decimate modifier in Blender (target ratio 0.15–0.30) before loading on a phone.</p>
+        <summary>How many triangles should a 3D model have for mobile AR?</summary>
+        <p>Keeping a model <strong>under 50,000 triangles</strong> and <strong>under 15 MB</strong> keeps file loads quick and memory use low on Android and iOS phones. For high-detail scans above 150,000 triangles, apply a Decimate modifier in Blender (ratio around 0.15–0.30) before opening it on a phone.</p>
       </details>
       <details>
         <summary>Why does my STL or OBJ show huge or tiny measurements?</summary>
@@ -321,7 +321,7 @@
       addBoxEdges(edges, -0.32, 0.19, 0.29, 0.05, 0.38, 0.05);
       addBoxEdges(edges, 0.32, 0.19, 0.29, 0.05, 0.38, 0.05);
       return {
-        name: 'AR-Ready Lounge Chair (sample.glb)',
+        name: 'Lounge chair (sample.glb)',
         format: 'GLB (binary glTF)',
         defaultUnit: 'm',
         rawMin: [-0.37, 0, -0.34],
@@ -354,7 +354,7 @@
       }
       var b = boundsOf(edges);
       return {
-        name: 'Detailed Dragon Bust (sample.stl)',
+        name: 'Sculpted bust (sample.stl)',
         format: 'STL (Binary)',
         defaultUnit: 'mm',
         rawMin: b.min,
@@ -391,7 +391,7 @@
       }
       var bnd = boundsOf(edges);
       return {
-        name: 'Raw 3D Photogrammetry Scan (sample.obj)',
+        name: '3D scan (sample.obj)',
         format: 'OBJ (Wavefront)',
         defaultUnit: 'm',
         rawMin: bnd.min,
@@ -671,23 +671,23 @@
 
       if (current.tris > 150000 || mb > 30) {
         vbox.classList.add('verdict-box--bad');
-        vtitle.textContent = 'Too heavy for mobile AR — optimize mesh first';
+        vtitle.textContent = 'Large mesh — simplify before loading on a phone';
         var ratio = current.tris > 0 ? Math.max(0.05, Math.min(0.9, 45000 / current.tris)) : 0.2;
-        vtip.textContent = 'Exceeds mobile AR budget (>150k tris or >30 MB). Decimate to ~' + Math.round(ratio * 100) + '% in Blender (target <50k tris) and cap textures at 2K.';
-        document.getElementById('kpi-tris-note').textContent = current.tris > 150000 ? 'Above 150k ceiling' : 'Within 150k';
-        document.getElementById('kpi-mb-note').textContent = mb > 30 ? 'Above 30 MB ceiling' : 'Under 30 MB';
+        vtip.textContent = 'Above 150,000 triangles or 30 MB. Decimate to roughly ' + Math.round(ratio * 100) + '% in Blender (target under 50k triangles) and resize textures to 2K.';
+        document.getElementById('kpi-tris-note').textContent = current.tris > 150000 ? 'Above 150k guideline' : 'Within 150k';
+        document.getElementById('kpi-mb-note').textContent = mb > 30 ? 'Above 30 MB guideline' : 'Under 30 MB';
       } else if (current.tris >= 50000 || mb >= 15) {
         vbox.classList.add('verdict-box--warn');
-        vtitle.textContent = 'Decimate for older phones';
-        vtip.textContent = '50k–150k triangles or 15–30 MB. Smooth on recent flagships; decimate below 50k tris for rock-solid 60 fps on all Android & iOS phones.';
-        document.getElementById('kpi-tris-note').textContent = current.tris >= 50000 ? '50k–150k caution zone' : 'Under 50k target';
-        document.getElementById('kpi-mb-note').textContent = mb >= 15 ? '15–30 MB caution zone' : 'Under 15 MB target';
+        vtitle.textContent = 'Medium size — consider reducing for older phones';
+        vtip.textContent = 'Between 50,000 and 150,000 triangles or 15–30 MB. Decimating below 50,000 triangles reduces memory use and loading time.';
+        document.getElementById('kpi-tris-note').textContent = current.tris >= 50000 ? '50k–150k range' : 'Under 50k limit';
+        document.getElementById('kpi-mb-note').textContent = mb >= 15 ? '15–30 MB range' : 'Under 15 MB limit';
       } else {
         vbox.classList.add('verdict-box--ok');
-        vtitle.textContent = 'Smooth 60 fps on Android & iOS AR';
-        vtip.textContent = 'Under 50,000 triangles and 15 MB — ready for instant 1:1 AR placement with real room lighting.';
-        document.getElementById('kpi-tris-note').textContent = 'Within < 50k budget';
-        document.getElementById('kpi-mb-note').textContent = 'Within < 15 MB budget';
+        vtitle.textContent = 'Within mobile AR guidelines';
+        vtip.textContent = 'Under 50,000 triangles and 15 MB — within the usual size range for mobile AR apps.';
+        document.getElementById('kpi-tris-note').textContent = 'Under 50k limit';
+        document.getElementById('kpi-mb-note').textContent = 'Under 15 MB limit';
       }
 
       var tags = ['Format: ' + current.format, 'Units: ' + fileUnit].concat(current.notes || []);
