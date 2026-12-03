@@ -1,7 +1,17 @@
 /* Keep the renderer out of constrained clients until they request it. */
 (function () {
+  var params = new URLSearchParams(location.search);
+  var embedded = document.documentElement.classList.contains('is-embedded');
   var restricted = matchMedia('(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
   var button = document.getElementById('load-model');
+  var activeModel = params.get('model');
+
+  if (activeModel) {
+    document.querySelectorAll('[data-model-link]').forEach(function (link) {
+      if (link.dataset.modelLink === activeModel) link.setAttribute('aria-current', 'page');
+    });
+  }
+
   var started = false;
   async function load() {
     if (started) return;
@@ -19,5 +29,6 @@
     } catch (error) { document.getElementById('status').textContent = 'The model could not load.'; }
   }
   button.addEventListener('click', load);
-  if (!restricted || new URLSearchParams(location.search).has('interactive')) load();
+  var autoStart = embedded ? (!restricted || params.has('interactive')) : (params.has('model') && (!restricted || params.has('interactive')));
+  if (autoStart) load();
 })();

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="armv" data-theme="dark">
+<html lang="en" data-brand="armv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -67,7 +67,7 @@
   <style>
 
     * { box-sizing:border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; -webkit-font-smoothing:antialiased; }
+    body { margin:0; font-family: var(--font-web); background:var(--bg); color:var(--text); line-height:1.5; -webkit-font-smoothing:antialiased; }
     .wrap { max-width:980px; margin:0 auto; padding:20px 16px 56px; }
     header { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; gap:12px; flex-wrap:wrap; }
     .brand { font-weight:800; text-decoration:none; color:inherit; }
@@ -86,7 +86,7 @@
     .chip:hover { border-color:var(--primary); }
     .chip[aria-pressed="true"] { border-color:var(--primary); color:var(--primary); background:var(--surface); }
     .canvas-wrap { position:relative; }
-    canvas#cv { width:100%; height:300px; display:block; background:radial-gradient(ellipse at 50% 42%, rgba(245,158,11,0.06), transparent 72%), #0D0E12; border:1px solid var(--outline); border-radius:16px; cursor:grab; touch-action:none; }
+    canvas#cv { width:100%; height:300px; display:block; background:var(--surface-raised); border:1px solid var(--hairline); border-radius:var(--radius-media); cursor:grab; touch-action:none; }
     canvas:active { cursor:grabbing; }
     .canvas-bar { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:8px; font-size:.8rem; color:var(--muted); flex-wrap:wrap; }
     .mini-btn { border:1px solid var(--outline); background:var(--card); color:var(--text); font:inherit; font-size:.78rem; font-weight:700; padding:5px 10px; border-radius:999px; cursor:pointer; }
@@ -94,7 +94,7 @@
     .unit-row { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
     .seg { display:inline-flex; background:var(--card); border:1px solid var(--outline); border-radius:999px; padding:3px; }
     .seg button { border:0; background:transparent; color:var(--muted); font:inherit; font-size:.82rem; font-weight:700; padding:5px 11px; border-radius:999px; cursor:pointer; }
-    .seg button[aria-pressed="true"] { background:var(--surface); color:var(--text); box-shadow:0 1px 2px rgba(0,0,0,.12); }
+    .seg button[aria-pressed="true"] { background:var(--inverse); color:var(--on-inverse); }
     .verdict-box { border-radius:14px; padding:13px 14px; margin-bottom:14px; border:1px solid var(--outline); }
     .verdict-box--ok { background:var(--ok-bg); color:var(--ok); border-color:transparent; }
     .verdict-box--warn { background:var(--warn-bg); color:var(--warn); border-color:transparent; }
@@ -104,8 +104,8 @@
     .kpis { display:grid; gap:10px; grid-template-columns:repeat(2, 1fr); margin-bottom:12px; }
     .kpi { background:var(--card); border:1px solid var(--outline); border-radius:14px; padding:11px 12px; }
     .kpi small { display:block; font-size:.74rem; color:var(--muted); font-weight:600; margin-bottom:2px; }
-    .kpi b { font-size:1.05rem; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; display:block; }
-    .kpi .sub-val { font-size:.76rem; color:var(--muted); font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; display:block; margin-top:2px; }
+    .kpi b { font-size:1.05rem; font-family:var(--font-code); display:block; }
+    .kpi .sub-val { font-size:.76rem; color:var(--muted); font-family:var(--font-code); display:block; margin-top:2px; }
     .dims { display:grid; gap:10px; grid-template-columns:repeat(3, 1fr); margin-bottom:14px; }
     .meta-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
     .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:.78rem; font-weight:700; background:var(--card); color:var(--muted); border:1px solid var(--outline); }
@@ -128,30 +128,31 @@
   <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
-  <meta name="theme-color" content="#0D0E12">
+  <meta name="theme-color" content="#EEEBE5">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
-  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
   <div class="wrap">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/arcamera/" aria-label="3D AR Viewer home">
-        <img src="/arcamera/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">3D AR Viewer</span><span class="eco-subtitle">Spatial studio</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
-          <a href="https://sceneview.dev/">SceneView</a>
-          <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
-          <a href="/willitfit/">Will It Fit</a>
-            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+            <a href="/willitfit/">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
@@ -260,12 +261,18 @@
       </details>
     </div>
 
-    <footer>
-      <a href="/arcamera/">3D AR Viewer Home</a>
-      <a href="/arcamera/stl-filament-calculator/">STL Volume &amp; Filament Calculator</a>
-      <a href="/arcamera/3d-model-scale-converter/">3D Model Scale &amp; Miniature Converter</a>
-      <a href="/arcamera/dragon/">Living AR Dragon Showcase</a>
-      <a href="https://github.com/sceneview/sceneview">Built with SceneView (Apache 2.0)</a>
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+        <a href="/arcamera/privacy/">Privacy</a>
+      </nav>
     </footer>
   </div>
 
@@ -703,7 +710,7 @@
         return [w / 2 + x1 * sc, h / 2 - y2 * sc];
       }
 
-      ctx.strokeStyle = '#7eb3ff';
+      ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--brand-armv-text').trim();
       ctx.lineWidth = current.edges.length > 800 ? 0.9 : 1.35;
       ctx.beginPath();
       for (var i = 0; i < current.edges.length; i++) {
@@ -806,6 +813,7 @@
     }
     new IntersectionObserver(function (entries) { spinVisible = entries[0].isIntersecting; requestSpin(); }).observe(cv);
     document.addEventListener('visibilitychange', requestSpin);
+    document.addEventListener('eco:themechange', draw3D);
     loadSample('chair');
     requestSpin();
   })();

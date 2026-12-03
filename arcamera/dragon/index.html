@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-brand="armv" data-theme="dark">
+<html lang="en" data-brand="armv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
   <meta name="description" content="Watch a 3D dragon anchored at true 1:1 scale on a real living room floor with ARCore + Google Filament via open-source SceneView, then brought to life. Try 3D AR Viewer on Android and iOS.">
   <meta name="author" content="Thomas Gorisse">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/dragon/">
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
 
@@ -102,15 +102,10 @@
       z-index: 1;
       width: min(100%, 342px);
       aspect-ratio: 9 / 16;
-      border-radius: 28px;
+      border-radius: var(--radius-sheet);
       overflow: hidden;
-      background: #0B0E14;
-      border: 1.5px solid rgba(255, 255, 255, 0.22);
-      box-shadow: var(--shadow-lg), 0 0 0 1px rgba(56, 189, 248, 0.18);
-    }
-    :root[data-theme="light"] .phone-frame {
-      border-color: rgba(15, 23, 42, 0.22);
-      box-shadow: var(--shadow-lg);
+      background: var(--stage);
+      border: 1px solid var(--hairline);
     }
     .phone-frame video {
       width: 100%;
@@ -123,36 +118,29 @@
       top: 12px; left: 12px;
       z-index: 2;
       display: inline-flex; align-items: center; gap: 7px;
-      padding: 6px 11px; border-radius: 999px;
-      background: rgba(9, 11, 16, 0.76);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      color: #F8FAFC;
-      font-size: 0.74rem; font-weight: 600; letter-spacing: -0.01em;
+      padding: 6px 11px; border-radius: var(--radius-full);
+      background: var(--ar-scrim);
+      border: 1px solid var(--scene-edge);
+      color: var(--on-ar);
+      font-size: 0.75rem; font-weight: 600;
       pointer-events: none;
     }
     .hud-chip i {
-      width: 7px; height: 7px; border-radius: 50%; background: #34D399; display: inline-block;
-      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.22);
+      width: 7px; height: 7px; border-radius: var(--radius-full); background: var(--ar-success); display: inline-block;
     }
     .sound-btn {
       position: absolute;
       bottom: 58px; right: 12px;
       z-index: 3;
       display: inline-flex; align-items: center; gap: 6px;
-      padding: 7px 14px; border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.30);
-      background: rgba(9, 11, 16, 0.82);
-      color: #FFFFFF;
-      font: inherit; font-size: 0.8125rem; font-weight: 700;
+      padding: 7px 14px; border-radius: var(--radius-full);
+      border: 1px solid var(--scene-edge);
+      background: var(--ar-scrim);
+      color: var(--on-ar);
+      font: inherit; font-size: 0.8125rem; font-weight: 600;
       cursor: pointer;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
     }
-    .sound-btn:hover { background: rgba(17, 21, 32, 0.96); border-color: rgba(255, 255, 255, 0.55); transform: scale(1.03); }
+    .sound-btn:hover { border-color: var(--on-ar); }
 
     .eyebrow-pill {
       display: inline-flex; align-items: center; gap: 8px;
@@ -376,8 +364,8 @@
     .cross-banner {
       display: block;
       aspect-ratio: 1200 / 630;
-      background: #090B10;
-      border-bottom: 1px solid var(--line);
+      background: var(--surface-raised);
+      border-bottom: 1px solid var(--hairline);
       overflow: hidden;
     }
     .cross-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -424,36 +412,75 @@
     .foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
     footer a { color: var(--muted); text-decoration: none; }
     footer a:hover { color: var(--text); text-decoration: underline; }
+    .dragon-embed-wrap {
+      position: relative;
+      min-height: 420px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--hairline);
+      background: var(--surface-raised);
+      overflow: hidden;
+    }
+    .dragon-embed-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      border: 0;
+      display: block;
+      background: var(--surface-raised);
+    }
+    .viewer-label {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+      background: var(--scene-glass);
+      border: 1px solid var(--scene-edge);
+      font: 600 0.75rem/1 var(--font-web);
+      color: var(--on-scene);
+      pointer-events: none;
+    }
+    .viewer-label-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: var(--radius-full);
+      background: var(--brand-armv-text);
+    }
     @media (max-width: 720px) {
       #dragon-3d-wrap > .viewer-label { display: none; }
     }
   </style>
-  <meta name="theme-color" content="#0D0E12">
+  <meta name="theme-color" content="#EEEBE5">
+  <link rel="stylesheet" href="/assets/design-tokens.css">
+  <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
   <script src="/assets/eco/eco.js"></script>
-  <link rel="stylesheet" href="/assets/eco/fonts.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <div class="top-bar">
     <header class="eco-masthead">
-      <a class="eco-lockup" href="/arcamera/" aria-label="3D AR Viewer home">
-        <img src="/arcamera/lockup-icon.png" width="28" height="28" alt="">
-        <span><span class="eco-title">3D AR Viewer</span><span class="eco-subtitle">Spatial studio</span></span>
+      <a class="eco-lockup" href="/" aria-label="Thomas Gorisse home">
+        <img src="/assets/avatar.webp" width="28" height="28" alt="">
+        <span class="eco-title">Thomas Gorisse</span>
       </a>
       <div class="eco-tools">
         <details class="eco-switcher" open>
-          <summary>Apps <span aria-hidden="true">⌄</span></summary>
-          <nav aria-label="Ecosystem products">
-          <a href="https://sceneview.dev/">SceneView</a>
-          <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
-          <a href="/willitfit/">Will It Fit</a>
-            <!-- <a href="https://3d.sceneview.dev/">Shopify 3D</a> -->
+          <summary>Products <span aria-hidden="true">▾</span></summary>
+          <nav aria-label="Products">
+            <a href="https://sceneview.dev/">SceneView</a>
+            <a href="/arcamera/" aria-current="page">3D AR Viewer</a>
+            <a href="/willitfit/">Will It Fit</a>
+            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
           </nav>
         </details>
         <button class="eco-theme" type="button" aria-label="Switch theme" aria-pressed="false">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
       </div>
     </header>
@@ -465,13 +492,13 @@
         <div class="phone-frame">
           <video id="dvid" src="/arcamera/dragon-showcase.mp4" poster="/arcamera/dragon-poster.jpg" data-eco-autoplay muted loop playsinline controls style="object-fit:cover;object-position:center 36%;transform:scale(1.16);transform-origin:48% 6%;" aria-label="Living AR Dragon anchored at 1:1 scale on a wooden living room floor"></video>
           <div class="hud-chip"><i></i><span>ARCore + Filament · 1:1 Real Scale</span></div>
-          <button type="button" class="sound-btn" id="sbtn" aria-pressed="false" aria-label="Enable sound on AR Dragon video">🔊 Enable sound</button>
+          <button type="button" class="sound-btn" id="sbtn" aria-pressed="false" aria-label="Enable sound on AR Dragon video">Enable sound</button>
         </div>
       </figure>
 
       <div class="hero-copy">
-        <p class="eyebrow-pill"><i></i>Spatial AR × Generative Video</p>
-        <h1 id="dragon-title">Placed a 3D dragon in my living room in AR — then <span class="hl">brought it to life.</span></h1>
+        <p class="eyebrow">3D AR Viewer showcase</p>
+        <h1 id="dragon-title">Placed a 3D dragon in my living room in AR, then brought it to life.</h1>
 
         <p class="intro">
           Pure text-to-video guesses geometry — floors warp, scale drifts, and characters float like stickers. Anchoring the 3D dragon on a real floor plane first with <strong>ARCore and Google Filament</strong> locks exact lens perspective, <strong>true 1:1 physical scale</strong>, Environmental HDR lighting, and cast ground shadows before animating a single frame.
@@ -483,45 +510,43 @@
 
         <div class="ctas">
           <a class="btn-hero" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_dragon%26utm_medium%3Dshowcase%26utm_campaign%3Ddragon_launch">Get 3D AR Viewer on Google Play</a>
-          <a class="btn-sec" href="https://apps.apple.com/app/id6790808866">Get on iOS App Store</a>
+          <a class="btn-sec" href="https://apps.apple.com/app/id6790808866">App Store (iOS)</a>
         </div>
-
-        <a class="btn-tertiary" href="/arcamera/">Inspect local .GLB / .STL / .OBJ in Browser <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <section class="wrap section" aria-labelledby="source3d-title">
       <div class="section-head">
         <div>
-          <p class="eyebrow">00 · Interactive 3D WebGL Sandbox</p>
+          <p class="eyebrow">Interactive WebGL2 viewer</p>
           <h2 id="source3d-title">Spin a live animated 3D dragon right in your browser</h2>
         </div>
         <p class="section-sub">Drag to orbit an animated <code>.glb</code> dragon in real time — the same glTF PBR + skeletal animation pipeline SceneView runs on Android, WebGL2, and desktop.</p>
       </div>
 
       <div class="source3d-grid">
-        <div id="dragon-3d-wrap" style="position:relative;min-height:420px;border-radius:var(--radius);border:1px solid var(--line-strong);background:#0D0E12;overflow:hidden;box-shadow:var(--shadow-lg);">
+        <div id="dragon-3d-wrap" class="dragon-embed-wrap">
           <iframe
             id="dragon-3d-source"
+            class="dragon-embed-frame"
             data-eco-src="/arcamera/viewer/?autorotate=true"
             title="Interactive animated 3D dragon rendered live by SceneView WebGL2 on Google Filament"
             allow="autoplay; xr-spatial-tracking"
             allowfullscreen
-            style="width:100%;height:100%;min-height:420px;border:0;display:block;background:#0D0E12;"
           ></iframe>
-          <div class="viewer-label" style="position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(9,11,16,0.78);border:1px solid rgba(255,255,255,0.16);font:600 0.76rem/1 var(--sans);color:#E2E8F0;backdrop-filter:blur(10px);pointer-events:none;">
-            <span style="width:7px;height:7px;border-radius:50%;background:var(--cyan);"></span>
+          <div class="viewer-label">
+            <span class="viewer-label-dot"></span>
             <span>SceneView WebGL2 · Filament PBR</span>
           </div>
         </div>
         <article class="step-card" style="display:flex;flex-direction:column;justify-content:center;gap:12px;">
-          <span class="step-num">3D → AR → VIDEO</span>
+          <span class="step-num">3D → AR → Video</span>
           <h3>Why real geometry beats pure text-to-video</h3>
           <p>Start with an actual rigged <code>.glb</code> mesh (drag on the left to inspect every wing, claw, and animation frame in 360°). Anchor any model at true 1:1 physical size on your floor with <strong>SceneView</strong> so perspective and cast shadows stay physically locked — then animate on top of reality.</p>
           <p style="font-size:0.82rem;color:var(--faint);margin-top:4px;">3D Model: <a href="https://sceneview.github.io/web-demo/">Animated Dragon</a> by LasquetiSpice (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
-            <a class="pill-link primary" href="https://sceneview.github.io/web-demo/">Open Full WebGL2 Demo →</a>
-            <a class="pill-link" href="/arcamera/">Inspect Your Own .GLB / .STL</a>
+            <a class="btn btn--secondary" href="https://sceneview.github.io/web-demo/">Open Full WebGL2 Demo →</a>
+            <a class="btn btn--secondary" href="/arcamera/">Inspect Your Own .GLB / .STL</a>
           </div>
         </article>
       </div>
@@ -530,7 +555,7 @@
     <section class="wrap section" aria-labelledby="how-title">
       <div class="section-head">
         <div>
-          <p class="eyebrow">01 · Spatial Pipeline</p>
+          <p class="eyebrow">How it works</p>
           <h2 id="how-title">Why grounding in real AR first changes everything</h2>
         </div>
         <p class="section-sub">Three deterministic steps from static mesh to a living scene physically locked to your room.</p>
@@ -538,18 +563,15 @@
 
       <div class="steps-grid">
         <article class="step-card">
-          <span class="step-num">01</span>
-          <h3>Anchor in Real AR</h3>
+          <h3>Anchor in real AR</h3>
           <p>Load any local <code>.glb</code>, <code>.stl</code>, or <code>.obj</code> model (or turn a photo into 3D), detect floor or desk planes with ARCore or ARKit, and pin an anchor into physical space.</p>
         </article>
         <article class="step-card">
-          <span class="step-num">02</span>
-          <h3>Lock Real Lighting &amp; Scale</h3>
+          <h3>Lock real lighting and scale</h3>
           <p>Google Filament renders PBR reflections matched to room lighting and casts real-time ground shadows at exact 1:1 scale with true camera perspective.</p>
         </article>
         <article class="step-card">
-          <span class="step-num">03</span>
-          <h3>Bring the Scene to Life</h3>
+          <h3>Bring the scene to life</h3>
           <p>Feed that spatially verified AR capture straight into video animation — so motion feels physically rooted to the wood planks and light of your living room.</p>
         </article>
       </div>
@@ -558,17 +580,16 @@
     <section class="wrap section" aria-labelledby="dev-title">
       <div class="section-head">
         <div>
-          <p class="eyebrow">02 · Open-Source SDK &amp; Companion</p>
-          <h2 id="dev-title">Build with SceneView — or test real room clearance</h2>
+          <p class="eyebrow">Open-source SDK and companion app</p>
+          <h2 id="dev-title">Build with SceneView, or test real room clearance</h2>
         </div>
-        <p class="section-sub">SceneView is Apache 2.0 open source — more than 1,300 stars on GitHub, with over 500 public repositories declaring it as a dependency.</p>
+        <p class="section-sub">SceneView is Apache 2.0 open source for Jetpack Compose, powered by Google Filament and ARCore.</p>
       </div>
 
       <div class="split">
         <div class="code-card">
           <div class="code-head">
             <div class="code-meta">
-              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span>DragonARScreen.kt · Jetpack Compose ARSceneView</span>
             </div>
             <button type="button" class="copy-btn" id="copy-code" aria-label="Copy Jetpack Compose ARSceneView snippet">Copy</button>
@@ -599,7 +620,7 @@
 }</code></pre>
           <div class="code-foot">
             <span>Apache 2.0 · Filament PBR + ARCore</span>
-            <a href="https://github.com/sceneview/sceneview">sceneview/sceneview on GitHub →</a>
+            <a href="https://sceneview.dev/">sceneview.dev →</a>
           </div>
         </div>
 
@@ -608,12 +629,12 @@
             <img src="/willitfit/og-willitfit.png" width="1200" height="630" alt="Will It Fit real 3D doorway clearance render showing a wardrobe clearing a room door" decoding="async">
           </a>
           <div class="cross-body">
-            <span class="cross-tag">Companion Spatial App</span>
+            <span class="cross-tag">Companion app</span>
             <h3><a href="/willitfit/">Will It Fit (Real 3D Clearance)</a></h3>
             <p>Check in real 3D whether a wardrobe, sofa, TV, or flat-pack box clears your doorway, hallway turn, lift, or car boot — paired with an AR tape measure.</p>
             <div class="cross-actions">
-              <a class="pill-link primary" href="/willitfit/">Open Free Fit Calculators →</a>
-              <a class="pill-link" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit" rel="noopener">Google Play</a>
+              <a class="btn btn--secondary" href="/willitfit/">Open fit calculators →</a>
+              <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit" rel="noopener">Google Play</a>
             </div>
           </div>
         </article>
@@ -621,25 +642,28 @@
     </section>
   </main>
 
-  <footer>
-      <a href="/">Thomas Gorisse</a>
-    <div class="wrap">
-      <span>© 2026 <a href="/">Thomas Gorisse</a> · Built on <a href="https://sceneview.github.io/">SceneView</a> (Apache 2.0)</span>
-      <nav class="foot-links" aria-label="Footer">
-        <a href="/arcamera/">STL / OBJ / GLB Inspector</a>
-        <a href="/willitfit/">Will It Fit Calculator</a>
-        <a href="https://github.com/sceneview/sceneview">SceneView on GitHub</a>
+  <div class="wrap">
+    <footer class="eco-footer">
+      <a class="eco-footer-brand" href="/">
+        <img src="/assets/avatar.webp" width="22" height="22" alt="">
+        <span>Thomas Gorisse</span>
+      </a>
+      <nav class="eco-footer-nav" aria-label="Footer">
+        <a href="https://sceneview.dev/">SceneView</a>
+        <a href="/arcamera/">3D AR Viewer</a>
+        <a href="/willitfit/">Will It Fit</a>
+        <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
         <a href="/arcamera/privacy/">Privacy</a>
       </nav>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <script>
   (function () {
     var v = document.getElementById('dvid'), b = document.getElementById('sbtn');
     if (v && b) {
       function syncSound() {
-        b.textContent = v.muted ? '🔊 Enable sound' : '🔇 Mute';
+        b.textContent = v.muted ? 'Enable sound' : 'Mute';
         b.setAttribute('aria-pressed', String(!v.muted));
         b.setAttribute('aria-label', v.muted ? 'Enable sound on AR Dragon video' : 'Mute AR Dragon video');
       }
