@@ -26,7 +26,12 @@
           script.onload = resolve; script.onerror = reject; document.head.appendChild(script);
         });
       }
-    } catch (error) { document.getElementById('status').textContent = 'The model could not load.'; }
+    } catch (error) {
+      document.getElementById('viewer').hidden = true;
+      document.getElementById('status').hidden = true;
+      button.hidden = false;
+      started = false;
+    }
   }
   button.addEventListener('click', load);
   var autoStart = embedded ? (!restricted || params.has('interactive')) : (params.has('model') && (!restricted || params.has('interactive')));
