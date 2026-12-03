@@ -692,6 +692,7 @@ footer.eco-footer a:hover {
 /* Mobile 3D poster guard button (DESIGN.md §3) */
 .eco-load-model {
   position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;

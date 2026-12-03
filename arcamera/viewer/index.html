@@ -56,6 +56,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 22%;
       pointer-events: none;
     }
     #status {
@@ -168,19 +169,27 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
+      background: transparent;
+    }
+    html.is-embedded.is-webgl-ready,
+    html.is-embedded.is-webgl-ready body {
       background: var(--surface-raised);
     }
-    html.is-embedded .wrap {
+    html.is-embedded .wrap,
+    html.is-embedded main {
       max-width: none;
       width: 100%;
       height: 100%;
       padding: 0;
     }
-    html.is-embedded .standalone-chrome {
+    html.is-embedded .standalone-chrome,
+    html.is-embedded .viewer-load-btn {
       display: none !important;
     }
     html.is-embedded .viewer-stage {
+      width: 100%;
       height: 100%;
+      min-height: 100%;
       margin: 0;
       border: 0;
       border-radius: 0;
@@ -227,7 +236,7 @@
       </div>
 
       <div class="viewer-stage">
-        <img id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700">
+        <img id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
         <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
         <div hidden id="status" role="status"></div>
         <button id="load-model" type="button" class="viewer-load-btn">

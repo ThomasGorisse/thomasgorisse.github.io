@@ -622,7 +622,7 @@
   // Draw floating pill label at 3D point with 2D collision avoidance so labels never overlap.
   var placedCallouts = [];
   function calloutOverlaps(x, y, w, h) {
-    var pad = 6;
+    var pad = 10;
     for (var i = 0; i < placedCallouts.length; i++) {
       var r = placedCallouts[i];
       if (x < r.x + r.w + pad && x + w + pad > r.x && y < r.y + r.h + pad && y + h + pad > r.y) {
@@ -645,11 +645,11 @@
 
     if (calloutOverlaps(bx, by, w, h)) {
       var offsets = [
-        [0, -28], [0, 28], [0, -56], [0, 56],
-        [-w * 0.55, -28], [w * 0.55, -28], [-w * 0.55, 28], [w * 0.55, 28],
-        [0, -84], [0, 84], [-w * 0.85, 0], [w * 0.85, 0],
-        [-w * 0.65, -56], [w * 0.65, -56], [-w * 0.65, 56], [w * 0.65, 56],
-        [0, -112], [0, 112]
+        [0, -32], [0, 32], [0, -64], [0, 64],
+        [-w * 0.6, -32], [w * 0.6, -32], [-w * 0.6, 32], [w * 0.6, 32],
+        [0, -96], [0, 96], [-w * 0.9, 0], [w * 0.9, 0],
+        [-w * 0.7, -64], [w * 0.7, -64], [-w * 0.7, 64], [w * 0.7, 64],
+        [0, -128], [0, 128]
       ];
       for (var k = 0; k < offsets.length; k++) {
         var cxTry = clamp(baseBx + offsets[k][0], minX, maxX);
@@ -1040,6 +1040,8 @@
     });
 
     // 5. RED COLLISION / PROTRUSION HIGHLIGHT when it won't fit (and slid in)
+    // Queue all 3D callouts so they always render on top of every translucent 3D box.
+    var callouts = [];
     if (v.status === 'no' && anim.slide > 0.65) {
       var pulse = 0.75;
       var redRGB = [239, 68, 68];
@@ -1057,7 +1059,7 @@
            [Math.min(how, boxXMax), Math.min(OH, boxYMax), 0.8], [Math.max(-how, boxXMin), Math.min(OH, boxYMax), 0.8]],
           'rgba(239, 68, 68, ' + (0.28 * pulse).toFixed(2) + ')', scene.fail, 2.4
         );
-        drawCallout3D(0, boxYMax + 14, boxZMax * 0.5, '+' + fmtUnit(overLen) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        callouts.push([0, boxYMax + 16, boxZMax * 0.5, '+' + fmtUnit(overLen) + ' OVER', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5']);
       }
 
       // Width protrusion (left & right beyond min(ow, w))
@@ -1069,7 +1071,7 @@
         drawShadedBox(boxXMin - 0.5, -limHalfW, boxYMin, boxYMax, boxZMin, boxZMax, {
           rgb: redRGB, alpha: 0.75 * pulse + 0.15, edge: redEdge, lineWidth: 1.8, hazard: true
         });
-        drawCallout3D(boxXMax + 14, boxYMax * 0.5, (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(bx - Math.min(OW, W)) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        callouts.push([boxXMax + 24, Math.max(boxYMax * 0.55, 22), (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(bx - Math.min(OW, W)) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5']);
       }
 
       // Height protrusion (above min(oh, h))
@@ -1078,29 +1080,34 @@
         drawShadedBox(boxXMin, boxXMax, limH, boxYMax + 0.5, boxZMin, boxZMax, {
           rgb: redRGB, alpha: 0.75 * pulse + 0.15, edge: redEdge, lineWidth: 1.8, hazard: true
         });
-        drawCallout3D(0, boxYMax + 14, (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(by - limH) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        callouts.push([0, boxYMax + 16, (boxZMin + boxZMax) * 0.5, '+' + fmtUnit(by - limH) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5']);
       }
     }
 
-    // 6. Clean 3D Dimension Callouts
-    // Boot usable length along side floor (hide on narrow viewports to prevent overlap with cargo pill)
-    var dimX = hw + 18;
+    // 6. Clean 3D Dimension Callouts (drawn after all geometry so nothing occludes labels)
+    // Boot usable length along near side floor (opposite the right-side WIDE callout)
+    var dimX = -(hw + 22);
     drawLine3D([dimX, 0, 0], [dimX, 0, -L], scene.line, 1.2);
-    drawLine3D([hw + 6, 0, 0], [dimX + 4, 0, 0], scene.line, 1.2);
-    drawLine3D([hw + 6, 0, -L], [dimX + 4, 0, -L], scene.line, 1.2);
+    drawLine3D([-(hw + 6), 0, 0], [dimX - 4, 0, 0], scene.line, 1.2);
+    drawLine3D([-(hw + 6), 0, -L], [dimX - 4, 0, -L], scene.line, 1.2);
     if (cw >= 420) {
-      drawCallout3D(dimX + 4, 8, -L * 0.5, 'Boot ' + fmtShort(L), scene.labelBg, scene.labelFg, scene.line);
+      callouts.push([dimX - 6, 4, -L * 0.5, 'Boot ' + fmtShort(L), scene.labelBg, scene.labelFg, scene.line]);
     }
 
     // Opening width badge at top of rear frame
-    drawCallout3D(0, OH + 16, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), scene.labelBg, scene.labelFg, scene.line);
+    callouts.push([0, OH + 16, 2, 'Opening ' + fmtShort(OW) + ' × ' + fmtShort(OH), scene.labelBg, scene.labelFg, scene.line]);
 
     // Cargo box label
     if (v.status !== 'no' || anim.slide <= 0.65) {
       var labelY = boxYMax + 10;
-      drawCallout3D(0, labelY, (boxZMin + boxZMax) * 0.5,
+      callouts.push([0, labelY, (boxZMin + boxZMax) * 0.5,
         fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
-        pal.badgeBg, pal.badgeFg, pal.badgeBorder);
+        pal.badgeBg, pal.badgeFg, pal.badgeBorder]);
+    }
+
+    for (var ci = 0; ci < callouts.length; ci++) {
+      var co = callouts[ci];
+      drawCallout3D(co[0], co[1], co[2], co[3], co[4], co[5], co[6]);
     }
   }
 
@@ -1159,6 +1166,7 @@
     });
 
     // 3. Red collision highlight if box exceeds doorway width or height
+    var doorCallouts = [];
     if (v.status === 'no' && anim.slide > 0.6) {
       var pulse = 0.75;
       var redRGB = [239, 68, 68];
@@ -1170,21 +1178,25 @@
         drawShadedBox(boxXMin - 0.5, -hdw, boxYMin, boxYMax, boxZMin, boxZMax, {
           rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
         });
-        drawCallout3D(boxXMax + 18, Math.min(by * 0.5, dh * 0.6), 0, '+' + fmtUnit(bx - dw) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        doorCallouts.push([boxXMax + 18, Math.min(by * 0.5, dh * 0.6), 0, '+' + fmtUnit(bx - dw) + ' WIDE', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5']);
       }
       if (by > dh + 0.3) {
         drawShadedBox(boxXMin, boxXMax, dh, boxYMax + 0.5, boxZMin, boxZMax, {
           rgb: redRGB, alpha: 0.72 * pulse + 0.18, edge: redEdge, lineWidth: 1.8, hazard: true
         });
-        drawCallout3D(0, boxYMax + 14, 0, '+' + fmtUnit(by - dh) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5');
+        doorCallouts.push([0, boxYMax + 14, 0, '+' + fmtUnit(by - dh) + ' TALL', 'rgba(185, 28, 28, 0.95)', '#fff', '#fca5a5']);
       }
     }
 
-    // 4. Dimension Callouts
-    drawCallout3D(0, dh + 18, wallT * 0.6, 'Door ' + fmtShort(dw) + ' × ' + fmtShort(dh), scene.labelBg, scene.labelFg, scene.line);
-    drawCallout3D(0, boxYMax + 12, boxZMax,
+    // 4. Dimension Callouts (drawn after all 3D geometry)
+    doorCallouts.push([0, dh + 18, wallT * 0.6, 'Door ' + fmtShort(dw) + ' × ' + fmtShort(dh), scene.labelBg, scene.labelFg, scene.line]);
+    doorCallouts.push([0, boxYMax + 12, boxZMax,
       fmtShort(bx) + ' × ' + fmtShort(by) + ' × ' + fmtShort(bz),
-      pal.badgeBg, pal.badgeFg, pal.badgeBorder);
+      pal.badgeBg, pal.badgeFg, pal.badgeBorder]);
+    for (var di = 0; di < doorCallouts.length; di++) {
+      var dco = doorCallouts[di];
+      drawCallout3D(dco[0], dco[1], dco[2], dco[3], dco[4], dco[5], dco[6]);
+    }
   }
 
   // =========================================================================
@@ -1667,7 +1679,7 @@
       CARS.forEach(function (car) {
         var opt = document.createElement('option');
         opt.value = car.id;
-        opt.textContent = car.name + ' (' + car.cat + ' · ' + car.lUp + '–' + car.lDown + ' cm)';
+        opt.textContent = car.name;
         if (car.id === state.carId) opt.selected = true;
         sel.appendChild(opt);
       });
@@ -2198,6 +2210,9 @@
     };
 
     window.addEventListener('resize', resizeCanvas);
+    if (typeof ResizeObserver !== 'undefined' && canvas.parentElement) {
+      new ResizeObserver(resizeCanvas).observe(canvas.parentElement);
+    }
     requestScene();
   }
 

@@ -69,6 +69,7 @@
       viewer.playAnimation(0, true);
     }
     await viewer.whenReady();
+    document.documentElement.classList.add('is-webgl-ready');
     status.hidden = true;
     var posterEl = document.getElementById('poster');
     if (posterEl) posterEl.hidden = true;

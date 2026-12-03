@@ -212,7 +212,8 @@
     .verdict__detail { font-size: 0.9375rem; font-weight: 600; margin: 0 0 var(--space-4); color: var(--text); }
     .verdict__tip { font-size: 0.875rem; color: var(--text-dim); margin: 0; }
     .diagram { background: var(--surface-raised); border: 1px solid var(--hairline); border-radius: var(--radius-media); padding: var(--space-12); margin-bottom: var(--space-16); }
-    .diagram svg { width: 100%; height: 220px; display: block; }
+    .diagram__caption { margin: 0 0 var(--space-8); font-size: 0.8125rem; font-weight: 500; color: var(--text-dim); text-align: center; }
+    .diagram svg { width: 100%; height: 200px; display: block; }
     .ctas { display: grid; gap: var(--space-12); }
     .hint { font-size: 0.875rem; color: var(--text-dim); margin: var(--space-12) 0 0; }
 
@@ -478,7 +479,8 @@
         </div>
 
         <div class="diagram">
-          <svg id="svg" viewBox="0 0 360 220" role="img" aria-label="Clearance diagram"></svg>
+          <p class="diagram__caption" id="svg-caption">Front view · door opening vs furniture</p>
+          <svg id="svg" viewBox="0 0 360 205" role="img" aria-labelledby="svg-caption"></svg>
         </div>
 
         <div class="ctas">
@@ -838,41 +840,42 @@
 
     function drawDiagram(v) {
       var svg = document.getElementById('svg');
+      var cap = document.getElementById('svg-caption');
       var col = v.fits ? (v.margin < 2 ? '#d97706' : '#137333') : '#b3261e';
       var fill = v.fits ? (v.margin < 2 ? 'rgba(217,119,6,.22)' : 'rgba(19,115,51,.22)') : 'rgba(179,38,30,.22)';
       if (state.space === 'door' || state.space === 'boot') {
         var fw = state.space === 'door' ? state.door.w : state.boot.ow;
         var fh = state.space === 'door' ? state.door.h : state.boot.oh;
-        var scale = Math.min(240 / Math.max(fw, v.across), 170 / Math.max(fh, v.up));
-        var rw = fw * scale, rh = fh * scale, ox = (360 - rw) / 2, oy = 195 - rh;
-        var ow = v.across * scale, oh = v.up * scale, bx = (360 - ow) / 2, by = 195 - oh;
+        var scale = Math.min(240 / Math.max(fw, v.across), 165 / Math.max(fh, v.up));
+        var rw = fw * scale, rh = fh * scale, ox = (360 - rw) / 2, oy = 185 - rh;
+        var ow = v.across * scale, oh = v.up * scale, bx = (360 - ow) / 2, by = 185 - oh;
+        if (cap) cap.textContent = state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object';
         svg.innerHTML =
-          '<line x1="20" y1="195" x2="340" y2="195" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
+          '<line x1="20" y1="185" x2="340" y2="185" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>' +
           '<rect x="' + ox + '" y="' + oy + '" width="' + rw + '" height="' + rh + '" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="3" stroke-dasharray="6 4"/>' +
-          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">' + (state.space === 'door' ? 'Front view · door opening vs furniture' : 'Rear view · boot opening vs object') + '</text>';
+          '<rect x="' + bx + '" y="' + by + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/>';
       } else if (state.space === 'hall') {
         var a = state.hall.w, b = state.hall.t;
         var sc = Math.min(110 / Math.max(a, b, 60), 0.75);
         var aw = a * sc, bw = b * sc;
-        var cx = 190, cy = 115;
+        var cx = 190, cy = 105;
         var ow = v.along * sc, oh = v.across * sc;
         var rot = -(90 - v.deg);
+        if (cap) cap.textContent = 'Top-down 90° corner turn · tightest angle ' + Math.round(v.deg) + '°';
         svg.innerHTML =
-          '<path d="M 30 ' + (cy - bw) + ' H ' + (cx + aw) + ' V 205 H ' + cx + ' V ' + cy + ' H 30 Z" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".55" stroke-width="2.5"/>' +
+          '<path d="M 30 ' + (cy - bw) + ' H ' + (cx + aw) + ' V 192 H ' + cx + ' V ' + cy + ' H 30 Z" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-opacity=".55" stroke-width="2.5"/>' +
           '<g transform="translate(' + (cx + aw * 0.25) + ',' + (cy - bw * 0.25) + ') rotate(' + rot + ')">' +
-          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">Top-down 90° corner turn · tightest angle ' + Math.round(v.deg) + '°</text>';
+          '<rect x="' + (-ow / 2) + '" y="' + (-oh / 2) + '" width="' + ow + '" height="' + oh + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>';
       } else {
         var cw = state.lift.cw, cd = state.lift.cd;
         var s = Math.min(220 / Math.max(cw, v.across, v.along), 155 / Math.max(cd, v.across, v.along));
-        var rw2 = cw * s, rh2 = cd * s, x0 = (360 - rw2) / 2, y0 = (220 - rh2) / 2 + 8;
+        var rw2 = cw * s, rh2 = cd * s, x0 = (360 - rw2) / 2, y0 = (205 - rh2) / 2;
         var pw = v.across * s, ph = v.along * s;
+        if (cap) cap.textContent = 'Top-down elevator cabin floor' + (v.diagonal ? ' · diagonal ' + Math.round(v.deg) + '°' : '');
         svg.innerHTML =
           '<rect x="' + x0 + '" y="' + y0 + '" width="' + rw2 + '" height="' + rh2 + '" rx="4" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-opacity=".6" stroke-width="2.5"/>' +
           '<g transform="translate(180,' + (y0 + rh2 / 2) + ') rotate(' + v.deg + ')">' +
-          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>' +
-          '<text x="180" y="18" text-anchor="middle" fill="currentColor" font-size="11" opacity=".7">Top-down elevator cabin floor' + (v.diagonal ? ' · diagonal ' + Math.round(v.deg) + '°' : '') + '</text>';
+          '<rect x="' + (-pw / 2) + '" y="' + (-ph / 2) + '" width="' + pw + '" height="' + ph + '" rx="4" fill="' + fill + '" stroke="' + col + '" stroke-width="2.5"/></g>';
       }
     }
 

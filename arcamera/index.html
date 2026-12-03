@@ -226,14 +226,27 @@
     }
     @media (min-width: 640px) { .stage-iframe-wrap { min-height: 430px; } }
 
+    .stage-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      pointer-events: none;
+      filter: var(--mood-filter);
+      transition: filter 0.35s ease;
+    }
     .stage-iframe {
       position: absolute;
       inset: 0;
+      z-index: 1;
       width: 100%;
       height: 100%;
       border: 0;
       display: block;
-      background: var(--surface-raised);
+      background: transparent;
       filter: var(--mood-filter);
       transition: filter 0.35s ease;
     }
@@ -1006,6 +1019,7 @@
         <!-- Live SceneView Filament WebGL2 Viewport -->
         <div class="stage-frame">
           <div class="stage-iframe-wrap">
+            <img class="stage-poster" src="/assets/eco/dragon-poster.webp" alt="" width="840" height="700" decoding="sync" aria-hidden="true">
             <iframe
               id="filament-embed"
               class="stage-iframe"
