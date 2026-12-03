@@ -87,6 +87,33 @@
       color: var(--text);
       cursor: pointer;
     }
+    .viewer-load-btn .eco-load-cta {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--hairline);
+    }
+    .viewer-load-btn:hover .eco-load-cta {
+      opacity: 0.92;
+    }
+    .viewer-load-btn:focus-visible {
+      outline: none;
+    }
+    .viewer-load-btn:focus-visible .eco-load-cta {
+      outline: 2px solid var(--on-ar);
+      outline-offset: 3px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .viewer-load-btn .eco-load-cta {
+        background: var(--inverse);
+        color: var(--on-inverse);
+        border-color: transparent;
+      }
+    }
+    :root[data-theme="dark"] .viewer-load-btn .eco-load-cta {
+      background: var(--inverse);
+      color: var(--on-inverse);
+      border-color: transparent;
+    }
     .viewer-credit {
       position: absolute;
       right: var(--space-12);
