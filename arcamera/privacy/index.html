@@ -105,11 +105,11 @@
     <div class="callout accent tldr">
       <strong>The short version</strong>
       <ul>
-        <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (on iOS, it survives reinstalling), in version 3 never by your name or email.</li>
+        <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (it stays the same if you reinstall the App), in version 3 never by your name or email.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
-        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
-        <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and the system backup copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
-        <li>Kept with no link to you: cleaned prompts and usage events, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search. Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
+        <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
+        <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
         <li>Kept linked to your install: working copies, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>.</li>
         <li>Anonymous usage events are always sent. <strong>No ads, no location permission, no analytics or crash-reporting SDK</strong> in version 3. Traffic is encrypted (HTTPS).</li>
@@ -133,7 +133,8 @@
     our server links them to:</p>
     <ul>
       <li>a <strong>random install identifier</strong> created by the App the first time it runs;</li>
-      <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID; on iOS, a
+      <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID, so the same key comes
+      back if you reinstall the App on the same phone (a factory reset changes it); on iOS, a
       random key kept in the iPhone's Keychain, which survives uninstalling and reinstalling the App. It lets a free trial be given once per device.</li>
     </ul>
     <p>Both are sent with the App's requests to our server (anonymous usage events carry neither). Neither tells us who you are. The records they point to are described in <a href="#info">section 2</a>, and how to have
@@ -142,7 +143,7 @@
     <h2 id="info">2. Information handled when you use the App</h2>
 
     <h3>Our server</h3>
-    <p>Every request goes over HTTPS to our own endpoint, a Cloudflare Worker at <code>ar.sceneview.dev</code>
+    <p>Every request to our server goes over HTTPS to our own endpoint, a Cloudflare Worker at <code>ar.sceneview.dev</code>
     (older versions use <code>arcamera-api.mcp-tools-lab.workers.dev</code>). Its databases and files live on
     <strong>Cloudflare</strong>'s infrastructure; the databases are provisioned in Cloudflare's
     <strong>Western Europe (WEUR)</strong> region. Nothing we hold is sold, shared with advertisers, or used for
@@ -364,9 +365,9 @@
     purchases themselves are kept as <strong>financial and accounting records</strong> (for tax, audit, refunds and
     chargebacks), against an anonymous identifier we can no longer connect to you. The anonymous prompt and search lines cannot be deleted on request:
     nothing in them points to you, and they are deleted automatically after 90 and 180 days.</p>
-    <p>Uninstalling the App erases what it holds on the device, but not the credit record on our server. Two copies
-    outlive it: on iOS, the device key kept in the Keychain; on Android, the App's settings and identifiers, which the system's backup put in your
-    Google account.</p>
+    <p>Uninstalling the App erases what it holds on the device, but not the credit record on our server. The device key
+    outlives it: on iOS it stays in the Keychain, and on Android the same key is computed again from the system's
+    Android ID. If Android backup is on, the App's settings and identifiers are also kept in your Google account.</p>
     <p><strong>Accounts from older Android versions.</strong> In those versions, open the <strong>Account</strong>
     section, tap <strong>Delete account</strong> and confirm; or email us from the address attached to the account.
     Deletion is immediate: your Google user ID and email address are erased, every session is revoked and the link
@@ -381,8 +382,8 @@
       <li><strong>Search is optional.</strong> Browsing categories sends no search words; typing a search sends them.</li>
       <li><strong>Usage events</strong> have no setting in the App to turn them off; they carry nothing that identifies you.</li>
       <li><strong>Dictation is optional.</strong> Type instead, or refuse the microphone permission.</li>
-      <li><strong>App data is local.</strong> Uninstalling the App removes what it holds on the device, apart from the
-      two copies named above (the iOS Keychain key and the Android backup).</li>
+      <li><strong>App data is local.</strong> Uninstalling the App removes what it holds on the device, apart from what
+      is named above (the device key and, if it is on, the Android backup).</li>
       <li><strong>AR data.</strong> You can limit Google-level data collection through your device's Google settings.</li>
       <li><strong>Any other request.</strong> For access, correction, portability or any privacy question, email us at
       the address below.</li>
