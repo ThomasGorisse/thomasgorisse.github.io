@@ -151,7 +151,7 @@
       </div>
 
       <div class="kpis">
-        <div class="kpi"><small>Bounding box (mm)</small><b id="bbox">120 × 95 × 150</b></div>
+        <div class="kpi"><small>Bounding box (W × D × H, mm)</small><b id="bbox">120 × 95 × 150</b></div>
         <div class="kpi"><small>Mesh volume</small><b id="vol">185 cm³</b></div>
         <div class="kpi"><small>Estimated weight</small><b id="grams">80 g</b></div>
         <div class="kpi"><small>1.75 mm filament length</small><b id="meters">26.8 m</b></div>
@@ -183,7 +183,7 @@
 
   <script>
   (function () {
-    var model = { name: 'Sample desk figurine', dx: 120, dy: 150, dz: 95, volCm3: 185, tris: 4200 };
+    var model = { name: 'Sample desk figurine', dx: 120, dy: 95, dz: 150, volCm3: 185, tris: 4200 };
 
     function signedVol(a, b, c) {
       return (a[0]*(b[1]*c[2]-b[2]*c[1]) + a[1]*(b[2]*c[0]-b[0]*c[2]) + a[2]*(b[0]*c[1]-b[1]*c[0])) / 6;

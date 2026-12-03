@@ -159,7 +159,8 @@ const arcIndex = readFileSync(join(ROOT, 'arcamera', 'index.html'), 'utf8');
 const arcStl = readFileSync(join(ROOT, 'arcamera', 'stl-filament-calculator', 'index.html'), 'utf8');
 assert.ok(arcIndex.includes("makeBoxSample('Desk figurine (sample)', 120, 150, 95"), 'arcamera/index.html Desk figurine must be 120x150x95');
 assert.ok(arcIndex.includes('s.rawVol = 185000'), 'arcamera/index.html Desk figurine volume must be 185 cm3');
-assert.ok(arcStl.includes('dx: 120, dy: 150, dz: 95, volCm3: 185'), 'stl-filament-calculator Desk figurine must be 120x150x95, 185 cm3');
+assert.ok(arcStl.includes('dx: 120, dy: 95, dz: 150, volCm3: 185'), 'stl-filament-calculator Desk figurine must be 120x95x150 (W x D x H), 185 cm3');
+assert.ok(arcStl.includes('Bounding box (W × D × H, mm)</small><b id="bbox">120 × 95 × 150</b>'), 'stl-filament-calculator Bounding box KPI must label W x D x H and match 120 x 95 x 150');
 
 // 10. Rolled 160x200 mattress preset in boot3d.js must match mattress-in-car (112x46x46).
 assert.match(boot3d, /id:\s*'mattress'[^\n]*dimsLabel:\s*'112×46×46 cm'[^\n]*w:\s*112,\s*d:\s*46,\s*h:\s*46/, 'boot3d.js mattress preset must be 112x46x46');
