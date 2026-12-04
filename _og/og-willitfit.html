@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Source of /willitfit/og-willitfit.png (1200x630). Jekyll skips underscore folders.
+     The phone shot is a real Pixel 4a capture of the Android app (wardrobe, 83 x 204 cm door).
+     Render: serve the site root, open /_og/og-willitfit.html at 1200x630, screenshot. -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/assets/design-tokens.css">
+<link rel="stylesheet" href="/assets/eco/fonts.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: var(--page);
+    color: var(--text);
+    font-family: var(--font-web);
+    -webkit-font-smoothing: antialiased;
+    display: grid;
+    grid-template-columns: 1fr 432px;
+    gap: 48px;
+    padding: 0 72px 0 80px;
+    align-items: center;
+  }
+  .name { display: flex; align-items: center; gap: 16px; }
+  .name img { width: 56px; height: 56px; border-radius: 14px; }
+  .name span { font: var(--web-title); color: var(--brand-wif-text); }
+  h1 { font: 600 60px/66px var(--font-web); letter-spacing: -0.01em; margin-top: 40px; max-width: 600px; }
+  p { font: 400 24px/36px var(--font-web); color: var(--text-dim); margin-top: 24px; max-width: 580px; }
+  .url { font: 500 20px/28px var(--font-web); color: var(--text-dim); margin-top: 48px; }
+  .shot {
+    align-self: end;
+    height: 582px;
+    background: var(--surface);
+    border: 1px solid var(--surface-raised);
+    border-bottom: 0;
+    border-radius: 20px 20px 0 0;
+    padding: 12px 12px 0;
+    overflow: hidden;
+  }
+  .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: bottom; border-radius: 12px 12px 0 0; }
+</style>
+</head>
+<body>
+  <main>
+    <div class="name"><img src="/willitfit/icon-192.png" alt=""><span>Will It Fit</span></div>
+    <h1>Will it fit through the door?</h1>
+    <p>Door, hallway, lift, stairs and car boot, in cm or inches. On the web and on Android.</p>
+    <div class="url">thomasgorisse.github.io/willitfit</div>
+  </main>
+  <div class="shot"><img src="/_og/og-willitfit-shot.jpg" alt=""></div>
+</body>
+</html>
