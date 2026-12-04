@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Source of /og-atelier.png (1200x630), the hub's share card. Jekyll skips underscore folders.
+     Same words as the home page hero; the picture is the hero's real poster (rendered from the live 3D scene).
+     Render: serve the site root, open /_og/og-atelier.html at 1200x630, screenshot. -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/assets/design-tokens.css">
+<link rel="stylesheet" href="/assets/eco/fonts.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: var(--page);
+    color: var(--text);
+    font-family: var(--font-web);
+    -webkit-font-smoothing: antialiased;
+    display: grid;
+    grid-template-columns: 1fr 500px;
+    gap: 48px;
+    padding: 0 64px 0 80px;
+    align-items: center;
+  }
+  .who { display: flex; align-items: center; gap: 12px; font: 500 20px/28px var(--font-web); }
+  .who img { width: 40px; height: 40px; border-radius: 50%; }
+  .who span { color: var(--text-dim); font-weight: 400; }
+  h1 { font: 600 58px/62px var(--font-web); letter-spacing: -0.015em; margin-top: 32px; }
+  p { font: 400 22px/32px var(--font-web); color: var(--text-dim); margin-top: 24px; }
+  .url { font: 500 20px/28px var(--font-web); color: var(--text-dim); margin-top: 40px; }
+  .scene {
+    height: 428px;
+    border-radius: 20px;
+    border: 1px solid var(--surface-raised);
+    overflow: hidden;
+    background: #E8E8EA;
+  }
+  .scene img { display: block; width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+  <main>
+    <div class="who"><img src="/assets/avatar.webp" alt="">Thomas Gorisse <span>· Android engineer</span></div>
+    <h1>Android developer building 3D and AR tools.</h1>
+    <p>SceneView, open-source 3D &amp; AR for Android, and the tools around it: 3D AR Viewer, Will It Fit and Shopify 3D.</p>
+    <div class="url">thomasgorisse.github.io</div>
+  </main>
+  <div class="scene"><img src="/assets/hub-2026/atelier-light.webp" alt=""></div>
+</body>
+</html>
