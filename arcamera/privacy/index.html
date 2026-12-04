@@ -99,7 +99,7 @@
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
-      <p class="updated">Last updated: December 3, 2026</p>
+      <p class="updated">Last updated: December 4, 2026</p>
     </div>
 
     <div class="callout accent tldr">
@@ -111,7 +111,7 @@
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
-        <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; Bring to Life videos, <strong>no set end date yet</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
+        <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; Bring to Life videos, <strong>30 days</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>; with a content report, in server logs, not stored or <strong>at most 7 days</strong>.</li>
         <li>Anonymous usage events are always sent. <strong>No ads, no analytics or crash-reporting SDK</strong> in version 3, and <strong>no location permission</strong> (we keep only the country, from the request). Traffic is encrypted (HTTPS).</li>
         <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
@@ -216,10 +216,11 @@
       provider without being stored.
       The image for Bring to Life, and the previous image when you edit a preview, are stored only while that job
       runs, then deleted.</li>
-      <li><strong>Bring to Life videos: kept, with no set end date yet.</strong> The video you make is stored in our
-      private Cloudflare R2 storage and is served only through links that expire after 15 minutes. A record that the
+      <li><strong>Bring to Life videos: 30 days.</strong> The video you make is stored in our private Cloudflare R2
+      storage, served only through links that expire after 15 minutes, and deleted automatically 30 days after it
+      was made. The copy the App saved on your device stays there. A record that the
       job ran for your install (its status, cost and a fingerprint of the request, without the image or the prompt)
-      is also kept with no set end date. To have yours deleted, email us (section 5).</li>
+      is also kept with no set end date. To have yours deleted sooner, email us (section 5).</li>
       <li><strong>An anonymous, cleaned record of prompts, 90 days.</strong> So that we can see what people want to
       create and improve what the App proposes, we keep one line per request. Before it is written, email
       addresses, phone numbers, @handles, web links and any run of more than six digits are replaced by a
@@ -329,7 +330,7 @@
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
-        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance's Seedance, or Kuaishou's Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: no set end date yet, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
+        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance's Seedance, or Kuaishou's Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
         <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
@@ -398,6 +399,7 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>December 4, 2026</strong> — Bring to Life videos are now deleted automatically 30 days after they are made.</li>
       <li><strong>December 3, 2026</strong> — checked against the code of version 3 and of our server, and corrected.
       The summary said photos and prompts go to a single AI service; they go to several, listed in the summary and section 2. Added
       Bring to Life (ByteDance Seedance, or Kling, via Runware) and its stored videos, Icosa Gallery and Poly Haven,
