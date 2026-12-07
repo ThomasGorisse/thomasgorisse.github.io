@@ -19,6 +19,10 @@ if (!existsSync(tokensPath)) {
   const tokens = readFileSync(tokensPath, 'utf8');
   if (!tokens.includes('--page: #EEEBE5')) fail('assets/design-tokens.css', 'expected studio-light default paper #EEEBE5');
   if (!tokens.includes('--brand-armv:')) fail('assets/design-tokens.css', 'missing --brand-armv token');
+  if (tokens.includes(': undefined')) fail('assets/design-tokens.css', 'contains undefined token value');
+  if (!tokens.includes('--shadow-card:') || !tokens.includes('--shadow-stage:') || !tokens.includes('--motion-fast:')) {
+    fail('assets/design-tokens.css', 'missing Design DNA v2 depth/motion tokens');
+  }
 }
 
 // 2. FitPrint archival & removal check
