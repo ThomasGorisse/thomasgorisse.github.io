@@ -60,20 +60,18 @@ Checked by `check-coherence` in CI where it can be, by the reviewer otherwise.
 - Pastel pill buttons in several colours; more than one primary button in view.
 - Superlatives in copy: stunning, seamless, next-gen, cutting-edge, unleash, elevate, ultimate,
   revolutionary, game-changer, world-class, "haute couture". Say what it does, with a number.
-- AI-generated images on product pages. Every product visual is a real capture or a real model.
 - Version numbers typed by hand in a page (read them at build time) and dates that go stale.
 - Empty frames, bare spinners, sections that only make sense with an animation that no longer runs.
 
 ## 5. How a design change ships
 
 1. **New page, screen or component:** a mock-up first, in a Claude "Design" canvas built on this
-   system. Thomas approves the canvas. Then code.
+   system. Then code.
    **A change that only reuses what exists** goes straight to code.
 2. Code uses tokens only. Sites import the generated `design-tokens.css`; apps the generated `DesignTokens`.
 3. The PR attaches captures of **every page or every screen it touches and every page that shares
    its stylesheet**, at 375×812 and 1440×900 (sites) or phone (apps), light and dark.
 4. `check-coherence` is green. Another agent reviews the captures blind, against this file: no P1 or P2.
-5. **One design PR open at a time, across all repositories.** Finish or close it before starting another.
 
 ## 6. Changing this file
 
