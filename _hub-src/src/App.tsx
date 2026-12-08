@@ -76,10 +76,10 @@ const HUB_PRODUCTS: HubProductCard[] = [
     name: 'Shopify 3D',
     meta: 'Shopify theme app',
     description:
-      'Free theme block restoring Android WebXR and iOS Quick Look on product pages, plus photo-to-3D generation.',
+      'Theme app block adding Android WebXR and iOS Quick Look to product pages, plus photo-to-3D generation for merchants.',
     href: 'https://sceneview.dev/shopify/',
     external: true,
-    cta: 'Open Shopify 3D',
+    cta: 'Explore Shopify 3D',
     icon: asset('icons/shopify3d.svg'),
   },
 ];
@@ -299,6 +299,56 @@ export function App() {
               </li>
             ))}
           </ol>
+        </section>
+
+        <section id="studio" aria-labelledby="studio-title" className="hub-section">
+          <div className="hub-section-head">
+            <h2 id="studio-title">Studio rendering &amp; Shopify 3D</h2>
+            <p>
+              Physically based product scenes rendered with the same glTF and Filament pipeline used in SceneView and
+              merchant storefronts.
+            </p>
+          </div>
+          <div className="hub-studio-grid">
+            <figure className="hub-studio-visual">
+              <img
+                src={
+                  theme === 'dark'
+                    ? '/assets/hub-2026-media/hub-studio-dark.webp'
+                    : '/assets/hub-2026-media/hub-studio-light.webp'
+                }
+                alt="Ceramic bowl, anodized aluminum cylinder, and oak studio block lit in physically based 3D"
+                width={1600}
+                height={900}
+                loading="lazy"
+              />
+              <figcaption>PBR material study rendered in light studio paper and dark studio modes.</figcaption>
+            </figure>
+            <div className="hub-merchant-card">
+              <div>
+                <span className="hub-merchant-eyebrow">For Shopify store owners</span>
+                <h3>Add interactive 3D and AR to product pages</h3>
+                <p>
+                  Drop the SceneView theme block into any Shopify storefront to restore native Android WebXR and iOS
+                  Quick Look without custom code, or generate clean glTF models from product photos.
+                </p>
+              </div>
+              <div className="hub-merchant-actions">
+                <a
+                  href="https://sceneview.dev/shopify/"
+                  target="_blank"
+                  rel="noopener"
+                  className="hub-btn-primary"
+                >
+                  <span>Open Shopify 3D</span>
+                  <ArrowUpRight className="hub-icon-sm" />
+                </a>
+                <a href="mailto:hello@sceneview.dev" className="hub-btn-secondary">
+                  Contact for a store setup
+                </a>
+              </div>
+            </div>
+          </div>
         </section>
 
         <section aria-labelledby="tools-title" className="hub-section">
