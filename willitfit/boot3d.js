@@ -1,6 +1,6 @@
 /* ============================================================================
  * Will It Fit — Live Interactive 3D Car Boot & Doorway Simulator
- * Pure HTML5 Canvas 3D engine · 60fps · Zero external dependencies
+ * HTML5 Canvas 3D engine
  * ============================================================================ */
 (function () {
   'use strict';
@@ -144,6 +144,7 @@
 
   // Simulator state
   var state = {
+    uprightOnly: false,
     mode: 'boot',          // 'boot' | 'door'
     unit: /en-US/i.test(navigator.language || '') ? 'in' : 'cm',
     carId: 'modely',
@@ -151,17 +152,17 @@
     door: { w: 80, h: 200 },
     seatsDown: true,
     itemId: 'tv65',
-    itemName: 'Sony 65" TV Box',
+    itemName: '65" TV Box (example)',
     itemKind: 'box',
     obj: { w: 158, d: 19, h: 96 },
     tailgateOpen: true,
     loadedIn: true,
-    manualCarryIdx: null,  // null = auto optimal
+    manualCarryId: null,  // null = auto optimal
     utmMedium: 'cta',
     verdict: null
   };
 
-  // Animated values for butter-smooth 60fps transitions
+  // Animated values for camera and object transitions
   var anim = {
     yaw: -0.62,
     targetYaw: -0.62,
@@ -286,11 +287,15 @@
     };
   }
 
+  function bootOrientations(o, car, seatsDown) {
+    return CARRIES.map(function (carry, i) { return evalBootOrientation(o, car, seatsDown, carry, i); })
+      .filter(function (result) { return !state.uprightOnly || result.carry.upright; });
+  }
+
   function evaluateBoot(o, car, seatsDown) {
-    var all = CARRIES.map(function (c, i) { return evalBootOrientation(o, car, seatsDown, c, i); });
-    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
-      return finalizeBootVerdict(all[state.manualCarryIdx], o, car, seatsDown);
-    }
+    var all = bootOrientations(o, car, seatsDown);
+    var manual = all.find(function (result) { return result.carry.id === state.manualCarryId; });
+    if (manual) return finalizeBootVerdict(manual, o, car, seatsDown);
     var straightOk = all.filter(function (x) { return x.fitsStraight; });
     if (straightOk.length) {
       straightOk.sort(function (a, b) {
@@ -317,7 +322,7 @@
     var canFixByFolding = false;
     var seatsDownMargin = 0;
     if (!best.fits && !seatsDown) {
-      var altAll = CARRIES.map(function (c, i) { return evalBootOrientation(o, car, true, c, i); });
+      var altAll = bootOrientations(o, car, true);
       var altOk = altAll.filter(function (x) { return x.fits; });
       if (altOk.length) {
         altOk.sort(function (a, b) { return b.margin - a.margin; });
@@ -335,7 +340,7 @@
     if (status === 'ok') {
       title = 'Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
       detail = 'Best orientation: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' ref. boot)';
-      tip = 'Reference trim figures; trims & years vary — measure your tailgate opening or scan in Android AR.';
+      tip = 'Measure your own tailgate opening. Boot dimensions vary with the trim and model year.';
     } else if (status === 'tight') {
       if (best.diagonal) {
         title = 'Tight diagonal estimate (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
@@ -355,7 +360,7 @@
       } else {
         title = 'Too tall by ' + over + ' — misses reference ' + (best.gOH < best.gH ? 'tailgate frame' : 'boot ceiling');
       }
-      detail = 'Closest orientation: ' + best.carry.label + ' · red zone shows exact collision protrusion';
+      detail = 'Closest orientation: ' + best.carry.label + ' · red zone indicates the estimated overlap';
       tip = canFixByFolding
         ? 'Folding rear seats may clear it (~' + fmtUnit(seatsDownMargin) + ' margin on reference trim).'
         : 'Try another trim measurement, remove packaging safely, or use a compact van.';
@@ -396,10 +401,8 @@
       };
     });
 
-    var best;
-    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
-      best = all[state.manualCarryIdx];
-    } else {
+    var best = all.find(function (result) { return result.carry.id === state.manualCarryId; });
+    if (!best) {
       var ok = all.filter(function (x) { return x.fits; });
       if (ok.length) {
         ok.sort(function (a, b) {
@@ -416,7 +419,7 @@
     if (status === 'ok') {
       best.title = 'Clears doorway — ' + fmtUnit(best.margin) + ' to spare';
       best.detail = 'Carry ' + best.carry.label + ' (' + fmtShort(best.across) + ' wide × ' + fmtShort(best.up) + ' tall)';
-      best.tip = 'Remember to account for door handle projection (~6 cm) when carrying through.';
+      best.tip = 'Measure the clear opening with handles and hinges in place.';
     } else if (status === 'tight') {
       best.title = 'Tight doorway clearance — ' + fmtUnit(best.margin) + ' to spare';
       best.detail = 'Carry ' + best.carry.label + ' · tightest side: ' + best.limitLabel;
@@ -425,7 +428,7 @@
       var over = fmtUnit(best.margin);
       best.title = 'Too ' + (best.limitKey === 'width' ? 'wide' : 'tall') + ' by ' + over + ' for this doorway';
       best.detail = 'Closest orientation: ' + best.carry.label + ' · red zone highlights frame collision';
-      best.tip = 'Tip: removing sofa legs or feet often saves 10–15 cm and lets you hook it around the frame.';
+      best.tip = 'If the legs come off, measure the frame again without them.';
     }
     best.status = status;
     best.canFixByFolding = false;
@@ -1212,7 +1215,7 @@
   }
 
   // =========================================================================
-  // Animation Loop (60fps smooth spring lerp)
+  // Animation loop
   // =========================================================================
   var framePending = false;
   var sceneVisible = false;
@@ -1569,7 +1572,7 @@
     if (playBtn) {
       var q = 'o=' + [state.obj.w, state.obj.d, state.obj.h].map(Math.round).join('x') +
         (state.mode === 'boot'
-          ? '&boot=' + [car.ow, car.oh, state.seatsDown ? car.lDown : car.lUp, car.w, car.h].join('x')
+          ? '&boot=' + [car.ow, car.oh, state.seatsDown ? car.lDown : car.lUp, car.w, car.h].join('x') + (!state.seatsDown && car.lDown > car.lUp ? '&bootDown=' + car.lDown : '')
           : '&door=' + [state.door.w, state.door.h].join('x')) +
         (state.unit === 'in' ? '&u=in' : '');
       var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
@@ -1707,7 +1710,7 @@
       });
       sel.addEventListener('change', function () {
         state.carId = sel.value;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         // Brief celebratory tailgate animation bounce
         anim.tailgate = Math.min(anim.tailgate, 0.55);
         state.tailgateOpen = true;
@@ -1731,7 +1734,7 @@
         b.onclick = function () {
           state.carId = car.id;
           if (sel) sel.value = car.id;
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           state.tailgateOpen = true;
           updateUI();
           syncQuickCars();
@@ -1762,7 +1765,7 @@
         b.onclick = function () {
           state.doorId = d.id;
           state.door = { w: d.w, h: d.h };
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           document.querySelectorAll('[data-door-preset]').forEach(function (el) {
             el.setAttribute('aria-pressed', String(el.dataset.doorPreset === d.id));
           });
@@ -1792,9 +1795,10 @@
           sharedItem = null;
           state.itemId = it.id;
           state.itemName = it.name;
+          state.uprightOnly = false;
           state.itemKind = it.kind;
           state.obj = { w: it.w, d: it.d, h: it.h };
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           state.loadedIn = true;
           updateUI();
         };
@@ -1811,7 +1815,7 @@
         state.obj[pair[0]] = Number(sl.value);
         state.itemId = null;
         state.itemName = 'Custom Item';
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         updateUI();
       });
     });
@@ -1823,7 +1827,7 @@
       sl.addEventListener('input', function () {
         state.door[pair[0]] = Number(sl.value);
         state.doorId = null;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         document.querySelectorAll('[data-door-preset]').forEach(function (el) {
           el.setAttribute('aria-pressed', 'false');
         });
@@ -1835,7 +1839,7 @@
     document.querySelectorAll('[data-sim-mode]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         state.mode = btn.dataset.simMode;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         state.tailgateOpen = true;
         state.loadedIn = true;
         anim.targetYaw = state.mode === 'boot' ? -0.62 : 0.42;
@@ -1849,12 +1853,12 @@
     var btnDown = document.getElementById('sim-seats-down');
     if (btnUp) btnUp.addEventListener('click', function () {
       state.seatsDown = false;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
     if (btnDown) btnDown.addEventListener('click', function () {
       state.seatsDown = true;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
 
@@ -1862,7 +1866,7 @@
     var foldFix = document.getElementById('sim-fold-fix');
     if (foldFix) foldFix.addEventListener('click', function () {
       state.seatsDown = true;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
 
@@ -1894,11 +1898,11 @@
     });
     var rotBtn = document.getElementById('sim-rotate-box');
     if (rotBtn) rotBtn.addEventListener('click', function () {
-      if (state.manualCarryIdx === null) {
-        state.manualCarryIdx = (state.verdict.ord + 1) % CARRIES.length;
-      } else {
-        state.manualCarryIdx = (state.manualCarryIdx + 1) % CARRIES.length;
-      }
+      var start = state.verdict.ord;
+      do {
+        start = (start + 1) % CARRIES.length;
+      } while (state.mode === 'boot' && state.uprightOnly && !CARRIES[start].upright);
+      state.manualCarryId = CARRIES[start].id;
       updateUI();
     });
 
@@ -1945,9 +1949,10 @@
               sharedItem = null;
               state.itemId = it.id;
               state.itemName = it.name;
+              state.uprightOnly = false;
               state.itemKind = it.kind;
               state.obj = { w: it.w, d: it.d, h: it.h };
-              state.manualCarryIdx = null;
+              state.manualCarryId = null;
               state.loadedIn = true;
               updateUI();
             };
@@ -2078,13 +2083,13 @@
           '</div>' +
           '<div class="sim-cta-row">' +
             '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>' +
-            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure your exact boot in iPhone AR (free)">Measure your exact boot in Android AR (free)</a>' +
+            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure your boot in iPhone AR (free)">Measure your boot in Android AR (free)</a>' +
           '</div>' +
-          '<p class="sim-store-alt" id="sim-ios-alt" hidden><a id="sim-ios-cta" href="' + APP_STORE + '">Measure your exact boot in iPhone AR (free)</a></p>' +
+          '<p class="sim-store-alt" id="sim-ios-alt" hidden><a id="sim-ios-cta" href="' + APP_STORE + '">Measure your boot in iPhone AR (free)</a></p>' +
         '</div>' +
         '<div class="sim-controls-col">' +
           '<div class="sim-group" id="sim-boot-controls">' +
-            '<p class="sim-label"><span>1. Vehicle (20 Popular Cars)</span><span>Rear Seats</span></p>' +
+            '<p class="sim-label"><span>1. Vehicle</span><span>Rear Seats</span></p>' +
             '<select id="sim-car-select" class="sim-select" aria-label="Choose car model"></select>' +
             '<div class="sim-pills" id="sim-car-quick" aria-label="Quick car presets"></div>' +
             '<div class="sim-seat-toggle" role="group" aria-label="Rear seat position">' +
@@ -2209,25 +2214,28 @@
         if (isFinite(opts.h) && opts.h > 0) state.obj.h = opts.h;
         if (opts.name) state.itemName = opts.name;
         state.itemId = opts.id || null;
-        state.manualCarryIdx = null;
+        state.itemKind = findItemPreset(opts.id)?.kind || 'box';
+        state.uprightOnly = opts.uprightOnly === true;
+        state.manualCarryId = null;
         state.loadedIn = true;
         updateUI();
       },
       setCar: function (carId) {
         if (!carId || !CARS.some(function (c) { return c.id === carId; })) return;
+        state.mode = 'boot';
         state.carId = carId;
         var sel = document.getElementById('sim-car-select');
         if (sel) sel.value = carId;
         document.querySelectorAll('[data-quick-car]').forEach(function (b) {
           b.setAttribute('aria-pressed', String(b.dataset.quickCar === carId));
         });
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         state.tailgateOpen = true;
         updateUI();
       },
       setSeatsDown: function (down) {
         state.seatsDown = !!down;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         updateUI();
       }
     };

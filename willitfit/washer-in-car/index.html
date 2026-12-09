@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Will a Washing Machine or Dryer Fit in My Car? — Instant Fit Table &amp; 3D Calculator</title>
-  <meta name="description" content="Moving a washer or dryer? Check instantly whether a 60×60×85 cm EU washer, 45 cm slim washer, heat-pump dryer, or US large washer fits in 10 popular cars — upright or on its back with transit bolts.">
+  <meta name="description" content="Compare front-load washers, top-loaders and a heat-pump dryer with the boot openings and cargo space of 10 cars.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/washer-in-car/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Will It Fit">
   <meta property="og:title" content="Will a washing machine or dryer fit in my car?">
-  <meta property="og:description" content="Moving a washer or dryer? Check instantly whether a 60×60×85 cm EU washer, 45 cm slim washer, heat-pump dryer, or US large washer fits in 10 popular cars — upright or on its back with transit bolts.">
+  <meta property="og:description" content="Compare front-load washers, top-loaders and a heat-pump dryer with the boot openings and cargo space of 10 cars.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/washer-in-car/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta property="og:image:alt" content="Will It Fit showing a wardrobe and a doorway">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="theme-color" content="#EEEBE5">
@@ -30,13 +31,9 @@
   "name": "Will a washing machine or dryer fit in my car?",
   "url": "https://thomasgorisse.github.io/willitfit/washer-in-car/",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Web, Android, iOS",
-  "description": "Moving a washer or dryer? Check instantly whether a 60×60×85 cm EU washer, 45 cm slim washer, heat-pump dryer, or US large washer fits in 10 popular cars — upright or on its back with transit bolts.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
+  "operatingSystem": "Web",
+  "description": "Compare front-load washers, top-loaders and a heat-pump dryer with the boot openings and cargo space of 10 cars.",
+  "isAccessibleForFree": true
 }
   </script>
   <script type="application/ld+json">
@@ -69,7 +66,7 @@
       "name": "Will a standard 60 × 60 × 85 cm washing machine fit in a hatchback or SUV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An 85 cm tall washing machine is too tall to stand upright in most hatchbacks and SUVs (for example 69 cm opening in a 2021 Tesla Model Y or 77.5 cm in a 2020 VW Golf). With rear seats folded, laying a 60 × 60 × 85 cm washer flat on its back or side fits in almost all hatchbacks and SUVs (+9 cm margin in a Model Y, +17.5 cm in a Golf) once transit bolts are installed and water is drained."
+        "text": "An 85 cm tall machine exceeds the 69 cm opening of the reference Model Y and the 77.5 cm opening of the Golf when upright. Select the orientation permitted by the washer manual before comparing cars."
       }
     },
     {
@@ -77,7 +74,7 @@
       "name": "Do I really need transit bolts to move a washing machine in my car?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Front-load washing machines suspend a heavy drum and concrete counterweights on springs. Moving one without shipping transit bolts — especially lying down — can bend the suspension or crack the outer tub over a single bump."
+        "text": "Check the transport instructions for your model. If the manufacturer specifies transit bolts, use its instructions for fitting and removing them."
       }
     },
     {
@@ -85,7 +82,7 @@
       "name": "Can a heat-pump tumble dryer be transported lying flat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If a heat-pump dryer must travel flat, empty the condensate tank and drain any residual water first, then leave it standing upright for 2 to 4 hours after unloading so compressor oil settles before switching it on."
+        "text": "Check the moving instructions for your dryer, including how to empty it and when it can be switched on again."
       }
     }
   ]
@@ -121,7 +118,7 @@
     <main id="main">
     <p class="eyebrow">Appliance boot fit checker</p>
     <h1>Will a washing machine or dryer fit in my car?</h1>
-    <p class="sub">Pick your washer or dryer size and transport orientation below for an instant cargo verdict across 10 popular cars with rear seats folded. Moving it into your laundry room too? Check the <a href="/willitfit/will-a-washing-machine-fit-through-the-door/">washing-machine-through-doorway checker</a>.</p>
+    <p class="sub">Measure the packed appliance and check its required transport position. The tailgate opening can be lower than the roof of the boot. Moving it into your laundry room too? Check the <a href="/willitfit/will-a-washing-machine-fit-through-the-door/">washing-machine-through-doorway checker</a>.</p>
 
     <section id="boot3d-mount" class="sim-shell" data-default-preset="washer" data-default-name="Standard EU Washer (60×60×85)" data-default-w="60" data-default-d="60" data-default-h="85" data-default-car="modely" data-default-seats="down" data-utm-medium="washer_in_car_sim3d" aria-label="Interactive 3D Car Boot Simulator"></section>
 
@@ -132,7 +129,7 @@
         <div>
           <strong style="font-size:.88rem;margin-right:8px">2. Transport orientation:</strong>
           <div class="seg" role="group" aria-label="2. Transport orientation:">
-            <button type="button" data-mode-opt="upright" aria-pressed="false">Upright (safest)</button><button type="button" data-mode-opt="flat" aria-pressed="true">On Its Back / Side (transit bolts required)</button>
+            <button type="button" data-mode-opt="upright" aria-pressed="false">Upright only</button><button type="button" data-mode-opt="flat" aria-pressed="true">Allow all orientations</button>
           </div>
         </div>
         <div class="seg" role="group" aria-label="Units">
@@ -140,7 +137,7 @@
           <button type="button" data-unit-opt="in" aria-pressed="false">in</button>
         </div>
       </div>
-      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">Standard EU Washer (60×60×85): 60 × 60 × 85 cm — Add 4–6 cm for door protrusion, hoses, or carton</div>
+      <div data-dim-readout style="font-size:.9rem;color:var(--muted);margin-bottom:14px">Standard EU Washer (60×60×85): 60 × 60 × 85 cm — Measure including the door, hoses and packaging</div>
       <div class="table-wrap">
         <table>
           <thead><tr><th data-car-col>Car (rear seats folded)</th><th>Cargo bay (L × W × H)</th><th>Est. verdict</th><th>3D</th></tr></thead>
@@ -158,10 +155,10 @@
           </tbody>
         </table>
       </div>
-      <p class="spec-source" style="margin:12px 0 0">Reference vehicle dimensions from <a href="https://www.ridc.org.uk/" rel="noopener">RiDC</a>, aligned with the Will It Fit app catalog; trims and years vary — measure your boot before pickup. These are estimates from published measurements of a box-shaped boot: the top of the tailgate, seat backs and trim can be narrower, so measure your own car before you buy.</p>
-      <div class="notice"><strong>Mandatory transit-bolt &amp; drain warning:</strong> Always install the rear <strong>transit (shipping) bolts</strong> before moving a front-load washing machine — without them, the suspended drum and counterweight can damage the tub even on a short drive. Drain all remaining water from the pump filter before laying it flat (never on the glass door). For heat-pump dryers laid flat, wait 2–4 hours upright before powering on.</div>
+      <p class="spec-source" style="margin:12px 0 0">Boot measurements: <a href="https://ridc.org.uk/features-reviews/out-and-about/car-search" rel="noopener">RiDC</a>. The table uses the opening height as an estimate of interior clearance. Check your model year and trim. The estimate assumes a box-shaped boot, so check for narrower spots at the top of the tailgate, along the seat backs and around the trim.</p>
+      <div class="notice">Follow the moving instructions for your appliance, including draining and fitting any required transit bolts.</div>
       <div class="ctas">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dwasher_in_car%26utm_campaign%3Dparking_lot" data-ios="Measure my exact boot in iPhone AR (free)">Measure my exact boot in Android AR (free)</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dwasher_in_car%26utm_campaign%3Dparking_lot" data-ios="Measure my boot in iPhone AR (free)">Measure my boot in Android AR (free)</a>
         <a class="btn btn--sec" href="/willitfit/?space=boot&amp;preset=washer">Open full custom calculator</a>
       </div>
     </section>
@@ -169,11 +166,11 @@
     <section class="faq-section" aria-labelledby="faq-title">
       <h2 id="faq-title">Washing machine loading questions</h2>
       <h3>Will a standard 60 × 60 × 85 cm washing machine fit in a hatchback or SUV?</h3>
-      <p>An 85 cm tall washing machine is too tall to stand upright in most hatchbacks and SUVs (for example 69 cm opening in a 2021 Tesla Model Y or 77.5 cm in a 2020 VW Golf). With rear seats folded, laying a 60 × 60 × 85 cm washer flat on its back or side fits in almost all hatchbacks and SUVs (+9 cm margin in a Model Y, +17.5 cm in a Golf) once transit bolts are installed and water is drained.</p>
+      <p>An 85 cm tall machine exceeds the 69 cm opening of the reference Model Y and the 77.5 cm opening of the Golf when upright. Select the orientation permitted by the washer manual before comparing cars.</p>
       <h3>Do I really need transit bolts to move a washing machine in my car?</h3>
-      <p>Yes. Front-load washing machines suspend a heavy drum and concrete counterweights on springs. Moving one without shipping transit bolts — especially lying down — can bend the suspension or crack the outer tub over a single bump.</p>
+      <p>Check the transport instructions for your model. If the manufacturer specifies transit bolts, use its instructions for fitting and removing them.</p>
       <h3>Can a heat-pump tumble dryer be transported lying flat?</h3>
-      <p>If a heat-pump dryer must travel flat, empty the condensate tank and drain any residual water first, then leave it standing upright for 2 to 4 hours after unloading so compressor oil settles before switching it on.</p>
+      <p>Check the moving instructions for your dryer, including how to empty it and when it can be switched on again.</p>
     </section>
 
     <section class="related-section" aria-labelledby="related-title">
@@ -201,7 +198,7 @@
       </nav>
     </footer>
   </div>
-  <script>window.WillItFitMatrixConfig = {"defaultMode":"flat","variants":[{"id":"eu60","label":"Standard EU Washer (60×60×85)","w":60,"d":60,"h":85,"preset":"washer","note":"Add 4–6 cm for door protrusion, hoses, or carton"},{"id":"slim45","label":"Slim 45 cm Front-Loader","w":60,"d":45,"h":85,"preset":"washer","note":"Shallow 45 cm front-loader (transit bolts required)"},{"id":"dryer","label":"Heat-Pump Dryer (60×65×85)","w":60,"d":65,"h":85,"preset":"dryer","note":"Drain condensate tank; wait 2–4 h upright after tilting"},{"id":"topload40","label":"Top-Loader (40 cm wide)","w":40,"d":60,"h":90,"preset":"washer","note":"Narrow 40 cm EU top-loading washer"},{"id":"uslarge","label":"US Large Washer (69×76×99)","w":69,"d":76,"h":99,"preset":"washer","note":"Standard 27-inch North American washer"}]};</script>
+  <script>window.WillItFitMatrixConfig = {"defaultMode":"flat","variants":[{"id":"eu60","label":"Standard EU Washer (60×60×85)","w":60,"d":60,"h":85,"preset":"washer","note":"Measure including the door, hoses and packaging"},{"id":"slim45","label":"Slim 45 cm Front-Loader","w":60,"d":45,"h":85,"preset":"washer","note":"Example shallow front-loader"},{"id":"dryer","label":"Heat-Pump Dryer (60×65×85)","w":60,"d":65,"h":85,"preset":"dryer","note":"Follow the moving instructions for this dryer"},{"id":"topload40","label":"Top-Loader (40 cm wide)","w":40,"d":60,"h":90,"preset":"washer","note":"Narrow 40 cm EU top-loading washer"},{"id":"uslarge","label":"US Large Washer (69×76×99)","w":69,"d":76,"h":99,"preset":"washer","note":"Standard 27-inch North American washer"}]};</script>
   <script src="/willitfit/shared-item.js" defer></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script src="/willitfit/fit-matrix.js" defer></script>

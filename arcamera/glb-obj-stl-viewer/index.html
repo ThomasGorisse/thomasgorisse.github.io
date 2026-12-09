@@ -4,23 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6790808866">
-  <title>Free Local GLB, STL &amp; OBJ Polycount, Size &amp; Mobile AR Readiness Checker — Zero Upload</title>
-  <meta name="description" content="Drop any .glb, .stl (binary or ASCII), or .obj 3D model locally in your browser — zero file upload — to inspect exact bounding box dimensions (mm, cm, in), triangle count, file size in MB, rotating 3D wireframe, and instant Android &amp; iOS mobile AR readiness verdict.">
+  <title>GLB, STL &amp; OBJ file inspector | 3D AR Viewer</title>
+  <meta name="description" content="Inspect a GLB, STL or OBJ file in your browser. Read its dimensions, triangle count and file size, and rotate a wireframe preview.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Free Local GLB, STL &amp; OBJ Polycount, Size &amp; Mobile AR Readiness Checker">
-  <meta property="og:description" content="100% client-side 3D mesh inspector for GLB, STL, and OBJ files: exact dimensions, triangle count, MB footprint, rotating wireframe, and mobile AR frame-rate readiness check.">
+  <meta property="og:title" content="GLB, STL &amp; OBJ file inspector">
+  <meta property="og:description" content="Inspect a GLB, STL or OBJ file in your browser. Read its dimensions, triangle count and file size, and rotate a wireframe preview.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Local GLB, STL & OBJ Polycount, Size & Mobile AR Readiness Checker",
+    "name": "GLB, STL & OBJ file inspector",
     "url": "https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/",
     "applicationCategory": "DesignApplication",
     "operatingSystem": "Web, Android, iOS",
     "isAccessibleForFree": true,
-    "description": "100% client-side GLB, STL, and OBJ 3D model inspector that measures exact dimensions in mm, cm, and inches, counts triangles, checks file size in MB, renders an interactive rotating wireframe, and evaluates Android & iOS mobile AR performance readiness without uploading files.",
+    "description": "Inspect a GLB, STL or OBJ file in your browser. Read its dimensions, triangle count and file size, and rotate a wireframe preview.",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
   </script>
@@ -31,10 +31,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How many triangles can a 3D model have for smooth 60 fps mobile AR on Android and iOS?",
+        "name": "Can the file size predict the frame rate in AR?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Keeping a GLB, STL, or OBJ mesh under 50,000 triangles and under 15 MB generally delivers smooth 60 fps AR tracking and rendering on modern Android and iOS phones. Models between 50,000 and 150,000 triangles still run on flagship devices but benefit from decimation for older phones. Above 150,000 triangles or 30 MB, decimate the mesh and compress textures before loading on mobile."
+          "text": "Frame rate also depends on the device, textures, materials and scene. Test the model on the phone you intend to use."
         }
       },
       {
@@ -125,9 +125,13 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
-  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta property="og:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta property="og:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta name="twitter:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
   <meta name="theme-color" content="#EEEBE5">
@@ -161,20 +165,20 @@
     <div class="eco-context"><span class="badge">Runs locally in your browser</span></div>
 
     <h1>Inspect a 3D model in your browser</h1>
-    <p class="sub">Drop a <code>.glb</code>, <code>.stl</code>, or <code>.obj</code> file to check its dimensions, triangle count, file size, and mobile AR readiness — completely locally in your browser.</p>
+    <p class="sub">Drop a <code>.glb</code>, <code>.stl</code>, or <code>.obj</code> file to check its dimensions, triangle count and file size — completely locally in your browser.</p>
 
     <div class="grid">
       <section class="panel">
         <label class="drop" id="drop">
-          <input type="file" id="file" accept=".glb,.stl,.obj" hidden>
+          <input type="file" id="file" accept=".glb,.stl,.obj" class="eco-file-input">
           <strong style="display:block;font-size:1.02rem;margin-bottom:4px">Drop a .GLB, .STL, or .OBJ file here (or tap to pick)</strong>
           <span style="font-size:.85rem;color:var(--muted)" id="drop-note">Parsed locally in memory · files never leave your device</span>
         </label>
 
         <div class="samples" role="group" aria-label="Sample 3D models">
-          <button class="chip" type="button" data-sample="chair" aria-pressed="true">Lounge chair (GLB · 18.4k)</button>
-          <button class="chip" type="button" data-sample="bust" aria-pressed="false">Sculpted bust (STL · 92.5k)</button>
-          <button class="chip" type="button" data-sample="scan" aria-pressed="false">3D scan (OBJ · 284k)</button>
+          <button class="chip" type="button" data-sample="sheen-chair" aria-pressed="false">Sheen chair</button>
+          <button class="chip" type="button" data-sample="small-desk" aria-pressed="false">Desk</button>
+          <button class="chip" type="button" data-sample="potted-succulent" aria-pressed="false">Potted succulent</button>
         </div>
 
         <div class="canvas-wrap">
@@ -191,7 +195,7 @@
 
       <section class="panel" aria-live="polite">
         <div class="unit-row">
-          <strong id="model-name" style="word-break:break-word">Lounge chair (sample.glb)</strong>
+          <strong id="model-name" style="word-break:break-word">Choose a sample or a file</strong>
           <div class="seg" role="group" aria-label="Source file units">
             <button type="button" data-u="mm" aria-pressed="false">mm</button>
             <button type="button" data-u="cm" aria-pressed="false">cm</button>
@@ -201,25 +205,22 @@
         </div>
 
         <div class="verdict-box verdict-box--ok" id="verdict-box">
-          <strong id="verdict-title">Within mobile AR guidelines</strong>
-          <span id="verdict-tip">Under 50,000 triangles and 15 MB — within the usual size range for mobile AR apps.</span>
+          <strong id="verdict-title">Local file inspection</strong>
+          <span id="verdict-tip">Size and triangle count describe the file. Test rendering on your target device.</span>
         </div>
 
         <div class="kpis">
-          <div class="kpi"><small>Triangle / Polygon count</small><b id="kpi-tris">18,400 tris</b><span class="sub-val" id="kpi-tris-note">Target: &lt; 50,000</span></div>
-          <div class="kpi"><small>File size</small><b id="kpi-mb">2.40 MB</b><span class="sub-val" id="kpi-mb-note">Target: &lt; 15 MB</span></div>
+          <div class="kpi"><small>Triangle / Polygon count</small><b id="kpi-tris">—</b><span class="sub-val" id="kpi-tris-note"></span></div>
+          <div class="kpi"><small>File size</small><b id="kpi-mb">—</b><span class="sub-val" id="kpi-mb-note"></span></div>
         </div>
 
         <div class="dims">
-          <div class="kpi"><small>Width (X)</small><b id="dim-x">0.74 m</b><span class="sub-val" id="dim-x-alt">740 mm · 29.1 in</span></div>
-          <div class="kpi"><small>Height (Y)</small><b id="dim-y">0.82 m</b><span class="sub-val" id="dim-y-alt">820 mm · 32.3 in</span></div>
-          <div class="kpi"><small>Depth (Z)</small><b id="dim-z">0.68 m</b><span class="sub-val" id="dim-z-alt">680 mm · 26.8 in</span></div>
+          <div class="kpi"><small>Width (X)</small><b id="dim-x">—</b><span class="sub-val" id="dim-x-alt"></span></div>
+          <div class="kpi"><small>Height (Y)</small><b id="dim-y">—</b><span class="sub-val" id="dim-y-alt"></span></div>
+          <div class="kpi"><small>Depth (Z)</small><b id="dim-z">—</b><span class="sub-val" id="dim-z-alt"></span></div>
         </div>
 
-        <div class="meta-tags" id="meta-tags">
-          <span class="pill">Format: GLB</span>
-          <span class="pill">Units: meters (m)</span>
-        </div>
+        <div class="meta-tags" id="meta-tags"></div>
 
         <div class="ctas">
           <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dar_readiness%26utm_campaign%3D3d_makers">Open 1:1 in 3D AR Viewer (Android)</a>
@@ -230,28 +231,10 @@
     </div>
 
     <div class="panel">
-      <h2>Recommended limits for mobile AR</h2>
-      <div class="thresholds">
-        <div class="tcard tcard--ok">
-          <b>Under 50,000 tris &amp; under 15 MB</b>
-          <p>Compact mesh size suited to most Android and iOS phones without heavy memory use.</p>
-        </div>
-        <div class="tcard tcard--warn">
-          <b>50,000–150,000 tris (or 15–30 MB)</b>
-          <p>Works on recent phones, though reducing triangle count or resizing 4K textures to 2K helps older devices.</p>
-        </div>
-        <div class="tcard tcard--bad">
-          <b>Over 150,000 tris (or over 30 MB)</b>
-          <p>Heavy for mobile AR. Simplify the mesh with a Decimate modifier, bake normal maps, or compress textures before importing.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="panel">
       <h2>Frequently asked questions</h2>
       <details open>
-        <summary>How many triangles should a 3D model have for mobile AR?</summary>
-        <p>Keeping a model <strong>under 50,000 triangles</strong> and <strong>under 15 MB</strong> keeps file loads quick and memory use low on Android and iOS phones. For high-detail scans above 150,000 triangles, apply a Decimate modifier in Blender (ratio around 0.15–0.30) before opening it on a phone.</p>
+        <summary>Can the file size predict the frame rate in AR?</summary>
+        <p>Frame rate also depends on the device, textures, materials and scene. Test the model on the phone you intend to use.</p>
       </details>
       <details>
         <summary>Why does my STL or OBJ show huge or tiny measurements?</summary>
@@ -259,7 +242,7 @@
       </details>
       <details>
         <summary>How can I test my 3D file in real augmented reality?</summary>
-        <p>Once your mesh passes the check, open it in <strong>3D AR Viewer</strong> on Android or iOS to place it on your floor or desk at 1:1 scale. Need to rescale a miniature first? Try the <a href="/arcamera/3d-model-scale-converter/">3D model scale converter</a>.</p>
+        <p>Open the same file in <strong>3D AR Viewer</strong> on Android or iOS to place it on your floor or desk at 1:1 scale. Need to rescale a miniature first? Try the <a href="/arcamera/3d-model-scale-converter/">3D model scale converter</a>.</p>
       </details>
     </div>
 
@@ -278,343 +261,14 @@
     </footer>
   </div>
 
+  <script src="/arcamera/inspect-stl.js"></script>
+  <script src="/arcamera/inspect-obj.js"></script>
+  <script src="/arcamera/inspect-glb.js"></script>
   <script>
   (function () {
     var fileUnit = 'm';
     var current = null;
     var yaw = 0.62, pitch = 0.32, dragging = false, autoSpin = true, lx = 0, ly = 0;
-
-    function boundsOf(edges) {
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      for (var i = 0; i < edges.length; i++) {
-        for (var j = 0; j < 2; j++) {
-          var p = edges[i][j];
-          if (p[0] < min[0]) min[0] = p[0]; if (p[0] > max[0]) max[0] = p[0];
-          if (p[1] < min[1]) min[1] = p[1]; if (p[1] > max[1]) max[1] = p[1];
-          if (p[2] < min[2]) min[2] = p[2]; if (p[2] > max[2]) max[2] = p[2];
-        }
-      }
-      if (!isFinite(min[0])) return { min: [-0.5, 0, -0.5], max: [0.5, 1, 0.5] };
-      return { min: min, max: max };
-    }
-
-    function addBoxEdges(edges, cx, cy, cz, sx, sy, sz) {
-      var hx = sx / 2, hy = sy / 2, hz = sz / 2;
-      var v = [
-        [cx - hx, cy - hy, cz - hz], [cx + hx, cy - hy, cz - hz], [cx + hx, cy - hy, cz + hz], [cx - hx, cy - hy, cz + hz],
-        [cx - hx, cy + hy, cz - hz], [cx + hx, cy + hy, cz - hz], [cx + hx, cy + hy, cz + hz], [cx - hx, cy + hy, cz + hz]
-      ];
-      var idx = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
-      for (var i = 0; i < idx.length; i++) edges.push([v[idx[i][0]], v[idx[i][1]]]);
-    }
-
-    function makeChairSample() {
-      var edges = [];
-      addBoxEdges(edges, 0, 0.42, 0, 0.74, 0.08, 0.68);
-      addBoxEdges(edges, 0, 0.62, -0.30, 0.74, 0.40, 0.08);
-      addBoxEdges(edges, -0.34, 0.52, 0.02, 0.06, 0.16, 0.60);
-      addBoxEdges(edges, 0.34, 0.52, 0.02, 0.06, 0.16, 0.60);
-      addBoxEdges(edges, -0.32, 0.19, -0.29, 0.05, 0.38, 0.05);
-      addBoxEdges(edges, 0.32, 0.19, -0.29, 0.05, 0.38, 0.05);
-      addBoxEdges(edges, -0.32, 0.19, 0.29, 0.05, 0.38, 0.05);
-      addBoxEdges(edges, 0.32, 0.19, 0.29, 0.05, 0.38, 0.05);
-      return {
-        name: 'Lounge chair (sample.glb)',
-        format: 'GLB (binary glTF)',
-        defaultUnit: 'm',
-        rawMin: [-0.37, 0, -0.34],
-        rawMax: [0.37, 0.82, 0.34],
-        tris: 18400,
-        bytes: Math.round(2.40 * 1024 * 1024),
-        notes: ['PBR materials: 2', 'Textures: 2K WebP/PNG'],
-        edges: edges
-      };
-    }
-
-    function makeBustSample() {
-      var edges = [];
-      var rings = [
-        { y: 0, rx: 52, rz: 46 }, { y: 26, rx: 48, rz: 42 }, { y: 58, rx: 64, rz: 50 },
-        { y: 92, rx: 32, rz: 30 }, { y: 128, rx: 46, rz: 54 }, { y: 162, rx: 38, rz: 44 }, { y: 185, rx: 16, rz: 18 }
-      ];
-      var segs = 14, prev = null;
-      for (var r = 0; r < rings.length; r++) {
-        var ring = [];
-        for (var s = 0; s < segs; s++) {
-          var a = (s / segs) * Math.PI * 2;
-          ring.push([Math.cos(a) * rings[r].rx, rings[r].y, Math.sin(a) * rings[r].rz]);
-        }
-        for (var k = 0; k < segs; k++) {
-          edges.push([ring[k], ring[(k + 1) % segs]]);
-          if (prev) edges.push([prev[k], ring[k]]);
-        }
-        prev = ring;
-      }
-      var b = boundsOf(edges);
-      return {
-        name: 'Sculpted bust (sample.stl)',
-        format: 'STL (Binary)',
-        defaultUnit: 'mm',
-        rawMin: b.min,
-        rawMax: b.max,
-        tris: 92500,
-        bytes: Math.round(8.60 * 1024 * 1024),
-        notes: ['High-detail sculpt', 'Watertight mesh'],
-        edges: edges
-      };
-    }
-
-    function makeScanSample() {
-      var edges = [];
-      var uSteps = 26, vSteps = 10, R = 0.28, r0 = 0.11;
-      var grid = [];
-      for (var i = 0; i < uSteps; i++) {
-        var u = (i / uSteps) * Math.PI * 2;
-        var row = [];
-        for (var j = 0; j < vSteps; j++) {
-          var v = (j / vSteps) * Math.PI * 2;
-          var rad = R + r0 * Math.cos(v);
-          var x = rad * Math.cos(u);
-          var y = r0 * Math.sin(v) + 0.18 + 0.03 * Math.sin(u * 3);
-          var z = rad * Math.sin(u);
-          row.push([x, y, z]);
-        }
-        grid.push(row);
-      }
-      for (var a = 0; a < uSteps; a++) {
-        for (var b = 0; b < vSteps; b++) {
-          edges.push([grid[a][b], grid[(a + 1) % uSteps][b]]);
-          edges.push([grid[a][b], grid[a][(b + 1) % vSteps]]);
-        }
-      }
-      var bnd = boundsOf(edges);
-      return {
-        name: '3D scan (sample.obj)',
-        format: 'OBJ (Wavefront)',
-        defaultUnit: 'm',
-        rawMin: bnd.min,
-        rawMax: bnd.max,
-        tris: 284000,
-        bytes: Math.round(31.2 * 1024 * 1024),
-        notes: ['Unoptimized scan', 'Needs decimation'],
-        edges: edges
-      };
-    }
-
-    var SAMPLES = {
-      chair: makeChairSample(),
-      bust: makeBustSample(),
-      scan: makeScanSample()
-    };
-
-    function parseSTL(buf, name) {
-      var dv = new DataView(buf);
-      var isBinary = buf.byteLength >= 84 && (84 + dv.getUint32(80, true) * 50 === buf.byteLength);
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      var edges = [], tris = 0;
-      function pushV(x, y, z) {
-        if (x < min[0]) min[0] = x; if (x > max[0]) max[0] = x;
-        if (y < min[1]) min[1] = y; if (y > max[1]) max[1] = y;
-        if (z < min[2]) min[2] = z; if (z > max[2]) max[2] = z;
-      }
-      if (isBinary) {
-        tris = dv.getUint32(80, true);
-        var step = Math.max(1, Math.floor(tris / 550));
-        for (var i = 0; i < tris; i++) {
-          var o = 84 + i * 50 + 12;
-          var a = [dv.getFloat32(o, true), dv.getFloat32(o + 8, true), dv.getFloat32(o + 4, true)];
-          var b = [dv.getFloat32(o + 12, true), dv.getFloat32(o + 20, true), dv.getFloat32(o + 16, true)];
-          var c = [dv.getFloat32(o + 24, true), dv.getFloat32(o + 32, true), dv.getFloat32(o + 28, true)];
-          pushV(a[0], a[1], a[2]); pushV(b[0], b[1], b[2]); pushV(c[0], c[1], c[2]);
-          if (i % step === 0) edges.push([a, b], [b, c], [c, a]);
-        }
-      } else {
-        var text = new TextDecoder().decode(buf);
-        var re = /vertex\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)/g, m, tri = [];
-        var rawTris = [];
-        while ((m = re.exec(text)) !== null) {
-          var v = [parseFloat(m[1]), parseFloat(m[3]), parseFloat(m[2])];
-          if (!v.every(isFinite)) continue;
-          pushV(v[0], v[1], v[2]);
-          tri.push(v);
-          if (tri.length === 3) {
-            tris++;
-            if (rawTris.length < 3000) rawTris.push(tri);
-            tri = [];
-          }
-        }
-        var aStep = Math.max(1, Math.floor(rawTris.length / 550));
-        for (var t = 0; t < rawTris.length; t += aStep) {
-          var tr = rawTris[t];
-          edges.push([tr[0], tr[1]], [tr[1], tr[2]], [tr[2], tr[0]]);
-        }
-      }
-      if (!isFinite(min[0])) throw new Error('No triangles found in STL file.');
-      return {
-        name: name,
-        format: isBinary ? 'STL (Binary)' : 'STL (ASCII)',
-        defaultUnit: 'mm',
-        rawMin: min,
-        rawMax: max,
-        tris: tris,
-        bytes: buf.byteLength,
-        notes: ['Wireframe sampled: ' + edges.length.toLocaleString() + ' edges'],
-        edges: edges
-      };
-    }
-
-    function parseOBJ(buf, name) {
-      var text = new TextDecoder().decode(buf);
-      var verts = [], min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      var faceLines = [], tris = 0, lines = text.split(/\r?\n/);
-      for (var li = 0; li < lines.length; li++) {
-        var line = lines[li].trim();
-        if (line.length < 3) continue;
-        if (line[0] === 'v' && (line[1] === ' ' || line[1] === '\t')) {
-          var p = line.split(/\s+/);
-          var v = [parseFloat(p[1]), parseFloat(p[2]), parseFloat(p[3])];
-          if (v.every(isFinite)) {
-            verts.push(v);
-            if (v[0] < min[0]) min[0] = v[0]; if (v[0] > max[0]) max[0] = v[0];
-            if (v[1] < min[1]) min[1] = v[1]; if (v[1] > max[1]) max[1] = v[1];
-            if (v[2] < min[2]) min[2] = v[2]; if (v[2] > max[2]) max[2] = v[2];
-          }
-        } else if (line[0] === 'f' && (line[1] === ' ' || line[1] === '\t')) {
-          var tokens = line.split(/\s+/).slice(1);
-          if (tokens.length >= 3) {
-            tris += (tokens.length - 2);
-            faceLines.push(tokens);
-          }
-        }
-      }
-      if (!verts.length || !isFinite(min[0])) throw new Error('No vertices found in OBJ file.');
-      var edges = [];
-      var step = Math.max(1, Math.floor(faceLines.length / 550));
-      for (var fi = 0; fi < faceLines.length; fi += step) {
-        var f = faceLines[fi];
-        var ids = [];
-        for (var k = 0; k < f.length; k++) {
-          var rawIdx = parseInt(f[k].split('/')[0], 10);
-          var idx = rawIdx < 0 ? verts.length + rawIdx : rawIdx - 1;
-          if (idx >= 0 && idx < verts.length) ids.push(idx);
-        }
-        for (var e = 0; e < ids.length; e++) {
-          edges.push([verts[ids[e]], verts[ids[(e + 1) % ids.length]]]);
-        }
-      }
-      var maxSpan = Math.max(max[0] - min[0], max[1] - min[1], max[2] - min[2]);
-      var guessUnit = maxSpan <= 10 ? 'm' : maxSpan <= 100 ? 'cm' : 'mm';
-      return {
-        name: name,
-        format: 'OBJ (Wavefront)',
-        defaultUnit: guessUnit,
-        rawMin: min,
-        rawMax: max,
-        tris: tris,
-        bytes: buf.byteLength,
-        notes: ['Vertices: ' + verts.length.toLocaleString()],
-        edges: edges
-      };
-    }
-
-    function parseGLB(buf, name) {
-      var dv = new DataView(buf);
-      if (buf.byteLength < 20 || dv.getUint32(0, true) !== 0x46546C67) {
-        throw new Error('Not a valid binary .glb (glTF 2.0) file.');
-      }
-      var jsonLen = dv.getUint32(12, true);
-      var jsonType = dv.getUint32(16, true);
-      if (jsonType !== 0x4E4F534A) throw new Error('Missing glTF JSON chunk.');
-      var json = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, jsonLen)));
-
-      var binOffset = 20 + jsonLen;
-      var hasBin = false, binStart = 0;
-      if (binOffset + 8 <= buf.byteLength) {
-        var binType = dv.getUint32(binOffset + 4, true);
-        if (binType === 0x004E4942) {
-          hasBin = true;
-          binStart = binOffset + 8;
-        }
-      }
-
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      var tris = 0, edges = [];
-      var accessors = json.accessors || [];
-      var views = json.bufferViews || [];
-      var hasDraco = Array.isArray(json.extensionsUsed) && json.extensionsUsed.indexOf('KHR_draco_mesh_compression') !== -1;
-
-      function readPos(acc, idx) {
-        if (!hasBin || !acc || acc.componentType !== 5126 || acc.type !== 'VEC3' || acc.bufferView == null) return null;
-        var bv = views[acc.bufferView];
-        if (!bv) return null;
-        var stride = bv.byteStride || 12;
-        var off = binStart + (bv.byteOffset || 0) + (acc.byteOffset || 0) + idx * stride;
-        if (off + 12 > buf.byteLength) return null;
-        return [dv.getFloat32(off, true), dv.getFloat32(off + 4, true), dv.getFloat32(off + 8, true)];
-      }
-
-      function readIndex(acc, idx) {
-        if (!hasBin || !acc || acc.bufferView == null) return null;
-        var bv = views[acc.bufferView];
-        if (!bv) return null;
-        var base = binStart + (bv.byteOffset || 0) + (acc.byteOffset || 0);
-        if (acc.componentType === 5123) return dv.getUint16(base + idx * 2, true);
-        if (acc.componentType === 5125) return dv.getUint32(base + idx * 4, true);
-        if (acc.componentType === 5121) return dv.getUint8(base + idx);
-        return null;
-      }
-
-      (json.meshes || []).forEach(function (mesh) {
-        (mesh.primitives || []).forEach(function (prim) {
-          var posAcc = prim.attributes && prim.attributes.POSITION != null ? accessors[prim.attributes.POSITION] : null;
-          if (posAcc && posAcc.min && posAcc.max) {
-            for (var k = 0; k < 3; k++) {
-              if (posAcc.min[k] < min[k]) min[k] = posAcc.min[k];
-              if (posAcc.max[k] > max[k]) max[k] = posAcc.max[k];
-            }
-          }
-          var idxAcc = prim.indices != null ? accessors[prim.indices] : null;
-          var primTris = idxAcc && idxAcc.count ? Math.floor(idxAcc.count / 3) : (posAcc && posAcc.count ? Math.floor(posAcc.count / 3) : 0);
-          tris += primTris;
-
-          if (!hasDraco && hasBin && posAcc && primTris > 0 && edges.length < 1800) {
-            var budget = Math.max(80, Math.floor(1800 / Math.max(1, (json.meshes || []).length)));
-            var step = Math.max(1, Math.floor(primTris / (budget / 3)));
-            for (var t = 0; t < primTris; t += step) {
-              var i0 = idxAcc ? readIndex(idxAcc, t * 3) : t * 3;
-              var i1 = idxAcc ? readIndex(idxAcc, t * 3 + 1) : t * 3 + 1;
-              var i2 = idxAcc ? readIndex(idxAcc, t * 3 + 2) : t * 3 + 2;
-              if (i0 == null || i1 == null || i2 == null) break;
-              var a = readPos(posAcc, i0), b = readPos(posAcc, i1), c = readPos(posAcc, i2);
-              if (a && b && c) edges.push([a, b], [b, c], [c, a]);
-            }
-          }
-        });
-      });
-
-      if (!isFinite(min[0])) { min = [-0.5, 0, -0.5]; max = [0.5, 1, 0.5]; }
-      if (edges.length === 0) {
-        addBoxEdges(edges, (min[0] + max[0]) / 2, (min[1] + max[1]) / 2, (min[2] + max[2]) / 2, max[0] - min[0], max[1] - min[1], max[2] - min[2]);
-      }
-
-      var notes = [];
-      if (json.materials && json.materials.length) notes.push('Materials: ' + json.materials.length);
-      if (json.images && json.images.length) notes.push('Textures: ' + json.images.length);
-      if (json.animations && json.animations.length) notes.push('Animations: ' + json.animations.length);
-      if (hasDraco) notes.push('Draco compressed (box preview)');
-
-      return {
-        name: name,
-        format: 'GLB (binary glTF)',
-        defaultUnit: 'm',
-        rawMin: min,
-        rawMax: max,
-        tris: tris,
-        bytes: buf.byteLength,
-        notes: notes,
-        edges: edges
-      };
-    }
 
     function toMm(v) {
       if (fileUnit === 'mm') return v;
@@ -661,32 +315,6 @@
       var mb = current.bytes / (1024 * 1024);
       document.getElementById('kpi-tris').textContent = current.tris.toLocaleString() + ' tris';
       document.getElementById('kpi-mb').textContent = mb < 0.1 ? (current.bytes / 1024).toFixed(1) + ' KB' : mb.toFixed(2) + ' MB';
-
-      var vbox = document.getElementById('verdict-box');
-      var vtitle = document.getElementById('verdict-title');
-      var vtip = document.getElementById('verdict-tip');
-      vbox.className = 'verdict-box';
-
-      if (current.tris > 150000 || mb > 30) {
-        vbox.classList.add('verdict-box--bad');
-        vtitle.textContent = 'Large mesh — simplify before loading on a phone';
-        var ratio = current.tris > 0 ? Math.max(0.05, Math.min(0.9, 45000 / current.tris)) : 0.2;
-        vtip.textContent = 'Above 150,000 triangles or 30 MB. Decimate to roughly ' + Math.round(ratio * 100) + '% in Blender (target under 50k triangles) and resize textures to 2K.';
-        document.getElementById('kpi-tris-note').textContent = current.tris > 150000 ? 'Above 150k guideline' : 'Within 150k';
-        document.getElementById('kpi-mb-note').textContent = mb > 30 ? 'Above 30 MB guideline' : 'Under 30 MB';
-      } else if (current.tris >= 50000 || mb >= 15) {
-        vbox.classList.add('verdict-box--warn');
-        vtitle.textContent = 'Medium size — consider reducing for older phones';
-        vtip.textContent = 'Between 50,000 and 150,000 triangles or 15–30 MB. Decimating below 50,000 triangles reduces memory use and loading time.';
-        document.getElementById('kpi-tris-note').textContent = current.tris >= 50000 ? '50k–150k range' : 'Under 50k limit';
-        document.getElementById('kpi-mb-note').textContent = mb >= 15 ? '15–30 MB range' : 'Under 15 MB limit';
-      } else {
-        vbox.classList.add('verdict-box--ok');
-        vtitle.textContent = 'Within mobile AR guidelines';
-        vtip.textContent = 'Under 50,000 triangles and 15 MB — within the usual size range for mobile AR apps.';
-        document.getElementById('kpi-tris-note').textContent = 'Under 50k limit';
-        document.getElementById('kpi-mb-note').textContent = 'Under 15 MB limit';
-      }
 
       var tags = ['Format: ' + current.format, 'Units: ' + fileUnit].concat(current.notes || []);
       document.getElementById('meta-tags').innerHTML = tags.map(function (t) {
@@ -753,26 +381,41 @@
       requestSpin();
     }
 
-    function loadSample(key) {
-      current = SAMPLES[key];
-      fileUnit = current.defaultUnit;
-      document.querySelectorAll('.chip').forEach(function (c) {
-        c.setAttribute('aria-pressed', String(c.dataset.sample === key));
-      });
-      document.getElementById('drop-note').textContent = 'Sample active · drop your own .glb, .stl, or .obj file anytime';
-      updateUI();
-      draw3D();
+    var selection = 0;
+    async function loadSample(key) {
+      var request = ++selection;
+      var note = document.getElementById('drop-note');
+      note.textContent = 'Loading sample…';
+      try {
+        var path = key === 'sheen-chair' ? '/assets/sheen-chair.glb' : '/assets/hub-2026-media/models/' + key + '.glb';
+        var response = await fetch(path);
+        if (!response.ok) throw new Error();
+        var buffer = await response.arrayBuffer();
+        if (request !== selection) return;
+        current = inspectGLB(buffer, key + '.glb');
+        fileUnit = current.defaultUnit;
+        document.querySelectorAll('[data-sample]').forEach(function (button) {
+          button.setAttribute('aria-pressed', String(button.dataset.sample === key));
+        });
+        note.textContent = 'Local example file. Choose a file to inspect your own model.';
+        updateUI();
+        draw3D();
+      } catch {
+        if (request === selection) note.textContent = 'Sample unavailable. Choose a local file or try another sample.';
+      }
     }
 
     function handleFile(f) {
       if (!f) return;
       var ext = f.name.split('.').pop().toLowerCase();
+      var request = ++selection;
       var reader = new FileReader();
       reader.onload = function () {
+        if (request !== selection) return;
         try {
-          if (ext === 'stl') current = parseSTL(reader.result, f.name);
-          else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
-          else if (ext === 'glb') current = parseGLB(reader.result, f.name);
+          if (ext === 'stl') current = inspectSTL(reader.result, f.name, true);
+          else if (ext === 'obj') current = inspectOBJ(reader.result, f.name);
+          else if (ext === 'glb') current = inspectGLB(reader.result, f.name);
           else { alert('Unsupported file type. Please drop a .glb, .stl, or .obj file.'); return; }
           fileUnit = current.defaultUnit;
           document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
@@ -829,7 +472,7 @@
     document.addEventListener('visibilitychange', requestSpin);
     document.addEventListener('eco:themechange', draw3D);
     window.addEventListener('resize', draw3D);
-    loadSample('chair');
+    loadSample('sheen-chair');
     requestSpin();
   })();
   </script>

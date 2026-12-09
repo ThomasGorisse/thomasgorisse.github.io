@@ -123,9 +123,13 @@
     footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--outline); display:flex; flex-wrap:wrap; gap:16px; font-size:.85rem; color:var(--muted); }
     footer a { color:inherit; }
   </style>
-  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta property="og:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta property="og:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta name="twitter:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
   <meta name="theme-color" content="#EEEBE5">
@@ -218,7 +222,7 @@
           <div class="kpi"><small>Scale factor</small><b id="out-factor">8.333%</b><span class="hint" id="out-ratio-note">1 : 12 ratio</span></div>
         </div>
 
-        <div class="verdict" id="real-verdict"></div>
+        <p class="verdict">To check printer fit, compare all three scaled dimensions with the printer’s build volume.</p>
 
         <div class="visual">
           <svg id="real-svg" viewBox="0 0 340 116" role="img" aria-label="Visual scale comparison against a 122 mm soda can"></svg>
@@ -307,9 +311,9 @@
             <tr><td class="mono">1:6</td><td class="mono">300.0 mm (11.81 in)</td><td class="mono">750.0 mm</td><td>12" collector figures, large resin statues</td></tr>
             <tr><td class="mono">1:12</td><td class="mono">150.0 mm (5.91 in)</td><td class="mono">375.0 mm</td><td>Dollhouses, 6" action figures, tabletop props</td></tr>
             <tr><td class="mono">1:24 / 75mm</td><td class="mono">75.0 mm (2.95 in)</td><td class="mono">187.5 mm</td><td>Model car kits, display painting busts &amp; heroes</td></tr>
-            <tr><td class="mono">1:35 / 54mm</td><td class="mono">51.4 – 54.0 mm</td><td class="mono">128.6 mm</td><td>Military armor, dioramas, collector miniatures</td></tr>
-            <tr><td class="mono">32mm (~1:56)</td><td class="mono">32.0 mm (1.26 in)</td><td class="mono">80.0 mm</td><td>Modern tabletop RPG &amp; skirmish miniatures</td></tr>
-            <tr><td class="mono">1:64 / 28mm</td><td class="mono">28.0 – 28.1 mm</td><td class="mono">70.3 mm</td><td>Classic wargaming, diecast cars, S scale</td></tr>
+            <tr><td class="mono">1:35 / 54mm</td><td class="mono">51.4 mm</td><td class="mono">128.6 mm</td><td>Military armor, dioramas, collector miniatures</td></tr>
+            <tr><td class="mono">1:56</td><td class="mono">32.1 mm (1.27 in)</td><td class="mono">80.4 mm</td><td>Modern tabletop RPG &amp; skirmish miniatures</td></tr>
+            <tr><td class="mono">1:64 / 28mm</td><td class="mono">28.1 mm</td><td class="mono">70.3 mm</td><td>Classic wargaming, diecast cars, S scale</td></tr>
             <tr><td class="mono">1:72</td><td class="mono">25.0 mm (0.98 in)</td><td class="mono">62.5 mm</td><td>Scale aircraft, historical tabletop armies</td></tr>
             <tr><td class="mono">1:87 (HO)</td><td class="mono">20.7 mm (0.81 in)</td><td class="mono">51.7 mm</td><td>HO scale model railroads &amp; architectural terrain</td></tr>
             <tr><td class="mono">1:160 (N)</td><td class="mono">11.3 mm (0.44 in)</td><td class="mono">28.1 mm</td><td>N scale compact model railway layouts</td></tr>
@@ -418,15 +422,6 @@
       document.getElementById('out-in').textContent = fmtNum(modelIn, 2) + ' in';
       document.getElementById('out-factor').textContent = fmtNum(pct, pct < 1 ? 3 : 2) + '%';
       document.getElementById('out-ratio-note').textContent = '1 : ' + (Number.isInteger(denom) ? denom : denom.toFixed(1)) + ' scale';
-
-      var verdictEl = document.getElementById('real-verdict');
-      if (modelMm <= 180) {
-        verdictEl.innerHTML = '<span class="pill pill--ok">Fits Bambu A1 Mini (180 mm) &amp; standard resin plates</span>';
-      } else if (modelMm <= 256) {
-        verdictEl.innerHTML = '<span class="pill pill--ok">Fits 220–256 mm FDM plates (P1S / X1C / Prusa MK4)</span>';
-      } else {
-        verdictEl.innerHTML = '<span class="pill pill--warn">Exceeds 256 mm single plate — split parts or scale down</span>';
-      }
 
       var refMm = 122;
       var maxMm = Math.max(modelMm, refMm, 1);

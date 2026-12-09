@@ -1,6 +1,7 @@
 (function () {
   'use strict';
   var canvas = document.getElementById('viewer');
+  if (canvas.hidden) return;
   var status = document.getElementById('status');
   var params = new URLSearchParams(location.search);
   var MODELS = {
@@ -18,77 +19,71 @@
   };
 
   var modelKey = params.get('model') || 'dragon';
-  var entry = MODELS[modelKey] || MODELS.dragon;
+  if (!Object.prototype.hasOwnProperty.call(MODELS, modelKey)) modelKey = 'dragon';
+  var entry = MODELS[modelKey];
   var envKey = params.get('env') || 'neutral';
-  var iblUrl = ENVS[envKey] || ENVS.neutral;
+  var iblUrl = Object.prototype.hasOwnProperty.call(ENVS, envKey) ? ENVS[envKey] : ENVS.neutral;
   var viewer;
   var observer;
   var disposed = false;
-  var dragonBounds = null;
+  var dragonBounds;
   var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  window.addEventListener('pagehide', function () {
+  function dispose() {
+    if (disposed) return;
     disposed = true;
     if (observer) observer.disconnect();
     if (viewer) viewer.dispose();
-  }, { once: true });
+  }
+  window.addEventListener('pagehide', dispose, { once: true });
+  window.addEventListener('sv-viewer-error', dispose, { once: true });
 
   async function applyFraming(key) {
     if (!viewer || !canvas.clientWidth || !canvas.clientHeight) return;
     var ratio = canvas.clientWidth / canvas.clientHeight;
     if (key === 'dragon') {
       if (!dragonBounds) {
-        var r = await fetch('https://sceneview.github.io/assets/dragon-bounds.json');
-        if (r.ok) dragonBounds = await r.json();
+        dragonBounds = fetch('https://sceneview.github.io/assets/dragon-bounds.json')
+          .then(function (response) { return response.ok ? response.json() : null; })
+          .catch(function () { return null; });
       }
-      if (dragonBounds) {
-        var fit = SVHeroFit.fit(dragonBounds, ratio);
+      var bounds = await dragonBounds;
+      if (disposed) return;
+      if (bounds) {
+        var fit = SVHeroFit.fit(bounds, ratio);
         var rad = Math.max(0.5, fit.radius * entry.scale);
         viewer.setCameraOrbit({ target: fit.target, radius: rad, height: fit.height, fov: fit.fov, angle: 0.52 });
         viewer.setOrbitLimits({ minHeight: fit.height, maxHeight: fit.height, minRadius: rad * 0.58, maxRadius: rad * 1.55 });
         return;
       }
     }
-    var fitScale = (MODELS[key] || MODELS.rover).scale;
+    var fitScale = entry.scale;
     var base = Math.max(1.4, 2.2 * fitScale);
     viewer.setCameraOrbit({ target: [0, 0.15, 0], radius: base, height: 0.55, fov: 45, angle: 0.6 });
   }
 
-  function showPosterFallback() {
-    document.documentElement.classList.remove('is-webgl-ready');
-    canvas.hidden = true;
-    status.hidden = true;
-    var posterEl = document.getElementById('poster');
-    if (posterEl) posterEl.hidden = false;
-  }
-
-  var readyTimeout = setTimeout(function () {
-    if (!document.documentElement.classList.contains('is-webgl-ready')) {
-      showPosterFallback();
-    }
-  }, 8000);
-
-  SceneView.modelViewer(canvas, entry.url, {
-    transparent: true,
-    autoRotate: !motion.matches && params.get('autorotate') !== 'false',
-    iblUrl: iblUrl
-  }).then(async function (instance) {
-    viewer = instance;
+  async function renderModel() {
+    viewer = await SceneView.modelViewer(canvas, entry.url, {
+      transparent: true,
+      autoRotate: !motion.matches && params.get('autorotate') !== 'false',
+      iblUrl: iblUrl
+    });
+    if (disposed) { viewer.dispose(); return; }
     viewer.setPixelRatio(1.5);
-    if (disposed) { clearTimeout(readyTimeout); viewer.dispose(); return; }
     await applyFraming(modelKey);
+    if (disposed) return;
     observer = new ResizeObserver(function () { applyFraming(modelKey); });
     observer.observe(canvas);
     if (!motion.matches && modelKey === 'dragon' && typeof viewer.playAnimation === 'function') {
       viewer.playAnimation(0, true);
     }
     await viewer.whenReady();
-    clearTimeout(readyTimeout);
     if (disposed || canvas.hidden) return;
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         if (disposed || canvas.hidden) return;
         document.documentElement.classList.add('is-webgl-ready');
+        window.dispatchEvent(new Event('sv-viewer-ready'));
         status.hidden = true;
         var posterEl = document.getElementById('poster');
         if (posterEl) posterEl.hidden = true;
@@ -97,8 +92,8 @@
         }
       });
     });
-  }).catch(function () {
-    clearTimeout(readyTimeout);
-    showPosterFallback();
+  }
+  renderModel().catch(function () {
+    if (!disposed) window.dispatchEvent(new Event('sv-viewer-error'));
   });
 })();

@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Will It Fit? — 3D Car Boot, Door, Hallway Corner &amp; Elevator Fit Simulator</title>
-  <meta name="description" content="Free interactive 3D car boot and doorway fit simulator. Check instantly if a 65-inch TV box, IKEA BILLY, sofa, fridge, or washing machine fits in 20 popular cars, through a door, around a 90° hallway turn, or into an elevator. Works offline; open in Android AR to measure with your camera.">
+  <meta name="description" content="Free interactive 3D car boot and doorway fit simulator. Check instantly if a 65-inch TV box, IKEA BILLY, sofa, fridge, or washing machine fits in a car boot, through a door, around a 90° hallway turn, or into an elevator. Calculates in your browser; open the app on a compatible Android phone, iPhone or iPad to measure with your camera.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Will It Fit? — Live 3D Car Boot &amp; Doorway Fit Simulator">
-  <meta property="og:description" content="Drag in 3D to check whether your TV box, IKEA furniture, sofa, or appliance fits in your car boot (seats up or down), doorway, 90° hallway turn, or lift — plus free Android AR tape measure.">
+  <meta property="og:description" content="Drag in 3D to check whether your TV box, IKEA furniture, sofa, or appliance fits in your car boot (seats up or down), doorway, 90° hallway turn, or lift — with an AR tape measure on compatible Android phones, iPhones and iPads.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
+  <meta property="og:image:alt" content="Will It Fit showing a wardrobe and a doorway">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <link rel="icon" href="/willitfit/favicon.svg" type="image/svg+xml">
@@ -23,9 +24,9 @@
     "name": "Will It Fit — 3D Car Boot & Furniture Clearance Simulator",
     "url": "https://thomasgorisse.github.io/willitfit/",
     "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Web, Android",
+    "operatingSystem": "Web",
     "description": "Interactive 3D simulator and calculator to check whether a sofa, TV box, IKEA flat-pack, bed, wardrobe, or appliance fits inside a car boot, through a doorway, around a 90-degree hallway corner, or into an elevator cabin.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "isAccessibleForFree": true
   }
   </script>
   <script type="application/ld+json">
@@ -33,7 +34,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Will It Fit",
-    "alternateName": "Will It Fit: Furniture & Ruler",
+    "alternateName": ["Will It Fit: Furniture & Ruler", "Will It Fit: Door & Car Boot"],
     "url": "https://thomasgorisse.github.io/willitfit/",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Android, iOS",
@@ -56,11 +57,7 @@
       "https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit",
       "https://apps.apple.com/app/id6843017159"
     ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "isAccessibleForFree": true
   }
   </script>
   <script type="application/ld+json">
@@ -78,10 +75,10 @@
       },
       {
         "@type": "Question",
-        "name": "Does Will It Fit work offline and on Android AR?",
+        "name": "Can I measure my doorway or sofa without a physical tape measure?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Both this web calculator and the Will It Fit Android app compute everything locally on your device with no account required. The Android app adds an AR tape measure and 3D room placement."
+          "text": "On compatible Android phones and supported iPhones and iPads, use the AR tape in Will It Fit to measure between two points. On iPhones and iPads with LiDAR, you can also scan a doorway."
         }
       }
     ]
@@ -339,7 +336,7 @@
     <div class="hero-head">
       <div>
         <h1>Will it fit in your car boot or doorway?</h1>
-        <p class="sub">Drag to orbit in 3D, fold rear seats, open the tailgate, and test 20 real cars or any doorway against your TV box, IKEA flat-pack, sofa, or washing machine — before you leave the store.</p>
+        <p class="sub">Drag to orbit in 3D, fold rear seats, open the tailgate, and test vehicle presets or any doorway against your TV box, IKEA flat-pack, sofa, or washing machine — before you leave the store.</p>
       </div>
     </div>
 
@@ -397,7 +394,7 @@
 
           <div class="sim-cta-row">
             <button type="button" class="btn btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>
-            <a class="btn btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_sim3d">Scan your room &amp; doorway in AR — Free on Android</a>
+            <a class="btn btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure in AR on iPhone">Measure in AR on Android</a>
           </div>
         </div>
 
@@ -405,7 +402,7 @@
         <div class="sim-controls-col">
           <!-- Boot Controls -->
           <div class="sim-group" id="sim-boot-controls">
-            <p class="sim-label"><span>1. Vehicle (20 Popular Cars)</span><span>Rear Seats</span></p>
+            <p class="sim-label"><span>1. Vehicle</span><span>Rear Seats</span></p>
             <select id="sim-car-select" class="sim-select" aria-label="Choose car model"></select>
             <div class="sim-pills" id="sim-car-quick" aria-label="Quick car presets"></div>
             <div class="sim-seat-toggle" role="group" aria-label="Rear seat position">
@@ -458,7 +455,7 @@
     <!-- ANDROID REAL 3D + AR ROOM & TAPE MEASURE SHOWCASE -->
     <section class="panel ar-showcase">
       <div class="ar-showcase-video">
-        <img src="/willitfit/img/2-bed.jpg" width="720" height="1440" decoding="sync" alt="Will It Fit Android app placing a 170 × 215 × 95 cm Bed 160 at true 1:1 scale in a bedroom">
+        <img src="/willitfit/img/2-bed.jpg" width="720" height="1440" decoding="sync" alt="Will It Fit showing a 170 × 215 × 95 cm bed in its 3D room preview">
       </div>
       <div>
         <span class="ar-showcase-kicker">Android &amp; iOS · Offline AR Room Placement</span>
@@ -477,7 +474,7 @@
     <!-- =================================================================== -->
     <div class="section-heading" id="calculator">
       <h2>Check a door, hallway, lift, or custom car boot</h2>
-      <p>Need exact millimeter math for an L-shaped hallway corner turn or diagonal elevator cabin? Enter exact numbers below.</p>
+      <p>Enter your object and opening dimensions to estimate clearance.</p>
     </div>
 
     <div class="grid">
@@ -557,11 +554,11 @@
       </details>
       <details>
         <summary>Can I measure my doorway or sofa without a physical tape measure?</summary>
-        <p>Yes — tap <strong>Scan your real room &amp; doorway in AR</strong> above to launch the free Will It Fit Android app with your dimensions already loaded. It includes a built-in ARCore tape measure and places the furniture at real scale in your room.</p>
+        <p>On compatible Android phones and supported iPhones and iPads, use the AR tape in Will It Fit to measure between two points. On iPhones and iPads with LiDAR, you can also scan a doorway.</p>
       </details>
       <details>
         <summary>What kind of clearance does Will It Fit check, and does it work offline without ARCore?</summary>
-        <p>Will It Fit is a <strong>physical furniture and box clearance checker</strong> for moving bulky items—testing front doors, 90° hallway corners, staircases, elevators, and 20 car boots. Both the Android app and this web tool have <strong>no ads, no account, and work 100% offline</strong>; phones without ARCore still run every 3D orientation and clearance calculation via manual dimensions.</p>
+        <p>Will It Fit is a <strong>physical furniture and box clearance checker</strong> for moving bulky items—testing front doors, 90° hallway corners, staircases, elevators, and car boots. The mobile app works offline. This calculator runs in your browser once the page has loaded; phones without ARCore still run every 3D orientation and clearance calculation via manual dimensions.</p>
       </details>
     </section>
 
@@ -964,7 +961,7 @@
       document.getElementById('v-detail').textContent = detail;
       document.getElementById('v-tip').textContent = v.fits
         ? 'Measure the real opening with your phone camera in AR before moving day so handles or trim do not surprise you.'
-        : 'Tip: for sofas, removing legs or tilting feet-first around the seat depth often saves 10–15 cm.';
+        : 'If parts come off, measure the remaining frame and check again.';
 
       drawDiagram(v);
       var q = buildQuery();

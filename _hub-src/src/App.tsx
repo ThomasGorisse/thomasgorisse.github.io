@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { Component, type ReactNode, lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
 import { TopNav } from './components/TopNav';
 import { GitHubMark } from './components/BrandMarks';
@@ -6,6 +6,13 @@ import type { StageExtras } from './components/AtelierStage';
 import { asset, type CameraAngle, type ProductId } from './data/products';
 
 const AtelierStage = lazy(() => import('./components/AtelierStage').then((m) => ({ default: m.AtelierStage })));
+
+class StageErrorBoundary extends Component<{ onError: () => void; children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  componentDidCatch() { this.props.onError(); }
+  render() { return this.state.failed ? null : this.props.children; }
+}
 
 const STATIC_SCENE_QUERY = '(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)';
 
@@ -73,13 +80,13 @@ const HUB_PRODUCTS: HubProductCard[] = [
   },
   {
     id: 'shopify',
-    name: 'Shopify 3D',
-    meta: 'Shopify theme app',
+    name: 'SceneView 3D for Shopify',
+    meta: 'In review · Shopify App Store',
     description:
-      'Theme app block adding Android WebXR and iOS Quick Look to product pages, plus photo-to-3D generation for merchants.',
+      'A theme block for viewing product models in 3D and AR on a Shopify product page.',
     href: 'https://sceneview.dev/shopify/',
     external: true,
-    cta: 'Explore Shopify 3D',
+    cta: 'View project',
     icon: asset('icons/shopify3d.svg'),
   },
 ];
@@ -87,21 +94,21 @@ const HUB_PRODUCTS: HubProductCard[] = [
 const BROWSER_TOOLS = [
   {
     title: 'Car boot & doorway 3D simulator',
-    detail: 'Test 20 measured car boots, doorways, 90° hallway turns and elevators before you lift.',
+    detail: 'Compare your dimensions with a vehicle preset, doorway, hallway turn or elevator.',
     href: '/willitfit/',
     cta: 'Launch Will It Fit simulator',
   },
   {
     title: 'STL, OBJ & GLB real-size inspector',
-    detail: 'Drop any 3D file locally in browser memory to read its exact bounding box, volume and build plate fit.',
+    detail: 'Open an STL, OBJ or GLB file to inspect its bounds and compare its footprint with a print bed.',
     href: '/arcamera/#inspector',
     cta: 'Open 3D file inspector',
   },
   {
-    title: 'Filament & scale calculators',
-    detail: 'Estimate PLA, PETG or resin mass from an STL mesh and compute exact miniature slicer percentages.',
+    title: 'STL filament calculator',
+    detail: 'Estimate filament weight and length from an STL mesh.',
     href: '/arcamera/stl-filament-calculator/',
-    cta: 'Open printing tools',
+    cta: 'Open filament calculator',
   },
 ] as const;
 
@@ -117,7 +124,8 @@ export function App() {
   const [requested3D, setRequested3D] = useState(false);
   const [cameraAngle, setCameraAngle] = useState<CameraAngle>('hero');
   const [sway, setSway] = useState(true);
-  const show3D = automatic3D || requested3D;
+  const [unavailable, setUnavailable] = useState(false);
+  const show3D = !unavailable && (automatic3D || requested3D);
 
   useEffect(() => {
     const query = window.matchMedia(STATIC_SCENE_QUERY);
@@ -173,8 +181,7 @@ export function App() {
     document.dispatchEvent(new CustomEvent('eco:themechange', { detail: { theme: next } }));
   }, [theme]);
 
-  const noopSelect = useCallback((_id: ProductId) => {}, []);
-  const extras: StageExtras = { wireframe: false, light: 'soft', units: 'cm', tint: 'var(--on-ar)' };
+  const extras: StageExtras = { wireframe: false, light: 'soft', units: 'cm', tint: '#ffffff' };
 
   return (
     <div className="hub-shell">
@@ -186,13 +193,12 @@ export function App() {
             <p className="hub-identity">
               <img src="/assets/avatar.webp" width={32} height={32} alt="" />
               <span>
-                <strong>Thomas Gorisse</strong> · Android engineer
+                Android engineer
               </span>
             </p>
-            <h1>Android developer building 3D and AR tools.</h1>
+            <h1>Thomas Gorisse</h1>
             <p className="hub-lead">
-              I create open-source 3D and AR software for Android — starting with SceneView — and practical apps built on
-              top of it for inspecting models, checking real-world fit, and showing products in AR.
+              Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR
             </p>
             <div className="hub-hero-actions">
               <a href="#products" className="hub-btn-primary">
@@ -220,16 +226,16 @@ export function App() {
                 />
               </div>
               {show3D && (
-                <Suspense fallback={null}>
-                  <AtelierStage
-                    focus="sceneview"
-                    angle={cameraAngle}
-                    sway={sway}
-                    qa={true}
-                    extras={extras}
-                    onSelect={noopSelect}
-                  />
-                </Suspense>
+                <StageErrorBoundary onError={() => setUnavailable(true)}>
+                  <Suspense fallback={null}>
+                    <AtelierStage
+                      focus="sceneview"
+                      angle={cameraAngle}
+                      sway={sway}
+                      extras={extras}
+                    />
+                  </Suspense>
+                </StageErrorBoundary>
               )}
             </div>
 
@@ -237,7 +243,9 @@ export function App() {
               <figcaption className="hub-caption">
                 One 3D scene: the sideboard (Will It Fit), the carved owl (3D AR Viewer), and the potted plant (Shopify 3D).
               </figcaption>
-              {!show3D ? (
+              {unavailable ? (
+                <span className="hub-caption" role="status">3D preview unavailable.</span>
+              ) : !show3D ? (
                 <button type="button" className="hub-3d-btn" onClick={() => setRequested3D(true)}>
                   View in 3D
                 </button>
@@ -255,6 +263,7 @@ export function App() {
                   ))}
                   <button
                     type="button"
+                    className="hub-camera-motion"
                     onClick={() => setSway((s) => !s)}
                     aria-label={sway ? 'Pause camera motion' : 'Resume camera motion'}
                   >
@@ -269,7 +278,7 @@ export function App() {
         <section id="products" aria-labelledby="products-title" className="hub-section">
           <div className="hub-section-head">
             <h2 id="products-title">Products</h2>
-            <p>Four focused tools sharing one 3D and AR pipeline across Android, iOS, and the web.</p>
+            <p>Explore the SDK, mobile apps and browser tools.</p>
           </div>
           <ol className="hub-products">
             {HUB_PRODUCTS.map((p) => (
@@ -306,8 +315,7 @@ export function App() {
           <div className="hub-section-head">
             <h2 id="studio-title">Studio rendering &amp; Shopify 3D</h2>
             <p>
-              Physically based product scenes rendered with the same glTF and Filament pipeline used in SceneView and
-              merchant storefronts.
+              A lighting study for product models in 3D.
             </p>
           </div>
           <div className="hub-studio-grid">
@@ -318,7 +326,7 @@ export function App() {
                     ? '/assets/hub-2026-media/hub-studio-dark.webp'
                     : '/assets/hub-2026-media/hub-studio-light.webp'
                 }
-                alt="Ceramic bowl, anodized aluminum cylinder, and oak studio block lit in physically based 3D"
+                alt="A dark cube, a metal ring around a round lens, and a blue glass prism, rendered in a 3D studio"
                 width={1600}
                 height={900}
                 loading="lazy"
@@ -327,11 +335,10 @@ export function App() {
             </figure>
             <div className="hub-merchant-card">
               <div>
-                <span className="hub-merchant-eyebrow">For Shopify store owners</span>
-                <h3>Add interactive 3D and AR to product pages</h3>
+                <span className="hub-merchant-eyebrow">Shopify App Store · In review</span>
+                <h3>SceneView 3D for Shopify</h3>
                 <p>
-                  Drop the SceneView theme block into any Shopify storefront to restore native Android WebXR and iOS
-                  Quick Look without custom code, or generate clean glTF models from product photos.
+                  I built a theme block for exploring a product model on a store page and viewing it in AR on a compatible phone.
                 </p>
               </div>
               <div className="hub-merchant-actions">
@@ -341,11 +348,8 @@ export function App() {
                   rel="noopener"
                   className="hub-btn-primary"
                 >
-                  <span>Open Shopify 3D</span>
+                  <span>View project details</span>
                   <ArrowUpRight className="hub-icon-sm" />
-                </a>
-                <a href="mailto:hello@sceneview.dev" className="hub-btn-secondary">
-                  Contact for a store setup
                 </a>
               </div>
             </div>

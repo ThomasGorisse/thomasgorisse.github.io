@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6790808866">
   <title>3D AR Viewer — Free STL, OBJ &amp; GLB Real-Size Inspector &amp; AR Preview</title>
-  <meta name="description" content="Drop any .stl, .obj, or .glb 3D model to inspect its exact bounding box in mm, cm, and inches next to a real-world scale reference — 100% in your browser, no upload. Open 1:1 in AR on Android and iOS.">
+  <meta name="description" content="Drop any .stl, .obj, or .glb 3D model to inspect its bounding box in mm, cm, and inches next to a real-world scale reference — 100% in your browser, no upload. Open 1:1 in AR on Android and iOS.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
@@ -14,9 +14,13 @@
   <meta property="og:title" content="3D AR Viewer — Check STL, OBJ &amp; GLB Real-World Size in Browser &amp; AR">
   <meta property="og:description" content="Instant 100% client-side STL, OBJ and GLB bounding box checker with real-scale comparison and 1:1 AR placement on Android and iOS.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/">
-  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta property="og:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta property="og:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/og-3d-tools.png">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-atelier.png">
+  <meta name="twitter:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,7 +52,7 @@
         "https://github.com/ThomasGorisse"
       ]
     },
-    "installUrl": "https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera",
+    "installUrl": ["https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera", "https://apps.apple.com/app/id6790808866"],
     "sameAs": [
       "https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera",
       "https://apps.apple.com/app/id6790808866"
@@ -1061,7 +1065,7 @@
     <div class="hero-head">
       <p class="section-eyebrow">3D AR Viewer · Android, iOS &amp; browser inspector</p>
       <h1>Measure a 3D model in your browser, or place it at 1:1 scale in AR.</h1>
-      <p class="sub">Drop an STL, OBJ, or GLB file to check its dimensions, volume, and print weight locally — or open 3D models at real size on your floor in 3D AR Viewer.</p>
+      <p class="sub">Drop an STL, OBJ, or GLB file to check its dimensions locally — or open 3D models at real size on your floor in 3D AR Viewer.</p>
       <div class="hero-ctas">
         <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_dragon%26utm_medium%3Dhero%26utm_campaign%3Ddragon_showcase">Get 3D AR Viewer on Google Play</a>
         <a class="btn btn--secondary" href="https://apps.apple.com/us/app/3d-ar-viewer-ai-model-maker/id6790808866">App Store (iOS)</a>
@@ -1089,7 +1093,7 @@
             <div class="stage-hud-top">
               <div class="hud-glass" id="relight-hud-pill">
                 <span class="hud-dot" aria-hidden="true"></span>
-                <span id="relight-hud-text">Studio neutral light</span>
+                <span id="relight-hud-text">Neutral preview</span>
               </div>
               <div class="hud-glass">3D model preview</div>
             </div>
@@ -1112,23 +1116,23 @@
               muted
               loop
               playsinline
-              aria-label="3D dragon anchored at true 1:1 scale on a living room floor in AR"
+              aria-label="Animated dragon on a living room floor"
             ></video>
             <div class="ar-video-rim" aria-hidden="true"></div>
 
             <div class="stage-hud-top">
-              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR floor capture · 1:1</span></span>
+              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR capture · animated</span></span>
             </div>
 
             <!-- AR clip caption pill -->
             <div class="ar-dock-preview" aria-label="AR clip preview details">
-              <span class="dock-pill dock-pill--scale">1:1 Real</span>
+              <span class="dock-pill dock-pill--scale">Dragon clip</span>
               <span class="dock-pill" id="dock-mood-pill">Living room</span>
               <button type="button" class="dock-clip-btn" id="clip-switch-btn" aria-pressed="false" title="Switch between AR Hero Clip and Full Showcase Clip">Showcase Clip</button>
             </div>
           </div>
           <div class="ar-phone-foot">
-            <span id="clip-status">Recorded on a living room floor</span>
+            <span id="clip-status">Animation from an AR floor capture</span>
             <a href="/arcamera/dragon/">Watch with audio →</a>
           </div>
         </div>
@@ -1138,13 +1142,13 @@
       <div class="relight-dock">
         <div class="relight-head">
           <div class="relight-title">
-            <span id="relight-heading">Studio lighting</span>
-            <span class="relight-tag" id="relight-tag">5 lighting presets</span>
+            <span id="relight-heading">Preview filters</span>
+            <span class="relight-tag" id="relight-tag">5 browser filters</span>
           </div>
-          <span class="relight-telemetry" id="relight-telemetry">Studio Neutral · balanced studio light</span>
+          <span class="relight-telemetry" id="relight-telemetry">Studio Neutral · neutral contrast</span>
         </div>
 
-        <div class="relight-chips" role="group" aria-label="Studio lighting presets">
+        <div class="relight-chips" role="group" aria-label="Browser preview filters">
           <button type="button" class="mood-chip" data-mood="real-room" aria-pressed="true"><span>Studio Neutral</span></button>
           <button type="button" class="mood-chip" data-mood="golden-hour" aria-pressed="false"><span>Golden Hour</span></button>
           <button type="button" class="mood-chip" data-mood="gallery-spotlight" aria-pressed="false"><span>Gallery Spotlight</span></button>
@@ -1153,7 +1157,7 @@
         </div>
 
         <p class="relight-caption" id="relight-caption">
-          <strong>Studio Neutral:</strong> Balanced neutral studio lighting for inspecting shapes and materials on a dark stage.
+          <strong>Studio Neutral:</strong> Neutral contrast for viewing the scene.
         </p>
       </div>
     </section>
@@ -1165,7 +1169,7 @@
           <p class="section-eyebrow">Inside the app</p>
           <h2 id="new37-title">What 3D AR Viewer does on your phone</h2>
         </div>
-        <p class="section-note">Load your own 3D files or pick from 50 built-in room models, adjust the lighting, and view them at 1:1 scale on Android or iOS.</p>
+        <p class="section-note">Open a local file or browse the online model catalog. Place a model on your floor with a compatible phone.</p>
       </div>
 
       <div class="feat-grid">
@@ -1173,8 +1177,8 @@
           <div class="feat-top">
             <span class="feat-badge">Poly Haven CC0</span>
           </div>
-          <h3>50 built-in room models</h3>
-          <p>Includes 50 CC0 chairs, tables, lamps, plants, and decor from Poly Haven sized in meters so you can check room proportions right away.</p>
+          <h3>Browse room models</h3>
+          <p>The catalog includes furniture from <a href="https://polyhaven.com/models">Poly Haven</a>. Download a model to view it in your room.</p>
         </article>
 
         <article class="feat-card">
@@ -1182,7 +1186,7 @@
             <span class="feat-badge">AR controls</span>
           </div>
           <h3>On-screen AR controls</h3>
-          <p>Lock a model at <code>1:1</code> scale, switch between five lighting presets, and save a photo or short clip without leaving the camera view.</p>
+          <p>Place and recenter a model in your room. On Android, you can switch between five lighting presets in Studio Relight, take a photo or record a clip of the AR scene.</p>
         </article>
 
         <article class="feat-card">
@@ -1190,7 +1194,7 @@
             <span class="feat-badge">Android &amp; iOS</span>
           </div>
           <h3>Generate 3D from text or photo</h3>
-          <p>Create a textured 3D mesh from a text prompt or a photo and place it at real size on your floor on Android or iOS.</p>
+          <p>Create a textured 3D mesh from a text prompt or photo, then place it at real size on your floor.</p>
         </article>
       </div>
     </section>
@@ -1199,10 +1203,10 @@
     <section class="section-block" aria-labelledby="realscale-title">
       <div class="section-head">
         <div>
-          <p class="section-eyebrow">Real-size AR placement</p>
-          <h2 id="realscale-title">True 1:1 scale on your floor</h2>
+          <p class="section-eyebrow">Scale diagram</p>
+          <h2 id="realscale-title">Compare example dimensions</h2>
         </div>
-        <p class="section-note">3D AR Viewer anchors models at their real physical dimensions (<code>W × D × H cm</code>) on your floor so you can check clearance before buying or printing.</p>
+        <p class="section-note">Choose an example to compare its width and height with a known length. In the app, placement size depends on the scale of the model file.</p>
       </div>
 
       <div class="scale-card">
@@ -1218,23 +1222,23 @@
         <div class="scale-body">
           <div class="scale-stage">
             <div class="scale-stage-top">
-              <span class="scale-status-pill is-real" id="rs-status-pill">3D AR Viewer · 1:1 floor scale</span>
+              <span class="scale-status-pill is-real" id="rs-status-pill">Example dimensions</span>
               <span class="scale-grid-label" id="rs-grid-label">200 cm rug reference · metric floor</span>
             </div>
-            <svg id="scale-compare-svg" viewBox="0 0 360 184" role="img" aria-label="Interactive 1:1 real-world footprint comparison diagram"></svg>
+            <svg id="scale-compare-svg" viewBox="0 0 360 184" role="img" aria-label="Scaled elevation diagram"></svg>
           </div>
 
           <div class="scale-metrics" aria-live="polite">
             <div>
-              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Accent Armchair — Measured W × D × H</small>
+              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Accent Armchair — Example W × D × H</small>
               <div class="footprint-readout" id="rs-dims">78 × 82 × 86 cm</div>
               <div class="footprint-sub" id="rs-imperial">30.7 × 32.3 × 33.9 in · Floor area 0.64 m²</div>
             </div>
 
             <ul class="compare-list" id="rs-bullets">
-              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> Uses the model's meter dimensions directly on the detected floor.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> The reference and object use the same scale.</span></li>
               <li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Clearance check:</b> Compare width, depth, and height against a rug, desk, or doorway before buying or printing.</span></li>
-              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Contact shadows:</b> Draws a soft floor shadow under the object to help judge distance and size.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Footprint:</b> Width multiplied by depth gives the rectangular floor area.</span></li>
             </ul>
           </div>
         </div>
@@ -1248,13 +1252,13 @@
           <p class="section-eyebrow">Runs locally in your browser</p>
           <h2 id="inspector-title">Measure a local 3D file</h2>
         </div>
-        <p class="section-note">Drop an STL, OBJ, or GLB file to read its bounding box, volume, PLA weight, and build-plate fit in browser memory.</p>
+        <p class="section-note">Drop an STL, OBJ, or GLB file to check its bounds and print-bed footprint. STL and OBJ have no stored unit: select the unit used at export. Closed STL meshes also give a volume and PLA weight estimate.</p>
       </div>
 
       <div class="grid">
         <section class="panel">
           <label class="drop" id="drop">
-            <input type="file" id="file" accept=".stl,.obj,.glb" hidden>
+            <input type="file" id="file" accept=".stl,.obj,.glb" class="eco-file-input">
             <strong>Drop an .stl, .obj, or .glb file here</strong>
             <span>or tap to choose from your phone / computer — parsed locally in memory</span>
           </label>
@@ -1320,12 +1324,12 @@
         <a class="tool-link" href="/arcamera/dragon/">
           <span>AR demo</span>
           <strong>Animated dragon in AR</strong>
-          <small>Watch a 3D dragon placed at 1:1 scale on a wooden floor and orbit the mesh.</small>
+          <small>Watch the animated floor scene, then orbit a separate dragon model.</small>
         </a>
         <a class="tool-link" href="/arcamera/glb-obj-stl-viewer/">
           <span>Mesh check</span>
           <strong>GLB, STL &amp; OBJ inspector</strong>
-          <small>Check dimensions, triangle count, file size, and mobile AR limits locally.</small>
+          <small>Check dimensions, triangle count and file size locally.</small>
         </a>
         <a class="tool-link" href="/arcamera/3d-model-scale-converter/">
           <span>Scale</span>
@@ -1356,8 +1360,8 @@
         </div>
         <div class="feat-card">
           <span class="feat-badge">Zero sign-in · Local files</span>
-          <h3>Open GLB, glTF, STL, OBJ, PLY &amp; 3MF without an account</h3>
-          <p class="sub">Load local 3D meshes—including <strong>ZIP archives with OBJ, MTL, and textures</strong>—directly on your Android or iOS device or inside the browser inspector above with no sign-in and no server upload.</p>
+          <h3>Open your own 3D files</h3>
+          <p class="sub">The browser inspector reads STL, OBJ and GLB files locally. 3D AR Viewer is available on Android and iOS. Additional import formats vary by platform and include PLY, 3MF, glTF with embedded data, and textured OBJ files packaged in a ZIP.</p>
         </div>
       </div>
     </section>
@@ -1377,17 +1381,13 @@
     </footer>
   </main>
 
+  <script src="/arcamera/inspect-stl.js"></script>
+  <script src="/arcamera/inspect-obj.js"></script>
+  <script src="/arcamera/inspect-glb.js"></script>
   <script>
   (function () {
     var root = document.documentElement;
     document.addEventListener('eco:themechange', function () { draw3D(); renderRealScaleCard(); });
-
-    window.addEventListener('message', function (e) {
-      if (e.data && e.data.type === 'sv-webgl-ready') {
-        var f = document.getElementById('filament-embed');
-        if (f) f.classList.add('is-ready');
-      }
-    });
 
     /* ---------------------------------------------------------------------
      * 1. Interactive lighting presets
@@ -1395,9 +1395,9 @@
     var MOODS = {
       'real-room': {
         label: 'Studio Neutral',
-        hud: 'Studio neutral light',
-        telemetry: 'Studio Neutral · balanced studio light',
-        caption: '<strong>Studio Neutral:</strong> Balanced neutral studio lighting for inspecting shapes and materials on a dark stage.',
+        hud: 'Neutral preview',
+        telemetry: 'Studio Neutral · neutral contrast',
+        caption: '<strong>Studio Neutral:</strong> Neutral contrast for viewing the scene.',
         accent: '#34D399',
         glowA: 'rgba(52, 211, 153, 0.22)',
         glowB: 'rgba(56, 189, 248, 0.18)',
@@ -1409,9 +1409,9 @@
       },
       'golden-hour': {
         label: 'Golden Hour',
-        hud: 'Golden Hour lighting',
-        telemetry: 'Golden Hour · warm low-angle light',
-        caption: '<strong>Golden Hour:</strong> Warm low-angle light with amber highlights across the mesh.',
+        hud: 'Golden Hour preview',
+        telemetry: 'Golden Hour · warm tint',
+        caption: '<strong>Golden Hour:</strong> Adds a warm tint to the preview.',
         accent: '#FBBF24',
         glowA: 'rgba(251, 191, 36, 0.30)',
         glowB: 'rgba(249, 115, 22, 0.26)',
@@ -1424,8 +1424,8 @@
       'gallery-spotlight': {
         label: 'Gallery Spotlight',
         hud: 'Gallery Spotlight',
-        telemetry: 'Gallery Spotlight · focused overhead light',
-        caption: '<strong>Gallery Spotlight:</strong> Focused overhead light that emphasizes surface detail and contrast.',
+        telemetry: 'Gallery Spotlight · high contrast',
+        caption: '<strong>Gallery Spotlight:</strong> Increases preview contrast.',
         accent: '#F8FAFC',
         glowA: 'rgba(248, 250, 252, 0.20)',
         glowB: 'rgba(148, 163, 184, 0.14)',
@@ -1438,8 +1438,8 @@
       'neon-rim': {
         label: 'Neon Rim',
         hud: 'Neon Rim lighting',
-        telemetry: 'Neon Rim · cyan and magenta edge light',
-        caption: '<strong>Neon Rim:</strong> Cyan and magenta edge lighting that brings out silhouettes and reflective surfaces.',
+        telemetry: 'Neon Rim · cool tint',
+        caption: '<strong>Neon Rim:</strong> Adds a cool tint and increases saturation.',
         accent: '#22D3EE',
         glowA: 'rgba(34, 211, 238, 0.30)',
         glowB: 'rgba(232, 121, 249, 0.28)',
@@ -1452,8 +1452,8 @@
       'soft-daylight': {
         label: 'Soft Daylight',
         hud: 'Soft Daylight',
-        telemetry: 'Soft Daylight · even diffused light',
-        caption: '<strong>Soft Daylight:</strong> Even diffused light for checking true colors without harsh shadows.',
+        telemetry: 'Soft Daylight · soft contrast',
+        caption: '<strong>Soft Daylight:</strong> Brightens the preview and softens contrast.',
         accent: '#60A5FA',
         glowA: 'rgba(96, 165, 250, 0.26)',
         glowB: 'rgba(186, 230, 253, 0.22)',
@@ -1507,7 +1507,7 @@
         clipBtn.setAttribute('aria-pressed', String(usingShowcase));
         clipBtn.textContent = usingShowcase ? 'Hero Clip' : 'Showcase Clip';
         if (clipStatus) {
-          clipStatus.textContent = usingShowcase ? 'Full AR living room clip' : 'Recorded on a living room floor';
+          clipStatus.textContent = usingShowcase ? 'Full animation from the AR capture' : 'Animation from an AR floor capture';
         }
       });
     }
@@ -1516,20 +1516,15 @@
      * 2. Interactive "Real Scale 1:1" Dimension Preview Card
      * --------------------------------------------------------------------- */
     var REAL_PRESETS = {
-      armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.46 },
-      dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200, fakeFactor: 0.62 },
-      table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.38 },
-      figurine: { name: 'Desk Figurine Print', w: 12, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30, fakeFactor: 2.15 }
+      armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200 },
+      dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200 },
+      table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200 },
+      figurine: { name: 'Desk Figurine Print', w: 12, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30 }
     };
     var rsPresetKey = 'armchair';
-    var rsMode = 'real';
 
     function renderRealScaleCard() {
       var p = REAL_PRESETS[rsPresetKey] || REAL_PRESETS.armchair;
-      var isReal = rsMode === 'real';
-      var dispW = isReal ? p.w : Math.round(p.w * p.fakeFactor);
-      var dispD = isReal ? p.d : Math.round(p.d * p.fakeFactor);
-      var dispH = isReal ? p.h : Math.round(p.h * p.fakeFactor);
 
       var pill = document.getElementById('rs-status-pill');
       var gridLabel = document.getElementById('rs-grid-label');
@@ -1540,13 +1535,13 @@
 
       if (pill) {
         pill.className = 'scale-status-pill is-real';
-        pill.textContent = '3D AR Viewer · 1:1 floor scale';
+        pill.textContent = 'Example dimensions';
       }
       if (gridLabel) {
         gridLabel.textContent = p.refLabel + ' · real-world scale';
       }
       if (rsLabel) {
-        rsLabel.textContent = p.name + ' — Measured W × D × H';
+        rsLabel.textContent = p.name + ' — Example W × D × H';
       }
       if (rsDims) {
         rsDims.textContent = p.w + ' × ' + p.d + ' × ' + p.h + ' cm';
@@ -1561,9 +1556,9 @@
       }
       if (rsBullets) {
         rsBullets.innerHTML =
-          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> Uses the model\'s meter dimensions directly on the detected floor.</span></li>' +
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> The reference and object use the same scale.</span></li>' +
           '<li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Clearance check:</b> Compare width, depth, and height against a rug, desk, or doorway before buying or printing.</span></li>' +
-          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Contact shadows:</b> Draws a soft floor shadow under the object to help judge distance and size.</span></li>';
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Footprint:</b> Width multiplied by depth gives the rectangular floor area.</span></li>';
       }
 
       /* Draw isotropic 1:1 SVG room-scale schematic at 1:1 CSS pixels so labels stay >= 14px on mobile */
@@ -1600,8 +1595,7 @@
         '<rect x="' + curX.toFixed(1) + '" y="' + curY.toFixed(1) + '" width="' + curW.toFixed(1) + '" height="' + curH.toFixed(1) + '" rx="8" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
         '<line x1="' + curX.toFixed(1) + '" y1="' + (curY - 8).toFixed(1) + '" x2="' + (curX + curW).toFixed(1) + '" y2="' + (curY - 8).toFixed(1) + '" stroke="' + strokeCol + '" stroke-width="1.4"/>' +
         '<text x="' + topLabelX.toFixed(1) + '" y="' + Math.max(16, curY - 15).toFixed(1) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="14" font-weight="700" font-family="var(--font-code)">W ' + p.w + ' × D ' + p.d + ' cm</text>' +
-        '<text x="' + (curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="14" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>' +
-        '<text x="' + (curX + curW / 2).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">1:1</text>';
+        '<text x="' + (curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="14" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>';
     }
 
     document.querySelectorAll('[data-rs]').forEach(function (btn) {
@@ -1613,16 +1607,6 @@
         renderRealScaleCard();
       });
     });
-    document.querySelectorAll('[data-scale-mode]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        rsMode = btn.dataset.scaleMode;
-        document.querySelectorAll('[data-scale-mode]').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b === btn));
-        });
-        renderRealScaleCard();
-      });
-    });
-
     /* ---------------------------------------------------------------------
      * 3. Local STL / OBJ / GLB Real-Size Inspector (100% Client-Side)
      * --------------------------------------------------------------------- */
@@ -1631,9 +1615,6 @@
     var current = { name: '', rawMin: [0,0,0], rawMax: [120,150,95], tris: 0, rawVol: 0, exactVol: false, edges: [] };
     var yaw = 0.65, pitch = 0.35, dragging = false, lx = 0, ly = 0;
 
-    function signedTriVol(a, b, c) {
-      return (a[0]*(b[1]*c[2] - b[2]*c[1]) + a[1]*(b[2]*c[0] - b[0]*c[2]) + a[2]*(b[0]*c[1] - b[1]*c[0])) / 6;
-    }
 
     function makeBoxSample(name, w, h, d, extra) {
       var verts = [
@@ -1643,7 +1624,7 @@
       var edges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
       if (extra) extra(verts, edges);
       var segs = edges.map(function (e) { return [verts[e[0]], verts[e[1]]]; });
-      return { name: name, rawMin: [-w/2, 0, -d/2], rawMax: [w/2, h, d/2], tris: segs.length * 12, rawVol: w * h * d * 0.35, exactVol: false, edges: segs };
+      return { name: name, rawMin: [-w/2, 0, -d/2], rawMax: [w/2, h, d/2], tris: null, rawVol: 0, exactVol: false, edges: segs };
     }
 
     var SAMPLES = {
@@ -1652,99 +1633,14 @@
           v.push([-35, 108, -30], [35, 108, -30], [35, 108, 30], [-35, 108, 30], [0, 150, 0]);
           e.push([8,9],[9,10],[10,11],[11,8],[8,12],[9,12],[10,12],[11,12]);
         });
-        s.tris = 4200;
         s.rawVol = 185000;
-        s.exactVol = true;
+        s.exampleVolume = true;
         return s;
       })(),
       mini: makeBoxSample('Tabletop mini (sample)', 28, 38, 28),
       bracket: makeBoxSample('Wall bracket (sample)', 185, 62, 120),
       vase: makeBoxSample('Geometric planter (sample)', 160, 240, 160)
     };
-
-    function parseSTL(buf, name) {
-      var dv = new DataView(buf);
-      var isBinary = buf.byteLength >= 84 && (84 + dv.getUint32(80, true) * 50 === buf.byteLength);
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      var edges = [], tris = 0, vol = 0;
-      function pushV(x, y, z) {
-        if (x < min[0]) min[0] = x; if (x > max[0]) max[0] = x;
-        if (y < min[1]) min[1] = y; if (y > max[1]) max[1] = y;
-        if (z < min[2]) min[2] = z; if (z > max[2]) max[2] = z;
-      }
-      if (isBinary) {
-        tris = dv.getUint32(80, true);
-        var step = Math.max(1, Math.floor(tris / 450));
-        for (var i = 0; i < tris; i++) {
-          var o = 84 + i * 50 + 12;
-          var a = [dv.getFloat32(o, true), dv.getFloat32(o+8, true), dv.getFloat32(o+4, true)];
-          var b = [dv.getFloat32(o+12, true), dv.getFloat32(o+20, true), dv.getFloat32(o+16, true)];
-          var c = [dv.getFloat32(o+24, true), dv.getFloat32(o+32, true), dv.getFloat32(o+28, true)];
-          pushV(a[0],a[1],a[2]); pushV(b[0],b[1],b[2]); pushV(c[0],c[1],c[2]);
-          vol += signedTriVol(a, b, c);
-          if (i % step === 0) { edges.push([a,b],[b,c],[c,a]); }
-        }
-      } else {
-        var text = new TextDecoder().decode(buf);
-        var re = /vertex\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)/g, m, tri = [];
-        while ((m = re.exec(text)) !== null) {
-          var v = [parseFloat(m[1]), parseFloat(m[3]), parseFloat(m[2])];
-          pushV(v[0],v[1],v[2]); tri.push(v);
-          if (tri.length === 3) { tris++; vol += signedTriVol(tri[0], tri[1], tri[2]); if (edges.length < 1500) edges.push([tri[0],tri[1]],[tri[1],tri[2]],[tri[2],tri[0]]); tri = []; }
-        }
-      }
-      fileUnit = 'mm';
-      return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: Math.abs(vol), exactVol: Math.abs(vol) > 0, edges: edges };
-    }
-
-    function parseOBJ(buf, name) {
-      var text = new TextDecoder().decode(buf);
-      var verts = [], min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], edges = [], tris = 0;
-      text.split(/\r?\n/).forEach(function (line) {
-        if (line.startsWith('v ')) {
-          var p = line.trim().split(/\s+/);
-          var v = [parseFloat(p[1]), parseFloat(p[2]), parseFloat(p[3])];
-          if (v.every(isFinite)) {
-            verts.push(v);
-            for (var k = 0; k < 3; k++) { if (v[k] < min[k]) min[k] = v[k]; if (v[k] > max[k]) max[k] = v[k]; }
-          }
-        } else if (line.startsWith('f ')) {
-          tris++;
-          if (edges.length < 1500) {
-            var idx = line.trim().split(/\s+/).slice(1).map(function (t) { return parseInt(t.split('/')[0], 10) - 1; });
-            for (var i = 0; i < idx.length; i++) {
-              var a = verts[idx[i]], b = verts[idx[(i + 1) % idx.length]];
-              if (a && b) edges.push([a, b]);
-            }
-          }
-        }
-      });
-      fileUnit = (max[0] - min[0]) < 10 ? 'm' : 'mm';
-      return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: 0, exactVol: false, edges: edges };
-    }
-
-    function parseGLB(buf, name) {
-      var dv = new DataView(buf);
-      if (dv.getUint32(0, true) !== 0x46546C67) throw new Error('Not a valid GLB file');
-      var jsonLen = dv.getUint32(12, true);
-      var json = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, jsonLen)));
-      var min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], tris = 0;
-      (json.meshes || []).forEach(function (mesh) {
-        (mesh.primitives || []).forEach(function (prim) {
-          var pos = json.accessors && json.accessors[prim.attributes && prim.attributes.POSITION];
-          if (pos && pos.min && pos.max) {
-            for (var k = 0; k < 3; k++) { if (pos.min[k] < min[k]) min[k] = pos.min[k]; if (pos.max[k] > max[k]) max[k] = pos.max[k]; }
-          }
-          var idx = json.accessors && json.accessors[prim.indices];
-          if (idx && idx.count) tris += Math.floor(idx.count / 3);
-        });
-      });
-      if (!isFinite(min[0])) { min = [-0.5,0,-0.5]; max = [0.5,1,0.5]; }
-      fileUnit = 'm';
-      var b = makeBoxSample(name, max[0]-min[0], max[1]-min[1], max[2]-min[2]);
-      b.rawMin = min; b.rawMax = max; b.tris = tris;
-      return b;
-    }
 
     function toMm(v) { return fileUnit === 'mm' ? v : fileUnit === 'cm' ? v * 10 : v * 1000; }
 
@@ -1762,15 +1658,17 @@
       document.getElementById('sx').textContent = fmt3(dx);
       document.getElementById('sy').textContent = fmt3(dy);
       document.getElementById('sz').textContent = fmt3(dz);
-      var bedOk = Math.max(dx, dz) <= bedMm && dy <= Math.max(bedMm, 250);
+      var bedOk = Math.max(dx, dz) <= bedMm;
       var scaleMm = fileUnit === 'mm' ? 1 : fileUnit === 'cm' ? 10 : 1000;
-      var volCm3 = (current.rawVol > 0 ? current.rawVol * Math.pow(scaleMm, 3) : dx * dy * dz * 0.3) / 1000;
-      var plaGrams = Math.max(1, Math.round(volCm3 * 0.35 * 1.24));
-      document.getElementById('meta').textContent =
-        'Triangles: ' + current.tris.toLocaleString() +
-        ' · ' + (current.exactVol ? 'Mesh vol: ' + Math.round(volCm3) + ' cm³' : 'Est. vol: ~' + Math.round(volCm3) + ' cm³') +
-        ' · Est. PLA (15% infill): ~' + plaGrams + ' g' +
-        ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits ✓' : 'Needs scaling or splitting');
+      var metrics = current.tris == null ? ['Illustrative dimensions'] : ['Triangles: ' + current.tris.toLocaleString()];
+      if (current.rawVol > 0) {
+        var volCm3 = current.rawVol * Math.pow(scaleMm, 3) / 1000;
+        metrics.push((current.exampleVolume ? 'Example volume: ' : 'Volume (closed mesh): ') + Number(volCm3.toFixed(2)) + ' cm³');
+        metrics.push('PLA estimate at 35% solid: ' + Number((volCm3 * 0.35 * 1.24).toFixed(1)) + ' g');
+      }
+      metrics.push(...(current.notes || []));
+      metrics.push(bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Footprint fits' : 'Footprint exceeds plate'));
+      document.getElementById('meta').textContent = metrics.join(' · ');
 
       var refSvg = document.getElementById('ref-svg');
       var refW = Math.max(240, Math.round(refSvg.getBoundingClientRect().width || refSvg.clientWidth || 340));
@@ -1845,7 +1743,9 @@
       ctx.stroke();
     }
 
+    var pendingFile = 0;
     function loadSample(key) {
+      pendingFile++;
       current = SAMPLES[key];
       fileUnit = 'mm';
       document.querySelectorAll('[data-sample]').forEach(function (c) {
@@ -1856,13 +1756,15 @@
 
     function handleFile(f) {
       if (!f) return;
+      var version = ++pendingFile;
       var ext = f.name.split('.').pop().toLowerCase();
       var reader = new FileReader();
       reader.onload = function () {
+        if (version !== pendingFile) return;
         try {
-          if (ext === 'stl') current = parseSTL(reader.result, f.name);
-          else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
-          else if (ext === 'glb') current = parseGLB(reader.result, f.name);
+          if (ext === 'stl') { current = inspectSTL(reader.result, f.name, true); fileUnit = 'mm'; }
+          else if (ext === 'obj') { current = inspectOBJ(reader.result, f.name); fileUnit = current.defaultUnit; }
+          else if (ext === 'glb') { current = inspectGLB(reader.result, f.name); fileUnit = 'm'; }
           else { alert('Supported formats: .stl, .obj, .glb'); return; }
           document.querySelectorAll('[data-sample]').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
           updateInfo(); draw3D();

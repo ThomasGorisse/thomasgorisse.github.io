@@ -63,6 +63,7 @@ const cssFiles = allFiles.filter((f) => f.endsWith('.css') && relative(ROOT, f) 
 const REDIRECT_ONLY = new Set([
   'SceneformMaintained/index.html',
   'sceneform-android-sdk/index.html',
+  'app/index.html',
   'app/privacy/index.html',
   'fitprint/index.html',
   'willitfit/sofa-through-door/index.html',

@@ -268,7 +268,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
       {
         title: 'Cost of a print',
-        detail: 'Estimate the filament weight and cost of a 3D print from the model itself.',
+        detail: 'Estimate filament weight and length from a closed STL mesh.',
       },
       {
         title: 'Scale it right',
@@ -277,7 +277,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     ],
     links: [
       { label: 'Real-size inspector', href: '/arcamera/', note: 'STL, OBJ, GLB in the browser' },
-      { label: 'Filament calculator', href: '/arcamera/stl-filament-calculator/', note: 'Weight and cost of a print' },
+      { label: 'Filament calculator', href: '/arcamera/stl-filament-calculator/', note: 'Weight and length estimates' },
       { label: 'Scale converter', href: '/arcamera/3d-model-scale-converter/', note: 'mm, cm, inches' },
     ],
   },
@@ -317,7 +317,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       usage: 'A sideboard measured in a living room',
     },
     theme: paperTheme('willitfit', '#EEEBE5'),
-    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
+    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit', appStore: 'https://apps.apple.com/app/id6843017159' },
     primaryCta: {
       label: 'Get it on Google Play',
       short: 'Google Play',
@@ -325,10 +325,10 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     secondaryCta: { label: 'Try it in the browser', short: 'Try online', href: '/willitfit/' },
     specs: [
-      { label: 'Cars', value: '20 boots measured' },
+      { label: 'Cars', value: 'Vehicle presets' },
       { label: 'Checks', value: 'Boot · door · turn' },
       { label: 'AR', value: '1:1 on the floor' },
-      { label: 'Price', value: 'Free, no ads' },
+      { label: 'Access', value: 'No account required' },
     ],
     highlights: [
       {
@@ -337,22 +337,22 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
       {
         title: 'Doors and hallway turns',
-        detail: 'It tries the object upright, on its side and tilted, and checks the swept width around a 90° corner.',
+        detail: 'It checks the box in six orientations and calculates clearance around a right-angle hallway turn.',
       },
       {
         title: 'TV boxes, before the shop',
-        detail: 'A 65-inch TV box is longer than most boots are wide. See which cars take 55 to 85-inch boxes.',
+        detail: 'Compare example 55 to 85-inch TV cartons with measured car boots.',
       },
     ],
     links: [
       { label: 'Fit checker', href: '/willitfit/', note: 'Car, door, hallway' },
-      { label: 'Sofa through a door', href: '/willitfit/will-my-couch-fit-through-the-door/', note: 'Tilt and turn' },
+      { label: 'Sofa through a door', href: '/willitfit/will-my-couch-fit-through-the-door/', note: 'Straight doorway clearance' },
       { label: 'TV in a car', href: '/willitfit/tv-in-car/', note: '55 to 85 inch boxes' },
     ],
   },
   shopify: {
     id: 'shopify',
-    name: 'Shopify 3D',
+    name: 'SceneView 3D for Shopify',
     short: 'Shopify',
     verb: 'Sell',
     role: 'Product pages in 3D and AR, from one product photo.',
@@ -360,7 +360,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     eyebrow: 'SceneView for Shopify',
     headline: 'Your products, in 3D and in their room.',
     subheadline:
-      'A free theme block brings Android AR back to your native Shopify 3D models. No model yet? Generate one from a product photo.',
+      'SceneView 3D for Shopify is in review on the Shopify App Store.',
     icon: asset('icons/shopify3d.svg'),
     stage: {
       model: asset('models/potted-succulent.glb'),
@@ -387,12 +387,10 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     theme: paperTheme('shopify', '#F3F2EE'),
     primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
-    secondaryCta: { label: 'See pricing', short: 'Pricing', href: 'https://sceneview.dev/shopify/#pricing' },
+    secondaryCta: { label: 'Project overview', short: 'Overview', href: 'https://sceneview.dev/shopify/' },
     specs: [
       { label: 'Android', value: 'Chrome · WebXR AR' },
       { label: 'iOS', value: 'Quick Look' },
-      { label: 'AR fix', value: 'Free, no limit' },
-      { label: 'Photo-to-3D', value: '$49 / 30 days' },
     ],
     highlights: [
       {
@@ -409,9 +407,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
     ],
     links: [
-      { label: 'Install the free block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
-      { label: 'Photo-to-3D plan', href: 'https://sceneview.dev/shopify/#pricing', note: '$49 / 30 days, 7-day free trial' },
-      { label: 'Merchant support', href: 'https://3d.sceneview.dev/support', note: 'Setup and billing' },
+      { label: 'Read about the theme block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
     ],
   },
 };

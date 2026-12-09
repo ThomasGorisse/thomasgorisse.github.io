@@ -108,7 +108,28 @@
       load.appendChild(cta);
       frame.before(load);
 
+      var frameTimeout;
+      function showRetry() {
+        clearTimeout(frameTimeout);
+        frame.hidden = true;
+        frame.removeAttribute('src');
+        frame.classList.remove('is-ready');
+        cta.textContent = 'Retry 3D preview';
+        load.hidden = false;
+      }
+      window.addEventListener('message', function (event) {
+        if (frame.hidden || event.origin !== location.origin || event.source !== frame.contentWindow || !event.data) return;
+        if (event.data.type === 'sv-webgl-ready') {
+          clearTimeout(frameTimeout);
+          frame.classList.add('is-ready');
+        } else if (event.data.type === 'sv-webgl-error') {
+          showRetry();
+        }
+      });
       function showModel() {
+        clearTimeout(frameTimeout);
+        frameTimeout = setTimeout(showRetry, 8000);
+        frame.classList.remove('is-ready');
         frame.src = frame.dataset.ecoSrc.replace('autorotate=true', 'autorotate=false') + '&interactive=1';
         frame.hidden = false;
         load.hidden = true;
@@ -117,6 +138,7 @@
 
       function syncFrame() {
         if (staticScene.matches || (connection && connection.saveData)) {
+          clearTimeout(frameTimeout);
           frame.removeAttribute('src');
           frame.hidden = true;
           load.hidden = false;
