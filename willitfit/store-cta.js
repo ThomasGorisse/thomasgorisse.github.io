@@ -15,8 +15,17 @@
     return 'other';
   }
 
+  // Availability lines carry their Android and iOS wording; the page text is the computer one.
+  function texts(doc, os) {
+    if (os === 'other') return;
+    var attr = os === 'ios' ? 'data-text-ios' : 'data-text-android';
+    var lines = doc.querySelectorAll('[' + attr + ']');
+    for (var i = 0; i < lines.length; i++) lines[i].textContent = lines[i].getAttribute(attr);
+  }
+
   function apply(doc, nav) {
     var os = platform(nav);
+    texts(doc, os);
     if (os === 'android') return;
     var links = doc.querySelectorAll(PLAY);
     for (var i = 0; i < links.length; i++) {
