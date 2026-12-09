@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/stl-filament-calculator/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free Local STL Volume &amp; Filament Weight Calculator (PLA / PETG / ABS)">
-  <meta property="og:description" content="Drop any .stl file locally — zero upload — to get exact bounding box in mm, mesh volume, filament weight in grams, and 1:1 AR desk preview on Android &amp; iOS.">
+  <meta property="og:description" content="Check an STL footprint in millimetres and estimate material use for a closed mesh. The file stays in your browser.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/stl-filament-calculator/">
   <script type="application/ld+json">
   {
@@ -18,33 +18,9 @@
     "name": "Local STL Volume & Filament Weight Calculator",
     "url": "https://thomasgorisse.github.io/arcamera/stl-filament-calculator/",
     "applicationCategory": "DesignApplication",
-    "operatingSystem": "Web, Android, iOS",
-    "description": "100% client-side STL mesh volume, PLA/PETG/ABS filament weight estimator, and 3D printer build-plate checker with 1:1 AR desk preview.",
+    "operatingSystem": "Web",
+    "description": "STL footprint and material calculator for the browser. Assumes millimetres and a closed mesh for volume estimates.",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How does a browser STL filament weight calculator work without uploading my file?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Every triangle in your binary or ASCII STL file is read directly in browser memory using JavaScript DataView. The signed tetrahedron volume of all triangles gives the solid mesh volume in cm3, which is multiplied by your chosen infill ratio and filament density (PLA 1.24 g/cm3, PETG 1.27 g/cm3, ABS 1.04 g/cm3)."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I check how big my STL print will look on my real desk before slicing?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Open the same .stl, .obj, or .glb file in 3D AR Viewer on Android or iOS to place it at true 1:1 scale on your desk or shelf in augmented reality."
-        }
-      }
-    ]
   }
   </script>
   <style>
@@ -114,7 +90,7 @@
     <div class="eco-context"><span class="badge">Runs locally in your browser</span></div>
 
     <h1>STL filament weight and print bed check</h1>
-    <p class="sub">Drop a binary or ASCII <code>.stl</code> file to compute mesh volume, estimated filament weight, filament length, and build-plate clearance locally in your browser.</p>
+    <p class="sub">Choose an STL exported in millimetres to check its footprint. For a closed mesh, the selected material and solid fraction give a weight estimate. Supports and slicer settings can change the print weight.</p>
 
     <div class="panel">
       <label class="drop" id="drop">
@@ -182,40 +158,10 @@
     </footer>
   </div>
 
+  <script src="/arcamera/inspect-stl.js"></script>
   <script>
   (function () {
     var model = { name: 'Example desk figurine', dx: 120, dy: 95, dz: 150, volCm3: 185, tris: null };
-
-    function signedVol(a, b, c) {
-      return (a[0]*(b[1]*c[2]-b[2]*c[1]) + a[1]*(b[2]*c[0]-b[0]*c[2]) + a[2]*(b[0]*c[1]-b[1]*c[0])) / 6;
-    }
-
-    function parseSTL(buf, name) {
-      var dv = new DataView(buf);
-      var isBin = buf.byteLength >= 84 && (84 + dv.getUint32(80, true) * 50 === buf.byteLength);
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity], vol = 0, tris = 0;
-      function pv(v) { for (var k=0;k<3;k++){ if(v[k]<min[k]) min[k]=v[k]; if(v[k]>max[k]) max[k]=v[k]; } }
-      if (isBin) {
-        tris = dv.getUint32(80, true);
-        for (var i = 0; i < tris; i++) {
-          var o = 84 + i * 50 + 12;
-          var a = [dv.getFloat32(o,true), dv.getFloat32(o+4,true), dv.getFloat32(o+8,true)];
-          var b = [dv.getFloat32(o+12,true), dv.getFloat32(o+16,true), dv.getFloat32(o+20,true)];
-          var c = [dv.getFloat32(o+24,true), dv.getFloat32(o+28,true), dv.getFloat32(o+32,true)];
-          pv(a); pv(b); pv(c); vol += signedVol(a, b, c);
-        }
-      } else {
-        var txt = new TextDecoder().decode(buf), re = /vertex\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)/g, m, tri = [];
-        while ((m = re.exec(txt)) !== null) {
-          var v = [parseFloat(m[1]), parseFloat(m[2]), parseFloat(m[3])];
-          pv(v); tri.push(v);
-          if (tri.length === 3) { tris++; vol += signedVol(tri[0], tri[1], tri[2]); tri = []; }
-        }
-      }
-      if (!tris || !min.concat(max).every(Number.isFinite)) throw new Error('No measurable STL triangles.');
-      var dx = max[0]-min[0], dy = max[1]-min[1], dz = max[2]-min[2];
-      return { name: name, dx: dx, dy: dy, dz: dz, volCm3: Math.abs(vol) / 1000, tris: tris };
-    }
 
     function update() {
       var density = parseFloat(document.getElementById('mat').value);
@@ -225,21 +171,27 @@
       var grams = model.volCm3 * fill * density;
       var meters = ((grams / density) / (Math.PI * 0.0875 * 0.0875) / 100).toFixed(1);
       document.getElementById('bbox').textContent = Math.round(model.dx) + ' × ' + Math.round(model.dy) + ' × ' + Math.round(model.dz);
-      document.getElementById('vol').textContent = (model.volCm3 < 10 ? model.volCm3.toFixed(1) : Math.round(model.volCm3)) + ' cm³';
-      document.getElementById('grams').textContent = Number(grams.toFixed(2)) + ' g';
-      document.getElementById('meters').textContent = resin ? 'Not applicable to resin' : meters + ' m';
+      document.getElementById('vol').textContent = model.volCm3 === null ? 'Closed mesh required' : (model.volCm3 < 10 ? model.volCm3.toFixed(1) : Math.round(model.volCm3)) + ' cm³';
+      document.getElementById('grams').textContent = model.volCm3 === null ? 'Unavailable' : Number(grams.toFixed(2)) + ' g';
+      document.getElementById('meters').textContent = resin ? 'Not applicable to resin' : model.volCm3 === null ? 'Unavailable' : meters + ' m';
       var fits = Math.max(model.dx, model.dy) <= plate;
       document.getElementById('bed-verdict').innerHTML = fits
         ? '<span class="pill pill--ok">Footprint fits ' + plate + '×' + plate + ' mm plate. Check printer height separately.</span>'
         : '<span class="pill pill--warn">Exceeds ' + plate + '×' + plate + ' mm plate in this orientation</span>';
     }
 
+    var pendingFile = 0;
     function loadFile(f) {
       if (!f) return;
+      var version = ++pendingFile;
       var r = new FileReader();
       r.onload = function () {
+        if (version !== pendingFile) return;
         try {
-          model = parseSTL(r.result, f.name);
+          var mesh = inspectSTL(r.result, f.name);
+          var size = mesh.rawMax.map(function (max, axis) { return max - mesh.rawMin[axis]; });
+          model = { name: f.name, dx: size[0], dy: size[1], dz: size[2], tris: mesh.tris,
+            volCm3: mesh.rawVol === null ? null : mesh.rawVol / 1000 };
           document.getElementById('fname').textContent = f.name + ' (' + model.tris.toLocaleString() + ' triangles)';
           update();
         } catch (e) { alert('Could not parse STL: ' + e.message); }

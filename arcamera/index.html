@@ -1248,7 +1248,7 @@
           <p class="section-eyebrow">Runs locally in your browser</p>
           <h2 id="inspector-title">Measure a local 3D file</h2>
         </div>
-        <p class="section-note">Drop an STL, OBJ, or GLB file to check its bounds and print-bed footprint. Closed STL meshes also give a volume and PLA weight estimate locally.</p>
+        <p class="section-note">Drop an STL, OBJ, or GLB file to check its bounds and print-bed footprint. STL and OBJ have no stored unit: select the unit used at export. Closed STL meshes also give a volume and PLA weight estimate.</p>
       </div>
 
       <div class="grid">
@@ -1377,6 +1377,7 @@
     </footer>
   </main>
 
+  <script src="/arcamera/inspect-stl.js"></script>
   <script src="/arcamera/inspect-glb.js"></script>
   <script>
   (function () {
@@ -1609,9 +1610,6 @@
     var current = { name: '', rawMin: [0,0,0], rawMax: [120,150,95], tris: 0, rawVol: 0, exactVol: false, edges: [] };
     var yaw = 0.65, pitch = 0.35, dragging = false, lx = 0, ly = 0;
 
-    function signedTriVol(a, b, c) {
-      return (a[0]*(b[1]*c[2] - b[2]*c[1]) + a[1]*(b[2]*c[0] - b[0]*c[2]) + a[2]*(b[0]*c[1] - b[1]*c[0])) / 6;
-    }
 
     function makeBoxSample(name, w, h, d, extra) {
       var verts = [
@@ -1639,47 +1637,11 @@
       vase: makeBoxSample('Geometric planter (sample)', 160, 240, 160)
     };
 
-    function parseSTL(buf, name) {
-      var dv = new DataView(buf);
-      var isBinary = buf.byteLength >= 84 && (84 + dv.getUint32(80, true) * 50 === buf.byteLength);
-      var min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity];
-      var edges = [], tris = 0, vol = 0;
-      function pushV(x, y, z) {
-        if (x < min[0]) min[0] = x; if (x > max[0]) max[0] = x;
-        if (y < min[1]) min[1] = y; if (y > max[1]) max[1] = y;
-        if (z < min[2]) min[2] = z; if (z > max[2]) max[2] = z;
-      }
-      if (isBinary) {
-        tris = dv.getUint32(80, true);
-        var step = Math.max(1, Math.floor(tris / 450));
-        for (var i = 0; i < tris; i++) {
-          var o = 84 + i * 50 + 12;
-          var a = [dv.getFloat32(o, true), dv.getFloat32(o+8, true), dv.getFloat32(o+4, true)];
-          var b = [dv.getFloat32(o+12, true), dv.getFloat32(o+20, true), dv.getFloat32(o+16, true)];
-          var c = [dv.getFloat32(o+24, true), dv.getFloat32(o+32, true), dv.getFloat32(o+28, true)];
-          pushV(a[0],a[1],a[2]); pushV(b[0],b[1],b[2]); pushV(c[0],c[1],c[2]);
-          vol += signedTriVol(a, b, c);
-          if (i % step === 0) { edges.push([a,b],[b,c],[c,a]); }
-        }
-      } else {
-        var text = new TextDecoder().decode(buf);
-        var re = /vertex\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)\s+([-+0-9.eE]+)/g, m, tri = [];
-        while ((m = re.exec(text)) !== null) {
-          var v = [parseFloat(m[1]), parseFloat(m[3]), parseFloat(m[2])];
-          pushV(v[0],v[1],v[2]); tri.push(v);
-          if (tri.length === 3) { tris++; vol += signedTriVol(tri[0], tri[1], tri[2]); if (edges.length < 1500) edges.push([tri[0],tri[1]],[tri[1],tri[2]],[tri[2],tri[0]]); tri = []; }
-        }
-      }
-      if (!tris || !min.concat(max).every(Number.isFinite)) throw new Error('No measurable STL triangles.');
-      fileUnit = 'mm';
-      return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: Math.abs(vol), exactVol: Math.abs(vol) > 0, edges: edges };
-    }
-
     function parseOBJ(buf, name) {
       var text = new TextDecoder().decode(buf);
       var verts = [], min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], edges = [], tris = 0;
       text.split(/\r?\n/).forEach(function (line) {
-        line = line.trim();
+        line = line.split('#')[0].trim();
         if (/^v\s/.test(line)) {
           var p = line.trim().split(/\s+/);
           var v = [parseFloat(p[1]), parseFloat(p[2]), parseFloat(p[3])];
@@ -1699,7 +1661,7 @@
         }
       });
       if (!verts.length) throw new Error('No measurable OBJ vertices.');
-      fileUnit = (max[0] - min[0]) < 10 ? 'm' : 'mm';
+      fileUnit = 'mm';
       return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: 0, exactVol: false, edges: edges };
     }
 
@@ -1804,7 +1766,9 @@
       ctx.stroke();
     }
 
+    var pendingFile = 0;
     function loadSample(key) {
+      pendingFile++;
       current = SAMPLES[key];
       fileUnit = 'mm';
       document.querySelectorAll('[data-sample]').forEach(function (c) {
@@ -1815,11 +1779,13 @@
 
     function handleFile(f) {
       if (!f) return;
+      var version = ++pendingFile;
       var ext = f.name.split('.').pop().toLowerCase();
       var reader = new FileReader();
       reader.onload = function () {
+        if (version !== pendingFile) return;
         try {
-          if (ext === 'stl') current = parseSTL(reader.result, f.name);
+          if (ext === 'stl') { current = inspectSTL(reader.result, f.name, true); fileUnit = 'mm'; }
           else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
           else if (ext === 'glb') { current = inspectGLB(reader.result, f.name); fileUnit = 'm'; }
           else { alert('Supported formats: .stl, .obj, .glb'); return; }
