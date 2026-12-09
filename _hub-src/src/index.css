@@ -534,3 +534,7 @@
   height: 16px;
   flex: none;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hub-dock .hub-camera-motion { display: none; }
+}

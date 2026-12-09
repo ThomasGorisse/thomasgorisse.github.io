@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import { ACCENT_HEX, PAPER_HEX, PRODUCTS, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
+import { ACCENT_HEX, PAPER_HEX, asset, type CameraAngle, type Preset, type ProductId } from '../data/products';
 
 export type LightMood = 'soft' | 'rim' | 'warm';
 
@@ -251,20 +251,6 @@ function Dimensions({ size, units }: { size: THREE.Vector3; units: 'cm' | 'in' }
   );
 }
 
-/** On the SceneView view, each object carries the name of the product it belongs to: the scene is the menu. */
-function Tag({ position, id, onSelect }: { position: THREE.Vector3; id: ProductId; onSelect: (id: ProductId) => void }) {
-  const p = PRODUCTS[id];
-  return (
-    <Html position={position} center zIndexRange={[30, 0]} style={{ pointerEvents: 'none' }}>
-      <button type="button" className="scene-tag" style={{ pointerEvents: 'auto' }} onClick={() => onSelect(id)}>
-        <span className="scene-tag-dot" style={{ backgroundColor: p.theme.accent }} />
-        <span className="scene-tag-verb">{p.verb}</span>
-        <span>{p.name}</span>
-      </button>
-    </Html>
-  );
-}
-
 /** Follows the system light / dark setting, live. */
 export function useDark() {
   const query = '(prefers-color-scheme: dark)';
@@ -286,13 +272,12 @@ function prefersReducedMotion() {
 const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
 /** Frames the focused object in the safe area, travels between products, sways gently at rest. */
-function CameraRig({ bounds, focus, angle, sway, interactive, instant }: {
+function CameraRig({ bounds, focus, angle, sway, interactive }: {
   bounds: Bounds;
   focus: ProductId;
   angle: CameraAngle;
   sway: boolean;
   interactive: boolean;
-  instant: boolean;
 }) {
   const controls = useRef<OrbitControlsImpl | null>(null);
   const { camera, size } = useThree();
@@ -355,7 +340,7 @@ function CameraRig({ bounds, focus, angle, sway, interactive, instant }: {
     const key = `${focus}:${angle}`;
     const travel = last.current.split(':')[0] !== focus;
     last.current = key;
-    if (instant || prefersReducedMotion()) {
+    if (prefersReducedMotion()) {
       camera.position.copy(to);
       c?.target.copy(target);
       anim.current = null;
@@ -378,7 +363,11 @@ function CameraRig({ bounds, focus, angle, sway, interactive, instant }: {
     first.current = false;
     rest.current = { pos: to, target, since: -1 };
     c?.update();
-  }, [bounds, focus, angle, size.width, size.height, camera, instant]);
+  }, [bounds, focus, angle, size.width, size.height, camera]);
+
+  useEffect(() => {
+    if (sway) touched.current = false;
+  }, [sway]);
 
   useFrame((state, delta) => {
     const c = controls.current;
@@ -394,7 +383,7 @@ function CameraRig({ bounds, focus, angle, sway, interactive, instant }: {
         c.minDistance = limits.min;
         c.maxDistance = limits.max;
       }
-    } else if (sway && !touched.current && rest.current && !instant && !prefersReducedMotion()) {
+    } else if (sway && !touched.current && rest.current && !prefersReducedMotion()) {
       // A slow sway around the resting view, like a turntable that never quite turns.
       const r = rest.current;
       if (r.since < 0) r.since = state.clock.elapsedTime;
@@ -471,14 +460,12 @@ function Lights({ mood, focusArmv }: { mood: LightMood; focusArmv: boolean }) {
   );
 }
 
-function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasured, onReady }: {
+function Scene({ focus, angle, sway, extras, interactive, onMeasured, onReady }: {
   focus: ProductId;
   angle: CameraAngle;
   sway: boolean;
-  qa: boolean;
   extras: StageExtras;
   interactive: boolean;
-  onSelect: (id: ProductId) => void;
   onMeasured?: (sizes: Record<ProductId, THREE.Vector3>) => void;
   onReady?: () => void;
 }) {
@@ -538,8 +525,6 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
     return set.all;
   }, [set, focus]);
 
-  const tagAt = (bb: Bounds, dy: number) => new THREE.Vector3(bb.center.x, bb.center.y + bb.size.y / 2 + dy, bb.center.z);
-
   return (
     <>
       <Environment files={asset('hdri/brown_photostudio_02_1k.hdr')} background={false} environmentIntensity={0.9} environmentRotation={[0, 2.2, 0]} />
@@ -555,14 +540,7 @@ function Scene({ focus, angle, sway, qa, extras, interactive, onSelect, onMeasur
       <FootprintShadow bounds={set.b.owl} base={set.top} opacity={0.8} round={0.8} core={1.4} />
       <FootprintShadow bounds={set.b.pot} base={set.top} opacity={0.75} round={1} core={1.2} />
       {focus === 'willitfit' && <Dimensions size={set.b.board.size} units={extras.units} />}
-      {focus === 'sceneview' && !qa && (
-        <>
-          <Tag id="armv" position={tagAt(set.b.owl, 0.06)} onSelect={onSelect} />
-          <Tag id="shopify" position={tagAt(set.b.pot, 0.06)} onSelect={onSelect} />
-          <Tag id="willitfit" position={new THREE.Vector3(0, set.top * 0.42, set.b.board.center.z + set.b.board.size.z / 2 + 0.02)} onSelect={onSelect} />
-        </>
-      )}
-      <CameraRig bounds={bounds} focus={focus} angle={angle} sway={sway} interactive={interactive} instant={qa} />
+      <CameraRig bounds={bounds} focus={focus} angle={angle} sway={sway} interactive={interactive} />
     </>
   );
 }
@@ -571,9 +549,7 @@ export interface AtelierStageProps {
   focus: ProductId;
   angle: CameraAngle;
   sway: boolean;
-  qa: boolean;
   extras: StageExtras;
-  onSelect: (id: ProductId) => void;
   onMeasured?: (sizes: Record<ProductId, THREE.Vector3>) => void;
 }
 
@@ -604,7 +580,7 @@ export function AtelierStage(props: AtelierStageProps) {
           frameloop={running ? "always" : "never"}
           shadows="variance"
           camera={{ position: [2, 1.2, 3], fov: FOV, near: 0.01, far: 60 }}
-          gl={{ antialias: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05, preserveDrawingBuffer: props.qa }}
+          gl={{ antialias: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }}
           style={{ touchAction: interactive ? 'none' : 'pan-y' }}
         >
           <Suspense fallback={null}>

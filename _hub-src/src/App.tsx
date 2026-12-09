@@ -173,8 +173,7 @@ export function App() {
     document.dispatchEvent(new CustomEvent('eco:themechange', { detail: { theme: next } }));
   }, [theme]);
 
-  const noopSelect = useCallback((_id: ProductId) => {}, []);
-  const extras: StageExtras = { wireframe: false, light: 'soft', units: 'cm', tint: 'var(--on-ar)' };
+  const extras: StageExtras = { wireframe: false, light: 'soft', units: 'cm', tint: '#ffffff' };
 
   return (
     <div className="hub-shell">
@@ -224,9 +223,7 @@ export function App() {
                     focus="sceneview"
                     angle={cameraAngle}
                     sway={sway}
-                    qa={true}
                     extras={extras}
-                    onSelect={noopSelect}
                   />
                 </Suspense>
               )}
@@ -254,6 +251,7 @@ export function App() {
                   ))}
                   <button
                     type="button"
+                    className="hub-camera-motion"
                     onClick={() => setSway((s) => !s)}
                     aria-label={sway ? 'Pause camera motion' : 'Resume camera motion'}
                   >
