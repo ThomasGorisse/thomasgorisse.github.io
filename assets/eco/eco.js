@@ -88,7 +88,7 @@
     }
 
     var menu = document.querySelector('.eco-switcher');
-    var mobile = window.matchMedia('(max-width: 760px)');
+    var mobile = window.matchMedia('(max-width: 820px)');
     if (menu) {
       var activeLink = menu.querySelector('nav a[aria-current="page"], nav a[aria-current="true"]');
       var summaryEl = menu.querySelector('summary');
