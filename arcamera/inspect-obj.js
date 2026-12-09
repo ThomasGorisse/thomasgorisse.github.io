@@ -34,6 +34,6 @@ function inspectOBJ(buffer, name) {
       edges.push([vertices[face[i]], vertices[face[(i + 1) % face.length]]]);
     }
   });
-  return { name, rawMin, rawMax, tris, bytes: buffer.byteLength, format: 'OBJ', defaultUnit: 'mm',
+  return { name, rawMin, rawMax, tris, bytes: buffer.byteLength, format: 'OBJ', defaultUnit: 'm',
     notes: ['Select the export unit for this OBJ'], edges };
 }
