@@ -14,5 +14,5 @@ jobs:
           node-version: 22
       - name: Check design coherence
         run: node tools/check-coherence.mjs
-      - name: Run Will It Fit tests
-        run: node --test willitfit/tests/*.test.mjs
+      - name: Run Will It Fit and 3D AR Viewer tests
+        run: node --test willitfit/tests/*.test.mjs arcamera/tests/*.test.mjs

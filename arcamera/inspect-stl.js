@@ -11,7 +11,7 @@ function inspectSTL(buffer, name, yUp = false) {
     const key = a < b ? a + '/' + b : b + '/' + a;
     const direction = a < b ? 1 : -1;
     const previous = edgeDirections.get(key);
-    if (a === b || (previous !== undefined && previous !== -direction)) manifold = false;
+    if (previous !== undefined && previous !== -direction) manifold = false;
     edgeDirections.set(key, previous === undefined ? direction : 0);
   }
 
@@ -25,6 +25,16 @@ function inspectSTL(buffer, name, yUp = false) {
         rawMax[k] = Math.max(rawMax[k], point[k]);
       }
     }
+    if (edges.length < 1500 && tris % step === 0) edges.push([a,b], [b,c], [c,a]);
+    tris++;
+
+    const [abX, abY, abZ] = b.map((value, axis) => value - a[axis]);
+    const [acX, acY, acZ] = c.map((value, axis) => value - a[axis]);
+    const nx = abY * acZ - abZ * acY;
+    const ny = abZ * acX - abX * acZ;
+    const nz = abX * acY - abY * acX;
+    // A zero-area facet is in the file but contributes no surface or volume.
+    if (nx === 0 && ny === 0 && nz === 0) return;
     if (manifold) {
       const ids = points.map(point => {
         const key = point.join(',');
@@ -36,12 +46,8 @@ function inspectSTL(buffer, name, yUp = false) {
       recordEdge(ids[2], ids[0]);
     }
     origin ??= a;
-    const [x,y,z] = a.map((v,k) => v - origin[k]);
-    const [u,v,w] = b.map((val,k) => val - origin[k]);
-    const [i,j,k] = c.map((val,axis) => val - origin[axis]);
-    signedVolume += (x*(v*k-w*j) + y*(w*i-u*k) + z*(u*j-v*i)) / 6;
-    if (edges.length < 1500 && tris % step === 0) edges.push([a,b], [b,c], [c,a]);
-    tris++;
+    const [x, y, z] = a.map((value, axis) => value - origin[axis]);
+    signedVolume += (x * nx + y * ny + z * nz) / 6;
   }
 
   if (binary) {
