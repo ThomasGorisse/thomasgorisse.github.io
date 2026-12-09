@@ -325,7 +325,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     secondaryCta: { label: 'Try it in the browser', short: 'Try online', href: '/willitfit/' },
     specs: [
-      { label: 'Cars', value: '20 boots measured' },
+      { label: 'Cars', value: 'Vehicle presets' },
       { label: 'Checks', value: 'Boot · door · turn' },
       { label: 'AR', value: '1:1 on the floor' },
       { label: 'Price', value: 'Free, no ads' },
@@ -352,7 +352,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
   },
   shopify: {
     id: 'shopify',
-    name: 'Shopify 3D',
+    name: 'SceneView 3D for Shopify',
     short: 'Shopify',
     verb: 'Sell',
     role: 'Product pages in 3D and AR, from one product photo.',
@@ -360,7 +360,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     eyebrow: 'SceneView for Shopify',
     headline: 'Your products, in 3D and in their room.',
     subheadline:
-      'A free theme block brings Android AR back to your native Shopify 3D models. No model yet? Generate one from a product photo.',
+      'SceneView 3D for Shopify is in review on the Shopify App Store.',
     icon: asset('icons/shopify3d.svg'),
     stage: {
       model: asset('models/potted-succulent.glb'),
@@ -387,12 +387,10 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     },
     theme: paperTheme('shopify', '#F3F2EE'),
     primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
-    secondaryCta: { label: 'See pricing', short: 'Pricing', href: 'https://sceneview.dev/shopify/#pricing' },
+    secondaryCta: { label: 'Project overview', short: 'Overview', href: 'https://sceneview.dev/shopify/' },
     specs: [
       { label: 'Android', value: 'Chrome · WebXR AR' },
       { label: 'iOS', value: 'Quick Look' },
-      { label: 'AR fix', value: 'Free, no limit' },
-      { label: 'Photo-to-3D', value: '$49 / 30 days' },
     ],
     highlights: [
       {
@@ -409,9 +407,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
     ],
     links: [
-      { label: 'Install the free block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
-      { label: 'Photo-to-3D plan', href: 'https://sceneview.dev/shopify/#pricing', note: '$49 / 30 days, 7-day free trial' },
-      { label: 'Merchant support', href: 'https://3d.sceneview.dev/support', note: 'Setup and billing' },
+      { label: 'Read about the theme block', href: 'https://sceneview.dev/shopify/', note: 'Android and iOS AR' },
     ],
   },
 };

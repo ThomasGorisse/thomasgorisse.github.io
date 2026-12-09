@@ -73,13 +73,13 @@ const HUB_PRODUCTS: HubProductCard[] = [
   },
   {
     id: 'shopify',
-    name: 'Shopify 3D',
-    meta: 'Shopify theme app',
+    name: 'SceneView 3D for Shopify',
+    meta: 'In review · Shopify App Store',
     description:
-      'Theme app block adding Android WebXR and iOS Quick Look to product pages, plus photo-to-3D generation for merchants.',
+      'A theme block for viewing product models in 3D and AR on a Shopify product page.',
     href: 'https://sceneview.dev/shopify/',
     external: true,
-    cta: 'Explore Shopify 3D',
+    cta: 'View project',
     icon: asset('icons/shopify3d.svg'),
   },
 ];
@@ -87,21 +87,21 @@ const HUB_PRODUCTS: HubProductCard[] = [
 const BROWSER_TOOLS = [
   {
     title: 'Car boot & doorway 3D simulator',
-    detail: 'Test 20 measured car boots, doorways, 90° hallway turns and elevators before you lift.',
+    detail: 'Compare your dimensions with a vehicle preset, doorway, hallway turn or elevator.',
     href: '/willitfit/',
     cta: 'Launch Will It Fit simulator',
   },
   {
     title: 'STL, OBJ & GLB real-size inspector',
-    detail: 'Drop any 3D file locally in browser memory to read its exact bounding box, volume and build plate fit.',
+    detail: 'Open an STL, OBJ or GLB file to inspect its bounds and compare its footprint with a print bed.',
     href: '/arcamera/#inspector',
     cta: 'Open 3D file inspector',
   },
   {
-    title: 'Filament & scale calculators',
-    detail: 'Estimate PLA, PETG or resin mass from an STL mesh and compute exact miniature slicer percentages.',
+    title: 'STL filament calculator',
+    detail: 'Estimate filament weight and length from an STL mesh.',
     href: '/arcamera/stl-filament-calculator/',
-    cta: 'Open printing tools',
+    cta: 'Open filament calculator',
   },
 ] as const;
 
@@ -186,13 +186,12 @@ export function App() {
             <p className="hub-identity">
               <img src="/assets/avatar.webp" width={32} height={32} alt="" />
               <span>
-                <strong>Thomas Gorisse</strong> · Android engineer
+                Android engineer
               </span>
             </p>
-            <h1>Android developer building 3D and AR tools.</h1>
+            <h1>Thomas Gorisse</h1>
             <p className="hub-lead">
-              I create open-source 3D and AR software for Android — starting with SceneView — and practical apps built on
-              top of it for inspecting models, checking real-world fit, and showing products in AR.
+              Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR
             </p>
             <div className="hub-hero-actions">
               <a href="#products" className="hub-btn-primary">
@@ -269,7 +268,7 @@ export function App() {
         <section id="products" aria-labelledby="products-title" className="hub-section">
           <div className="hub-section-head">
             <h2 id="products-title">Products</h2>
-            <p>Four focused tools sharing one 3D and AR pipeline across Android, iOS, and the web.</p>
+            <p>Explore the SDK, mobile apps and browser tools.</p>
           </div>
           <ol className="hub-products">
             {HUB_PRODUCTS.map((p) => (
@@ -306,8 +305,7 @@ export function App() {
           <div className="hub-section-head">
             <h2 id="studio-title">Studio rendering &amp; Shopify 3D</h2>
             <p>
-              Physically based product scenes rendered with the same glTF and Filament pipeline used in SceneView and
-              merchant storefronts.
+              A lighting study for product models in 3D.
             </p>
           </div>
           <div className="hub-studio-grid">
@@ -327,11 +325,10 @@ export function App() {
             </figure>
             <div className="hub-merchant-card">
               <div>
-                <span className="hub-merchant-eyebrow">For Shopify store owners</span>
-                <h3>Add interactive 3D and AR to product pages</h3>
+                <span className="hub-merchant-eyebrow">Shopify App Store · In review</span>
+                <h3>SceneView 3D for Shopify</h3>
                 <p>
-                  Drop the SceneView theme block into any Shopify storefront to restore native Android WebXR and iOS
-                  Quick Look without custom code, or generate clean glTF models from product photos.
+                  I built a theme block for exploring a product model on a store page and viewing it in AR on a compatible phone.
                 </p>
               </div>
               <div className="hub-merchant-actions">
@@ -341,11 +338,8 @@ export function App() {
                   rel="noopener"
                   className="hub-btn-primary"
                 >
-                  <span>Open Shopify 3D</span>
+                  <span>View project details</span>
                   <ArrowUpRight className="hub-icon-sm" />
-                </a>
-                <a href="mailto:hello@sceneview.dev" className="hub-btn-secondary">
-                  Contact for a store setup
                 </a>
               </div>
             </div>

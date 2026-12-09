@@ -1,6 +1,6 @@
 # Thomas Gorisse
 
-> Android engineer. Mobile SDKs and the AI agent pipeline behind them. Creator of SceneView, open-source 3D and AR for Android, and of the apps built on it.
+> Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D & AR
 
 Contact: hello@sceneview.dev · GitHub: https://github.com/ThomasGorisse
 
@@ -9,7 +9,7 @@ Contact: hello@sceneview.dev · GitHub: https://github.com/ThomasGorisse
 - [SceneView](https://sceneview.dev/): open-source 3D and AR SDK for Jetpack Compose (Filament rendering, ARCore placement), Apache 2.0. Source: https://github.com/sceneview/sceneview · Docs: https://sceneview.dev/docs.html
 - [3D AR Viewer](https://thomasgorisse.github.io/arcamera/): turn a photo or a sentence into a 3D model, check its real size, place it 1:1 in AR. Android: https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera · iOS: https://apps.apple.com/app/id6790808866
 - [Will It Fit](https://thomasgorisse.github.io/willitfit/): check whether furniture or a TV box physically fits through a doorway, along a hallway turn, up the stairs, into a lift or a car boot (moving clearance), then see it at 1:1 in AR. No ads, no account, works offline; the checks work without ARCore. Android: https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit · iOS: https://apps.apple.com/app/id6843017159
-- [Shopify 3D](https://sceneview.dev/shopify/): free Shopify theme block that restores Android AR and iOS Quick Look for native 3D product models, plus Photo-to-3D from a product photo.
+- [SceneView 3D for Shopify](https://sceneview.dev/shopify/): theme block for viewing product models in 3D and AR. In review on the Shopify App Store.
 
 ## Free tools
 
