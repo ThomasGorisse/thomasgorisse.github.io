@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
 const fail = (file, msg) => errors.push(`${file}: ${msg}`);
+// Exact link text, so "SceneView" is not satisfied by "SceneView 3D for Shopify".
+const hasLinkText = (html, label) => new RegExp('>\\s*' + label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*</a>').test(html);
 
 // 1. Required design-system files
 if (!existsSync(join(ROOT, 'DESIGN.md'))) fail('DESIGN.md', 'missing root DESIGN.md copy');
@@ -142,7 +144,7 @@ for (const file of htmlFiles) {
   } else {
     const hdr = headerMatch[0];
     for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'SceneView 3D for Shopify']) {
-      if (!hdr.includes(label)) fail(rel, `masthead missing "${label}"`);
+      if (!hasLinkText(hdr, label)) fail(rel, `masthead missing "${label}"`);
     }
     if (!hdr.includes('eco-theme')) fail(rel, 'masthead missing theme toggle (.eco-theme)');
   }
@@ -154,7 +156,7 @@ for (const file of htmlFiles) {
   } else {
     const ftr = footerMatch[0];
     for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'SceneView 3D for Shopify', 'Privacy']) {
-      if (!ftr.includes(label)) fail(rel, `footer missing "${label}"`);
+      if (!hasLinkText(ftr, label)) fail(rel, `footer missing "${label}"`);
     }
   }
 
