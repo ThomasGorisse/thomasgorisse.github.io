@@ -144,8 +144,6 @@
   --brand-fill: var(--brand-armv-fill);
   --brand-ink: #FFFFFF;
   --brand-text: var(--brand-armv-text);
-  --mood-accent: var(--brand-armv-text);
-  --mood-filter: none;
 }
 
 :root[data-brand="willitfit"] {

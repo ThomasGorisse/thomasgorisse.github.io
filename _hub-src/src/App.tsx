@@ -14,13 +14,6 @@ class StageErrorBoundary extends Component<{ onError: () => void; children: Reac
   render() { return this.state.failed ? null : this.props.children; }
 }
 
-const STATIC_SCENE_QUERY = '(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)';
-
-function allowsAutomatic3D(): boolean {
-  const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-  return !window.matchMedia(STATIC_SCENE_QUERY).matches && !conn?.saveData;
-}
-
 function readInitialTheme(): 'light' | 'dark' {
   const attr = document.documentElement.dataset.theme;
   if (attr === 'light' || attr === 'dark') return attr;
@@ -120,24 +113,11 @@ const VIEWS: Array<{ angle: CameraAngle; label: string }> = [
 
 export function App() {
   const [theme, setTheme] = useState<'light' | 'dark'>(readInitialTheme);
-  const [automatic3D, setAutomatic3D] = useState(allowsAutomatic3D);
   const [requested3D, setRequested3D] = useState(false);
   const [cameraAngle, setCameraAngle] = useState<CameraAngle>('hero');
   const [sway, setSway] = useState(true);
   const [unavailable, setUnavailable] = useState(false);
-  const show3D = !unavailable && (automatic3D || requested3D);
-
-  useEffect(() => {
-    const query = window.matchMedia(STATIC_SCENE_QUERY);
-    const conn = (navigator as Navigator & { connection?: EventTarget }).connection;
-    const sync3D = () => setAutomatic3D(allowsAutomatic3D());
-    query.addEventListener('change', sync3D);
-    conn?.addEventListener('change', sync3D);
-    return () => {
-      query.removeEventListener('change', sync3D);
-      conn?.removeEventListener('change', sync3D);
-    };
-  }, []);
+  const show3D = !unavailable && requested3D;
 
   useEffect(() => {
     const onThemeEvent = (e: Event) => {
