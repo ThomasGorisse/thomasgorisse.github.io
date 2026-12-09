@@ -52,7 +52,7 @@ const triangle = triangleGLB({
   }],
 });
 
-for (const count of ['Materials: 2', 'Textures: 3', 'Animations: 1']) {
+for (const count of ['Materials: 2', 'Images: 3', 'Animations: 1']) {
   test('GLB shows ' + count + ' alongside the method note', () => {
     const { notes } = context.inspectGLB(triangle, 'triangle.glb');
     assert.ok(notes.includes(count));
