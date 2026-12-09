@@ -35,5 +35,5 @@ function inspectOBJ(buffer, name) {
     }
   });
   return { name, rawMin, rawMax, tris, bytes: buffer.byteLength, format: 'OBJ', defaultUnit: 'm',
-    notes: ['Select the export unit for this OBJ'], edges };
+    notes: ['Select the export unit for this OBJ', 'Vertices: ' + vertices.length.toLocaleString()], edges };
 }

@@ -102,5 +102,8 @@ function inspectGLB(buffer, name) {
   }
   for (const id of scene?.nodes || []) visit(id, new DOMMatrix());
   if (!Number.isFinite(rawMin[0])) throw new Error('No measurable mesh in the default scene.');
+  for (const [label, entries] of [['Materials', doc.materials], ['Textures', doc.images], ['Animations', doc.animations]]) {
+    if (Array.isArray(entries) && entries.length) notes.add(label + ': ' + entries.length);
+  }
   return { name, rawMin, rawMax, tris, bytes: buffer.byteLength, format: 'GLB', defaultUnit: 'm', notes: [...notes], edges };
 }
