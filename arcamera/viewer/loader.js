@@ -13,12 +13,14 @@
   poster.hidden = activeLink.dataset.modelLink !== 'dragon';
   var status = document.getElementById('status');
   var failed = false;
-  var timeout;
+  var timeout = window.createEcoPreviewTimeout(function () {
+    window.dispatchEvent(new Event('sv-viewer-error'));
+  });
 
   function showFailure() {
     if (failed) return;
     failed = true;
-    clearTimeout(timeout);
+    timeout.cancel();
     document.getElementById('viewer').hidden = true;
     status.textContent = 'The 3D preview could not load.';
     status.hidden = false;
@@ -27,7 +29,7 @@
     if (embedded) window.parent.postMessage({ type: 'sv-webgl-error' }, '*');
   }
   window.addEventListener('sv-viewer-error', showFailure);
-  window.addEventListener('sv-viewer-ready', function () { clearTimeout(timeout); }, { once: true });
+  window.addEventListener('sv-viewer-ready', timeout.cancel, { once: true });
 
   var started = false;
   async function load() {
@@ -44,7 +46,7 @@
     status.hidden = false;
     button.hidden = true;
     document.getElementById('viewer').hidden = false;
-    timeout = setTimeout(function () { window.dispatchEvent(new Event('sv-viewer-error')); }, 8000);
+    timeout.start();
     try {
       for (var url of [
         'https://sceneview.github.io/js/filament/filament.js?v=4.76.0',

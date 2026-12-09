@@ -4,6 +4,32 @@
   var root = document.documentElement;
   var systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
+  // Both the host page and the viewer wait for a rendered frame, which needs a visible tab.
+  function createPreviewTimeout(onTimeout) {
+    var timer;
+    function cancel() {
+      clearTimeout(timer);
+      document.removeEventListener('visibilitychange', armWhenVisible);
+    }
+    function armWhenVisible() {
+      clearTimeout(timer);
+      if (document.visibilityState !== 'visible') return;
+      timer = setTimeout(function () {
+        if (document.visibilityState !== 'visible') return;
+        cancel();
+        onTimeout();
+      }, 8000);
+    }
+    return {
+      start: function () {
+        document.addEventListener('visibilitychange', armWhenVisible);
+        armWhenVisible();
+      },
+      cancel: cancel
+    };
+  }
+  window.createEcoPreviewTimeout = createPreviewTimeout;
+
   function defaultTheme() {
     return 'dark';
   }
@@ -108,9 +134,9 @@
       load.appendChild(cta);
       frame.before(load);
 
-      var frameTimeout;
+      var frameTimeout = createPreviewTimeout(showRetry);
       function showRetry() {
-        clearTimeout(frameTimeout);
+        frameTimeout.cancel();
         frame.hidden = true;
         frame.removeAttribute('src');
         frame.classList.remove('is-ready');
@@ -120,15 +146,14 @@
       window.addEventListener('message', function (event) {
         if (frame.hidden || event.origin !== location.origin || event.source !== frame.contentWindow || !event.data) return;
         if (event.data.type === 'sv-webgl-ready') {
-          clearTimeout(frameTimeout);
+          frameTimeout.cancel();
           frame.classList.add('is-ready');
         } else if (event.data.type === 'sv-webgl-error') {
           showRetry();
         }
       });
       function showModel() {
-        clearTimeout(frameTimeout);
-        frameTimeout = setTimeout(showRetry, 8000);
+        frameTimeout.start();
         frame.classList.remove('is-ready');
         frame.src = frame.dataset.ecoSrc.replace('autorotate=true', 'autorotate=false') + '&interactive=1';
         frame.hidden = false;
@@ -138,7 +163,7 @@
 
       function syncFrame() {
         if (staticScene.matches || (connection && connection.saveData)) {
-          clearTimeout(frameTimeout);
+          frameTimeout.cancel();
           frame.removeAttribute('src');
           frame.hidden = true;
           load.hidden = false;
