@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { Component, type ReactNode, lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
 import { TopNav } from './components/TopNav';
 import { GitHubMark } from './components/BrandMarks';
@@ -6,6 +6,13 @@ import type { StageExtras } from './components/AtelierStage';
 import { asset, type CameraAngle, type ProductId } from './data/products';
 
 const AtelierStage = lazy(() => import('./components/AtelierStage').then((m) => ({ default: m.AtelierStage })));
+
+class StageErrorBoundary extends Component<{ onError: () => void; children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  componentDidCatch() { this.props.onError(); }
+  render() { return this.state.failed ? null : this.props.children; }
+}
 
 const STATIC_SCENE_QUERY = '(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)';
 
@@ -117,7 +124,8 @@ export function App() {
   const [requested3D, setRequested3D] = useState(false);
   const [cameraAngle, setCameraAngle] = useState<CameraAngle>('hero');
   const [sway, setSway] = useState(true);
-  const show3D = automatic3D || requested3D;
+  const [unavailable, setUnavailable] = useState(false);
+  const show3D = !unavailable && (automatic3D || requested3D);
 
   useEffect(() => {
     const query = window.matchMedia(STATIC_SCENE_QUERY);
@@ -218,14 +226,16 @@ export function App() {
                 />
               </div>
               {show3D && (
-                <Suspense fallback={null}>
-                  <AtelierStage
-                    focus="sceneview"
-                    angle={cameraAngle}
-                    sway={sway}
-                    extras={extras}
-                  />
-                </Suspense>
+                <StageErrorBoundary onError={() => setUnavailable(true)}>
+                  <Suspense fallback={null}>
+                    <AtelierStage
+                      focus="sceneview"
+                      angle={cameraAngle}
+                      sway={sway}
+                      extras={extras}
+                    />
+                  </Suspense>
+                </StageErrorBoundary>
               )}
             </div>
 
@@ -233,7 +243,9 @@ export function App() {
               <figcaption className="hub-caption">
                 One 3D scene: the sideboard (Will It Fit), the carved owl (3D AR Viewer), and the potted plant (Shopify 3D).
               </figcaption>
-              {!show3D ? (
+              {unavailable ? (
+                <span className="hub-caption" role="status">3D preview unavailable.</span>
+              ) : !show3D ? (
                 <button type="button" className="hub-3d-btn" onClick={() => setRequested3D(true)}>
                   View in 3D
                 </button>

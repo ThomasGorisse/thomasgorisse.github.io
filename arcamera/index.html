@@ -1383,13 +1383,6 @@
     var root = document.documentElement;
     document.addEventListener('eco:themechange', function () { draw3D(); renderRealScaleCard(); });
 
-    window.addEventListener('message', function (e) {
-      if (e.data && e.data.type === 'sv-webgl-ready') {
-        var f = document.getElementById('filament-embed');
-        if (f) f.classList.add('is-ready');
-      }
-    });
-
     /* ---------------------------------------------------------------------
      * 1. Interactive lighting presets
      * --------------------------------------------------------------------- */

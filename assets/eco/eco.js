@@ -108,7 +108,18 @@
       load.appendChild(cta);
       frame.before(load);
 
+      window.addEventListener('message', function (event) {
+        if (event.origin !== location.origin || event.source !== frame.contentWindow || !event.data) return;
+        if (event.data.type === 'sv-webgl-ready') frame.classList.add('is-ready');
+        if (event.data.type === 'sv-webgl-error') {
+          frame.classList.remove('is-ready');
+          frame.hidden = true;
+          cta.textContent = 'Retry 3D preview';
+          load.hidden = false;
+        }
+      });
       function showModel() {
+        frame.classList.remove('is-ready');
         frame.src = frame.dataset.ecoSrc.replace('autorotate=true', 'autorotate=false') + '&interactive=1';
         frame.hidden = false;
         load.hidden = true;

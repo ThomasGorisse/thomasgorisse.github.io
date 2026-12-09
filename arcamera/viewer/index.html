@@ -64,12 +64,13 @@
     }
     #status {
       position: absolute;
-      inset: auto var(--space-16) var(--space-16);
+      inset: var(--space-16) var(--space-16) auto;
       z-index: 4;
       text-align: center;
       pointer-events: none;
       font: var(--web-small);
-      color: var(--on-ar);
+      color: var(--text);
+      background: var(--surface);
     }
     .viewer-load-btn {
       position: relative;
@@ -266,7 +267,7 @@
       </div>
 
       <div class="viewer-stage">
-        <img id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
+        <img hidden id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
         <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
         <div hidden id="status" role="status"></div>
         <button id="load-model" type="button" class="viewer-load-btn">

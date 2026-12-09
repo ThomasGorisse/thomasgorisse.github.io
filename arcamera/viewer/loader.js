@@ -7,31 +7,48 @@
   var activeModel = params.get('model') || (embedded ? '' : 'dragon');
   var poster = document.getElementById('poster');
 
-  if (activeModel) {
-    document.querySelectorAll('[data-model-link]').forEach(function (link) {
-      if (link.dataset.modelLink === activeModel) link.setAttribute('aria-current', 'page');
-    });
+  var links = Array.from(document.querySelectorAll('[data-model-link]'));
+  var activeLink = links.find(function (link) { return link.dataset.modelLink === activeModel; }) || links[0];
+  activeLink.setAttribute('aria-current', 'page');
+  poster.hidden = activeLink.dataset.modelLink !== 'dragon';
+  var status = document.getElementById('status');
+  var failed = false;
+
+  function showFailure() {
+    failed = true;
+    document.getElementById('viewer').hidden = true;
+    status.textContent = 'The 3D preview could not load.';
+    status.hidden = false;
+    button.querySelector('span').textContent = 'Retry 3D preview';
+    button.hidden = embedded;
+    if (embedded) window.parent.postMessage({ type: 'sv-webgl-error' }, '*');
   }
+  window.addEventListener('sv-viewer-error', showFailure);
 
   var started = false;
   async function load() {
+    if (failed) {
+      var retry = new URL(location.href);
+      retry.searchParams.set('model', activeLink.dataset.modelLink);
+      retry.searchParams.set('interactive', '1');
+      location.replace(retry.href);
+      return;
+    }
     if (started) return;
     started = true;
+    status.textContent = 'Loading 3D preview…';
+    status.hidden = false;
     button.hidden = true;
     document.getElementById('viewer').hidden = false;
     try {
-      for (var url of ['https://sceneview.github.io/js/filament/filament.js', 'https://sceneview.github.io/js/sceneview.js?v=4.76.0', 'https://sceneview.github.io/assets/hero-fit.js', 'viewer.js']) {
+      for (var url of ['https://sceneview.github.io/js/filament/filament.js', 'https://sceneview.github.io/js/sceneview.js', 'https://sceneview.github.io/assets/hero-fit.js', 'viewer.js']) {
         await new Promise(function (resolve, reject) {
           var script = document.createElement('script'); script.src = url;
           script.onload = resolve; script.onerror = reject; document.head.appendChild(script);
         });
       }
     } catch (error) {
-      document.getElementById('viewer').hidden = true;
-      document.getElementById('status').hidden = true;
-      if (poster) poster.hidden = false;
-      button.hidden = embedded;
-      started = false;
+      showFailure();
     }
   }
   button.addEventListener('click', load);

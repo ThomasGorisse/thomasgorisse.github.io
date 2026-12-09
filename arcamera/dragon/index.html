@@ -664,13 +664,6 @@
 
   <script>
   (function () {
-    window.addEventListener('message', function (e) {
-      if (e.data && e.data.type === 'sv-webgl-ready') {
-        var f = document.getElementById('dragon-3d-source');
-        if (f) f.classList.add('is-ready');
-      }
-    });
-
     var v = document.getElementById('dvid'), b = document.getElementById('sbtn');
     if (v && b) {
       function syncSound() {

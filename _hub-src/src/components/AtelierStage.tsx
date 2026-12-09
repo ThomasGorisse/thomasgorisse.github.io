@@ -1,4 +1,4 @@
-import { Component, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Html, Line, OrbitControls, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
@@ -53,16 +53,6 @@ const VIEWS: Record<ProductId, { az: number; el: number; detail: Preset; profile
   willitfit: { az: 12, el: 20, detail: { daz: 0, el: 66, k: 1 }, profile: { daz: 64, el: 14, k: 1 } },
   shopify: { az: 16, el: 4, detail: { daz: -8, el: 30, k: 0.72 }, profile: { daz: 62, el: 6, k: 1 } },
 };
-
-class CanvasErrorBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { hasError: boolean }> {
-  state = { hasError: false };
-  static getDerivedStateFromError() {
-    return { hasError: true };
-  }
-  render() {
-    return this.state.hasError ? this.props.fallback : this.props.children;
-  }
-}
 
 /** Real-scale clone, resting at `lift`, centred on `at` (x, z). */
 function place(
@@ -567,27 +557,20 @@ export function AtelierStage(props: AtelierStageProps) {
   const interactive = true;
   const [ready, setReady] = useState(false);
   const onReady = useMemo(() => () => setReady(true), []);
-  const fallback = (
-    <div className="stage-fallback">
-      <p>3D is not available in this browser.</p>
-    </div>
-  );
   return (
     <div ref={container} className="stage-live" data-ready={ready ? 'true' : undefined}>
-      <CanvasErrorBoundary fallback={fallback}>
-        <Canvas
-          dpr={[1, 1.5]}
-          frameloop={running ? "always" : "never"}
-          shadows="variance"
-          camera={{ position: [2, 1.2, 3], fov: FOV, near: 0.01, far: 60 }}
-          gl={{ antialias: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }}
-          style={{ touchAction: interactive ? 'none' : 'pan-y' }}
-        >
-          <Suspense fallback={null}>
-            <Scene {...props} interactive={interactive} onReady={onReady} />
-          </Suspense>
-        </Canvas>
-      </CanvasErrorBoundary>
+      <Canvas
+        dpr={[1, 1.5]}
+        frameloop={running ? "always" : "never"}
+        shadows="variance"
+        camera={{ position: [2, 1.2, 3], fov: FOV, near: 0.01, far: 60 }}
+        gl={{ antialias: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }}
+        style={{ touchAction: interactive ? 'none' : 'pan-y' }}
+      >
+        <Suspense fallback={null}>
+          <Scene {...props} interactive={interactive} onReady={onReady} />
+        </Suspense>
+      </Canvas>
     </div>
   );
 }
