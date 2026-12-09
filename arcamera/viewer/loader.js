@@ -13,7 +13,25 @@
   poster.hidden = activeLink.dataset.modelLink !== 'dragon';
   var status = document.getElementById('status');
   var failed = false;
-  var timeout = window.createEcoPreviewTimeout(function () {
+  // An eco.js cached from before this helper existed must not break the viewer.
+  var createTimeout = window.createEcoPreviewTimeout || function (onTimeout) {
+    var timer;
+    function cancel() {
+      clearTimeout(timer);
+      document.removeEventListener('visibilitychange', arm);
+    }
+    function arm() {
+      clearTimeout(timer);
+      if (document.visibilityState !== 'visible') return;
+      timer = setTimeout(function () {
+        if (document.visibilityState !== 'visible') return;
+        cancel();
+        onTimeout();
+      }, 8000);
+    }
+    return { start: function () { document.addEventListener('visibilitychange', arm); arm(); }, cancel: cancel };
+  };
+  var timeout = createTimeout(function () {
     window.dispatchEvent(new Event('sv-viewer-error'));
   });
 
