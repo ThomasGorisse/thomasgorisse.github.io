@@ -148,7 +148,7 @@
     obj: { w: 158, d: 19, h: 96 },
     tailgateOpen: true,
     loadedIn: true,
-    manualCarryIdx: null,  // null = auto optimal
+    manualCarryId: null,  // null = auto optimal
     utmMedium: 'cta',
     verdict: null
   };
@@ -285,9 +285,8 @@
 
   function evaluateBoot(o, car, seatsDown) {
     var all = bootOrientations(o, car, seatsDown);
-    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
-      return finalizeBootVerdict(all[state.manualCarryIdx], o, car, seatsDown);
-    }
+    var manual = all.find(function (result) { return result.carry.id === state.manualCarryId; });
+    if (manual) return finalizeBootVerdict(manual, o, car, seatsDown);
     var straightOk = all.filter(function (x) { return x.fitsStraight; });
     if (straightOk.length) {
       straightOk.sort(function (a, b) {
@@ -393,10 +392,8 @@
       };
     });
 
-    var best;
-    if (state.manualCarryIdx !== null && all[state.manualCarryIdx]) {
-      best = all[state.manualCarryIdx];
-    } else {
+    var best = all.find(function (result) { return result.carry.id === state.manualCarryId; });
+    if (!best) {
       var ok = all.filter(function (x) { return x.fits; });
       if (ok.length) {
         ok.sort(function (a, b) {
@@ -1694,7 +1691,7 @@
       });
       sel.addEventListener('change', function () {
         state.carId = sel.value;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         // Brief celebratory tailgate animation bounce
         anim.tailgate = Math.min(anim.tailgate, 0.55);
         state.tailgateOpen = true;
@@ -1718,7 +1715,7 @@
         b.onclick = function () {
           state.carId = car.id;
           if (sel) sel.value = car.id;
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           state.tailgateOpen = true;
           updateUI();
           syncQuickCars();
@@ -1749,7 +1746,7 @@
         b.onclick = function () {
           state.doorId = d.id;
           state.door = { w: d.w, h: d.h };
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           document.querySelectorAll('[data-door-preset]').forEach(function (el) {
             el.setAttribute('aria-pressed', String(el.dataset.doorPreset === d.id));
           });
@@ -1782,7 +1779,7 @@
           state.uprightOnly = false;
           state.itemKind = it.kind;
           state.obj = { w: it.w, d: it.d, h: it.h };
-          state.manualCarryIdx = null;
+          state.manualCarryId = null;
           state.loadedIn = true;
           updateUI();
         };
@@ -1799,7 +1796,7 @@
         state.obj[pair[0]] = Number(sl.value);
         state.itemId = null;
         state.itemName = 'Custom Item';
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         updateUI();
       });
     });
@@ -1811,7 +1808,7 @@
       sl.addEventListener('input', function () {
         state.door[pair[0]] = Number(sl.value);
         state.doorId = null;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         document.querySelectorAll('[data-door-preset]').forEach(function (el) {
           el.setAttribute('aria-pressed', 'false');
         });
@@ -1823,7 +1820,7 @@
     document.querySelectorAll('[data-sim-mode]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         state.mode = btn.dataset.simMode;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         state.tailgateOpen = true;
         state.loadedIn = true;
         anim.targetYaw = state.mode === 'boot' ? -0.62 : 0.42;
@@ -1837,12 +1834,12 @@
     var btnDown = document.getElementById('sim-seats-down');
     if (btnUp) btnUp.addEventListener('click', function () {
       state.seatsDown = false;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
     if (btnDown) btnDown.addEventListener('click', function () {
       state.seatsDown = true;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
 
@@ -1850,7 +1847,7 @@
     var foldFix = document.getElementById('sim-fold-fix');
     if (foldFix) foldFix.addEventListener('click', function () {
       state.seatsDown = true;
-      state.manualCarryIdx = null;
+      state.manualCarryId = null;
       updateUI();
     });
 
@@ -1886,7 +1883,7 @@
       do {
         start = (start + 1) % CARRIES.length;
       } while (state.mode === 'boot' && state.uprightOnly && !CARRIES[start].upright);
-      state.manualCarryIdx = start;
+      state.manualCarryId = CARRIES[start].id;
       updateUI();
     });
 
@@ -1936,7 +1933,7 @@
               state.uprightOnly = false;
               state.itemKind = it.kind;
               state.obj = { w: it.w, d: it.d, h: it.h };
-              state.manualCarryIdx = null;
+              state.manualCarryId = null;
               state.loadedIn = true;
               updateUI();
             };
@@ -2199,7 +2196,7 @@
         state.itemId = opts.id || null;
         state.itemKind = findItemPreset(opts.id)?.kind || 'box';
         state.uprightOnly = opts.uprightOnly === true;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         state.loadedIn = true;
         updateUI();
       },
@@ -2212,13 +2209,13 @@
         document.querySelectorAll('[data-quick-car]').forEach(function (b) {
           b.setAttribute('aria-pressed', String(b.dataset.quickCar === carId));
         });
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         state.tailgateOpen = true;
         updateUI();
       },
       setSeatsDown: function (down) {
         state.seatsDown = !!down;
-        state.manualCarryIdx = null;
+        state.manualCarryId = null;
         updateUI();
       }
     };
