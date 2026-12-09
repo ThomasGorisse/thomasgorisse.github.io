@@ -31,3 +31,12 @@ test('zero-area facets cannot close a missing face or enclose volume alone', () 
   assert.equal(inspect([...shell.slice(1), ...zeroArea]).rawVol, null);
   assert.equal(inspect(zeroArea).rawVol, null);
 });
+
+test('closure holds past the first hash table sizes', () => {
+  // 3000 separate tetrahedra: 12 000 vertices and 18 000 edges, enough to grow both tables.
+  const many = Array.from({ length: 3000 }, (_, i) => shell.map(face => face.map(([x, y, z]) => [x + 10 * i, y, z]))).flat();
+  assert.equal(inspect(many).rawVol, 3000 * 36);
+  const flipped = many.map((face, i) => i === 7001 ? [face[0], face[2], face[1]] : face);
+  assert.equal(inspect(flipped).rawVol, null);
+  assert.equal(inspect(many.slice(0, -1)).rawVol, null);
+});
