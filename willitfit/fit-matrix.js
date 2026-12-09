@@ -237,6 +237,7 @@
         status: best.res.status,
         margin: best.res.margin,
         carry: best.res.carry,
+        packedDimensions: best.res === rStack ? stacked : sideBySide,
         note: best.res.status === 'no' ? best.res.note : (best.res.note ? best.pack + ' · ' + best.res.note : best.pack + ' · ' + best.res.carry)
       };
       return out;
@@ -284,7 +285,7 @@
             selected = variants.find(function (v) { return v.id === btn.dataset.variant; }) || variants[0];
             if (window.WillItFitSim) {
               var dims = selected[mode] || selected;
-              window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id });
+              window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id, uprightOnly: mode === 'upright' });
             }
             render();
           });
@@ -320,8 +321,9 @@
         rowsEl.querySelectorAll('[data-load-car]').forEach(function (btn) {
           btn.addEventListener('click', function () {
             if (window.WillItFitSim) {
-              var dims = selected[mode] || selected;
-              window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id });
+              var car = CARS.find(function (entry) { return entry.id === btn.dataset.loadCar; });
+              var dims = checkBoxInCar(activeDims, car, seatsDown, allowFlat).packedDimensions || activeDims;
+              window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id, uprightOnly: mode === 'upright' });
               window.WillItFitSim.setSeatsDown(seatsDown);
               window.WillItFitSim.setCar(btn.dataset.loadCar);
               var simEl = document.getElementById('boot3d-mount');
@@ -337,7 +339,7 @@
         mode = btn.dataset.modeOpt;
         if (window.WillItFitSim) {
           var dims = selected[mode] || selected;
-          window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id });
+          window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id, uprightOnly: mode === 'upright' });
           if (mode === 'seatsUp' || mode === 'seatsDown') {
             window.WillItFitSim.setSeatsDown(mode === 'seatsDown');
           }
@@ -397,7 +399,8 @@
             if (item && window.WillItFitSim) {
               window.WillItFitSim.setCar(carId);
               window.WillItFitSim.setSeatsDown(seatsDown);
-              window.WillItFitSim.setItem({ w: item.w, d: item.d, h: item.h, name: item.label, id: item.preset });
+              var dims = checkBoxInCar(item, car, seatsDown, true).packedDimensions || item;
+              window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: item.label, id: item.preset });
               var simEl = document.getElementById('boot3d-mount');
               if (simEl && simEl.scrollIntoView) simEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
