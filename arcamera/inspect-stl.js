@@ -65,5 +65,6 @@ function inspectSTL(buffer, name, yUp = false) {
   }
   const rawVol = manifold && Number.isFinite(signedVolume) && signedVolume !== 0 ? Math.abs(signedVolume) : null;
   const notes = rawVol === null ? ['Volume unavailable: a closed, consistently wound mesh is required'] : [];
-  return { name, rawMin, rawMax, rawVol, tris, edges, notes };
+  return { name, rawMin, rawMax, rawVol, tris, edges, notes, bytes: buffer.byteLength,
+    defaultUnit: 'mm', format: binary ? 'STL (Binary)' : 'STL (ASCII)' };
 }

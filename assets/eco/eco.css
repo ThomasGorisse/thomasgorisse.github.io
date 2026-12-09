@@ -234,6 +234,19 @@ html[data-brand] .policy-main {
   display: none !important;
 }
 
+/* Keep the native file chooser focusable inside its drop label. */
+.eco-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.drop:focus-within {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
 :where([data-brand]) a {
   color: var(--brand-text);
 }

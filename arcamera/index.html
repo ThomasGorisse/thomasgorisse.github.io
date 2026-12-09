@@ -1190,7 +1190,7 @@
             <span class="feat-badge">Android &amp; iOS</span>
           </div>
           <h3>Generate 3D from text or photo</h3>
-          <p>Create a textured 3D mesh from a text prompt or a photo and place it at real size on your floor on Android or iOS.</p>
+          <p>Create a textured 3D mesh from a text prompt or photo, then place it at real size on your floor. Generation uses a free daily allowance and credits.</p>
         </article>
       </div>
     </section>
@@ -1254,7 +1254,7 @@
       <div class="grid">
         <section class="panel">
           <label class="drop" id="drop">
-            <input type="file" id="file" accept=".stl,.obj,.glb" hidden>
+            <input type="file" id="file" accept=".stl,.obj,.glb" class="eco-file-input">
             <strong>Drop an .stl, .obj, or .glb file here</strong>
             <span>or tap to choose from your phone / computer — parsed locally in memory</span>
           </label>
@@ -1378,6 +1378,7 @@
   </main>
 
   <script src="/arcamera/inspect-stl.js"></script>
+  <script src="/arcamera/inspect-obj.js"></script>
   <script src="/arcamera/inspect-glb.js"></script>
   <script>
   (function () {
@@ -1637,34 +1638,6 @@
       vase: makeBoxSample('Geometric planter (sample)', 160, 240, 160)
     };
 
-    function parseOBJ(buf, name) {
-      var text = new TextDecoder().decode(buf);
-      var verts = [], min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], edges = [], tris = 0;
-      text.split(/\r?\n/).forEach(function (line) {
-        line = line.split('#')[0].trim();
-        if (/^v\s/.test(line)) {
-          var p = line.trim().split(/\s+/);
-          var v = [parseFloat(p[1]), parseFloat(p[2]), parseFloat(p[3])];
-          if (v.every(isFinite)) {
-            verts.push(v);
-            for (var k = 0; k < 3; k++) { if (v[k] < min[k]) min[k] = v[k]; if (v[k] > max[k]) max[k] = v[k]; }
-          }
-        } else if (/^f\s/.test(line)) {
-          tris += Math.max(0, line.split(/\s+/).length - 3);
-          if (edges.length < 1500) {
-            var idx = line.trim().split(/\s+/).slice(1).map(function (t) { var n = parseInt(t.split('/')[0], 10); return n < 0 ? verts.length + n : n - 1; });
-            for (var i = 0; i < idx.length; i++) {
-              var a = verts[idx[i]], b = verts[idx[(i + 1) % idx.length]];
-              if (a && b) edges.push([a, b]);
-            }
-          }
-        }
-      });
-      if (!verts.length) throw new Error('No measurable OBJ vertices.');
-      fileUnit = 'mm';
-      return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: 0, exactVol: false, edges: edges };
-    }
-
     function toMm(v) { return fileUnit === 'mm' ? v : fileUnit === 'cm' ? v * 10 : v * 1000; }
 
     function updateInfo() {
@@ -1786,7 +1759,7 @@
         if (version !== pendingFile) return;
         try {
           if (ext === 'stl') { current = inspectSTL(reader.result, f.name, true); fileUnit = 'mm'; }
-          else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
+          else if (ext === 'obj') { current = inspectOBJ(reader.result, f.name); fileUnit = current.defaultUnit; }
           else if (ext === 'glb') { current = inspectGLB(reader.result, f.name); fileUnit = 'm'; }
           else { alert('Supported formats: .stl, .obj, .glb'); return; }
           document.querySelectorAll('[data-sample]').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
