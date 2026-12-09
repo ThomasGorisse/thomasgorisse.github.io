@@ -70,10 +70,10 @@ export function FitVerdict({ size, units, compact = false }: { size: THREE.Vecto
 /** The live demo of the block's AR button (Android WebXR, iOS Quick Look). */
 const AR_DEMO = 'https://3d.sceneview.dev/android-ar/demo';
 
-/** Shopify 3D: the pot as it sits on a product page, price and AR button included. */
+/** Shopify 3D: the pot as it sits on a product page, with its AR preview link. */
 export function ProductCard({ variant, height, compact = false }: { variant: VariantId; height: number | null; compact?: boolean }) {
   const glaze = VASE_VARIANTS.find((v) => v.id === variant) ?? VASE_VARIANTS[0];
-  const cm = height ? Math.round(height * 100) : 27;
+  const size = height ? ' · ' + Math.round(height * 100) + ' cm' : '';
   if (compact) {
     return (
       <div className="stage-note mt-2 flex items-center justify-between gap-3 rounded-[14px] py-2.5 pr-2.5 pl-3.5" aria-label="Example product page">
@@ -82,7 +82,7 @@ export function ProductCard({ variant, height, compact = false }: { variant: Var
             Haworthia pot
           </span>
           <span className="block text-[12px]" style={{ color: PAPER.textMuted }}>
-            <span className="font-mono-tech font-medium" style={{ color: PAPER.text }}>€38</span> · {glaze.name} · {cm} cm
+            {glaze.name}{size}
           </span>
         </span>
         <a
@@ -107,12 +107,9 @@ export function ProductCard({ variant, height, compact = false }: { variant: Var
         <span className="text-[14px] font-semibold leading-snug sm:text-[15px]" style={{ color: PAPER.text }}>
           Haworthia, glazed pot
         </span>
-        <span className="font-mono-tech text-[14px] font-medium" style={{ color: PAPER.text }}>
-          €38
-        </span>
       </p>
       <p className="m-0 mt-0.5 text-[12px]" style={{ color: PAPER.textMuted }}>
-        {glaze.name} glaze · {cm} cm
+        {glaze.name} glaze{size}
       </p>
       <a
         href={AR_DEMO}

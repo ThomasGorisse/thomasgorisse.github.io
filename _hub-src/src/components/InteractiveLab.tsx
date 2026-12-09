@@ -7,7 +7,7 @@ import { bootFit, doorFit, FITS_GREEN, turnFit, type Dims } from '../data/fit';
 /** Code panels are ink on the paper page, the one dark surface of the house. */
 const CODE = { backgroundColor: 'var(--code)', border: '1px solid var(--code-edge)' };
 
-const GRADLE = `implementation("io.github.sceneview:sceneview:<latest>")`;
+const GRADLE = `implementation("io.github.sceneview:sceneview:4.79.0")`;
 
 const SNIPPET = `@Composable
 fun SideboardScreen() {
@@ -56,7 +56,7 @@ function SceneViewLab() {
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>Kotlin · Jetpack Compose</Kicker>
-        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">The scene above, in ten lines.</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">A SceneView example in Kotlin.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           Add one dependency, drop a GLB in your assets and declare it. SceneView loads it, lights it and gives you an
           orbit camera. Swap SceneView for ARSceneView to place it on the floor.
@@ -229,7 +229,7 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
     <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
       <div className="min-w-0 lg:col-span-5">
         <Kicker color={theme.accentOnBg}>On the product page</Kicker>
-        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">The same 3D, right next to the price.</h2>
+        <h2 className="font-display mt-3 text-[30px] leading-[1.08] sm:text-[38px]">A 3D model on a product page.</h2>
         <p className="mt-3 text-[15px] leading-relaxed" style={{ color: theme.textMuted }}>
           The block sits in your theme, beside your photos. Shoppers turn the product, change the variant and open AR
           at 1:1: WebXR in Chrome on Android, Quick Look on iPhone. Try a glaze: the pot above follows.
@@ -242,10 +242,9 @@ function ShopifyLab({ variant, setVariant }: { variant: VariantId; setVariant: (
           </p>
           <div className="mt-2 flex items-baseline justify-between gap-4">
             <h3 className="text-xl font-semibold tracking-tight">Haworthia in a glazed pot</h3>
-            <span className="font-mono-tech text-lg font-medium">€38</span>
           </div>
           <p className="mt-1 text-sm" style={{ color: theme.textMuted }}>
-            Height 27 cm · {current.name} glaze
+            {current.name} glaze
           </p>
           <div className="mt-5 flex flex-wrap gap-2" role="radiogroup" aria-label="Glaze">
             {VASE_VARIANTS.map((v) => {

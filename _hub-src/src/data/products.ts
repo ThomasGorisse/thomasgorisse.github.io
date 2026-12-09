@@ -268,7 +268,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
       {
         title: 'Cost of a print',
-        detail: 'Estimate the filament weight and cost of a 3D print from the model itself.',
+        detail: 'Estimate filament weight and length from a closed STL mesh.',
       },
       {
         title: 'Scale it right',
@@ -277,7 +277,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
     ],
     links: [
       { label: 'Real-size inspector', href: '/arcamera/', note: 'STL, OBJ, GLB in the browser' },
-      { label: 'Filament calculator', href: '/arcamera/stl-filament-calculator/', note: 'Weight and cost of a print' },
+      { label: 'Filament calculator', href: '/arcamera/stl-filament-calculator/', note: 'Weight and length estimates' },
       { label: 'Scale converter', href: '/arcamera/3d-model-scale-converter/', note: 'mm, cm, inches' },
     ],
   },
@@ -328,7 +328,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       { label: 'Cars', value: 'Vehicle presets' },
       { label: 'Checks', value: 'Boot · door · turn' },
       { label: 'AR', value: '1:1 on the floor' },
-      { label: 'Price', value: 'Free, no ads' },
+      { label: 'Access', value: 'No account required' },
     ],
     highlights: [
       {
@@ -337,16 +337,16 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
       {
         title: 'Doors and hallway turns',
-        detail: 'It tries the object upright, on its side and tilted, and checks the swept width around a 90° corner.',
+        detail: 'It checks the box in six orientations and calculates clearance around a right-angle hallway turn.',
       },
       {
         title: 'TV boxes, before the shop',
-        detail: 'A 65-inch TV box is longer than most boots are wide. See which cars take 55 to 85-inch boxes.',
+        detail: 'Compare example 55 to 85-inch TV cartons with measured car boots.',
       },
     ],
     links: [
       { label: 'Fit checker', href: '/willitfit/', note: 'Car, door, hallway' },
-      { label: 'Sofa through a door', href: '/willitfit/will-my-couch-fit-through-the-door/', note: 'Tilt and turn' },
+      { label: 'Sofa through a door', href: '/willitfit/will-my-couch-fit-through-the-door/', note: 'Straight doorway clearance' },
       { label: 'TV in a car', href: '/willitfit/tv-in-car/', note: '55 to 85 inch boxes' },
     ],
   },
