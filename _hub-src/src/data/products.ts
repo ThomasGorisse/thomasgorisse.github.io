@@ -317,7 +317,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       usage: 'A sideboard measured in a living room',
     },
     theme: paperTheme('willitfit', '#EEEBE5'),
-    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit' },
+    stores: { play: 'https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit', appStore: 'https://apps.apple.com/app/id6843017159' },
     primaryCta: {
       label: 'Get it on Google Play',
       short: 'Google Play',
