@@ -23,7 +23,7 @@ function readInitialTheme(): 'light' | 'dark' {
   } catch {
     /* Storage is optional. */
   }
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return 'dark';
 }
 
 interface HubProductCard {
@@ -277,6 +277,7 @@ export function App() {
                 <a
                   href={p.href}
                   className="hub-card"
+                  data-product={p.id}
                   {...(p.external ? { target: '_blank', rel: 'noopener' } : {})}
                 >
                   <div>

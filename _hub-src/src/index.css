@@ -1,11 +1,17 @@
-/* Hub page styles — strictly using tokens from /assets/design-tokens.css (zero literal colours). */
+/* Hub page styles — v4.2 obsidian atmospheric spotlight + Calibration v2 craft + #studio Blender section. */
+:root:not([data-theme="light"]) body {
+  background:
+    radial-gradient(68% 48% at 72% 18%, rgba(37, 99, 235, 0.24), rgba(56, 189, 248, 0.08) 44%, transparent 72%),
+    radial-gradient(45% 36% at 18% 28%, rgba(37, 99, 235, 0.12), transparent 68%),
+    #03050C;
+}
 
 .hub-shell {
   min-height: 100vh;
   max-width: var(--size-page-max);
   margin: 0 auto;
   padding: 0 var(--gutter);
-  background: var(--page);
+  background: transparent;
   color: var(--text);
 }
 
@@ -47,11 +53,19 @@
 .hub-hero h1 {
   margin: 0;
   font: var(--web-display);
-  font-size: clamp(2.125rem, 1.5rem + 2.4vw, 3.25rem);
-  line-height: 1.06;
-  letter-spacing: var(--web-display-tracking);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 2.2rem + 2.6vw, 3.85rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
   color: var(--text);
   text-wrap: balance;
+}
+:root:not([data-theme="light"]) .hub-hero h1 {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 58%, #BFDBFE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 28px rgba(3, 5, 12, 0.85)) drop-shadow(0 0 42px rgba(37, 99, 235, 0.25));
 }
 
 .hub-lead {
@@ -73,19 +87,29 @@
   align-items: center;
   justify-content: center;
   gap: var(--space-8);
-  min-height: 48px;
+  min-height: 50px;
   padding: 0 var(--space-24);
   border-radius: var(--radius-full);
-  background: var(--inverse);
-  color: var(--on-inverse);
+  background: linear-gradient(180deg, #4F93FF 0%, #2563EB 52%, #1D4ED8 100%);
+  color: #FFFFFF;
   font: var(--web-small);
-  font-weight: 600;
+  font-weight: 650;
   text-decoration: none;
+  border: 1px solid rgba(147, 197, 253, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48), 0 0 32px rgba(59, 130, 246, 0.72), 0 0 64px rgba(56, 189, 248, 0.28);
+  transition: transform 160ms ease, box-shadow 160ms ease;
 }
 .hub-btn-primary:hover {
-  opacity: 0.92;
-  color: var(--on-inverse);
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.56), 0 0 40px rgba(59, 130, 246, 0.88), 0 0 76px rgba(56, 189, 248, 0.4);
+  color: #FFFFFF;
   text-decoration: none;
+}
+:root[data-theme="light"] .hub-btn-primary {
+  background: #1D4ED8;
+  color: #FFFFFF;
+  border-color: #2563EB;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.24);
 }
 .hub-btn-secondary {
   display: inline-flex;
@@ -132,9 +156,16 @@
   aspect-ratio: 4 / 3;
   max-height: 460px;
   border-radius: var(--radius-card);
-  background: var(--surface);
-  border: 1px solid var(--hairline);
+  background: radial-gradient(72% 68% at 50% 48%, rgba(56, 189, 248, 0.22), rgba(37, 99, 235, 0.14) 55%, transparent 80%), #060A16;
+  border: 1px solid rgba(96, 165, 250, 0.36);
+  border-top-color: rgba(147, 197, 253, 0.58);
+  box-shadow: 0 28px 80px rgba(2, 6, 23, 0.84), 0 0 68px rgba(37, 99, 235, 0.26), inset 0 1px 0 rgba(147, 197, 253, 0.34);
   overflow: hidden;
+}
+:root[data-theme="light"] .hub-stage {
+  background: radial-gradient(65% 65% at 50% 45%, color-mix(in srgb, var(--brand) 16%, transparent), transparent 72%), var(--surface);
+  border-color: var(--outline);
+  box-shadow: var(--shadow-stage);
 }
 .stage-poster {
   position: absolute;
@@ -237,7 +268,7 @@
   background: var(--surface-raised);
 }
 
-/* Products section (reusing Family 4-card grid, flat studio cards, no decorative 01/02/03) */
+/* Products section */
 .hub-section {
   border-top: 1px solid var(--hairline);
   padding-block: var(--space-48);
@@ -278,33 +309,35 @@
 }
 
 .hub-card {
+  --card-accent: var(--brand-sceneview);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: var(--space-24);
   height: 100%;
   padding: var(--space-24);
-  background: var(--surface);
-  border: 1px solid var(--hairline);
+  background: radial-gradient(110% 70% at 50% 0%, color-mix(in srgb, var(--card-accent) 16%, transparent), transparent 62%), var(--surface);
+  border: 1px solid color-mix(in srgb, var(--card-accent) 26%, var(--outline));
+  border-top-color: color-mix(in srgb, var(--card-accent) 68%, #FFFFFF);
   border-radius: var(--radius-card);
+  box-shadow: 0 14px 40px rgba(2, 4, 12, 0.42);
   color: var(--text);
   text-decoration: none;
-  transition:
-    border-color var(--motion-fast) var(--ease-out),
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
-.hub-card:hover {
-  border-color: var(--outline);
-  transform: translateY(-2px);
+:root[data-theme="light"] .hub-card {
+  background: var(--surface);
   box-shadow: var(--shadow-card);
+}
+.hub-card[data-product="sceneview"] { --card-accent: var(--brand-sceneview); }
+.hub-card[data-product="armv"] { --card-accent: var(--brand-armv); }
+.hub-card[data-product="willitfit"] { --card-accent: var(--brand-wif); }
+.hub-card[data-product="shopify"] { --card-accent: var(--brand-shopify); }
+.hub-card:hover {
+  border-color: var(--card-accent);
+  box-shadow: 0 20px 52px rgba(2, 4, 12, 0.56), 0 0 36px color-mix(in srgb, var(--card-accent) 28%, transparent);
+  transform: translateY(-3px);
   text-decoration: none;
-}
-.hub-card-cta svg {
-  transition: transform var(--motion-fast) var(--ease-out);
-}
-.hub-card:hover .hub-card-cta svg {
-  transform: translateX(2px);
 }
 .hub-card-top {
   display: flex;
@@ -346,66 +379,7 @@
   font-weight: 600;
 }
 
-/* Browser tools 3-column strip (reusing existing highlights grid) */
-.hub-tools {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-16);
-}
-@media (min-width: 760px) {
-  .hub-tools {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-.hub-tool-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-16);
-  padding: var(--space-24);
-  background: var(--surface);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius-card);
-  color: var(--text);
-  text-decoration: none;
-  transition:
-    border-color var(--motion-fast) var(--ease-out),
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
-}
-.hub-tool-card:hover {
-  border-color: var(--outline);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-card);
-  text-decoration: none;
-}
-.hub-tool-link svg {
-  transition: transform var(--motion-fast) var(--ease-out);
-}
-.hub-tool-card:hover .hub-tool-link svg {
-  transform: translateX(2px);
-}
-.hub-tool-card h3 {
-  margin: 0 0 var(--space-8);
-  font: var(--web-headline);
-  color: var(--text);
-}
-.hub-tool-card p {
-  margin: 0;
-  font: var(--web-small);
-  font-weight: 400;
-  color: var(--text-dim);
-  line-height: 1.55;
-}
-.hub-tool-link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-4);
-  font: var(--web-small);
-  font-weight: 600;
-}
-
-/* Studio rendering & Shopify 3D bridge */
+/* Studio rendering & Shopify 3D bridge (#41 + v4.2 obsidian studio craft) */
 .hub-studio-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -420,11 +394,16 @@
 .hub-studio-visual {
   margin: 0;
   background: var(--surface);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+  border-top-color: color-mix(in srgb, var(--brand-shopify) 48%, var(--outline));
   border-radius: var(--radius-card);
+  box-shadow: 0 14px 40px rgba(2, 4, 12, 0.36);
   overflow: hidden;
   display: flex;
   flex-direction: column;
+}
+:root[data-theme="light"] .hub-studio-visual {
+  box-shadow: var(--shadow-card);
 }
 .hub-studio-visual img {
   width: 100%;
@@ -446,9 +425,15 @@
   justify-content: space-between;
   gap: var(--space-24);
   padding: var(--space-24);
-  background: var(--surface);
-  border: 1px solid var(--hairline);
+  background: radial-gradient(110% 70% at 50% 0%, color-mix(in srgb, var(--brand-shopify) 14%, transparent), transparent 64%), var(--surface);
+  border: 1px solid color-mix(in srgb, var(--brand-shopify) 28%, var(--outline));
+  border-top-color: color-mix(in srgb, var(--brand-shopify) 64%, #FFFFFF);
   border-radius: var(--radius-card);
+  box-shadow: 0 14px 40px rgba(2, 4, 12, 0.36);
+}
+:root[data-theme="light"] .hub-merchant-card {
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
 }
 .hub-merchant-eyebrow {
   display: inline-block;
@@ -479,17 +464,67 @@
   align-items: center;
 }
 
+/* Browser tools 3-column strip */
+.hub-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+}
+@media (min-width: 760px) {
+  .hub-tools {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.hub-tool-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-24);
+  background: var(--surface);
+  border: 1px solid var(--outline);
+  border-top-color: color-mix(in srgb, var(--brand) 48%, var(--outline));
+  border-radius: var(--radius-card);
+  box-shadow: 0 10px 28px rgba(2, 4, 12, 0.18);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+.hub-tool-card:hover {
+  border-color: var(--brand);
+  box-shadow: 0 14px 36px rgba(2, 4, 12, 0.26), 0 0 24px color-mix(in srgb, var(--brand) 16%, transparent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.hub-tool-card h3 {
+  margin: 0 0 var(--space-8);
+  font: var(--web-headline);
+  color: var(--text);
+}
+.hub-tool-card p {
+  margin: 0;
+  font: var(--web-small);
+  font-weight: 400;
+  color: var(--text-dim);
+  line-height: 1.55;
+}
+.hub-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font: var(--web-small);
+  font-weight: 600;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hub-card,
-  .hub-card-cta svg,
-  .hub-tool-card,
-  .hub-tool-link svg {
+  .hub-btn-primary,
+  .hub-tool-card {
     transition: none;
   }
   .hub-card:hover,
-  .hub-tool-card:hover,
-  .hub-card:hover .hub-card-cta svg,
-  .hub-tool-card:hover .hub-tool-link svg {
+  .hub-btn-primary:hover,
+  .hub-tool-card:hover {
     transform: none;
   }
 }

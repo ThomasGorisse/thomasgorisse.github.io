@@ -80,8 +80,8 @@
 }
 
 .sim-shell .unit-toggle button[aria-pressed="true"] {
-  background: var(--inverse);
-  color: var(--on-inverse);
+  background: var(--brand-fill);
+  color: var(--brand-ink);
 }
 
 .sim-layout {

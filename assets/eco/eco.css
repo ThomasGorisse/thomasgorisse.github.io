@@ -1,9 +1,57 @@
 /* Shared studio theme, unified masthead and unified footer for thomasgorisse.github.io.
    All colour, spacing, radius and type values come exclusively from /assets/design-tokens.css. */
 
+/* Obsidian Studio Craft (DESIGN.md v3): dark showroom by default with per-product signature glow. */
+:root:not([data-theme="light"]),
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #03050C;
+  --surface: #0A0F1D;
+  --surface-raised: #11182B;
+  --sheet: #0A0F1D;
+  --stage: #060B18;
+  --text: #F1F5FC;
+  --text-dim: #B1BDD2;
+  --text-faint: #93A4C0;
+  --outline: #2B3B58;
+  --hairline: #1E293B;
+  --primary: #3B82F6;
+  --on-primary: #FFFFFF;
+  --accent: #38BDF8;
+  --inverse: #3B82F6;
+  --on-inverse: #FFFFFF;
+  --brand-sceneview: #3B82F6;
+  --brand-sceneview-text: #60A5FA;
+  --brand-armv: #D98E5F;
+  --brand-armv-text: #E9A87E;
+  --brand-wif: #E5714F;
+  --brand-wif-text: #F08D70;
+  --brand-shopify: #3FBF85;
+  --brand-shopify-text: #56D39A;
+  --brand-sceneview-fill: #2563EB;
+  --brand-armv-fill: #AD5624;
+  --brand-wif-fill: #BD3C1C;
+  --brand-shopify-fill: #0B7A47;
+  --specular: rgba(147, 197, 253, 0.24);
+  --stage-glow: rgba(37, 99, 235, 0.14);
+}
+:root[data-theme="light"] {
+  --brand-sceneview: #1346D1;
+  --brand-sceneview-text: #1346D1;
+  --brand-sceneview-fill: #1346D1;
+  --brand-armv: #B86A3C;
+  --brand-armv-text: #94522A;
+  --brand-armv-fill: #94522A;
+  --brand-wif: #C64220;
+  --brand-wif-text: #A8361A;
+  --brand-wif-fill: #A8361A;
+  --brand-shopify: #0B6E41;
+  --brand-shopify-text: #0B6E41;
+  --brand-shopify-fill: #0B6E41;
+}
 :root {
   --brand: var(--brand-sceneview);
-  --brand-fill: var(--inverse);
+  --brand-fill: var(--brand-sceneview-fill);
   --brand-ink: var(--on-inverse);
   --brand-text: var(--brand-sceneview-text);
 
@@ -93,8 +141,8 @@
 
 :root[data-brand="armv"] {
   --brand: var(--brand-armv);
-  --brand-fill: var(--brand-armv-text);
-  --brand-ink: var(--on-primary);
+  --brand-fill: var(--brand-armv-fill);
+  --brand-ink: #FFFFFF;
   --brand-text: var(--brand-armv-text);
   --mood-accent: var(--brand-armv-text);
   --mood-filter: none;
@@ -102,15 +150,15 @@
 
 :root[data-brand="willitfit"] {
   --brand: var(--brand-wif);
-  --brand-fill: var(--brand-wif-text);
-  --brand-ink: var(--on-primary);
+  --brand-fill: var(--brand-wif-fill);
+  --brand-ink: #FFFFFF;
   --brand-text: var(--brand-wif-text);
 }
 
 :root[data-brand="shopify"] {
   --brand: var(--brand-shopify);
-  --brand-fill: var(--brand-shopify-text);
-  --brand-ink: var(--on-primary);
+  --brand-fill: var(--brand-shopify-fill);
+  --brand-ink: #FFFFFF;
   --brand-text: var(--brand-shopify-text);
 }
 
@@ -265,6 +313,10 @@ header.eco-masthead {
   font-family: var(--font-web);
   line-height: 1.35;
 }
+:root:not([data-theme="light"]) header.eco-masthead,
+:root[data-theme="dark"] header.eco-masthead {
+  border-bottom-color: rgba(147, 197, 253, 0.08);
+}
 .top-bar > header.eco-masthead {
   width: min(100% - 2 * var(--gutter), 1216px);
   max-width: 1216px;
@@ -341,15 +393,16 @@ header.eco-masthead {
   color: var(--text);
   text-decoration: none;
 }
-/* Active zone uses the inverse pair (DESIGN.md §2.2), never the brand colour. */
+/* Active zone uses per-product brand signature fill + accessible high-contrast ink. */
 .eco-switcher nav a[aria-current="page"],
 .eco-switcher nav a[aria-current="true"] {
-  background: var(--inverse);
-  color: var(--on-inverse);
+  background: var(--brand-fill);
+  color: var(--brand-ink);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--brand) 28%, transparent);
 }
 .eco-switcher nav a[aria-current="page"]:hover,
 .eco-switcher nav a[aria-current="true"]:hover {
-  color: var(--on-inverse);
+  color: var(--brand-ink);
 }
 
 .eco-theme {
@@ -461,35 +514,38 @@ footer.eco-footer a:hover {
 }
 
 /* =====================================================================
-   SHARED COMPONENT RULES & ANTI-SLOP PURGE (DESIGN.md §2 & §4)
+   SHARED COMPONENT CRAFT — MATTE OBSIDIAN + SIGNATURE SPECULAR GLOW
    ===================================================================== */
-/* Flat cards: border hairline, radius-card, zero shadow. */
-[data-brand] :where(.panel, .callout, .contact, .scale-card, .studio-shell, .relight-dock) {
+[data-brand] :where(.panel, .callout, .contact, .scale-card, .studio-shell, .relight-dock, .guides-group) {
   background: var(--surface);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+  border-top-color: color-mix(in srgb, var(--brand) 48%, var(--outline));
   border-radius: var(--radius-card);
-  box-shadow: none;
+  box-shadow: 0 12px 36px rgba(2, 4, 12, 0.22);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
 [data-brand] :where(.feat-card, .tool-link, .step-card, .cross-card) {
   background: var(--surface);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+  border-top-color: color-mix(in srgb, var(--brand) 48%, var(--outline));
   border-radius: var(--radius-card);
-  box-shadow: none;
+  box-shadow: 0 10px 30px rgba(2, 4, 12, 0.16);
   padding: var(--space-24);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 [data-brand] :where(.feat-card, .tool-link, .step-card, .cross-card):hover {
   background: var(--surface);
-  border-color: var(--outline);
-  box-shadow: none;
-  transform: none;
+  border-color: var(--brand);
+  box-shadow: 0 16px 40px rgba(2, 4, 12, 0.28), 0 0 28px color-mix(in srgb, var(--brand) 18%, transparent);
+  transform: translateY(-2px);
 }
 [data-brand] :where(.kpi, .stat) {
   background: var(--surface-raised);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--outline);
+  border-top-color: color-mix(in srgb, var(--brand) 42%, var(--outline));
   border-radius: var(--radius-media);
-  box-shadow: none;
+  box-shadow: 0 6px 20px rgba(2, 4, 12, 0.14);
 }
 [data-brand] :where(.sim-shell, .sim-group) {
   background: transparent;
@@ -498,64 +554,69 @@ footer.eco-footer a:hover {
   box-shadow: none;
 }
 
-/* Purge anti-slop: no uppercase wide-tracked mono eyebrows, no decorative icons/glows/auras/gradient text. */
-[data-brand] :where(.eyebrow, .eyebrow-pill, .hero-badge, .section-eyebrow, .section-label, .sim-label, .presets-label, .feat-badge, .relight-tag, .top-pill, .tool-link span, .cross-tag) {
+/* Signature eyebrow pills & expressive highlights (DESIGN.md v3) */
+[data-brand] :where(.eyebrow-pill, .hero-badge, .feat-badge, .relight-tag, .cross-tag) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background: var(--surface-raised);
+  border: 1px solid color-mix(in srgb, var(--brand) 45%, var(--outline));
+  font: var(--web-small);
+  font-weight: 600;
+  color: var(--brand-text);
+}
+[data-brand] :where(.eyebrow, .section-eyebrow, .section-label, .sim-label, .presets-label, .top-pill, .tool-link span) {
   font-family: var(--font-web);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0;
-  text-transform: none;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  border-radius: 0;
-  padding: 0;
-  color: var(--text-dim);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--brand-text);
 }
 [data-brand] th {
   text-transform: none;
   letter-spacing: 0;
 }
-[data-brand] :where(.eyebrow-pill i, .hero-badge::before, .feat-top .feat-icon, .mood-swatch, .ambient, .studio-aura, .dragon-glow, .stage-light-overlay, .ar-video-rim, .dots) {
-  display: none;
-}
 [data-brand] .hl,
 [data-brand] .hero h1 .hl {
-  background: none;
-  color: var(--brand-text);
-  -webkit-text-fill-color: currentColor;
+  background: linear-gradient(120deg, var(--text) 15%, var(--brand-text) 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 
-/* Buttons: capsule shape, flat, single primary action in brand colour, secondary neutral. */
+/* Buttons: capsule shape, single brand primary glow, matte obsidian secondary. */
 [data-brand] :where(.btn, .btn-hero, .btn-primary, .btn--primary, .btn-sec, .btn--sec, .btn--secondary, .btn--ghost, .btn-tertiary, .cta, .pill-link) {
   border-radius: var(--radius-full);
-  box-shadow: none;
-  transform: none;
   font-weight: 600;
   text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease, background-color 160ms ease;
 }
 [data-brand] :where(.btn--primary, .btn-primary, .btn-hero, .cta, .btn:not(.btn--sec):not(.btn--secondary):not(.btn--ghost):not(.btn-sec)) {
-  background: var(--brand-fill);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--brand-fill) 86%, #FFFFFF) 0%, var(--brand-fill) 56%, color-mix(in srgb, var(--brand-fill) 84%, #03050C) 100%);
   color: var(--brand-ink);
-  border: 0;
+  border: 1px solid color-mix(in srgb, var(--brand) 68%, #FFFFFF);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 0 28px color-mix(in srgb, var(--brand) 48%, transparent), 0 0 56px color-mix(in srgb, var(--brand) 18%, transparent);
 }
 [data-brand] :where(.btn--primary, .btn-primary, .btn-hero, .cta, .btn:not(.btn--sec):not(.btn--secondary):not(.btn--ghost):not(.btn-sec)):hover {
-  background: var(--brand-fill);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--brand-fill) 76%, #FFFFFF) 0%, var(--brand-fill) 62%, color-mix(in srgb, var(--brand-fill) 88%, #03050C) 100%);
   color: var(--brand-ink);
-  opacity: 0.92;
-  transform: none;
-  box-shadow: none;
+  transform: translateY(-2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48), 0 0 38px color-mix(in srgb, var(--brand) 64%, transparent), 0 0 72px color-mix(in srgb, var(--brand) 28%, transparent);
 }
 [data-brand] :where(.btn--secondary, .btn--sec, .btn-sec, .btn--ghost, .btn-tertiary) {
-  background: transparent;
+  background: var(--surface-raised);
   color: var(--text);
   border: 1px solid var(--outline);
 }
 [data-brand] :where(.btn--secondary, .btn--sec, .btn-sec, .btn--ghost, .btn-tertiary):hover {
-  background: var(--surface-raised);
+  background: var(--surface);
   color: var(--text);
-  border-color: var(--text);
-  transform: none;
+  border-color: var(--brand);
+  transform: translateY(-1px);
 }
 [data-brand] button:disabled {
   opacity: 0.55;
@@ -584,14 +645,14 @@ footer.eco-footer a:hover {
 [data-brand] :where(.chip, .sim-pill, .sim-item-pill, .mood-chip, .scale-mode-seg button)[aria-pressed='true'],
 [data-brand] :where(.seg button, .unit-toggle button, .sim-seat-btn, .sim-cam-btn)[aria-pressed='true'],
 [data-brand] :where(.tab, .sim-mode-tab)[aria-selected='true'] {
-  background: var(--inverse);
-  color: var(--on-inverse);
+  background: var(--brand-fill);
+  color: var(--brand-ink);
   border-color: transparent;
-  box-shadow: none;
+  box-shadow: 0 0 16px color-mix(in srgb, var(--brand) 26%, transparent);
 }
 [data-brand] .sim-item-pill[aria-pressed='true'] span,
 [data-brand] .sim-item-pill[aria-pressed='true'] small {
-  color: var(--on-inverse);
+  color: var(--brand-ink);
 }
 
 [data-brand] :where(.seg, .unit-toggle, .sim-mode-tabs, .sim-seat-toggle, .scale-mode-seg, .tabs) {
