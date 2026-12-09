@@ -87,12 +87,12 @@
     </ul>
 
     <h2>Sharing a check</h2>
-    <p>When you share a door, boot or hallway check, the message carries a link such as
-    <code>thomasgorisse.github.io/willitfit/check/#o=220x95x85&amp;door=80x204</code>: the object's and the space's
-    sizes, and nothing else. You choose where it goes. The sizes sit after the <code>#</code>, a part of a link that
-    browsers never send to a server: whoever opens it, in the app or on that page, reads them on their own phone.
-    If they install the app from that page, the sizes go to Google Play inside the store link, so that the app can
-    open the same check on its first launch.</p>
+    <p>A shared check link contains the object dimensions and, if supplied, a door, boot, hallway or lift.
+    It can also include a preset and the display unit. For example,
+    <code>thomasgorisse.github.io/willitfit/check/#o=220x95x85&amp;door=80x204</code> carries a door check.
+    The browser reads the part after <code>#</code> locally. On Android, the link can open the installed app.
+    If you follow the installation link to Google Play, Google Play receives the dimensions in the install
+    referrer so the app can restore the check on first launch.</p>
 
     <h2>Google services the app relies on</h2>
     <ul>
@@ -139,8 +139,8 @@
     If you choose a destination, that destination receives the content you select
     under its own privacy terms. An imported seller item can also be included as
     a link containing its name and dimensions. Nothing is shared automatically.</p>
-  <p>Opening a shared check link (<code>thomasgorisse.github.io/willitfit/check/#…</code>) in the app reads the
-    sizes after the <code>#</code> on the device; nothing is sent.</p>
+  <p>On iOS, a shared check link opens a web page showing the dimensions. Following its App Store link
+    does not pass the dimensions to Apple or prefill the app.</p>
   <p>Privacy, legal and vehicle-source links open an external browser. Visiting a
     website or using a sharing destination is subject to that service's policy;
     it is separate from the offline app. The iOS app does not use Google ARCore

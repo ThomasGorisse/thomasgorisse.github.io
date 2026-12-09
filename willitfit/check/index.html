@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Will it fit? — Will It Fit</title>
-  <meta name="description" content="Someone checked whether an object fits through a door, into a car boot, around a hallway corner or into a lift. Open the same check in Will It Fit." />
+  <meta name="description" content="Read the object and space dimensions from a shared Will It Fit check." />
   <!-- Every link is someone's own check: not for search engines. -->
   <meta name="robots" content="noindex" />
   <meta property="og:title" content="Will it fit?" />
-  <meta property="og:description" content="Open the same check in Will It Fit: the object, and the door, boot, hallway or lift it has to get through." />
+  <meta property="og:description" content="View the dimensions of the object and the door, boot, hallway or lift in this shared check." />
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/icon-512.png" />
   <meta property="og:image:alt" content="Will It Fit app icon">
   <meta name="theme-color" content="#EEEBE5" />
@@ -79,8 +79,8 @@
       </div>
       <p class="detail" id="empty" hidden>This link has no sizes in it. Ask for the link again, or measure it yourself.</p>
       <a class="cta" id="cta" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dshare">Get Will It Fit on Google Play</a>
-      <p class="note"><a href="https://apps.apple.com/app/id6843017159">App Store</a></p>
-      <p class="note" id="privacy">The sizes stay in the link: this page reads them in your browser and sends them nowhere. <a href="/willitfit/privacy/">Privacy</a></p>
+      <p class="note"><a id="other-store" href="https://apps.apple.com/app/id6843017159">App Store</a></p>
+      <p class="note" id="privacy">This page displays the sizes in your browser. If you use the Google Play link on Android, the sizes go to Google Play so the app can open this check. <a href="/willitfit/privacy/">Privacy</a></p>
     </main>
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
@@ -104,37 +104,37 @@
             object: 'Object', custom: 'An object', door: 'Door', boot: 'Car boot', hall: 'Hallway', lift: 'Lift',
             opening: 'opening', inside: 'inside', ceiling: 'ceiling', cabin: 'cabin', turn: 'then',
             cta: 'See the answer in Will It Fit', cta_other: 'Get Will It Fit on Google Play',
-            privacy: 'The sizes stay in the link: this page reads them in your browser and sends them nowhere.',
+            privacy: 'This page displays the sizes in your browser. If you use the Google Play link on Android, the sizes go to Google Play so the app can open this check.', products: 'Products', folded: 'seats folded',
             empty: 'This link has no sizes in it. Ask for the link again, or measure it yourself.', privacy_link: 'Privacy' },
       fr: { title: { door: 'Ça passe par la porte ?', boot: 'Ça rentre dans le coffre ?', hall: 'Ça passe le virage ?', lift: 'Ça rentre dans l\'ascenseur ?', none: 'Ça passe ?' },
             object: 'Objet', custom: 'Un objet', door: 'Porte', boot: 'Coffre', hall: 'Couloir', lift: 'Ascenseur',
             opening: 'ouverture', inside: 'intérieur', ceiling: 'plafond', cabin: 'cabine', turn: 'puis',
             cta: 'Voir la réponse dans Will It Fit', cta_other: 'Installer Will It Fit sur Google Play',
-            privacy: 'Les mesures restent dans le lien : cette page les lit dans votre navigateur et ne les envoie nulle part.',
+            privacy: 'Cette page affiche les mesures dans votre navigateur. Si vous utilisez le lien Google Play sur Android, Google Play reçoit les mesures pour ouvrir ce calcul dans l’application.', products: 'Produits', folded: 'sièges rabattus',
             empty: 'Ce lien ne contient aucune mesure. Redemandez le lien, ou mesurez vous-même.', privacy_link: 'Confidentialité' },
       de: { title: { door: 'Passt es durch die Tür?', boot: 'Passt es in den Kofferraum?', hall: 'Passt es um die Ecke?', lift: 'Passt es in den Aufzug?', none: 'Passt es?' },
             object: 'Objekt', custom: 'Ein Objekt', door: 'Tür', boot: 'Kofferraum', hall: 'Flur', lift: 'Aufzug',
             opening: 'Öffnung', inside: 'innen', ceiling: 'Decke', cabin: 'Kabine', turn: 'dann',
             cta: 'Die Antwort in Will It Fit ansehen', cta_other: 'Will It Fit bei Google Play holen',
-            privacy: 'Die Maße bleiben im Link: Diese Seite liest sie in deinem Browser und sendet sie nirgendwohin.',
+            privacy: 'Diese Seite zeigt die Maße im Browser an. Wenn du unter Android den Google-Play-Link nutzt, erhält Google Play die Maße, damit die App diese Prüfung öffnen kann.', products: 'Produkte', folded: 'Sitze umgeklappt',
             empty: 'In diesem Link stehen keine Maße. Lass ihn dir noch einmal schicken oder miss selbst.', privacy_link: 'Datenschutz' },
       es: { title: { door: '¿Pasa por la puerta?', boot: '¿Cabe en el maletero?', hall: '¿Pasa la esquina?', lift: '¿Cabe en el ascensor?', none: '¿Cabe?' },
             object: 'Objeto', custom: 'Un objeto', door: 'Puerta', boot: 'Maletero', hall: 'Pasillo', lift: 'Ascensor',
             opening: 'apertura', inside: 'interior', ceiling: 'techo', cabin: 'cabina', turn: 'luego',
             cta: 'Ver la respuesta en Will It Fit', cta_other: 'Descargar Will It Fit en Google Play',
-            privacy: 'Las medidas se quedan en el enlace: esta página las lee en tu navegador y no las envía a ningún sitio.',
+            privacy: 'Esta página muestra las medidas en tu navegador. Si usas el enlace de Google Play en Android, Google Play recibe las medidas para que la aplicación pueda abrir esta comprobación.', products: 'Productos', folded: 'asientos abatidos',
             empty: 'Este enlace no tiene medidas. Pide el enlace otra vez o mídelo tú.', privacy_link: 'Privacidad' },
       it: { title: { door: 'Passa dalla porta?', boot: 'Entra nel bagagliaio?', hall: 'Passa la curva?', lift: 'Entra in ascensore?', none: 'Ci sta?' },
             object: 'Oggetto', custom: 'Un oggetto', door: 'Porta', boot: 'Bagagliaio', hall: 'Corridoio', lift: 'Ascensore',
             opening: 'apertura', inside: 'interno', ceiling: 'soffitto', cabin: 'cabina', turn: 'poi',
             cta: 'Vedi la risposta in Will It Fit', cta_other: 'Scarica Will It Fit da Google Play',
-            privacy: 'Le misure restano nel link: questa pagina le legge nel tuo browser e non le invia da nessuna parte.',
+            privacy: 'Questa pagina mostra le misure nel browser. Se usi il link di Google Play su Android, Google Play riceve le misure per aprire questa verifica nell’app.', products: 'Prodotti', folded: 'sedili abbattuti',
             empty: 'Questo link non contiene misure. Chiedi di nuovo il link o misura tu.', privacy_link: 'Privacy' },
       pt: { title: { door: 'Passa pela porta?', boot: 'Cabe no porta-malas?', hall: 'Passa na curva?', lift: 'Cabe no elevador?', none: 'Cabe?' },
             object: 'Objeto', custom: 'Um objeto', door: 'Porta', boot: 'Porta-malas', hall: 'Corredor', lift: 'Elevador',
             opening: 'abertura', inside: 'interior', ceiling: 'teto', cabin: 'cabine', turn: 'depois',
             cta: 'Ver a resposta no Will It Fit', cta_other: 'Baixar o Will It Fit no Google Play',
-            privacy: 'As medidas ficam no link: esta página as lê no seu navegador e não as envia para lugar nenhum.',
+            privacy: 'Esta página mostra as medidas no navegador. Se você usar o link do Google Play no Android, o Google Play receberá as medidas para que o app possa abrir esta verificação.', products: 'Produtos', folded: 'bancos rebatidos',
             empty: 'Este link não tem medidas. Peça o link de novo ou meça você mesmo.', privacy_link: 'Privacidade' }
     };
     var PRESETS = {
@@ -151,14 +151,16 @@
       stroller: { en: 'Stroller', fr: 'Poussette', de: 'Kinderwagen', es: 'Carrito', it: 'Passeggino', pt: 'Carrinho de bebê' }
     };
     // Read query/hash first so an explicit ?lang=fr works, while keeping English default on this English site.
-    var raw = (location.hash || location.search).replace(/^[#?]/, '').slice(0, 512);
-    var params = {};
+    var raw = (location.hash || location.search).replace(/^[#?]/, '');
+    if (raw.length > 512) raw = '';
+    var params = Object.create(null);
     raw.split('&').forEach(function (pair) {
       var i = pair.indexOf('=');
       if (i <= 0) return;
       try { params[pair.slice(0, i)] = decodeURIComponent(pair.slice(i + 1)); } catch (e) { /* not ours */ }
     });
-    var lang = (params.lang && T[params.lang]) ? params.lang : 'en';
+    var requestedLang = params.lang || new URLSearchParams(location.search).get('lang');
+    var lang = Object.hasOwn(T, requestedLang) ? requestedLang : 'en';
     var t = T[lang];
     document.documentElement.lang = lang;
 
@@ -172,8 +174,8 @@
       if (parts.length !== count) return null;
       var out = [];
       for (var k = 0; k < parts.length; k++) {
-        if (!/^\d{1,4}(?:\.\d{1,2})?$/.test(parts[k])) return null;
-        var v = parseFloat(parts[k]);
+        if (parts[k].length > 7 || !/^[\d.]+$/.test(parts[k])) return null;
+        var v = Number(parts[k]);
         if (!isFinite(v) || v < 1 || v > 1000) return null;
         out.push(v);
       }
@@ -186,14 +188,18 @@
 
     var o = numbers(params.o, 3);
     var door = numbers(params.door, 2), boot = numbers(params.boot, 5), hall = numbers(params.hall, 3), lift = numbers(params.lift, 5);
+    var bootDown = numbers(params.bootDown, 1);
     var space = door ? 'door' : boot ? 'boot' : hall ? 'hall' : lift ? 'lift' : 'none';
     var query = '';
     if (o) {
       // What goes on to the app: only what was read, rebuilt.
       var keep = ['o=' + params.o];
-      if (params.p && PRESETS[params.p]) keep.push('p=' + params.p);
+      if (Object.hasOwn(PRESETS, params.p)) keep.push('p=' + params.p);
       if (door) keep.push('door=' + params.door);
-      else if (boot) keep.push('boot=' + params.boot);
+      else if (boot) {
+        keep.push('boot=' + params.boot);
+        if (bootDown) keep.push('bootDown=' + params.bootDown);
+      }
       else if (hall) keep.push('hall=' + params.hall);
       else if (lift) keep.push('lift=' + params.lift);
       if (inch) keep.push('u=in');
@@ -201,21 +207,21 @@
 
       setText('title', t.title[space]);
       setText('object-label', t.object);
-      setText('object', params.p && PRESETS[params.p] ? PRESETS[params.p][lang] : t.custom);
+      setText('object', Object.hasOwn(PRESETS, params.p) ? PRESETS[params.p][lang] : t.custom);
       setText('object-size', sizes(o));
       if (space !== 'none') {
         $('space-row').hidden = false;
         setText('space-label', t[space]);
         if (door) { setText('space', sizes(door)); }
-        if (boot) {
+        else if (boot) {
           setText('space', t.opening + ' ' + sizes(boot.slice(0, 2)));
-          setText('space-detail', t.inside + ' ' + sizes(boot.slice(2)));
+          setText('space-detail', t.inside + ' ' + sizes(boot.slice(2)) + (bootDown ? ' · ' + t.folded + ' ' + sizes(bootDown) : ''));
         }
-        if (hall) {
+        else if (hall) {
           setText('space', len(hall[0]) + ' → ' + sizes([hall[1]]));
           setText('space-detail', t.ceiling + ' ' + sizes([hall[2]]));
         }
-        if (lift) {
+        else if (lift) {
           setText('space', t.opening + ' ' + sizes(lift.slice(0, 2)));
           setText('space-detail', t.cabin + ' ' + sizes(lift.slice(2)));
         }
@@ -236,11 +242,21 @@
       // Opens the app when it is there, with the sizes; Play otherwise.
       cta.href = 'intent://thomasgorisse.github.io/willitfit/check/' + (query ? '?' + query : '') +
         '#Intent;scheme=https;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
-      setText('cta', t.cta);
+      setText('cta', query ? t.cta : t.cta_other);
+    } else if (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+      var other = $('other-store');
+      cta.href = other.href;
+      setText('cta', 'App Store');
+      other.href = 'https://play.google.com/store/apps/details?id=' + PKG;
+      other.textContent = 'Google Play';
     } else {
-      cta.href = play;
+      cta.href = 'https://play.google.com/store/apps/details?id=' + PKG;
       setText('cta', t.cta_other);
     }
+    document.querySelector('.eco-switcher summary').firstChild.textContent = t.products + ' ';
+    document.querySelector('.eco-switcher nav').setAttribute('aria-label', t.products);
+    document.querySelector('.eco-footer-nav a:last-child').textContent = t.privacy_link;
+    document.title = $('title').textContent + ' — Will It Fit';
     $('privacy').firstChild.textContent = t.privacy + ' ';
     $('privacy').querySelector('a').textContent = t.privacy_link;
   })();

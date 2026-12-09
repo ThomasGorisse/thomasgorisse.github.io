@@ -326,7 +326,7 @@
     if (status === 'ok') {
       title = 'Likely fits ' + seatPhrase + ' — ' + fmtUnit(best.margin) + ' margin';
       detail = 'Best orientation: ' + best.carry.label + ' (' + fmtShort(best.across) + ' W × ' + fmtShort(best.up) + ' H × ' + fmtShort(best.along) + ' L inside ' + fmtShort(best.activeL) + ' ref. boot)';
-      tip = 'Reference trim figures; trims & years vary — measure your tailgate opening or scan in Android AR.';
+      tip = 'Measure your own tailgate opening. Boot dimensions vary with the trim and model year.';
     } else if (status === 'tight') {
       if (best.diagonal) {
         title = 'Tight diagonal estimate (' + Math.round(best.diagDeg) + '°) — ' + fmtUnit(best.margin) + ' clearance';
@@ -1560,7 +1560,7 @@
     if (playBtn) {
       var q = 'o=' + [state.obj.w, state.obj.d, state.obj.h].map(Math.round).join('x') +
         (state.mode === 'boot'
-          ? '&boot=' + [car.ow, car.oh, state.seatsDown ? car.lDown : car.lUp, car.w, car.h].join('x')
+          ? '&boot=' + [car.ow, car.oh, state.seatsDown ? car.lDown : car.lUp, car.w, car.h].join('x') + (!state.seatsDown && car.lDown > car.lUp ? '&bootDown=' + car.lDown : '')
           : '&door=' + [state.door.w, state.door.h].join('x')) +
         (state.unit === 'in' ? '&u=in' : '');
       var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
@@ -2059,7 +2059,7 @@
           '</div>' +
           '<div class="sim-cta-row">' +
             '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>' +
-            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d">Measure your exact boot in Android AR (free)</a>' +
+            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d">Measure in AR on Android</a>' +
           '</div>' +
         '</div>' +
         '<div class="sim-controls-col">' +
