@@ -392,14 +392,16 @@
     }
     .ar-dock-preview {
       position: absolute;
-      top: 12px;
+      bottom: 12px;
+      top: auto;
       left: 12px;
-      right: auto;
+      right: 12px;
       max-width: calc(100% - 24px);
       z-index: 3;
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
       gap: 6px;
       padding: 6px 8px;
       border-radius: var(--radius-full);
@@ -1093,9 +1095,9 @@
             <div class="stage-hud-top">
               <div class="hud-glass" id="relight-hud-pill">
                 <span class="hud-dot" aria-hidden="true"></span>
-                <span id="relight-hud-text">Neutral preview</span>
+                <span id="relight-hud-text">1 · 3D source model · Neutral</span>
               </div>
-              <div class="hud-glass">3D model preview</div>
+              <div class="hud-glass">Interactive WebGL2</div>
             </div>
 
             <div class="stage-hud-bottom">
@@ -1121,18 +1123,17 @@
             <div class="ar-video-rim" aria-hidden="true"></div>
 
             <div class="stage-hud-top">
-              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR capture · animated</span></span>
+              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>2 · Same dragon · 1:1 AR</span></span>
             </div>
 
             <!-- AR clip caption pill -->
             <div class="ar-dock-preview" aria-label="AR clip preview details">
-              <span class="dock-pill dock-pill--scale">Dragon clip</span>
-              <span class="dock-pill" id="dock-mood-pill">Living room</span>
+              <span class="dock-pill dock-pill--scale">Living room floor</span>
               <button type="button" class="dock-clip-btn" id="clip-switch-btn" aria-pressed="false" title="Switch between AR Hero Clip and Full Showcase Clip">Showcase Clip</button>
             </div>
           </div>
           <div class="ar-phone-foot">
-            <span id="clip-status">Animation from an AR floor capture</span>
+            <span id="clip-status">Live Android AR placement clip</span>
             <a href="/arcamera/dragon/">Watch with audio →</a>
           </div>
         </div>

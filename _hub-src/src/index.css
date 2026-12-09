@@ -18,9 +18,9 @@
 .hub-hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-32);
+  gap: var(--space-24);
   align-items: center;
-  padding-block: var(--space-24) var(--space-48);
+  padding-block: var(--space-16) var(--space-32);
 }
 @media (min-width: 960px) {
   .hub-hero {
@@ -30,32 +30,33 @@
   }
 }
 
-.hub-identity {
+.hub-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-12);
-  margin: 0 0 var(--space-16);
+  gap: var(--space-8);
+  margin: 0 0 var(--space-12);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
   font: var(--web-small);
+  font-weight: 600;
   color: var(--text-dim);
 }
-.hub-identity img {
-  width: 32px;
-  height: 32px;
+.hub-eyebrow-dot {
+  width: 7px;
+  height: 7px;
   border-radius: var(--radius-full);
-  object-fit: cover;
-  border: 1px solid var(--hairline);
-}
-.hub-identity strong {
-  color: var(--text);
-  font-weight: 600;
+  background: var(--primary);
+  flex: none;
 }
 
 .hub-hero h1 {
   margin: 0;
   font: var(--web-display);
   font-weight: 800;
-  font-size: clamp(2.4rem, 2.2rem + 2.6vw, 3.85rem);
-  line-height: 1.02;
+  font-size: clamp(2rem, 1.55rem + 2.5vw, 3.65rem);
+  line-height: 1.04;
   letter-spacing: -0.045em;
   color: var(--text);
   text-wrap: balance;
@@ -153,7 +154,7 @@
 .hub-stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   max-height: 460px;
   border-radius: var(--radius-card);
   background: radial-gradient(72% 68% at 50% 48%, rgba(56, 189, 248, 0.22), rgba(37, 99, 235, 0.14) 55%, transparent 80%), #060A16;
@@ -161,6 +162,14 @@
   border-top-color: rgba(147, 197, 253, 0.58);
   box-shadow: 0 28px 80px rgba(2, 6, 23, 0.84), 0 0 68px rgba(37, 99, 235, 0.26), inset 0 1px 0 rgba(147, 197, 253, 0.34);
   overflow: hidden;
+}
+@media (min-width: 960px) {
+  .hub-stage { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 639px) {
+  .hub-lead { margin-top: var(--space-12); font-size: 0.9375rem; line-height: 1.5; }
+  .hub-hero-actions { margin-top: var(--space-16); gap: var(--space-8); }
+  .hub-btn-primary, .hub-btn-secondary { min-height: 44px; padding: 0 var(--space-16); }
 }
 :root[data-theme="light"] .hub-stage {
   background: radial-gradient(65% 65% at 50% 45%, color-mix(in srgb, var(--brand) 16%, transparent), transparent 72%), var(--surface);

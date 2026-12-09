@@ -24,8 +24,23 @@
     h2 { font-size: 21px; font-weight: 700; margin: 40px 0 12px; letter-spacing: -0.01em; }
     h3 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; color: var(--text); }
     p { color: var(--text-2); margin: 12px 0; }
-    ul { margin: 12px 0 12px 4px; padding-left: 22px; color: var(--text-2); }
-    li { margin: 7px 0; }
+    main.policy-main ul {
+      display: grid;
+      gap: 10px;
+      margin: 14px 0 20px;
+      padding-left: 0;
+      list-style: none;
+    }
+    main.policy-main ul li {
+      margin: 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      line-height: 1.55;
+    }
+    .callout.accent ul { margin-bottom: 0; }
+    .callout.accent ul li { background: var(--surface-raised); }
     strong { color: var(--text); font-weight: 650; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
