@@ -416,7 +416,7 @@
       var over = fmtUnit(best.margin);
       best.title = 'Too ' + (best.limitKey === 'width' ? 'wide' : 'tall') + ' by ' + over + ' for this doorway';
       best.detail = 'Closest orientation: ' + best.carry.label + ' · red zone highlights frame collision';
-      best.tip = 'Tip: removing sofa legs or feet often saves 10–15 cm and lets you hook it around the frame.';
+      best.tip = 'If the legs come off, measure the frame again without them.';
     }
     best.status = status;
     best.canFixByFolding = false;
@@ -2064,7 +2064,7 @@
         '</div>' +
         '<div class="sim-controls-col">' +
           '<div class="sim-group" id="sim-boot-controls">' +
-            '<p class="sim-label"><span>1. Vehicle (20 Popular Cars)</span><span>Rear Seats</span></p>' +
+            '<p class="sim-label"><span>1. Vehicle</span><span>Rear Seats</span></p>' +
             '<select id="sim-car-select" class="sim-select" aria-label="Choose car model"></select>' +
             '<div class="sim-pills" id="sim-car-quick" aria-label="Quick car presets"></div>' +
             '<div class="sim-seat-toggle" role="group" aria-label="Rear seat position">' +
