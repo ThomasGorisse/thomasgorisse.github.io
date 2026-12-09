@@ -1,6 +1,7 @@
 (function () {
   'use strict';
   var canvas = document.getElementById('viewer');
+  if (canvas.hidden) return;
   var status = document.getElementById('status');
   var params = new URLSearchParams(location.search);
   var MODELS = {
@@ -28,11 +29,14 @@
   var dragonBounds;
   var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  window.addEventListener('pagehide', function () {
+  function dispose() {
+    if (disposed) return;
     disposed = true;
     if (observer) observer.disconnect();
     if (viewer) viewer.dispose();
-  }, { once: true });
+  }
+  window.addEventListener('pagehide', dispose, { once: true });
+  window.addEventListener('sv-viewer-error', dispose, { once: true });
 
   async function applyFraming(key) {
     if (!viewer || !canvas.clientWidth || !canvas.clientHeight) return;
@@ -64,8 +68,8 @@
       autoRotate: !motion.matches && params.get('autorotate') !== 'false',
       iblUrl: iblUrl
     });
-    viewer.setPixelRatio(1.5);
     if (disposed) { viewer.dispose(); return; }
+    viewer.setPixelRatio(1.5);
     await applyFraming(modelKey);
     if (disposed) return;
     observer = new ResizeObserver(function () { applyFraming(modelKey); });
@@ -79,6 +83,7 @@
       requestAnimationFrame(function () {
         if (disposed || canvas.hidden) return;
         document.documentElement.classList.add('is-webgl-ready');
+        window.dispatchEvent(new Event('sv-viewer-ready'));
         status.hidden = true;
         var posterEl = document.getElementById('poster');
         if (posterEl) posterEl.hidden = true;

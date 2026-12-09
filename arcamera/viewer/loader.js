@@ -13,9 +13,12 @@
   poster.hidden = activeLink.dataset.modelLink !== 'dragon';
   var status = document.getElementById('status');
   var failed = false;
+  var timeout;
 
   function showFailure() {
+    if (failed) return;
     failed = true;
+    clearTimeout(timeout);
     document.getElementById('viewer').hidden = true;
     status.textContent = 'The 3D preview could not load.';
     status.hidden = false;
@@ -24,6 +27,7 @@
     if (embedded) window.parent.postMessage({ type: 'sv-webgl-error' }, '*');
   }
   window.addEventListener('sv-viewer-error', showFailure);
+  window.addEventListener('sv-viewer-ready', function () { clearTimeout(timeout); }, { once: true });
 
   var started = false;
   async function load() {
@@ -40,8 +44,15 @@
     status.hidden = false;
     button.hidden = true;
     document.getElementById('viewer').hidden = false;
+    timeout = setTimeout(function () { window.dispatchEvent(new Event('sv-viewer-error')); }, 8000);
     try {
-      for (var url of ['https://sceneview.github.io/js/filament/filament.js', 'https://sceneview.github.io/js/sceneview.js', 'https://sceneview.github.io/assets/hero-fit.js', 'viewer.js']) {
+      for (var url of [
+        'https://sceneview.github.io/js/filament/filament.js?v=4.76.0',
+        'https://sceneview.github.io/js/sceneview.js?v=4.76.0',
+        'https://sceneview.github.io/assets/hero-fit.js?v=4.76.0',
+        'viewer.js'
+      ]) {
+        if (failed) return;
         await new Promise(function (resolve, reject) {
           var script = document.createElement('script'); script.src = url;
           script.onload = resolve; script.onerror = reject; document.head.appendChild(script);
