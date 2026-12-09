@@ -99,14 +99,14 @@
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
-      <p class="updated">Last updated: December 4, 2026</p>
+      <p class="updated">Last updated: December 9, 2026</p>
     </div>
 
     <div class="callout accent tldr">
       <strong>The short version</strong>
       <ul>
         <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (it stays the same if you reinstall the App), in version 3 never by your name or email.</li>
-        <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link) or use an AI feature.</li>
+        <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link; sharing an AR link of a file you opened uploads that file, public to anyone with the link, for 30 days) or use an AI feature.</li>
         <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling, sometimes through their makers) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
@@ -257,6 +257,14 @@
     AI provider still hosts the file; we store nothing for that page, which reads the model from the provider each
     time. We count each opening of such a page (country, type of referring site, age
     of the model), without identifying the visitor, and keep those counts for 90 days.</p>
+    <p>When you choose <strong>Share an AR link</strong> on a 3D file you opened (GLB, STL, 3MF, OBJ…), and only
+    after you confirm it, the App uploads the 3D model of that file and its name to our Cloudflare R2 storage
+    (Western Europe). Anyone who has the link (<code>ar.sceneview.dev/m/…</code>) can then view and download that
+    model, in a browser or in the App. The file is <strong>deleted automatically after 30 days</strong>; it is not
+    linked to your account or used for anything else. To verify that the upload comes from the genuine App, the
+    request carries an anonymous device check (Google Play Integrity on Android, Apple App Attest on iOS), and a
+    daily count per install and per IP address, kept at most 48 hours, limits how many links can be made.
+    Do not share a file you are not allowed to publish.</p>
 
     <h3>Usage statistics</h3>
     <p>The App sends <strong>anonymous usage events</strong> to our server — an event name from a fixed list (for
