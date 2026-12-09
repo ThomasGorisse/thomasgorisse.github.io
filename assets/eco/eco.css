@@ -809,7 +809,7 @@ iframe[hidden] {
 }
 
 /* Responsive mobile header & layouts */
-@media (max-width: 760px) {
+@media (max-width: 820px) {
   header.eco-masthead {
     gap: var(--space-8);
     min-height: var(--size-top-bar);

@@ -9,11 +9,11 @@ interface TopNavProps {
 export function TopNav({ theme, onToggleTheme }: TopNavProps) {
   const detailsRef = useRef<HTMLDetailsElement>(null);
   const [isMobile, setIsMobile] = useState(() =>
-    typeof window !== 'undefined' ? window.matchMedia('(max-width: 760px)').matches : false,
+    typeof window !== 'undefined' ? window.matchMedia('(max-width: 820px)').matches : false,
   );
 
   useEffect(() => {
-    const mq = window.matchMedia('(max-width: 760px)');
+    const mq = window.matchMedia('(max-width: 820px)');
     const sync = () => {
       setIsMobile(mq.matches);
       if (detailsRef.current) detailsRef.current.open = !mq.matches;
@@ -55,7 +55,7 @@ export function TopNav({ theme, onToggleTheme }: TopNavProps) {
             <a href="https://sceneview.dev/">SceneView</a>
             <a href="/arcamera/">3D AR Viewer</a>
             <a href="/willitfit/">Will It Fit</a>
-            <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+            <a href="https://sceneview.dev/shopify/">SceneView 3D for Shopify</a>
           </nav>
         </details>
         <button

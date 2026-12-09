@@ -353,11 +353,11 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
   shopify: {
     id: 'shopify',
     name: 'SceneView 3D for Shopify',
-    short: 'Shopify',
+    short: 'SceneView 3D for Shopify',
     verb: 'Sell',
     role: 'Product pages in 3D and AR, from one product photo.',
     views: ['Product', 'Detail', 'Side'],
-    eyebrow: 'SceneView for Shopify',
+    eyebrow: 'SceneView 3D for Shopify',
     headline: 'Your products, in 3D and in their room.',
     subheadline:
       'SceneView 3D for Shopify is in review on the Shopify App Store.',
@@ -386,7 +386,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       usage: 'A succulent in a glazed pot on a side table by the window, as a shopper would place it in AR',
     },
     theme: paperTheme('shopify', '#F3F2EE'),
-    primaryCta: { label: 'Shopify 3D on sceneview.dev', short: 'Shopify 3D', href: 'https://sceneview.dev/shopify/' },
+    primaryCta: { label: 'SceneView 3D for Shopify on sceneview.dev', short: 'SceneView 3D for Shopify', href: 'https://sceneview.dev/shopify/' },
     secondaryCta: { label: 'Project overview', short: 'Overview', href: 'https://sceneview.dev/shopify/' },
     specs: [
       { label: 'Android', value: 'Chrome · WebXR AR' },
@@ -403,7 +403,7 @@ export const PRODUCTS: Record<ProductId, ProductSpec> = {
       },
       {
         title: 'Nothing goes live unchecked',
-        detail: 'Review the shape and the material checks, then publish to native Shopify 3D media.',
+        detail: 'Review the shape and the material checks, then publish to 3D product media on Shopify.',
       },
     ],
     links: [

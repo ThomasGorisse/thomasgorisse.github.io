@@ -13,12 +13,32 @@
   poster.hidden = activeLink.dataset.modelLink !== 'dragon';
   var status = document.getElementById('status');
   var failed = false;
-  var timeout;
+  // An eco.js cached from before this helper existed must not break the viewer.
+  var createTimeout = window.createEcoPreviewTimeout || function (onTimeout) {
+    var timer;
+    function cancel() {
+      clearTimeout(timer);
+      document.removeEventListener('visibilitychange', arm);
+    }
+    function arm() {
+      clearTimeout(timer);
+      if (document.visibilityState !== 'visible') return;
+      timer = setTimeout(function () {
+        if (document.visibilityState !== 'visible') return;
+        cancel();
+        onTimeout();
+      }, 8000);
+    }
+    return { start: function () { document.addEventListener('visibilitychange', arm); arm(); }, cancel: cancel };
+  };
+  var timeout = createTimeout(function () {
+    window.dispatchEvent(new Event('sv-viewer-error'));
+  });
 
   function showFailure() {
     if (failed) return;
     failed = true;
-    clearTimeout(timeout);
+    timeout.cancel();
     document.getElementById('viewer').hidden = true;
     status.textContent = 'The 3D preview could not load.';
     status.hidden = false;
@@ -27,7 +47,7 @@
     if (embedded) window.parent.postMessage({ type: 'sv-webgl-error' }, '*');
   }
   window.addEventListener('sv-viewer-error', showFailure);
-  window.addEventListener('sv-viewer-ready', function () { clearTimeout(timeout); }, { once: true });
+  window.addEventListener('sv-viewer-ready', timeout.cancel, { once: true });
 
   var started = false;
   async function load() {
@@ -44,7 +64,7 @@
     status.hidden = false;
     button.hidden = true;
     document.getElementById('viewer').hidden = false;
-    timeout = setTimeout(function () { window.dispatchEvent(new Event('sv-viewer-error')); }, 8000);
+    timeout.start();
     try {
       for (var url of [
         'https://sceneview.github.io/js/filament/filament.js?v=4.76.0',

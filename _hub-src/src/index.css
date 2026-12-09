@@ -368,7 +368,7 @@
   font-weight: 600;
 }
 
-/* Studio rendering & Shopify 3D bridge (#41 + v4.2 obsidian studio craft) */
+/* Studio rendering & SceneView 3D for Shopify bridge (#41 + v4.2 obsidian studio craft) */
 .hub-studio-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
