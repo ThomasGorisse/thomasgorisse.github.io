@@ -48,7 +48,7 @@
         "https://github.com/ThomasGorisse"
       ]
     },
-    "installUrl": "https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera",
+    "installUrl": ["https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera", "https://apps.apple.com/app/id6790808866"],
     "sameAs": [
       "https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera",
       "https://apps.apple.com/app/id6790808866"
@@ -1089,7 +1089,7 @@
             <div class="stage-hud-top">
               <div class="hud-glass" id="relight-hud-pill">
                 <span class="hud-dot" aria-hidden="true"></span>
-                <span id="relight-hud-text">Studio neutral light</span>
+                <span id="relight-hud-text">Neutral preview</span>
               </div>
               <div class="hud-glass">3D model preview</div>
             </div>
@@ -1112,23 +1112,23 @@
               muted
               loop
               playsinline
-              aria-label="3D dragon anchored at true 1:1 scale on a living room floor in AR"
+              aria-label="Animated dragon on a living room floor"
             ></video>
             <div class="ar-video-rim" aria-hidden="true"></div>
 
             <div class="stage-hud-top">
-              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR floor capture · 1:1</span></span>
+              <span class="hud-glass"><span class="hud-dot" aria-hidden="true"></span><span>AR capture · animated</span></span>
             </div>
 
             <!-- AR clip caption pill -->
             <div class="ar-dock-preview" aria-label="AR clip preview details">
-              <span class="dock-pill dock-pill--scale">1:1 Real</span>
+              <span class="dock-pill dock-pill--scale">Dragon clip</span>
               <span class="dock-pill" id="dock-mood-pill">Living room</span>
               <button type="button" class="dock-clip-btn" id="clip-switch-btn" aria-pressed="false" title="Switch between AR Hero Clip and Full Showcase Clip">Showcase Clip</button>
             </div>
           </div>
           <div class="ar-phone-foot">
-            <span id="clip-status">Recorded on a living room floor</span>
+            <span id="clip-status">Animation from an AR floor capture</span>
             <a href="/arcamera/dragon/">Watch with audio →</a>
           </div>
         </div>
@@ -1138,13 +1138,13 @@
       <div class="relight-dock">
         <div class="relight-head">
           <div class="relight-title">
-            <span id="relight-heading">Studio lighting</span>
-            <span class="relight-tag" id="relight-tag">5 lighting presets</span>
+            <span id="relight-heading">Preview filters</span>
+            <span class="relight-tag" id="relight-tag">5 browser filters</span>
           </div>
-          <span class="relight-telemetry" id="relight-telemetry">Studio Neutral · balanced studio light</span>
+          <span class="relight-telemetry" id="relight-telemetry">Studio Neutral · neutral contrast</span>
         </div>
 
-        <div class="relight-chips" role="group" aria-label="Studio lighting presets">
+        <div class="relight-chips" role="group" aria-label="Browser preview filters">
           <button type="button" class="mood-chip" data-mood="real-room" aria-pressed="true"><span>Studio Neutral</span></button>
           <button type="button" class="mood-chip" data-mood="golden-hour" aria-pressed="false"><span>Golden Hour</span></button>
           <button type="button" class="mood-chip" data-mood="gallery-spotlight" aria-pressed="false"><span>Gallery Spotlight</span></button>
@@ -1153,7 +1153,7 @@
         </div>
 
         <p class="relight-caption" id="relight-caption">
-          <strong>Studio Neutral:</strong> Balanced neutral studio lighting for inspecting shapes and materials on a dark stage.
+          <strong>Studio Neutral:</strong> Neutral contrast for viewing the scene.
         </p>
       </div>
     </section>
@@ -1165,7 +1165,7 @@
           <p class="section-eyebrow">Inside the app</p>
           <h2 id="new37-title">What 3D AR Viewer does on your phone</h2>
         </div>
-        <p class="section-note">Load your own 3D files or pick from 50 built-in room models, adjust the lighting, and view them at 1:1 scale on Android or iOS.</p>
+        <p class="section-note">Open a local file or browse the online model catalog. Place a model on your floor with a compatible phone.</p>
       </div>
 
       <div class="feat-grid">
@@ -1173,8 +1173,8 @@
           <div class="feat-top">
             <span class="feat-badge">Poly Haven CC0</span>
           </div>
-          <h3>50 built-in room models</h3>
-          <p>Includes 50 CC0 chairs, tables, lamps, plants, and decor from Poly Haven sized in meters so you can check room proportions right away.</p>
+          <h3>Browse room models</h3>
+          <p>The catalog includes furniture from <a href="https://polyhaven.com/models">Poly Haven</a>. Download a model to view it in your room.</p>
         </article>
 
         <article class="feat-card">
@@ -1182,7 +1182,7 @@
             <span class="feat-badge">AR controls</span>
           </div>
           <h3>On-screen AR controls</h3>
-          <p>Lock a model at <code>1:1</code> scale, switch between five lighting presets, and save a photo or short clip without leaving the camera view.</p>
+          <p>Place and recenter a model in your room. On Android you can take a photo or record a clip of the AR scene.</p>
         </article>
 
         <article class="feat-card">
@@ -1199,10 +1199,10 @@
     <section class="section-block" aria-labelledby="realscale-title">
       <div class="section-head">
         <div>
-          <p class="section-eyebrow">Real-size AR placement</p>
-          <h2 id="realscale-title">True 1:1 scale on your floor</h2>
+          <p class="section-eyebrow">Scale diagram</p>
+          <h2 id="realscale-title">Compare example dimensions</h2>
         </div>
-        <p class="section-note">3D AR Viewer anchors models at their real physical dimensions (<code>W × D × H cm</code>) on your floor so you can check clearance before buying or printing.</p>
+        <p class="section-note">Choose an example to compare its width and height with a known length. In the app, placement size depends on the scale of the model file.</p>
       </div>
 
       <div class="scale-card">
@@ -1218,23 +1218,23 @@
         <div class="scale-body">
           <div class="scale-stage">
             <div class="scale-stage-top">
-              <span class="scale-status-pill is-real" id="rs-status-pill">3D AR Viewer · 1:1 floor scale</span>
+              <span class="scale-status-pill is-real" id="rs-status-pill">Example dimensions</span>
               <span class="scale-grid-label" id="rs-grid-label">200 cm rug reference · metric floor</span>
             </div>
-            <svg id="scale-compare-svg" viewBox="0 0 360 184" role="img" aria-label="Interactive 1:1 real-world footprint comparison diagram"></svg>
+            <svg id="scale-compare-svg" viewBox="0 0 360 184" role="img" aria-label="Scaled elevation diagram"></svg>
           </div>
 
           <div class="scale-metrics" aria-live="polite">
             <div>
-              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Accent Armchair — Measured W × D × H</small>
+              <small style="font:var(--web-small);color:var(--text-dim);display:block;margin-bottom:5px;" id="rs-label">Accent Armchair — Example W × D × H</small>
               <div class="footprint-readout" id="rs-dims">78 × 82 × 86 cm</div>
               <div class="footprint-sub" id="rs-imperial">30.7 × 32.3 × 33.9 in · Floor area 0.64 m²</div>
             </div>
 
             <ul class="compare-list" id="rs-bullets">
-              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> Uses the model's meter dimensions directly on the detected floor.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> The reference and object use the same scale.</span></li>
               <li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Clearance check:</b> Compare width, depth, and height against a rug, desk, or doorway before buying or printing.</span></li>
-              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Contact shadows:</b> Draws a soft floor shadow under the object to help judge distance and size.</span></li>
+              <li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Footprint:</b> Width multiplied by depth gives the rectangular floor area.</span></li>
             </ul>
           </div>
         </div>
@@ -1320,7 +1320,7 @@
         <a class="tool-link" href="/arcamera/dragon/">
           <span>AR demo</span>
           <strong>Animated dragon in AR</strong>
-          <small>Watch a 3D dragon placed at 1:1 scale on a wooden floor and orbit the mesh.</small>
+          <small>Watch the animated floor scene, then orbit a separate dragon model.</small>
         </a>
         <a class="tool-link" href="/arcamera/glb-obj-stl-viewer/">
           <span>Mesh check</span>
@@ -1356,8 +1356,8 @@
         </div>
         <div class="feat-card">
           <span class="feat-badge">Zero sign-in · Local files</span>
-          <h3>Open GLB, glTF, STL, OBJ, PLY &amp; 3MF without an account</h3>
-          <p class="sub">Load local 3D meshes—including <strong>ZIP archives with OBJ, MTL, and textures</strong>—directly on your Android or iOS device or inside the browser inspector above with no sign-in and no server upload.</p>
+          <h3>Open your own 3D files</h3>
+          <p class="sub">The browser inspector reads STL, OBJ and GLB files locally. The Android app also opens PLY, 3MF, glTF with embedded data, and textured OBJ files packaged in a ZIP.</p>
         </div>
       </div>
     </section>
@@ -1396,9 +1396,9 @@
     var MOODS = {
       'real-room': {
         label: 'Studio Neutral',
-        hud: 'Studio neutral light',
-        telemetry: 'Studio Neutral · balanced studio light',
-        caption: '<strong>Studio Neutral:</strong> Balanced neutral studio lighting for inspecting shapes and materials on a dark stage.',
+        hud: 'Neutral preview',
+        telemetry: 'Studio Neutral · neutral contrast',
+        caption: '<strong>Studio Neutral:</strong> Neutral contrast for viewing the scene.',
         accent: '#34D399',
         glowA: 'rgba(52, 211, 153, 0.22)',
         glowB: 'rgba(56, 189, 248, 0.18)',
@@ -1410,9 +1410,9 @@
       },
       'golden-hour': {
         label: 'Golden Hour',
-        hud: 'Golden Hour lighting',
-        telemetry: 'Golden Hour · warm low-angle light',
-        caption: '<strong>Golden Hour:</strong> Warm low-angle light with amber highlights across the mesh.',
+        hud: 'Golden Hour preview',
+        telemetry: 'Golden Hour · warm tint',
+        caption: '<strong>Golden Hour:</strong> Adds a warm tint to the preview.',
         accent: '#FBBF24',
         glowA: 'rgba(251, 191, 36, 0.30)',
         glowB: 'rgba(249, 115, 22, 0.26)',
@@ -1425,8 +1425,8 @@
       'gallery-spotlight': {
         label: 'Gallery Spotlight',
         hud: 'Gallery Spotlight',
-        telemetry: 'Gallery Spotlight · focused overhead light',
-        caption: '<strong>Gallery Spotlight:</strong> Focused overhead light that emphasizes surface detail and contrast.',
+        telemetry: 'Gallery Spotlight · high contrast',
+        caption: '<strong>Gallery Spotlight:</strong> Increases preview contrast.',
         accent: '#F8FAFC',
         glowA: 'rgba(248, 250, 252, 0.20)',
         glowB: 'rgba(148, 163, 184, 0.14)',
@@ -1439,8 +1439,8 @@
       'neon-rim': {
         label: 'Neon Rim',
         hud: 'Neon Rim lighting',
-        telemetry: 'Neon Rim · cyan and magenta edge light',
-        caption: '<strong>Neon Rim:</strong> Cyan and magenta edge lighting that brings out silhouettes and reflective surfaces.',
+        telemetry: 'Neon Rim · cool tint',
+        caption: '<strong>Neon Rim:</strong> Adds a cool tint and increases saturation.',
         accent: '#22D3EE',
         glowA: 'rgba(34, 211, 238, 0.30)',
         glowB: 'rgba(232, 121, 249, 0.28)',
@@ -1453,8 +1453,8 @@
       'soft-daylight': {
         label: 'Soft Daylight',
         hud: 'Soft Daylight',
-        telemetry: 'Soft Daylight · even diffused light',
-        caption: '<strong>Soft Daylight:</strong> Even diffused light for checking true colors without harsh shadows.',
+        telemetry: 'Soft Daylight · soft contrast',
+        caption: '<strong>Soft Daylight:</strong> Brightens the preview and softens contrast.',
         accent: '#60A5FA',
         glowA: 'rgba(96, 165, 250, 0.26)',
         glowB: 'rgba(186, 230, 253, 0.22)',
@@ -1508,7 +1508,7 @@
         clipBtn.setAttribute('aria-pressed', String(usingShowcase));
         clipBtn.textContent = usingShowcase ? 'Hero Clip' : 'Showcase Clip';
         if (clipStatus) {
-          clipStatus.textContent = usingShowcase ? 'Full AR living room clip' : 'Recorded on a living room floor';
+          clipStatus.textContent = usingShowcase ? 'Full animation from the AR capture' : 'Animation from an AR floor capture';
         }
       });
     }
@@ -1517,20 +1517,15 @@
      * 2. Interactive "Real Scale 1:1" Dimension Preview Card
      * --------------------------------------------------------------------- */
     var REAL_PRESETS = {
-      armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.46 },
-      dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200, fakeFactor: 0.62 },
-      table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200, fakeFactor: 1.38 },
-      figurine: { name: 'Desk Figurine Print', w: 12, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30, fakeFactor: 2.15 }
+      armchair: { name: 'Accent Armchair', w: 78, d: 82, h: 86, refLabel: '200 cm rug', refCm: 200 },
+      dragon:   { name: 'Living Room AR Dragon', w: 120, d: 145, h: 110, refLabel: '200 cm floor', refCm: 200 },
+      table:    { name: 'Coffee Table', w: 110, d: 60, h: 45, refLabel: '200 cm rug', refCm: 200 },
+      figurine: { name: 'Desk Figurine Print', w: 12, d: 9.5, h: 15, refLabel: '30 cm desk mat', refCm: 30 }
     };
     var rsPresetKey = 'armchair';
-    var rsMode = 'real';
 
     function renderRealScaleCard() {
       var p = REAL_PRESETS[rsPresetKey] || REAL_PRESETS.armchair;
-      var isReal = rsMode === 'real';
-      var dispW = isReal ? p.w : Math.round(p.w * p.fakeFactor);
-      var dispD = isReal ? p.d : Math.round(p.d * p.fakeFactor);
-      var dispH = isReal ? p.h : Math.round(p.h * p.fakeFactor);
 
       var pill = document.getElementById('rs-status-pill');
       var gridLabel = document.getElementById('rs-grid-label');
@@ -1541,13 +1536,13 @@
 
       if (pill) {
         pill.className = 'scale-status-pill is-real';
-        pill.textContent = '3D AR Viewer · 1:1 floor scale';
+        pill.textContent = 'Example dimensions';
       }
       if (gridLabel) {
         gridLabel.textContent = p.refLabel + ' · real-world scale';
       }
       if (rsLabel) {
-        rsLabel.textContent = p.name + ' — Measured W × D × H';
+        rsLabel.textContent = p.name + ' — Example W × D × H';
       }
       if (rsDims) {
         rsDims.textContent = p.w + ' × ' + p.d + ' × ' + p.h + ' cm';
@@ -1562,9 +1557,9 @@
       }
       if (rsBullets) {
         rsBullets.innerHTML =
-          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> Uses the model\'s meter dimensions directly on the detected floor.</span></li>' +
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Real-world units:</b> The reference and object use the same scale.</span></li>' +
           '<li><span class="cmp-dot" style="background:var(--cyan);"></span><span><b>Clearance check:</b> Compare width, depth, and height against a rug, desk, or doorway before buying or printing.</span></li>' +
-          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Contact shadows:</b> Draws a soft floor shadow under the object to help judge distance and size.</span></li>';
+          '<li><span class="cmp-dot" style="background:var(--amber);"></span><span><b>Footprint:</b> Width multiplied by depth gives the rectangular floor area.</span></li>';
       }
 
       /* Draw isotropic 1:1 SVG room-scale schematic at 1:1 CSS pixels so labels stay >= 14px on mobile */
@@ -1601,8 +1596,7 @@
         '<rect x="' + curX.toFixed(1) + '" y="' + curY.toFixed(1) + '" width="' + curW.toFixed(1) + '" height="' + curH.toFixed(1) + '" rx="8" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
         '<line x1="' + curX.toFixed(1) + '" y1="' + (curY - 8).toFixed(1) + '" x2="' + (curX + curW).toFixed(1) + '" y2="' + (curY - 8).toFixed(1) + '" stroke="' + strokeCol + '" stroke-width="1.4"/>' +
         '<text x="' + topLabelX.toFixed(1) + '" y="' + Math.max(16, curY - 15).toFixed(1) + '" text-anchor="middle" fill="' + strokeCol + '" font-size="14" font-weight="700" font-family="var(--font-code)">W ' + p.w + ' × D ' + p.d + ' cm</text>' +
-        '<text x="' + (curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="14" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>' +
-        '<text x="' + (curX + curW / 2).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">1:1</text>';
+        '<text x="' + (curX + curW + 10).toFixed(1) + '" y="' + (curY + curH / 2 + 5).toFixed(1) + '" fill="var(--text)" font-size="14" font-weight="600" font-family="var(--font-code)">H ' + p.h + ' cm</text>';
     }
 
     document.querySelectorAll('[data-rs]').forEach(function (btn) {
@@ -1614,16 +1608,6 @@
         renderRealScaleCard();
       });
     });
-    document.querySelectorAll('[data-scale-mode]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        rsMode = btn.dataset.scaleMode;
-        document.querySelectorAll('[data-scale-mode]').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b === btn));
-        });
-        renderRealScaleCard();
-      });
-    });
-
     /* ---------------------------------------------------------------------
      * 3. Local STL / OBJ / GLB Real-Size Inspector (100% Client-Side)
      * --------------------------------------------------------------------- */
