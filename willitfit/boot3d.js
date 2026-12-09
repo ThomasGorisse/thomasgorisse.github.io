@@ -6,6 +6,15 @@
   'use strict';
 
   var PKG = 'com.gorisse.thomas.willitfit';
+  var APP_STORE = 'https://apps.apple.com/app/id6843017159';
+
+  // Same rule as store-cta.js. iPadOS calls itself a Mac: the touch screen tells them apart.
+  function storePlatform() {
+    var ua = navigator.userAgent || '';
+    if (/Android/i.test(ua)) return 'android';
+    if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
+    return 'other';
+  }
   var CM_PER_IN = 2.54;
   var sharedLinks = window.WillItFitSharedItem;
   var sharedItem = null;
@@ -1565,9 +1574,19 @@
         (state.unit === 'in' ? '&u=in' : '');
       var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
         '&referrer=' + encodeURIComponent('utm_source=web_sim3d&utm_medium=' + (state.utmMedium || 'cta') + '&' + q);
-      playBtn.href = /Android/i.test(navigator.userAgent)
-        ? 'intent://thomasgorisse.github.io/willitfit/check/?' + q + '#Intent;scheme=https;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
-        : playUrl;
+      var store = storePlatform();
+      var iosAlt = document.getElementById('sim-ios-alt');
+      if (store === 'ios') {
+        // iPhone and iPad: the App Store, with the iOS label.
+        playBtn.href = APP_STORE;
+        playBtn.textContent = playBtn.getAttribute('data-ios') || playBtn.textContent;
+      } else {
+        playBtn.href = store === 'android'
+          ? 'intent://thomasgorisse.github.io/willitfit/check/?' + q + '#Intent;scheme=https;package=' + PKG + ';S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
+          : playUrl;
+      }
+      // Computers and the rest: Play stays, with an App Store line under the buttons.
+      if (iosAlt) iosAlt.hidden = store !== 'other';
     }
 
     // Update action button labels
@@ -2059,8 +2078,9 @@
           '</div>' +
           '<div class="sim-cta-row">' +
             '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>' +
-            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d">Measure your exact boot in Android AR (free)</a>' +
+            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure your exact boot in iPhone AR (free)">Measure your exact boot in Android AR (free)</a>' +
           '</div>' +
+          '<p class="sim-store-alt" id="sim-ios-alt" hidden><a id="sim-ios-cta" href="' + APP_STORE + '">Measure your exact boot in iPhone AR (free)</a></p>' +
         '</div>' +
         '<div class="sim-controls-col">' +
           '<div class="sim-group" id="sim-boot-controls">' +
