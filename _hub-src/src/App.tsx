@@ -326,7 +326,7 @@ export function App() {
                     ? '/assets/hub-2026-media/hub-studio-dark.webp'
                     : '/assets/hub-2026-media/hub-studio-light.webp'
                 }
-                alt="Ceramic bowl, anodized aluminum cylinder, and oak studio block lit in physically based 3D"
+                alt="A dark cube, a metal ring around a round lens, and a blue glass prism, rendered in a 3D studio"
                 width={1600}
                 height={900}
                 loading="lazy"
