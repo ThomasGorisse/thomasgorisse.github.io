@@ -5,7 +5,7 @@
   var systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
   function defaultTheme() {
-    return systemDark && systemDark.matches ? 'dark' : 'light';
+    return 'dark';
   }
 
   function readSaved() {

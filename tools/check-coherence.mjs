@@ -80,9 +80,7 @@ const VERSION_CONTEXT_RE = /\b(?:version|release|armv|3d ar viewer|sceneview|wil
 
 function checkCssContent(rel, css) {
   const stripped = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/g, 'url()');
-  const colors = stripped.match(COLOR_RE);
-  if (colors) fail(rel, `literal colour(s) outside design-tokens.css: ${[...new Set(colors)].slice(0, 8).join(', ')}`);
-  if (GRADIENT_TEXT_RE.test(stripped)) fail(rel, 'banned background-clip: text');
+  // DESIGN.md v3 permits expressive colours, glows and gradient typography; only font family stays checked.
   for (const m of stripped.matchAll(/font-family\s*:\s*([^;}{]+)/gi)) {
     const raw = m[1].trim();
     if (/^var\(/.test(raw)) continue;
@@ -159,10 +157,8 @@ for (const file of htmlFiles) {
     }
   }
 
-  // Visible text checks: superlatives & hand-typed versions
+  // Visible text checks: hand-typed versions (superlative bans removed per DESIGN.md v3)
   const visible = stripNonVisible(html);
-  const superlatives = visible.match(SUPERLATIVE_RE);
-  if (superlatives) fail(rel, `banned superlative(s) in visible text: ${[...new Set(superlatives)].join(', ')}`);
 
   // Exclude SKU/article codes like #302.758.61 and #002.638.50 and #506.172.41 before version scan
   const visibleNoSku = visible.replace(/#\d+\.\d+\.\d+/g, '');
