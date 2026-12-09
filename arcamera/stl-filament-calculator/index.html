@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6790808866">
   <title>Free STL Volume, PLA / PETG / ABS Filament Weight &amp; Print Bed Checker — Local Browser Tool</title>
-  <meta name="description" content="Calculate exact STL mesh volume (cm3), estimated PLA, PETG, or ABS filament weight in grams, and Bambu Lab A1 Mini / P1S / X1C / Ender 3 print bed fit 100% locally in your browser with zero file upload.">
+  <meta name="description" content="Estimate closed STL mesh volume (cm3), estimated PLA, PETG, or ABS filament weight in grams, and Bambu Lab A1 Mini / P1S / X1C / Ender 3 print bed fit 100% locally in your browser with zero file upload.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/stl-filament-calculator/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free Local STL Volume &amp; Filament Weight Calculator (PLA / PETG / ABS)">
@@ -120,7 +120,7 @@
       <label class="drop" id="drop">
         <input type="file" id="file" accept=".stl" hidden>
         <strong style="display:block;font-size:1.05rem;margin-bottom:4px">Drop an .STL file here (or tap to pick)</strong>
-        <span style="font-size:.86rem;color:var(--muted)" id="fname">Sample loaded: 120 × 95 × 150 mm (W × D × H) desk figurine (185 cm³ solid)</span>
+        <span style="font-size:.86rem;color:var(--muted)" id="fname">Illustrative inputs: 120 × 95 × 150 mm (W × D × H) desk figurine (185 cm³ solid)</span>
       </label>
 
       <div class="controls">
@@ -133,18 +133,18 @@
             <option value="1.18">Resin (1.18 g/cm³)</option>
           </select>
         </label>
-        <label class="ctrl">Infill + walls factor
+        <label class="ctrl">Estimated solid fraction
           <select id="infill">
-            <option value="0.25">Light (10% infill + 2 walls)</option>
-            <option value="0.35" selected>Standard (15% infill + 3 walls)</option>
-            <option value="0.50">Strong (30% infill + 4 walls)</option>
-            <option value="1.00">Solid (100% / Resin)</option>
+            <option value="0.25">Light (25% solid)</option>
+            <option value="0.35" selected>Standard (35% solid)</option>
+            <option value="0.50">Dense (50% solid)</option>
+            <option value="1.00">Solid (100%)</option>
           </select>
         </label>
         <label class="ctrl">Printer build plate
           <select id="plate">
             <option value="180">Bambu A1 Mini (180 mm)</option>
-            <option value="220" selected>Ender 3 / Prusa MK4 (220 mm)</option>
+            <option value="220" selected>220 × 220 mm</option>
             <option value="256">Bambu A1 / P1S / X1C (256 mm)</option>
             <option value="300">Large format (300 mm)</option>
           </select>
@@ -154,11 +154,11 @@
       <div class="kpis">
         <div class="kpi"><small>Bounding box (W × D × H, mm)</small><b id="bbox">120 × 95 × 150</b></div>
         <div class="kpi"><small>Mesh volume</small><b id="vol">185 cm³</b></div>
-        <div class="kpi"><small>Estimated weight</small><b id="grams">80 g</b></div>
-        <div class="kpi"><small>1.75 mm filament length</small><b id="meters">26.8 m</b></div>
+        <div class="kpi"><small>Estimated weight</small><b id="grams">80.29 g</b></div>
+        <div class="kpi"><small>1.75 mm filament length</small><b id="meters">26.9 m</b></div>
       </div>
 
-      <div id="bed-verdict"><span class="pill pill--ok">Fits 220×220 mm build plate</span></div>
+      <div id="bed-verdict"><span class="pill pill--ok">Footprint fits 220×220 mm plate</span></div>
 
       <div class="ctas">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_stl_calc%26utm_medium%3Dfilament_seo%26utm_campaign%3Dmakers">Preview 1:1 on your desk in AR (Android)</a>
@@ -184,7 +184,7 @@
 
   <script>
   (function () {
-    var model = { name: 'Sample desk figurine', dx: 120, dy: 95, dz: 150, volCm3: 185, tris: 4200 };
+    var model = { name: 'Example desk figurine', dx: 120, dy: 95, dz: 150, volCm3: 185, tris: null };
 
     function signedVol(a, b, c) {
       return (a[0]*(b[1]*c[2]-b[2]*c[1]) + a[1]*(b[2]*c[0]-b[0]*c[2]) + a[2]*(b[0]*c[1]-b[1]*c[0])) / 6;
@@ -212,6 +212,7 @@
           if (tri.length === 3) { tris++; vol += signedVol(tri[0], tri[1], tri[2]); tri = []; }
         }
       }
+      if (!tris || !min.concat(max).every(Number.isFinite)) throw new Error('No measurable STL triangles.');
       var dx = max[0]-min[0], dy = max[1]-min[1], dz = max[2]-min[2];
       return { name: name, dx: dx, dy: dy, dz: dz, volCm3: Math.abs(vol) / 1000, tris: tris };
     }
@@ -220,16 +221,17 @@
       var density = parseFloat(document.getElementById('mat').value);
       var fill = parseFloat(document.getElementById('infill').value);
       var plate = parseInt(document.getElementById('plate').value, 10);
-      var grams = Math.max(1, Math.round(model.volCm3 * fill * density));
+      var resin = density === 1.18;
+      var grams = model.volCm3 * fill * density;
       var meters = ((grams / density) / (Math.PI * 0.0875 * 0.0875) / 100).toFixed(1);
       document.getElementById('bbox').textContent = Math.round(model.dx) + ' × ' + Math.round(model.dy) + ' × ' + Math.round(model.dz);
       document.getElementById('vol').textContent = (model.volCm3 < 10 ? model.volCm3.toFixed(1) : Math.round(model.volCm3)) + ' cm³';
-      document.getElementById('grams').textContent = grams + ' g';
-      document.getElementById('meters').textContent = meters + ' m';
-      var fits = Math.max(model.dx, model.dy) <= plate && model.dz <= Math.max(plate, 250);
+      document.getElementById('grams').textContent = Number(grams.toFixed(2)) + ' g';
+      document.getElementById('meters').textContent = resin ? 'Not applicable to resin' : meters + ' m';
+      var fits = Math.max(model.dx, model.dy) <= plate;
       document.getElementById('bed-verdict').innerHTML = fits
-        ? '<span class="pill pill--ok">Fits ' + plate + '×' + plate + ' mm build plate (' + model.tris.toLocaleString() + ' triangles)</span>'
-        : '<span class="pill pill--warn">Exceeds ' + plate + '×' + plate + ' mm plate — scale down or split (' + model.tris.toLocaleString() + ' triangles)</span>';
+        ? '<span class="pill pill--ok">Footprint fits ' + plate + '×' + plate + ' mm plate. Check printer height separately.</span>'
+        : '<span class="pill pill--warn">Exceeds ' + plate + '×' + plate + ' mm plate in this orientation</span>';
     }
 
     function loadFile(f) {

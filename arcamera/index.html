@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6790808866">
   <title>3D AR Viewer — Free STL, OBJ &amp; GLB Real-Size Inspector &amp; AR Preview</title>
-  <meta name="description" content="Drop any .stl, .obj, or .glb 3D model to inspect its exact bounding box in mm, cm, and inches next to a real-world scale reference — 100% in your browser, no upload. Open 1:1 in AR on Android and iOS.">
+  <meta name="description" content="Drop any .stl, .obj, or .glb 3D model to inspect its bounding box in mm, cm, and inches next to a real-world scale reference — 100% in your browser, no upload. Open 1:1 in AR on Android and iOS.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
@@ -1061,7 +1061,7 @@
     <div class="hero-head">
       <p class="section-eyebrow">3D AR Viewer · Android, iOS &amp; browser inspector</p>
       <h1>Measure a 3D model in your browser, or place it at 1:1 scale in AR.</h1>
-      <p class="sub">Drop an STL, OBJ, or GLB file to check its dimensions, volume, and print weight locally — or open 3D models at real size on your floor in 3D AR Viewer.</p>
+      <p class="sub">Drop an STL, OBJ, or GLB file to check its dimensions locally — or open 3D models at real size on your floor in 3D AR Viewer.</p>
       <div class="hero-ctas">
         <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_dragon%26utm_medium%3Dhero%26utm_campaign%3Ddragon_showcase">Get 3D AR Viewer on Google Play</a>
         <a class="btn btn--secondary" href="https://apps.apple.com/us/app/3d-ar-viewer-ai-model-maker/id6790808866">App Store (iOS)</a>
@@ -1248,7 +1248,7 @@
           <p class="section-eyebrow">Runs locally in your browser</p>
           <h2 id="inspector-title">Measure a local 3D file</h2>
         </div>
-        <p class="section-note">Drop an STL, OBJ, or GLB file to read its bounding box, volume, PLA weight, and build-plate fit in browser memory.</p>
+        <p class="section-note">Drop an STL, OBJ, or GLB file to check its bounds and print-bed footprint. Closed STL meshes also give a volume and PLA weight estimate locally.</p>
       </div>
 
       <div class="grid">
@@ -1325,7 +1325,7 @@
         <a class="tool-link" href="/arcamera/glb-obj-stl-viewer/">
           <span>Mesh check</span>
           <strong>GLB, STL &amp; OBJ inspector</strong>
-          <small>Check dimensions, triangle count, file size, and mobile AR limits locally.</small>
+          <small>Check dimensions, triangle count and file size locally.</small>
         </a>
         <a class="tool-link" href="/arcamera/3d-model-scale-converter/">
           <span>Scale</span>
@@ -1377,6 +1377,7 @@
     </footer>
   </main>
 
+  <script src="/arcamera/inspect-glb.js"></script>
   <script>
   (function () {
     var root = document.documentElement;
@@ -1643,7 +1644,7 @@
       var edges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
       if (extra) extra(verts, edges);
       var segs = edges.map(function (e) { return [verts[e[0]], verts[e[1]]]; });
-      return { name: name, rawMin: [-w/2, 0, -d/2], rawMax: [w/2, h, d/2], tris: segs.length * 12, rawVol: w * h * d * 0.35, exactVol: false, edges: segs };
+      return { name: name, rawMin: [-w/2, 0, -d/2], rawMax: [w/2, h, d/2], tris: null, rawVol: 0, exactVol: false, edges: segs };
     }
 
     var SAMPLES = {
@@ -1652,9 +1653,8 @@
           v.push([-35, 108, -30], [35, 108, -30], [35, 108, 30], [-35, 108, 30], [0, 150, 0]);
           e.push([8,9],[9,10],[10,11],[11,8],[8,12],[9,12],[10,12],[11,12]);
         });
-        s.tris = 4200;
         s.rawVol = 185000;
-        s.exactVol = true;
+        s.exampleVolume = true;
         return s;
       })(),
       mini: makeBoxSample('Tabletop mini (sample)', 28, 38, 28),
@@ -1693,6 +1693,7 @@
           if (tri.length === 3) { tris++; vol += signedTriVol(tri[0], tri[1], tri[2]); if (edges.length < 1500) edges.push([tri[0],tri[1]],[tri[1],tri[2]],[tri[2],tri[0]]); tri = []; }
         }
       }
+      if (!tris || !min.concat(max).every(Number.isFinite)) throw new Error('No measurable STL triangles.');
       fileUnit = 'mm';
       return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: Math.abs(vol), exactVol: Math.abs(vol) > 0, edges: edges };
     }
@@ -1701,17 +1702,18 @@
       var text = new TextDecoder().decode(buf);
       var verts = [], min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], edges = [], tris = 0;
       text.split(/\r?\n/).forEach(function (line) {
-        if (line.startsWith('v ')) {
+        line = line.trim();
+        if (/^v\s/.test(line)) {
           var p = line.trim().split(/\s+/);
           var v = [parseFloat(p[1]), parseFloat(p[2]), parseFloat(p[3])];
           if (v.every(isFinite)) {
             verts.push(v);
             for (var k = 0; k < 3; k++) { if (v[k] < min[k]) min[k] = v[k]; if (v[k] > max[k]) max[k] = v[k]; }
           }
-        } else if (line.startsWith('f ')) {
-          tris++;
+        } else if (/^f\s/.test(line)) {
+          tris += Math.max(0, line.split(/\s+/).length - 3);
           if (edges.length < 1500) {
-            var idx = line.trim().split(/\s+/).slice(1).map(function (t) { return parseInt(t.split('/')[0], 10) - 1; });
+            var idx = line.trim().split(/\s+/).slice(1).map(function (t) { var n = parseInt(t.split('/')[0], 10); return n < 0 ? verts.length + n : n - 1; });
             for (var i = 0; i < idx.length; i++) {
               var a = verts[idx[i]], b = verts[idx[(i + 1) % idx.length]];
               if (a && b) edges.push([a, b]);
@@ -1719,31 +1721,9 @@
           }
         }
       });
+      if (!verts.length) throw new Error('No measurable OBJ vertices.');
       fileUnit = (max[0] - min[0]) < 10 ? 'm' : 'mm';
       return { name: name, rawMin: min, rawMax: max, tris: tris, rawVol: 0, exactVol: false, edges: edges };
-    }
-
-    function parseGLB(buf, name) {
-      var dv = new DataView(buf);
-      if (dv.getUint32(0, true) !== 0x46546C67) throw new Error('Not a valid GLB file');
-      var jsonLen = dv.getUint32(12, true);
-      var json = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, jsonLen)));
-      var min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity], tris = 0;
-      (json.meshes || []).forEach(function (mesh) {
-        (mesh.primitives || []).forEach(function (prim) {
-          var pos = json.accessors && json.accessors[prim.attributes && prim.attributes.POSITION];
-          if (pos && pos.min && pos.max) {
-            for (var k = 0; k < 3; k++) { if (pos.min[k] < min[k]) min[k] = pos.min[k]; if (pos.max[k] > max[k]) max[k] = pos.max[k]; }
-          }
-          var idx = json.accessors && json.accessors[prim.indices];
-          if (idx && idx.count) tris += Math.floor(idx.count / 3);
-        });
-      });
-      if (!isFinite(min[0])) { min = [-0.5,0,-0.5]; max = [0.5,1,0.5]; }
-      fileUnit = 'm';
-      var b = makeBoxSample(name, max[0]-min[0], max[1]-min[1], max[2]-min[2]);
-      b.rawMin = min; b.rawMax = max; b.tris = tris;
-      return b;
     }
 
     function toMm(v) { return fileUnit === 'mm' ? v : fileUnit === 'cm' ? v * 10 : v * 1000; }
@@ -1762,15 +1742,17 @@
       document.getElementById('sx').textContent = fmt3(dx);
       document.getElementById('sy').textContent = fmt3(dy);
       document.getElementById('sz').textContent = fmt3(dz);
-      var bedOk = Math.max(dx, dz) <= bedMm && dy <= Math.max(bedMm, 250);
+      var bedOk = Math.max(dx, dz) <= bedMm;
       var scaleMm = fileUnit === 'mm' ? 1 : fileUnit === 'cm' ? 10 : 1000;
-      var volCm3 = (current.rawVol > 0 ? current.rawVol * Math.pow(scaleMm, 3) : dx * dy * dz * 0.3) / 1000;
-      var plaGrams = Math.max(1, Math.round(volCm3 * 0.35 * 1.24));
-      document.getElementById('meta').textContent =
-        'Triangles: ' + current.tris.toLocaleString() +
-        ' · ' + (current.exactVol ? 'Mesh vol: ' + Math.round(volCm3) + ' cm³' : 'Est. vol: ~' + Math.round(volCm3) + ' cm³') +
-        ' · Est. PLA (15% infill): ~' + plaGrams + ' g' +
-        ' · ' + bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Fits ✓' : 'Needs scaling or splitting');
+      var metrics = current.tris == null ? ['Illustrative dimensions'] : ['Triangles: ' + current.tris.toLocaleString()];
+      if (current.rawVol > 0) {
+        var volCm3 = current.rawVol * Math.pow(scaleMm, 3) / 1000;
+        metrics.push((current.exampleVolume ? 'Example volume: ' : 'Volume (closed mesh): ') + Number(volCm3.toFixed(2)) + ' cm³');
+        metrics.push('PLA estimate at 35% solid: ' + Number((volCm3 * 0.35 * 1.24).toFixed(1)) + ' g');
+      }
+      metrics.push(...(current.notes || []));
+      metrics.push(bedMm + '×' + bedMm + ' mm plate: ' + (bedOk ? 'Footprint fits' : 'Footprint exceeds plate'));
+      document.getElementById('meta').textContent = metrics.join(' · ');
 
       var refSvg = document.getElementById('ref-svg');
       var refW = Math.max(240, Math.round(refSvg.getBoundingClientRect().width || refSvg.clientWidth || 340));
@@ -1862,7 +1844,7 @@
         try {
           if (ext === 'stl') current = parseSTL(reader.result, f.name);
           else if (ext === 'obj') current = parseOBJ(reader.result, f.name);
-          else if (ext === 'glb') current = parseGLB(reader.result, f.name);
+          else if (ext === 'glb') { current = inspectGLB(reader.result, f.name); fileUnit = 'm'; }
           else { alert('Supported formats: .stl, .obj, .glb'); return; }
           document.querySelectorAll('[data-sample]').forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
           updateInfo(); draw3D();
