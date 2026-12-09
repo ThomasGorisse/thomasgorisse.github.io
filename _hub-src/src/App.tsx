@@ -241,7 +241,7 @@ export function App() {
 
             <div className="hub-stage-bar">
               <figcaption className="hub-caption">
-                One 3D scene: the sideboard (Will It Fit), the carved owl (3D AR Viewer), and the potted plant (Shopify 3D).
+                One 3D scene: the sideboard (Will It Fit), the carved owl (3D AR Viewer), and the potted plant (SceneView 3D for Shopify).
               </figcaption>
               {unavailable ? (
                 <span className="hub-caption" role="status">3D preview unavailable.</span>
@@ -313,7 +313,7 @@ export function App() {
 
         <section id="studio" aria-labelledby="studio-title" className="hub-section">
           <div className="hub-section-head">
-            <h2 id="studio-title">Studio rendering &amp; Shopify 3D</h2>
+            <h2 id="studio-title">Studio rendering &amp; SceneView 3D for Shopify</h2>
             <p>
               A lighting study for product models in 3D.
             </p>
@@ -387,7 +387,7 @@ export function App() {
           <a href="https://sceneview.dev/">SceneView</a>
           <a href="/arcamera/">3D AR Viewer</a>
           <a href="/willitfit/">Will It Fit</a>
-          <a href="https://sceneview.dev/shopify/">Shopify 3D</a>
+          <a href="https://sceneview.dev/shopify/">SceneView 3D for Shopify</a>
           <a href="/arcamera/privacy/">Privacy</a>
         </nav>
       </footer>

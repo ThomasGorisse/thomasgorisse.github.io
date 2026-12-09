@@ -141,7 +141,7 @@ for (const file of htmlFiles) {
     fail(rel, 'missing unified <header class="eco-masthead">');
   } else {
     const hdr = headerMatch[0];
-    for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'Shopify 3D']) {
+    for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'SceneView 3D for Shopify']) {
       if (!hdr.includes(label)) fail(rel, `masthead missing "${label}"`);
     }
     if (!hdr.includes('eco-theme')) fail(rel, 'masthead missing theme toggle (.eco-theme)');
@@ -153,7 +153,7 @@ for (const file of htmlFiles) {
     fail(rel, 'missing unified <footer class="eco-footer">');
   } else {
     const ftr = footerMatch[0];
-    for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'Shopify 3D', 'Privacy']) {
+    for (const label of ['SceneView', '3D AR Viewer', 'Will It Fit', 'SceneView 3D for Shopify', 'Privacy']) {
       if (!ftr.includes(label)) fail(rel, `footer missing "${label}"`);
     }
   }

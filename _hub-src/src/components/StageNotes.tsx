@@ -70,7 +70,7 @@ export function FitVerdict({ size, units, compact = false }: { size: THREE.Vecto
 /** The live demo of the block's AR button (Android WebXR, iOS Quick Look). */
 const AR_DEMO = 'https://3d.sceneview.dev/android-ar/demo';
 
-/** Shopify 3D: the pot as it sits on a product page, with its AR preview link. */
+/** SceneView 3D for Shopify: the pot as it sits on a product page, with its AR preview link. */
 export function ProductCard({ variant, height, compact = false }: { variant: VariantId; height: number | null; compact?: boolean }) {
   const glaze = VASE_VARIANTS.find((v) => v.id === variant) ?? VASE_VARIANTS[0];
   const size = height ? ' · ' + Math.round(height * 100) + ' cm' : '';

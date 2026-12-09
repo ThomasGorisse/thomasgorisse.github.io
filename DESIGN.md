@@ -1,6 +1,6 @@
 # DESIGN.md — Creative Direction & Studio Craft (v3)
 
-Read this before touching any screen, page, stylesheet or theme across SceneView, `sceneview.dev`, `thomasgorisse.github.io`, 3D AR Viewer, Will It Fit, and Shopify 3D. Source of truth: `profile-private/design/`.
+Read this before touching any screen, page, stylesheet or theme across SceneView, `sceneview.dev`, `thomasgorisse.github.io`, 3D AR Viewer, Will It Fit, and SceneView 3D for Shopify. Source of truth: `profile-private/design/`.
 
 ## 1. One studio, four products
 
@@ -11,7 +11,7 @@ Each product keeps one recognizable signature colour; visual atmosphere, lightin
 | SceneView (SDK, demo, sceneview.dev) | `brand-sceneview` | cobalt `#1346D1` | `#7D9BFF` |
 | 3D AR Viewer (ARMV) | `brand-armv` | copper `#B86A3C` | `#D98E5F` |
 | Will It Fit (+ FitPrint) | `brand-wif` | terracotta `#C64220` | `#E5714F` |
-| Shopify 3D | `brand-shopify` | emerald `#0B6E41` | `#3FBF85` |
+| SceneView 3D for Shopify | `brand-shopify` | emerald `#0B6E41` | `#3FBF85` |
 
 Themes: `sceneview-*` (dark showroom by default), `armv-*`, `studio-*` (`paper #EEEBE5 / ink #1B1A17`).
 
