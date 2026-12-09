@@ -74,8 +74,13 @@ function inspectGLB(buffer, name) {
       if (node.extensions?.EXT_mesh_gpu_instancing) throw new Error('Instanced GLB bounds are not supported.');
       if (posAt) {
         const vertex = i => world(coordinate(posAt(i)), coordinate(posAt(i, 1)), coordinate(posAt(i, 2)));
-        for (let i = 0; i < pos.count; i++) include(vertex(i));
         const indexAt = idx ? reader(idx, 1) : i => i;
+        if (indexAt) {
+          for (let i = 0; i < count; i++) include(vertex(indexAt(i)));
+        } else {
+          for (let i = 0; i < pos.count; i++) include(vertex(i));
+          notes.add('Bounds include all stored vertices');
+        }
         if (indexAt) {
           const step = Math.max(1, Math.ceil(triangles / 350));
           for (let t = 0; t < triangles && edges.length < 4500; t += step) {
