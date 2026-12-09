@@ -42,6 +42,11 @@ function preview(kind) {
   const context = vm.createContext({ window, document, navigator: {}, location, matchMedia,
     setTimeout, clearTimeout, Event, CustomEvent, URL, URLSearchParams });
   vm.runInContext(eco, context);
+  if (kind === 'host') {
+    assert.equal(frame.hidden, true);
+    assert.equal(frame.button.hidden, false);
+    frame.button.dispatchEvent(new Event('click'));
+  }
   if (kind === 'viewer') vm.runInContext(loader, context);
 
   return {

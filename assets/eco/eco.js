@@ -116,8 +116,6 @@
       if (!motion.matches) video.play().catch(function () {});
     });
 
-    var staticScene = window.matchMedia('(max-width: 820px), (pointer: coarse), (prefers-reduced-motion: reduce)');
-    var connection = navigator.connection;
     document.querySelectorAll('iframe[data-eco-src]').forEach(function (frame) {
       var load = document.createElement('button');
       load.type = 'button';
@@ -161,19 +159,10 @@
       }
       load.addEventListener('click', showModel);
 
-      function syncFrame() {
-        if (staticScene.matches || (connection && connection.saveData)) {
-          frameTimeout.cancel();
-          frame.removeAttribute('src');
-          frame.hidden = true;
-          load.hidden = false;
-        } else {
-          showModel();
-        }
-      }
-      syncFrame();
-      staticScene.addEventListener('change', syncFrame);
-      if (connection) connection.addEventListener('change', syncFrame);
+      frameTimeout.cancel();
+      frame.removeAttribute('src');
+      frame.hidden = true;
+      load.hidden = false;
     });
 
     motion.addEventListener('change', function () {

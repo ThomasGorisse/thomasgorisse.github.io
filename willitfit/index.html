@@ -121,6 +121,12 @@
       margin: 0;
       max-width: 66ch;
     }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-12);
+      margin-top: var(--space-16);
+    }
 
     /* Buttons */
     .btn {
@@ -337,6 +343,10 @@
       <div>
         <h1>Will it fit in your car boot or doorway?</h1>
         <p class="sub">Drag to orbit in 3D, fold rear seats, open the tailgate, and test vehicle presets or any doorway against your TV box, IKEA flat-pack, sofa, or washing machine — before you leave the store.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero">Get Will It Fit on Google Play</a>
+          <a class="btn btn--secondary" href="https://apps.apple.com/app/id6843017159">App Store (iOS)</a>
+        </div>
       </div>
     </div>
 
@@ -472,12 +482,11 @@
     <!-- =================================================================== -->
     <!-- PRECISION DOOR / 90° HALLWAY TURN / ELEVATOR / BOOT CALCULATOR      -->
     <!-- =================================================================== -->
-    <div class="section-heading" id="calculator">
-      <h2>Check a door, hallway, lift, or custom car boot</h2>
-      <p>Enter your object and opening dimensions to estimate clearance.</p>
-    </div>
-
-    <div class="grid">
+    <details class="panel seller-disclosure" id="calculator-disclosure">
+      <summary id="calculator-summary">Check a 90° hallway turn, elevator, or custom dimensions</summary>
+      <div class="seller-body" id="calculator">
+        <p class="hint" style="margin-top:0;margin-bottom:var(--space-16);">Enter custom object and opening dimensions for exact 90° hallway turn, elevator diagonal, doorway or car boot clearance.</p>
+        <div class="grid">
       <section class="panel" aria-label="Dimensions">
         <p class="section-label">1. Pick a preset or enter object size</p>
         <div class="chips" id="presets"></div>
@@ -518,6 +527,8 @@
         <p class="hint" id="cta-hint">Opens Will It Fit on Google Play (free, offline, no account) with your exact measurements pre-loaded, plus an AR tape measure and 3D room placement. Also free on the App Store for iPhone and iPad.</p>
       </section>
     </div>
+      </div>
+    </details>
 
     <details class="panel seller-disclosure">
       <summary id="seller-title">Selling an item? Share a fit-check link</summary>
@@ -1107,6 +1118,15 @@
       if (cr) { state.carId = cr.id; state.boot = { ow: cr.ow, oh: cr.oh, l: cr.l, w: cr.w, h: cr.h }; }
       document.getElementById('sim-u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
       document.getElementById('sim-u-in').setAttribute('aria-pressed', String(state.unit === 'in'));
+      var calcDisc = document.getElementById('calculator-disclosure');
+      if (calcDisc && (location.hash === '#calculator' || sp === 'hall' || sp === 'lift' || params.has('w') || sharedItem)) {
+        calcDisc.open = true;
+      }
+      document.querySelectorAll('a[href="#calculator"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (calcDisc) calcDisc.open = true;
+        });
+      });
     })();
 
     syncInputs();
