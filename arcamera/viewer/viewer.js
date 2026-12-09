@@ -18,10 +18,10 @@
   };
 
   var modelKey = params.get('model') || 'dragon';
-  if (!Object.hasOwn(MODELS, modelKey)) modelKey = 'dragon';
+  if (!Object.prototype.hasOwnProperty.call(MODELS, modelKey)) modelKey = 'dragon';
   var entry = MODELS[modelKey];
   var envKey = params.get('env') || 'neutral';
-  var iblUrl = Object.hasOwn(ENVS, envKey) ? ENVS[envKey] : ENVS.neutral;
+  var iblUrl = Object.prototype.hasOwnProperty.call(ENVS, envKey) ? ENVS[envKey] : ENVS.neutral;
   var viewer;
   var observer;
   var disposed = false;

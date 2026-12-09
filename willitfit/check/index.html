@@ -162,7 +162,7 @@
       try { params[pair.slice(0, i)] = decodeURIComponent(pair.slice(i + 1)); } catch (e) { /* not ours */ }
     });
     var requestedLang = params.lang || new URLSearchParams(location.search).get('lang');
-    var lang = Object.hasOwn(T, requestedLang) ? requestedLang : 'en';
+    var lang = Object.prototype.hasOwnProperty.call(T, requestedLang) ? requestedLang : 'en';
     var t = T[lang];
     document.documentElement.lang = lang;
 
@@ -196,7 +196,7 @@
     if (o) {
       // What goes on to the app: only what was read, rebuilt.
       var keep = ['o=' + params.o];
-      if (Object.hasOwn(PRESETS, params.p)) keep.push('p=' + params.p);
+      if (Object.prototype.hasOwnProperty.call(PRESETS, params.p)) keep.push('p=' + params.p);
       if (door) keep.push('door=' + params.door);
       else if (boot) {
         keep.push('boot=' + params.boot);
@@ -209,7 +209,7 @@
 
       setText('title', t.title[space]);
       setText('object-label', t.object);
-      setText('object', Object.hasOwn(PRESETS, params.p) ? PRESETS[params.p][lang] : t.custom);
+      setText('object', Object.prototype.hasOwnProperty.call(PRESETS, params.p) ? PRESETS[params.p][lang] : t.custom);
       setText('object-size', sizes(o));
       if (space !== 'none') {
         $('space-row').hidden = false;
