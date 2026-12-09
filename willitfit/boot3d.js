@@ -2083,9 +2083,9 @@
           '</div>' +
           '<div class="sim-cta-row">' +
             '<button type="button" class="sim-btn sim-btn--secondary" id="sim-png-btn">Share Verdict Card (PNG)</button>' +
-            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure in AR on iPhone">Measure in AR on Android</a>' +
+            '<a class="sim-btn sim-btn--primary" id="sim-play-cta" href="https://play.google.com/store/apps/details?id=' + PKG + '&amp;referrer=utm_source%3Dweb_sim3d" data-ios="Measure your boot in iPhone AR (free)">Measure your boot in Android AR (free)</a>' +
           '</div>' +
-          '<p class="sim-store-alt" id="sim-ios-alt" hidden><a id="sim-ios-cta" href="' + APP_STORE + '">Measure in AR on iPhone</a></p>' +
+          '<p class="sim-store-alt" id="sim-ios-alt" hidden><a id="sim-ios-cta" href="' + APP_STORE + '">Measure your boot in iPhone AR (free)</a></p>' +
         '</div>' +
         '<div class="sim-controls-col">' +
           '<div class="sim-group" id="sim-boot-controls">' +
