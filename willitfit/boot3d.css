@@ -358,6 +358,12 @@
   }
 }
 
+.sim-store-alt {
+  margin: 0;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
 .sim-shell .sim-btn {
   display: inline-flex;
   align-items: center;
