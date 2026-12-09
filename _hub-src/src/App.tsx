@@ -190,15 +190,13 @@ export function App() {
       <main>
         <section className="hub-hero">
           <div>
-            <p className="hub-identity">
-              <img src="/assets/avatar.webp" width={32} height={32} alt="" />
-              <span>
-                Android engineer
-              </span>
+            <p className="hub-eyebrow">
+              <span className="hub-eyebrow-dot" aria-hidden="true" />
+              <span>Android engineer · Open-source 3D &amp; AR</span>
             </p>
-            <h1>Thomas Gorisse</h1>
+            <h1>Android developer building 3D and AR tools.</h1>
             <p className="hub-lead">
-              Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR
+              Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR.
             </p>
             <div className="hub-hero-actions">
               <a href="#products" className="hub-btn-primary">
