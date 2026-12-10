@@ -645,6 +645,7 @@
     </footer>
   </div>
 
+  <script src="/willitfit/fit-core.js"></script>
   <script src="/willitfit/shared-item.js"></script>
   <script src="/willitfit/boot3d.js" defer></script>
   <script>
@@ -663,21 +664,23 @@
       { id: 'kallax', name: 'IKEA KALLAX 4×4 (2 boxes)', w: 151, d: 41, h: 28 },
       { id: 'friheten', name: 'IKEA FRIHETEN (Box 1/3)', w: 207, d: 65, h: 28 },
       { id: 'bed160', name: 'Queen bed', w: 170, d: 215, h: 95 },
-      { id: 'fridge', name: 'Fridge', w: 60, d: 65, h: 185 },
+      { id: 'fridge', name: 'Fridge', w: 60, d: 66, h: 186 },
       { id: 'washer', name: 'Washer', w: 60, d: 60, h: 85 },
       { id: 'bike', name: 'Bike', w: 178, d: 60, h: 105 }
     ];
+    // The app's checks and car catalogue (fit-core.js, loaded above).
+    var core = window.WillItFitCore;
+    // Car chips: profiles from the app's catalogue. Opening and floor are RiDC measurements, the
+    // usable height is the app's estimate; the boot length is seats up, folding only when needed.
     var CARS = [
-      { id: 'golf', name: 'VW Golf 2020 (seats down, RiDC)', ow: 103.5, oh: 77.5, l: 145, w: 101, h: 77.5 },
-      { id: 'clio', name: 'Renault Clio 2020 (seats down, RiDC)', ow: 101.2, oh: 74, l: 129.5, w: 97.4, h: 74 },
-      { id: 'civic', name: 'Honda Civic 2022 (RiDC)', ow: 95.6, oh: 74.6, l: 180, w: 87, h: 74.6 },
-      { id: 'p3008', name: 'Peugeot 3008 2021 (RiDC)', ow: 105, oh: 82.8, l: 168, w: 105, h: 82.8 },
-      { id: 'rav4', name: 'Toyota RAV4 2019 (RiDC)', ow: 104, oh: 86.5, l: 180.5, w: 100, h: 86.5 },
-      { id: 'crv', name: 'Honda CR-V 2024 (RiDC)', ow: 111.3, oh: 83, l: 186, w: 100.5, h: 83 },
-      { id: 'modely', name: 'Tesla Model Y 2021 (RiDC)', ow: 100.5, oh: 69, l: 193.5, w: 95, h: 69 },
-      { id: 'x3', name: 'BMW X3 2022 (RiDC)', ow: 112, oh: 78.7, l: 177.5, w: 109.6, h: 78.7 },
-      { id: 'kangoo', name: 'Renault Kangoo 2023 (RiDC)', ow: 119.6, oh: 111.1, l: 176, w: 119.4, h: 111.1 }
-    ];
+      ['golf', 'VW Golf 2020'], ['clio', 'Renault Clio 2020'], ['octavia', 'Skoda Octavia Combi 2021'],
+      ['p3008', 'Peugeot 3008 2021', 'peugeot_3008'], ['rav4', 'Toyota RAV4 2019'], ['crv', 'Honda CR-V 2024'],
+      ['modely', 'Tesla Model Y 2021', 'model_y'], ['x1', 'BMW X1 2023'], ['kangoo', 'Renault Kangoo 2023']
+    ].map(function (c) {
+      var b = core.BOOT_PRESETS[c[2] || c[0]];
+      return { id: c[0], name: c[1] + ' (RiDC)', ow: b.openingWidthCm, oh: b.openingHeightCm, l: b.lengthCm, down: b.seatsDownLengthCm, w: b.widthCm, h: b.heightCm };
+    });
+    function carBoot(car) { return { ow: car.ow, oh: car.oh, l: car.l, w: car.w, h: car.h, down: car.down }; }
     var CARRIES = [
       { id: 'UPRIGHT', label: 'upright', upright: true, across: 'w', up: 'h', along: 'd' },
       { id: 'UPRIGHT_SIDEWAYS', label: 'upright, turned sideways', upright: true, across: 'd', up: 'h', along: 'w' },
@@ -696,110 +699,51 @@
       door: { w: 78, h: 200 },
       hall: { w: 90, t: 90, c: 240 },
       lift: { dw: 80, dh: 200, cw: 100, cd: 125, ch: 210 },
-      boot: { ow: 102, oh: 71, l: 158, w: 100, h: 74 }
+      boot: carBoot(CARS[0])
     };
 
     function toDisp(cm) {
       var v = state.unit === 'in' ? cm / CM_PER_IN : cm;
       return Math.round(v * 10) / 10;
     }
+    // As the app reads a length (Dimensions.kt): a Float, inches times 2.54 in Float, 1 to 1,000 cm.
     function fromDisp(v) {
-      var n = parseFloat(v);
-      if (!isFinite(n) || n <= 0) return NaN;
-      return state.unit === 'in' ? n * CM_PER_IN : n;
+      var text = String(v).trim().replace(',', '.');
+      if (!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(text)) return NaN;
+      var n = Math.fround(Number(text));
+      var cm = state.unit === 'in' ? Math.fround(n * core.CM_PER_INCH) : n;
+      return cm >= core.MIN_CM && cm <= core.MAX_CM ? cm : NaN;
     }
     function fmt(cm) {
       var v = Math.abs(state.unit === 'in' ? cm / CM_PER_IN : cm);
       return (Math.round(v * 10) / 10) + ' ' + state.unit;
     }
 
-    function checkDoor(o, d) {
-      var list = CARRIES.map(function (c, i) {
-        var m = Math.min(d.w - o[c.across], d.h - o[c.up]);
-        return { fits: m >= 0, carry: c, margin: m, ord: i, across: o[c.across], up: o[c.up] };
-      });
-      var ok = list.filter(function (x) { return x.fits; });
-      if (ok.length) {
-        ok.sort(function (a, b) { return (b.carry.upright - a.carry.upright) || (b.margin - a.margin) || (a.ord - b.ord); });
-        return ok[0];
-      }
-      list.sort(function (a, b) { return (b.margin - a.margin) || (a.ord - b.ord); });
-      return list[0];
+    var LIMITS = {
+      door: { WIDTH: 'door width', HEIGHT: 'door height' },
+      hall: { CEILING: 'ceiling', WIDTH: 'hallway width', TURN: 'corner turn' },
+      lift: { DOOR_WIDTH: 'door width', DOOR_HEIGHT: 'door height', CABIN_HEIGHT: 'cabin height', CABIN_FLOOR: 'cabin floor', ENTRY: 'room to get in through the door' },
+      boot: { OPENING_WIDTH: 'opening width', OPENING_HEIGHT: 'opening height', LENGTH: 'boot length', WIDTH: 'boot width', HEIGHT: 'boot height' }
+    };
+    function coreObj(o) { return { widthCm: o.w, depthCm: o.d, heightCm: o.h }; }
+    // The app's verdict, in the shape this page draws. Under 2 cm to spare is tight; an angled
+    // boot load stays tight here too, since it leaves little room to steer.
+    function view(v, o, space) {
+      var carry = CARRIES.filter(function (c) { return c.id === v.carry; })[0];
+      return {
+        fits: v.fits, tight: v.isTight || (space === 'boot' && v.fits && v.diagonal), margin: v.marginCm,
+        carry: carry, limit: LIMITS[space][v.limit], entry: v.limit === 'ENTRY' && !v.fits,
+        diagonal: !!v.diagonal, rearSeatsDown: !!v.rearSeatsDown, deg: v.angleDeg || 0,
+        across: v.acrossCm != null ? v.acrossCm : o[carry.across], up: o[carry.up], along: o[carry.along]
+      };
     }
-
-    function turnMax(a, b, w) {
-      if (w > a || w > b) return { longest: Math.min(a, b) - w, deg: 45 };
-      var best = Infinity, bestDeg = 45;
-      for (var i = 1; i < 900; i++) {
-        var deg = i / 10, t = deg * Math.PI / 180, s = Math.sin(t), c = Math.cos(t);
-        var len = (a * s + b * c - w) / (s * c);
-        if (len < best) { best = len; bestDeg = deg; }
-      }
-      return { longest: best, deg: bestDeg };
-    }
-
-    function checkHall(o, h) {
-      var narrow = Math.min(h.w, h.t);
-      var all = CARRIES.map(function (c, i) {
-        var across = o[c.across], along = o[c.along], up = o[c.up];
-        var wGap = narrow - across, cGap = h.c - up;
-        var tm = turnMax(h.w, h.t, Math.min(across, narrow));
-        var tGap = tm.longest - along;
-        var gaps = [['ceiling', cGap], ['hallway width', wGap]];
-        if (wGap >= 0) gaps.push(['corner turn', tGap]);
-        gaps.sort(function (x, y) { return x[1] - y[1]; });
-        var missing = Math.min(wGap, 0) + Math.min(cGap, 0) + Math.min(tGap, 0);
-        return { fits: gaps[0][1] >= 0, carry: c, margin: gaps[0][1], limit: gaps[0][0], deg: tm.deg, across: across, along: along, missing: missing, ord: i };
-      });
-      var ok = all.filter(function (x) { return x.fits; });
-      if (ok.length) {
-        ok.sort(function (a, b) { return (b.carry.upright - a.carry.upright) || (b.margin - a.margin) || (a.ord - b.ord); });
-        return ok[0];
-      }
-      all.sort(function (a, b) { return (b.missing - a.missing) || (a.ord - b.ord); });
-      return all[0];
-    }
-
-    function liftFloor(across, along, cw, cd) {
-      var straight = Math.min(cw - across, cd - along);
-      var turned = Math.min(cw - along, cd - across);
-      if (Math.max(straight, turned) >= 0) return straight >= turned ? { m: straight, deg: 0 } : { m: turned, deg: 90 };
-      function gap(deg) {
-        var t = deg * Math.PI / 180;
-        return Math.min(cw - across * Math.cos(t) - along * Math.sin(t), cd - across * Math.sin(t) - along * Math.cos(t));
-      }
-      var best = straight, bestDeg = 0;
-      for (var i = 1; i <= 900; i++) { var g = gap(i / 10); if (g > best) { best = g; bestDeg = i / 10; } }
-      return { m: best, deg: bestDeg };
-    }
-
+    function checkDoor(o, d) { return view(core.checkDoor(coreObj(o), { widthCm: d.w, heightCm: d.h }), o, 'door'); }
+    function checkHall(o, h) { return view(core.checkHall(coreObj(o), { widthCm: h.w, turnWidthCm: h.t, ceilingCm: h.c }), o, 'hall'); }
     function checkLift(o, l) {
-      var all = CARRIES.map(function (c, i) {
-        var across = o[c.across], along = o[c.along], up = o[c.up];
-        var fl = liftFloor(across, along, l.cw, l.cd);
-        var gaps = [['door width', l.dw - across], ['door height', l.dh - up], ['cabin height', l.ch - up], ['cabin floor', fl.m]];
-        gaps.sort(function (x, y) { return x[1] - y[1]; });
-        var missing = gaps.reduce(function (s, g) { return s + Math.min(g[1], 0); }, 0);
-        return { fits: gaps[0][1] >= 0, carry: c, margin: gaps[0][1], limit: gaps[0][0], deg: fl.deg, diagonal: fl.deg > 0 && fl.deg < 90, across: across, along: along, missing: missing, ord: i };
-      });
-      var ok = all.filter(function (x) { return x.fits; });
-      if (ok.length) {
-        ok.sort(function (a, b) { return (b.carry.upright - a.carry.upright) || (b.margin - a.margin) || (a.ord - b.ord); });
-        return ok[0];
-      }
-      all.sort(function (a, b) { return (b.missing - a.missing) || (a.ord - b.ord); });
-      return all[0];
+      return view(core.checkLift(coreObj(o), { doorWidthCm: l.dw, doorHeightCm: l.dh, cabinWidthCm: l.cw, cabinDepthCm: l.cd, cabinHeightCm: l.ch }), o, 'lift');
     }
-
     function checkBoot(o, b) {
-      var all = CARRIES.map(function (c, i) {
-        var across = o[c.across], along = o[c.along], up = o[c.up];
-        var gaps = [['opening width', b.ow - across], ['opening height', b.oh - up], ['boot length', b.l - along], ['boot width', b.w - across], ['boot height', b.h - up]];
-        gaps.sort(function (x, y) { return x[1] - y[1]; });
-        return { fits: gaps[0][1] >= 0, carry: c, margin: gaps[0][1], limit: gaps[0][0], across: across, up: up, ord: i };
-      });
-      all.sort(function (a, b) { return (b.margin - a.margin) || (a.ord - b.ord); });
-      return all[0];
+      return view(core.checkCarBoot(coreObj(o), { openingWidthCm: b.ow, openingHeightCm: b.oh, lengthCm: b.l, widthCm: b.w, heightCm: b.h, seatsDownLengthCm: b.down || null }), o, 'boot');
     }
 
     function renderPresets() {
@@ -826,6 +770,7 @@
       document.getElementById('ow').value = toDisp(state.obj.w);
       document.getElementById('od').value = toDisp(state.obj.d);
       document.getElementById('oh').value = toDisp(state.obj.h);
+      ['ow', 'od', 'oh'].forEach(function (id) { document.getElementById(id).setAttribute('aria-invalid', 'false'); });
       document.querySelectorAll('.u-lbl').forEach(function (s) { s.textContent = state.unit; });
       renderPresets();
       renderSpaceFields();
@@ -862,7 +807,7 @@
             var car = CARS.find(function (c) { return c.id === btn.dataset.car; });
             if (!car) return;
             state.carId = car.id;
-            state.boot = { ow: car.ow, oh: car.oh, l: car.l, w: car.w, h: car.h };
+            state.boot = carBoot(car);
             renderSpaceFields();
             update();
           };
@@ -871,11 +816,12 @@
       specs.forEach(function (sp) {
         document.getElementById(sp[0]).addEventListener('input', function (e) {
           var cm = fromDisp(e.target.value);
-          if (!isFinite(cm)) return;
+          e.target.setAttribute('aria-invalid', String(!isFinite(cm)));
+          if (!isFinite(cm)) { update(); return; }
           if (state.space === 'door') state.door[sp[0] === 'dw' ? 'w' : 'h'] = cm;
           if (state.space === 'hall') state.hall[sp[0] === 'hw' ? 'w' : sp[0] === 'ht' ? 't' : 'c'] = cm;
           if (state.space === 'lift') state.lift[sp[0].slice(1)] = cm;
-          if (state.space === 'boot') { state.carId = null; state.boot[sp[0].slice(1)] = cm; }
+          if (state.space === 'boot') { state.carId = null; state.boot.down = null; state.boot[sp[0].slice(1)] = cm; }
           update();
         });
       });
@@ -884,7 +830,7 @@
     function drawDiagram(v) {
       var svg = document.getElementById('svg');
       var cap = document.getElementById('svg-caption');
-      var col = v.fits ? (v.margin < 2 ? 'var(--warning)' : 'var(--success)') : 'var(--danger)';
+      var col = v.fits ? (v.tight ? 'var(--warning)' : 'var(--success)') : 'var(--danger)';
       if (state.space === 'door' || state.space === 'boot') {
         var fw = state.space === 'door' ? state.door.w : state.boot.ow;
         var fh = state.space === 'door' ? state.door.h : state.boot.oh;
@@ -951,24 +897,37 @@
       if (state.space === 'hall') parts.push('hall=' + [state.hall.w, state.hall.t, state.hall.c].map(r).join('x'));
       if (state.space === 'lift') parts.push('lift=' + [state.lift.dw, state.lift.dh, state.lift.cw, state.lift.cd, state.lift.ch].map(r).join('x'));
       if (state.space === 'boot') parts.push('boot=' + [state.boot.ow, state.boot.oh, state.boot.l, state.boot.w, state.boot.h].map(r).join('x'));
+      if (state.space === 'boot' && state.boot.down > state.boot.l) parts.push('bootDown=' + r(state.boot.down));
       if (state.unit === 'in') parts.push('u=in');
       return parts.join('&');
     }
 
     function update() {
       renderSharedItem();
+      // Like the app, a size it cannot read gives no verdict, rather than the last one still on screen.
+      var unread = document.querySelectorAll('#ow[aria-invalid="true"], #od[aria-invalid="true"], #oh[aria-invalid="true"], #space-fields [aria-invalid="true"]');
+      if (unread.length) {
+        document.getElementById('verdict-box').className = 'verdict';
+        document.getElementById('v-title').textContent = 'Check your sizes';
+        document.getElementById('v-detail').textContent = state.unit === 'in'
+          ? 'Use a size from 0.4 to 393.7 in in every field.' : 'Use a size from 1 to 1,000 cm in every field.';
+        document.getElementById('v-tip').textContent = '';
+        return;
+      }
       var v = state.space === 'door' ? checkDoor(state.obj, state.door)
             : state.space === 'hall' ? checkHall(state.obj, state.hall)
             : state.space === 'lift' ? checkLift(state.obj, state.lift)
             : checkBoot(state.obj, state.boot);
       var box = document.getElementById('verdict-box');
-      box.className = 'verdict ' + (v.fits ? (v.margin < 2 ? 'verdict--tight' : 'verdict--ok') : 'verdict--no');
+      box.className = 'verdict ' + (v.fits ? (v.tight ? 'verdict--tight' : 'verdict--ok') : 'verdict--no');
       document.getElementById('v-title').textContent = v.fits
-        ? (v.margin < 2 ? 'Yes, very tight fit' : 'Yes, it fits!')
+        ? (v.tight ? 'Yes, very tight fit' : 'Yes, it fits!')
         : "No, it won't fit";
       var detail = v.fits
-        ? fmt(v.margin) + ' to spare · carry ' + v.carry.label + (v.diagonal ? ' (diagonal in cabin)' : '')
-        : fmt(v.margin) + ' too big' + (v.limit ? ' (' + v.limit + ')' : '') + ' · closest: ' + v.carry.label;
+        ? fmt(v.margin) + ' to spare · carry ' + v.carry.label + (v.diagonal ? (state.space === 'lift' ? ' (diagonal in cabin)' : ' (angled across the floor)') : '') + (v.rearSeatsDown ? ' · fold the rear seats' : '')
+        : v.entry
+          ? 'It fits inside the cabin, but there is not enough room to get it in through the door · closest: ' + v.carry.label
+          : fmt(v.margin) + ' too big' + (v.limit ? ' (' + v.limit + ')' : '') + ' · closest: ' + v.carry.label;
       document.getElementById('v-detail').textContent = detail;
       document.getElementById('v-tip').textContent = v.fits
         ? 'Measure the real opening with your phone camera in AR before moving day so handles or trim do not surprise you.'
@@ -989,7 +948,8 @@
       var key = ['w', 'd', 'h'][idx];
       document.getElementById(id).addEventListener('input', function (e) {
         var cm = fromDisp(e.target.value);
-        if (!isFinite(cm)) return;
+        e.target.setAttribute('aria-invalid', String(!isFinite(cm)));
+        if (!isFinite(cm)) { update(); return; }
         state.presetId = null;
         sharedItem = null;
         state.obj[key] = cm;
@@ -1115,7 +1075,7 @@
       sharedItem = sharedLinks.parseItem(params);
       if (sharedItem) { state.presetId = null; state.obj = sharedItem.obj; }
       var cr = CARS.find(function (c) { return c.id === params.get('car'); });
-      if (cr) { state.carId = cr.id; state.boot = { ow: cr.ow, oh: cr.oh, l: cr.l, w: cr.w, h: cr.h }; }
+      if (cr) { state.carId = cr.id; state.boot = carBoot(cr); }
       document.getElementById('sim-u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
       document.getElementById('sim-u-in').setAttribute('aria-pressed', String(state.unit === 'in'));
       var calcDisc = document.getElementById('calculator-disclosure');

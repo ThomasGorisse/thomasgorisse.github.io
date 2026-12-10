@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { checkDoor, checkHall, checkLift, checkStairWidth, liftFloor, turn, CARRIES, TIGHT_CM, PRESETS, WEB_EXAMPLES, presetDimensions, CM_PER_INCH } from '../fit.js';
+import { checkDoor, checkHall, checkLift, checkStairs, checkStairsWithLanding, TYPICAL_STAIRS, liftFloor, turn, CARRIES, TIGHT_CM, PRESETS, WEB_EXAMPLES, presetDimensions, CM_PER_INCH } from '../fit.js';
 
 const obj = ([widthCm, depthCm, heightCm]) => ({ widthCm, depthCm, heightCm });
 const door = ([widthCm, heightCm]) => ({ widthCm, heightCm });
@@ -44,39 +44,39 @@ assert.equal(TIGHT_CM, 2);
 assert.equal(checkDoor(obj([76, 76, 198]), door([78, 200])).isTight, false);
 console.log(`${cases.length} Kotlin verdict cases + turn geometry, six orientations and tight threshold passed.`);
 
-// Stair width is only the door's width comparison, with no invented slope or headroom model.
-const widthCases = [
-  ['sofa clears width on its end', [220, 95, 85], 90, true, 'ON_ITS_SIDE', 5, false],
-  ['narrow flight misses', [220, 95, 85], 84, false, 'ON_ITS_SIDE', -1, false],
-  ['exact width leaves no handling room', [220, 95, 85], 85, true, 'ON_ITS_SIDE', 0, true],
-  ['under two centimetres is tight', [220, 95, 85], 86.9, true, 'ON_ITS_SIDE', 1.9, true],
-  ['two centimetres is not tight', [220, 95, 85], 87, true, 'ON_ITS_SIDE', 2, false],
-  ['ties retain the upright enum order', [60, 60, 85], 78, true, 'UPRIGHT', 18, false],
-  ['depth can be the narrowest side', [100, 60, 201], 78, true, 'UPRIGHT_SIDEWAYS', 18, false],
-  ['one millimetre miss stays negative', [85.1, 95, 220], 85, false, 'UPRIGHT', -0.1, false],
-];
-for (const [name, dims, width, fits, carry, margin, tight] of widthCases) {
-  const v = checkStairWidth(obj(dims), width);
-  assert.equal(v.fits, fits, `${name}: fits`);
-  assert.equal(v.carry, carry, `${name}: carry`);
-  assert.ok(Math.abs(v.marginCm - margin) < 0.001, `${name}: margin`);
-  assert.equal(v.isTight, tight, `${name}: tight`);
-  console.log(`PASS stairs: ${name}`);
-}
-for (const sides of [[60, 90, 120], [60, 120, 90], [90, 60, 120], [90, 120, 60], [120, 60, 90], [120, 90, 60]]) {
-  const v = checkStairWidth(obj(sides), 78);
-  assert.equal(v.fits, true);
-  assert.equal(v.marginCm, 18);
-}
-const inchWidth = checkStairWidth(obj([87, 37, 33].map(n => Math.fround(n * CM_PER_INCH))), Math.fround(36 * CM_PER_INCH));
-assert.equal(inchWidth.fits, true);
-assert.ok(Math.abs(inchWidth.marginCm - 3 * CM_PER_INCH) < 0.001);
-// A width match and a landing miss must stay separate; no overall stair verdict exists.
-assert.equal(checkStairWidth(obj([220, 95, 85]), 90).fits, true);
+// The stair flight is the app's check (StairsCheck.kt), tested case by case in app-parity.test.mjs.
+const flight = { ...TYPICAL_STAIRS, widthCm: 90 };
+assert.equal(checkStairs(obj([220, 95, 85]), flight).fits, true);
 assert.equal(checkHall(obj([220, 95, 85]), hall([90, 90, 240])).fits, false);
-assert.equal(checkStairWidth(obj([60, 60, 201]), 78).fits, true);
-assert.equal(checkHall(obj([60, 60, 201]), hall([78, 78, 50])).fits, false);
-console.log(`${widthCases.length} stair width cases + axis permutations, inches and separate landing limits passed.`);
+assert.equal(checkStairs(obj([220, 95, 85]), { ...flight, widthCm: 84 }).limit, 'WIDTH');
+// The pages' overall verdict needs one carry for the whole climb, as the app's checkStairs(turn = true).
+// With a landing as wide as the stairs and a ceiling at the stair headroom it is that check exactly.
+const pick = v => [v.fits, v.carry, v.marginCm, v.limit, v.isTight, v.turnAngleDeg];
+let compared = 0;
+for (const width of [70, 80, 90, 100]) for (const rise of [16, 18, 21]) for (const going of [22, 25, 30]) {
+  const stairs = { widthCm: width, headroomCm: 200, riseCm: rise, goingCm: going };
+  for (const dims of [[60, 66, 186], [160, 200, 25], [220, 95, 85], [100, 60, 201], [60, 60, 85], [180, 90, 75], [55, 45, 110]]) {
+    const app = checkStairs(obj(dims), { ...stairs, turn: true });
+    const site = checkStairsWithLanding(obj(dims), stairs, hall([width, width, 200]));
+    assert.deepEqual(pick(site), pick(app), `${dims} on ${JSON.stringify(stairs)}`);
+    compared++;
+  }
+}
+// Review cases: the flight and the landing each clear a different way, which is not a yes.
+const couch = { ...TYPICAL_STAIRS, widthCm: 90, headroomCm: 200, riseCm: 18, goingCm: 25 };
+assert.equal(checkStairs(obj([60, 66, 186]), couch).fits, true);
+assert.equal(checkHall(obj([60, 66, 186]), hall([90, 90, 240])).fits, true);
+const fridge = checkStairsWithLanding(obj([60, 66, 186]), couch, hall([90, 90, 240]));
+assert.deepEqual([fridge.fits, fridge.limit, Math.round(fridge.marginCm * 10) / 10], [false, 'HEADROOM', -23.7]);
+const mattress = checkStairsWithLanding(obj([160, 200, 25]), { ...couch, widthCm: 80 }, hall([80, 80, 240]));
+assert.deepEqual([mattress.fits, mattress.limit, Math.round(mattress.marginCm * 10) / 10], [false, 'TURN', -23.7]);
+// A landing wider than the stairs is no more generous than the app, which turns at the stair width.
+const wide = checkStairsWithLanding(obj([160, 200, 25]), { ...couch, widthCm: 80 }, hall([90, 90, 240]));
+assert.deepEqual([wide.fits, wide.limit, Math.round(wide.marginCm * 10) / 10], [false, 'TURN', -23.7]);
+// A narrower landing or a lower landing ceiling is what stops it, named as such.
+assert.equal(checkStairsWithLanding(obj([60, 60, 85]), couch, hall([55, 90, 240])).limit, 'LANDING_WIDTH');
+assert.equal(checkStairsWithLanding(obj([85, 85, 120]), couch, hall([90, 90, 100])).limit, 'CEILING');
+console.log(`PASS stairs: one carry for the whole climb, equal to the app's turn check on ${compared} cases.`);
 
 // New app presets match origin/main:fit/Presets.kt; website-only examples stay distinct.
 assert.deepEqual(PRESETS.bed140, [150, 205, 95]);

@@ -46,33 +46,34 @@
   }
   readSceneTheme();
 
-  // Reference real-world vehicles (cm). Core models sourced from RiDC / ADAC tests;
-  // trims & model years vary — measure your boot before pickup.
+  // The app's checks and catalogue (fit-core.js, loaded before this script).
+  var core = window.WillItFitCore;
+
+  // The Will It Fit app's 20 car profiles; sizes (cm) come from its catalogue, keyed by its id.
+  // Openings and floors are RiDC measurements; trims and model years vary, so measure your boot.
   // ow: opening width, oh: opening height, lUp: seats-up length, lDown: seats-down length,
-  // w: narrowest interior width (between arches), h: usable clear height
+  // w: narrowest interior width (between arches), h: usable height (the app's estimate)
   var CARS = [
-    { id: 'modely',      name: 'Tesla Model Y (2021 AWD)',          cat: 'SUV',    body: 'suv',    ow: 100.5, oh: 69,    lUp: 111,   lDown: 193.5, w: 95,    h: 69 },
-    { id: 'p308sw',      name: 'Peugeot 308 SW (2014 PureTech)',    cat: 'Estate', body: 'wagon',  ow: 107.4, oh: 72.9,  lUp: 105.5, lDown: 183.6, w: 104.3, h: 72.9 },
-    { id: 'p2008',       name: 'Peugeot 2008 (2020 1.2)',           cat: 'SUV',    body: 'suv',    ow: 102,   oh: 77.5,  lUp: 78,    lDown: 155,   w: 95.5,  h: 77.5 },
-    { id: 'p3008',       name: 'Peugeot 3008 (2021 1.5)',           cat: 'SUV',    body: 'suv',    ow: 105,   oh: 82.8,  lUp: 92.5,  lDown: 168,   w: 105,   h: 82.8 },
-    { id: 'clio',        name: 'Renault Clio (2020 TCe)',           cat: 'Hatch',  body: 'hatch',  ow: 101.2, oh: 74,    lUp: 64.5,  lDown: 129.5, w: 97.4,  h: 74 },
-    { id: 'captur',      name: 'Renault Captur (2020 TCe)',         cat: 'SUV',    body: 'suv',    ow: 93.3,  oh: 81.8,  lUp: 66.5,  lDown: 144,   w: 101.5, h: 81.8 },
-    { id: 'kangoo',      name: 'Renault Kangoo (2023 EV45)',        cat: 'Van',    body: 'van',    ow: 119.6, oh: 111.1, lUp: 102,   lDown: 176,   w: 119.4, h: 111.1 },
-    { id: 'golf',        name: 'VW Golf (2020 1.5 eTSI)',           cat: 'Hatch',  body: 'hatch',  ow: 103.5, oh: 77.5,  lUp: 75.5,  lDown: 145,   w: 101,   h: 77.5 },
-    { id: 'civic',       name: 'Honda Civic (2022 Hybrid)',         cat: 'Hatch',  body: 'hatch',  ow: 95.6,  oh: 74.6,  lUp: 92,    lDown: 180,   w: 87,    h: 74.6 },
-    { id: 'tiguan',      name: 'VW Tiguan (2021 2.0 TDI)',          cat: 'SUV',    body: 'suv',    ow: 115,   oh: 82.8,  lUp: 90.5,  lDown: 169,   w: 100.5, h: 82.8 },
-    { id: 'x3',          name: 'BMW X3 (2022 xDrive)',              cat: 'SUV',    body: 'suv',    ow: 112,   oh: 78.7,  lUp: 95.2,  lDown: 177.5, w: 109.6, h: 78.7 },
-    { id: 'model3',      name: 'Tesla Model 3 (2024)',              cat: 'Sedan',  body: 'sedan',  ow: 99.5,  oh: 51.5,  lUp: 106.5, lDown: 186.5, w: 94.5,  h: 51.5 },
-    { id: 'duster',      name: 'Dacia Duster (2024 Hybrid 140)',    cat: 'SUV',    body: 'suv',    ow: 98.2,  oh: 84.5,  lUp: 93,    lDown: 162,   w: 99.5,  h: 84.5 },
-    { id: 'yaris',       name: 'Toyota Yaris (2025 Hybrid 130)',    cat: 'Hatch',  body: 'hatch',  ow: 89,    oh: 77.2,  lUp: 63.5,  lDown: 138,   w: 90,    h: 77.2 },
-    { id: 'rav4',        name: 'Toyota RAV4 (2019)',                cat: 'SUV',    body: 'suv',    ow: 104,   oh: 86.5,  lUp: 101,   lDown: 180.5, w: 100,   h: 86.5 },
-    { id: 'berlingo',    name: 'Citroën Berlingo M (2019)',         cat: 'Van',    body: 'van',    ow: 119.8, oh: 100,   lUp: 99,    lDown: 175.5, w: 119.8, h: 100 },
-    { id: 'x1',          name: 'BMW X1 (2023 sDrive18i)',           cat: 'SUV',    body: 'suv',    ow: 106.8, oh: 72.1,  lUp: 90,    lDown: 162.5, w: 100.2, h: 72.1 },
-    { id: 'octavia',     name: 'Skoda Octavia Combi (2021 1.5 TSI)',cat: 'Estate', body: 'wagon',  ow: 102.5, oh: 77.6,  lUp: 109,   lDown: 186,   w: 100,   h: 77.6 },
-    { id: 'f150',        name: 'Ford F-150 5.5 ft bed (2024)',      cat: 'Pickup', body: 'pickup', ow: 128.5, oh: 54.4,  lUp: 170.4, lDown: 170.4, w: 128.5, h: 54.4 },
-    { id: 'crv',         name: 'Honda CR-V (2024 e:HEV Advance)',   cat: 'SUV',    body: 'suv',    ow: 111.3, oh: 83,    lUp: 88,    lDown: 186,   w: 100.5, h: 83 },
-    { id: 'tucson',      name: 'Hyundai Tucson (2021 1.6 48V)',     cat: 'SUV',    body: 'suv',    ow: 102,   oh: 72.7,  lUp: 91,    lDown: 172.5, w: 104,   h: 72.7 },
-    { id: 'van6m3',      name: '6 m³ Van · Renault Trafic L1H1',    cat: 'Van',    body: 'van',    ow: 139.1, oh: 132,   lUp: 253.7, lDown: 253.7, w: 126.8, h: 132 }
+    { id: 'modely',      name: 'Tesla Model Y (2021 AWD)',          cat: 'SUV',    body: 'suv',    app: 'model_y' },
+    { id: 'p308sw',      name: 'Peugeot 308 SW (2014 PureTech)',    cat: 'Estate', body: 'wagon',  app: 'estate' },
+    { id: 'p2008',       name: 'Peugeot 2008 (2020 1.2)',           cat: 'SUV',    body: 'suv',    app: 'peugeot_2008' },
+    { id: 'p3008',       name: 'Peugeot 3008 (2021 1.5)',           cat: 'SUV',    body: 'suv',    app: 'peugeot_3008' },
+    { id: 'clio',        name: 'Renault Clio (2020 TCe)',           cat: 'Hatch',  body: 'hatch',  app: 'clio' },
+    { id: 'captur',      name: 'Renault Captur (2020 TCe)',         cat: 'SUV',    body: 'suv',    app: 'captur' },
+    { id: 'kangoo',      name: 'Renault Kangoo (2023 EV45)',        cat: 'Van',    body: 'van',    app: 'kangoo' },
+    { id: 'golf',        name: 'VW Golf (2020 1.5 eTSI)',           cat: 'Hatch',  body: 'hatch',  app: 'golf' },
+    { id: 'tiguan',      name: 'VW Tiguan (2021 2.0 TDI)',          cat: 'SUV',    body: 'suv',    app: 'tiguan' },
+    { id: 'model3',      name: 'Tesla Model 3 (2024)',              cat: 'Sedan',  body: 'sedan',  app: 'model_3' },
+    { id: 'duster',      name: 'Dacia Duster (2024 Hybrid 140)',    cat: 'SUV',    body: 'suv',    app: 'duster' },
+    { id: 'yaris',       name: 'Toyota Yaris (2025 Hybrid 130)',    cat: 'Hatch',  body: 'hatch',  app: 'yaris' },
+    { id: 'rav4',        name: 'Toyota RAV4 (2019)',                cat: 'SUV',    body: 'suv',    app: 'rav4' },
+    { id: 'berlingo',    name: 'Citroën Berlingo M (2019)',         cat: 'Van',    body: 'van',    app: 'berlingo' },
+    { id: 'x1',          name: 'BMW X1 (2023 sDrive18i)',           cat: 'SUV',    body: 'suv',    app: 'x1' },
+    { id: 'octavia',     name: 'Skoda Octavia Combi (2021 1.5 TSI)',cat: 'Estate', body: 'wagon',  app: 'octavia' },
+    { id: 'f150',        name: 'Ford F-150 5.5 ft bed (2024)',      cat: 'Pickup', body: 'pickup', app: 'f150' },
+    { id: 'crv',         name: 'Honda CR-V (2024 e:HEV Advance)',   cat: 'SUV',    body: 'suv',    app: 'crv' },
+    { id: 'tucson',      name: 'Hyundai Tucson (2021 1.6 48V)',     cat: 'SUV',    body: 'suv',    app: 'tucson' },
+    { id: 'van6m3',      name: '6 m³ Van · Renault Trafic L1H1',    cat: 'Van',    body: 'van',    app: 'van_6m3' }
   ];
 
   // Doorway presets for 3D Doorway mode
@@ -95,7 +96,7 @@
 
   // Extended presets for satellite SEO landing pages & deep links
   var EXTRA_ITEMS = [
-    { id: 'fridge',       name: 'Fridge',                     dimsLabel: '60×65×185 cm',         w: 60,  d: 65, h: 185, kind: 'appliance' },
+    { id: 'fridge',       name: 'Fridge',                     dimsLabel: '60×66×186 cm',         w: 60,  d: 66, h: 186, kind: 'appliance' },
     { id: 'stroller',     name: 'Folded Stroller',            dimsLabel: '85×58×35 cm',          w: 85,  d: 58, h: 35,  kind: 'box' },
     { id: 'bike',         name: 'Adult Bike',                 dimsLabel: '175×65×105 cm',        w: 175, d: 65, h: 105, kind: 'box' },
     { id: 'dishwasher',   name: 'Dishwasher',                 dimsLabel: '60×60×82 cm',          w: 60,  d: 60, h: 82,  kind: 'appliance' },
@@ -109,6 +110,13 @@
     { id: 'tv55',         name: '55" TV Box',                 dimsLabel: '138×17×84 cm',         w: 138, d: 17, h: 84,  kind: 'box' },
     { id: 'tv75',         name: '75" TV Box',                 dimsLabel: '184×21×112 cm',        w: 184, d: 21, h: 112, kind: 'box' }
   ];
+
+  CARS.forEach(function (car) {
+    var b = core.BOOT_PRESETS[car.app];
+    car.ow = b.openingWidthCm; car.oh = b.openingHeightCm; car.lUp = b.lengthCm;
+    car.lDown = b.seatsDownLengthCm === null ? b.lengthCm : b.seatsDownLengthCm;
+    car.w = b.widthCm; car.h = b.heightCm;
+  });
 
   var ITEM_ALIASES = {
     tv65box: 'tv65',
@@ -217,73 +225,41 @@
   // =========================================================================
   // Fit Verdict Engine (Boot + Diagonal Check + Doorway)
   // =========================================================================
+  function coreObj(o) { return { widthCm: o.w, depthCm: o.d, heightCm: o.h }; }
+  function coreBoot(car, seatsDown) {
+    return { openingWidthCm: car.ow, openingHeightCm: car.oh, lengthCm: seatsDown ? car.lDown : car.lUp, widthCm: car.w, heightCm: car.h };
+  }
+  function coreCarry(carry) { return core.CARRIES.filter(function (c) { return c.id === carry.id; })[0]; }
+
+  // One carry, as the app's boot check places it: straight, else on the floor diagonal whose
+  // full projected width clears the opening and the wheel arches (BootCheck.kt).
   function evalBootOrientation(o, car, seatsDown, carry, ord) {
-    var activeL = seatsDown ? car.lDown : car.lUp;
-    var across = o[carry.across];
-    var up = o[carry.up];
-    var along = o[carry.along];
-
-    var gOW = car.ow - across;
-    var gOH = car.oh - up;
-    var gW  = car.w - across;
-    var gH  = car.h - up;
-    var gL  = activeL - along;
-
+    var obj = coreObj(o), boot = coreBoot(car, seatsDown), cc = coreCarry(carry);
+    var straight = core.bootPlacement(obj, boot, cc, 0);
+    var turned = straight.fits ? null : core.bootPlacement(obj, boot, cc, core.bootDiagonalAngle(obj, boot, cc));
+    var v = turned && turned.fits ? turned : straight;
+    var g = straight.gaps;
     var openPrefix = car.body === 'sedan' ? 'boot opening' : 'tailgate opening';
-    var widthLabel = gOW < gW ? (openPrefix + ' width') : 'boot floor width';
-    var heightLabel = gOH <= gH ? (openPrefix + ' height') : 'boot ceiling height';
-    var gaps = [
-      { key: 'length', label: 'boot length', gap: gL },
-      { key: 'width',  label: widthLabel,    gap: Math.min(gOW, gW) },
-      { key: 'height', label: heightLabel,   gap: Math.min(gOH, gH) }
-    ];
-    gaps.sort(function (a, b) { return a.gap - b.gap; });
-    var minGap = gaps[0].gap;
-    var fitsStraight = minGap >= 0;
-
-    // Check 2D floor diagonal if height fits and straight fails on length
-    var diagonal = false;
-    var diagDeg = 0;
-    var diagMargin = minGap;
-    if (!fitsStraight && Math.min(gOH, gH) >= 0) {
-      var bestDiag = -Infinity;
-      var bestAngle = 0;
-      for (var deg = 3; deg <= 45; deg += 1) {
-        var rad = deg * Math.PI / 180;
-        var s = Math.sin(rad), c = Math.cos(rad);
-        var projW = across * c + along * s;
-        var projL = across * s + along * c;
-        // Must clear interior width, opening width (when loading at slight angle), and length
-        var m = Math.min(car.w - projW, car.ow - across, activeL - projL, car.oh - up, car.h - up);
-        if (m > bestDiag) { bestDiag = m; bestAngle = deg; }
-      }
-      if (bestDiag >= 0) {
-        diagonal = true;
-        diagDeg = bestAngle;
-        diagMargin = bestDiag;
-      }
-    }
-
-    var fits = fitsStraight || diagonal;
-    var margin = diagonal ? diagMargin : minGap;
-    var shortfall = Math.min(gL, 0) + Math.min(Math.min(gOW, gW), 0) + Math.min(Math.min(gOH, gH), 0);
-
+    var labels = {
+      OPENING_WIDTH: openPrefix + ' width', WIDTH: 'boot floor width',
+      OPENING_HEIGHT: openPrefix + ' height', HEIGHT: 'boot ceiling height', LENGTH: 'boot length'
+    };
+    var keys = { OPENING_WIDTH: 'width', WIDTH: 'width', OPENING_HEIGHT: 'height', HEIGHT: 'height', LENGTH: 'length' };
     return {
-      fits: fits,
-      fitsStraight: fitsStraight,
-      diagonal: diagonal,
-      diagDeg: diagDeg,
+      fits: v.fits,
+      fitsStraight: straight.fits,
+      diagonal: v.fits && v.angleDeg > 0,
+      diagDeg: v.fits ? v.angleDeg : 0,
       carry: carry,
       ord: ord,
-      across: across,
-      up: up,
-      along: along,
-      margin: margin,
-      limitKey: gaps[0].key,
-      limitLabel: gaps[0].label,
-      gOW: gOW, gOH: gOH, gW: gW, gH: gH, gL: gL,
-      shortfall: shortfall,
-      activeL: activeL
+      across: o[carry.across],
+      up: o[carry.up],
+      along: o[carry.along],
+      margin: v.marginCm,
+      limitKey: keys[v.limit],
+      limitLabel: labels[v.limit],
+      gOW: g.OPENING_WIDTH, gOH: g.OPENING_HEIGHT, gW: g.WIDTH, gH: g.HEIGHT, gL: g.LENGTH,
+      activeL: boot.lengthCm
     };
   }
 
@@ -296,38 +272,27 @@
     var all = bootOrientations(o, car, seatsDown);
     var manual = all.find(function (result) { return result.carry.id === state.manualCarryId; });
     if (manual) return finalizeBootVerdict(manual, o, car, seatsDown);
-    var straightOk = all.filter(function (x) { return x.fitsStraight; });
-    if (straightOk.length) {
-      straightOk.sort(function (a, b) {
-        return (b.margin - a.margin) || (Number(b.carry.upright) - Number(a.carry.upright)) || (a.ord - b.ord);
-      });
-      return finalizeBootVerdict(straightOk[0], o, car, seatsDown);
-    }
-    var diagOk = all.filter(function (x) { return x.diagonal; });
-    if (diagOk.length) {
-      diagOk.sort(function (a, b) { return (b.margin - a.margin) || (a.ord - b.ord); });
-      return finalizeBootVerdict(diagOk[0], o, car, seatsDown);
-    }
-    all.sort(function (a, b) { return (b.shortfall - a.shortfall) || (b.margin - a.margin) || (a.ord - b.ord); });
-    return finalizeBootVerdict(all[0], o, car, seatsDown);
+    var pick = core.checkBoot(coreObj(o), coreBoot(car, seatsDown), { carries: all.map(function (r) { return coreCarry(r.carry); }) });
+    return finalizeBootVerdict(all.filter(function (r) { return r.carry.id === pick.carry; })[0], o, car, seatsDown);
   }
 
   function finalizeBootVerdict(best, o, car, seatsDown) {
     var status = 'no';
     if (best.fits) {
-      status = (best.diagonal || best.margin < 5) ? 'tight' : 'ok';
+      // Under 2 cm to spare is tight, as in the app; a diagonal load stays tight here too.
+      status = (best.diagonal || best.margin < core.TIGHT_CM) ? 'tight' : 'ok';
     }
 
     // Check if folding seats would rescue a Seats-Up failure
     var canFixByFolding = false;
     var seatsDownMargin = 0;
-    if (!best.fits && !seatsDown) {
-      var altAll = bootOrientations(o, car, true);
-      var altOk = altAll.filter(function (x) { return x.fits; });
-      if (altOk.length) {
-        altOk.sort(function (a, b) { return b.margin - a.margin; });
+    if (!best.fits && !seatsDown && car.lDown > car.lUp) {
+      var folded = core.checkBoot(coreObj(o), coreBoot(car, true), {
+        carries: bootOrientations(o, car, true).map(function (r) { return coreCarry(r.carry); })
+      });
+      if (folded.fits) {
         canFixByFolding = true;
-        seatsDownMargin = altOk[0].margin;
+        seatsDownMargin = folded.marginCm;
       }
     }
 
@@ -349,7 +314,7 @@
       } else {
         title = 'Tight fit ' + seatPhrase + ' — only ' + fmtUnit(best.margin) + ' margin';
         detail = 'Load ' + best.carry.label + ' · tightest spot: ' + best.limitLabel;
-        tip = 'Under 5 cm clearance! Double-check boot lip trim, hinges, and headrests before pickup.';
+        tip = 'Under 2 cm clearance! Double-check boot lip trim, hinges, and headrests before pickup.';
       }
     } else {
       var over = fmtUnit(best.margin);
@@ -403,19 +368,11 @@
 
     var best = all.find(function (result) { return result.carry.id === state.manualCarryId; });
     if (!best) {
-      var ok = all.filter(function (x) { return x.fits; });
-      if (ok.length) {
-        ok.sort(function (a, b) {
-          return (Number(b.carry.upright) - Number(a.carry.upright)) || (b.margin - a.margin) || (a.ord - b.ord);
-        });
-        best = ok[0];
-      } else {
-        all.sort(function (a, b) { return (b.shortfall - a.shortfall) || (b.margin - a.margin) || (a.ord - b.ord); });
-        best = all[0];
-      }
+      var pick = core.checkDoor(coreObj(o), { widthCm: door.w, heightCm: door.h });
+      best = all.filter(function (r) { return r.carry.id === pick.carry; })[0];
     }
 
-    var status = !best.fits ? 'no' : (best.margin < 5 ? 'tight' : 'ok');
+    var status = !best.fits ? 'no' : (best.margin < core.TIGHT_CM ? 'tight' : 'ok');
     if (status === 'ok') {
       best.title = 'Clears doorway — ' + fmtUnit(best.margin) + ' to spare';
       best.detail = 'Carry ' + best.carry.label + ' (' + fmtShort(best.across) + ' wide × ' + fmtShort(best.up) + ' tall)';
