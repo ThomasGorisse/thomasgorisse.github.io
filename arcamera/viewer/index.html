@@ -124,6 +124,9 @@
       color: var(--text-dim);
       text-decoration: none;
     }
+    html.is-embedded .viewer-credit {
+      display: none;
+    }
     .viewer-credit:hover {
       color: var(--text);
       text-decoration: underline;
@@ -270,6 +273,7 @@
         <img hidden id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
         <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
         <div hidden id="status" role="status"></div>
+        <a hidden id="viewer-credit" class="viewer-credit" target="_blank" rel="noopener"></a>
         <button id="load-model" type="button" class="viewer-load-btn">
           <span class="eco-load-cta">View in 3D</span>
         </button>
@@ -279,11 +283,11 @@
         <h2 id="examples-title">Example 3D models</h2>
         <p>Pick an example model to load it in the 3D viewer above.</p>
         <ul class="examples-grid">
-          <li><a href="/arcamera/viewer/?model=dragon&amp;interactive=1" data-model-link="dragon"><strong>Animated Dragon</strong><span>Rigged GLB · neutral studio light</span></a></li>
-          <li><a href="/arcamera/viewer/?model=rover&amp;interactive=1" data-model-link="rover"><strong>Perseverance Rover</strong><span>Mechanical assembly · PBR materials</span></a></li>
-          <li><a href="/arcamera/viewer/?model=mavic&amp;interactive=1" data-model-link="mavic"><strong>DJI Mavic 3</strong><span>Product mesh · reflective surfaces</span></a></li>
-          <li><a href="/arcamera/viewer/?model=vespa&amp;interactive=1" data-model-link="vespa"><strong>Vespa ET3</strong><span>Painted metal and chrome surfaces</span></a></li>
-          <li><a href="/arcamera/viewer/?model=canon&amp;interactive=1" data-model-link="canon"><strong>Canon EOS RP</strong><span>Camera body and glass lens</span></a></li>
+          <li><a href="/arcamera/viewer/?model=dragon&amp;interactive=1" data-model-link="dragon" data-credit="Animated Dragon by LasquetiSpice · CC BY 4.0" data-credit-href="https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29"><strong>Animated Dragon</strong><span>Rigged GLB · neutral studio light</span></a></li>
+          <li><a href="/arcamera/viewer/?model=rover&amp;interactive=1" data-model-link="rover" data-credit="Perseverance by NASA/JPL-Caltech" data-credit-href="https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Mars%202020%20Perseverance%20Rover"><strong>Perseverance Rover</strong><span>Mechanical assembly · PBR materials</span></a></li>
+          <li><a href="/arcamera/viewer/?model=mavic&amp;interactive=1" data-model-link="mavic" data-credit="DJI Mavic 3 Cine by aurumjuda747 · CC BY 4.0" data-credit-href="https://sketchfab.com/3d-models/mavic-3-cine-60d4a042a6eb4a1e944b1af2d4e9368b"><strong>DJI Mavic 3</strong><span>Product mesh · reflective surfaces</span></a></li>
+          <li><a href="/arcamera/viewer/?model=vespa&amp;interactive=1" data-model-link="vespa" data-credit="Vespa Primavera ET3 by Nadia Ribitis · CC BY 4.0" data-credit-href="https://sketchfab.com/3d-models/old-scooter-5e9b5072b2224ba982366490ad5f31d9"><strong>Vespa ET3</strong><span>Painted metal and chrome surfaces</span></a></li>
+          <li><a href="/arcamera/viewer/?model=canon&amp;interactive=1" data-model-link="canon" data-credit="Canon EOS RP by fahadratul · CC BY 4.0" data-credit-href="https://sketchfab.com/3d-models/canon-eos-rp-mirrorless-camera-3d-model-cd470005397c48ec8b68bb8a4609ecd1"><strong>Canon EOS RP</strong><span>Camera body and glass lens</span></a></li>
         </ul>
         <div class="viewer-actions">
           <a class="btn btn--primary" href="/arcamera/#inspector">Inspect your own STL, OBJ, or GLB</a>

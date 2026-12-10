@@ -11,6 +11,13 @@
   var activeLink = links.find(function (link) { return link.dataset.modelLink === activeModel; }) || links[0];
   activeLink.setAttribute('aria-current', 'page');
   poster.hidden = activeLink.dataset.modelLink !== 'dragon';
+  // The shown model's author and license (CC BY asks for the credit next to the work).
+  var credit = document.getElementById('viewer-credit');
+  if (credit && activeLink.dataset.credit) {
+    credit.textContent = activeLink.dataset.credit;
+    credit.href = activeLink.dataset.creditHref;
+    credit.hidden = false;
+  }
   var status = document.getElementById('status');
   var failed = false;
   // An eco.js cached from before this helper existed must not break the viewer.

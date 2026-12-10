@@ -54,7 +54,7 @@ const HUB_PRODUCTS: HubProductCard[] = [
     name: '3D AR Viewer',
     meta: 'Android · iOS · Browser inspector',
     description:
-      'Turn a photo or a sentence into a 3D model, check its real size in mm or inches, and place it 1:1 in AR.',
+      'Turn a photo or a sentence into a 3D model, check its real size, and place it 1:1 in AR.',
     href: '/arcamera/',
     external: false,
     cta: 'Open 3D AR Viewer',
