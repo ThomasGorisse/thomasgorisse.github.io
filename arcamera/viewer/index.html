@@ -115,15 +115,16 @@
       color: var(--on-inverse);
       border-color: transparent;
     }
+    /* A caption under the stage, so the poster and the canvas never cover it. */
     .viewer-credit {
-      position: absolute;
-      right: var(--space-12);
-      bottom: var(--space-8);
+      display: table;
+      margin: calc(-1 * var(--space-16)) 0 var(--space-16) auto;
       font: var(--web-small);
       font-size: 0.75rem;
       color: var(--text-dim);
       text-decoration: none;
     }
+    .viewer-credit[hidden],
     html.is-embedded .viewer-credit {
       display: none;
     }
@@ -273,11 +274,11 @@
         <img hidden id="poster" class="viewer-poster" src="/assets/eco/dragon-poster.webp" alt="Animated 3D dragon" width="840" height="700" decoding="sync">
         <canvas hidden id="viewer" aria-label="Interactive 3D model viewer"></canvas>
         <div hidden id="status" role="status"></div>
-        <a hidden id="viewer-credit" class="viewer-credit" target="_blank" rel="noopener"></a>
         <button id="load-model" type="button" class="viewer-load-btn">
           <span class="eco-load-cta">View in 3D</span>
         </button>
       </div>
+      <a hidden id="viewer-credit" class="viewer-credit" target="_blank" rel="noopener"></a>
 
       <section class="examples-section standalone-chrome" aria-labelledby="examples-title">
         <h2 id="examples-title">Example 3D models</h2>
