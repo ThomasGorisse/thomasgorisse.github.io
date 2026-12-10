@@ -163,6 +163,17 @@
     return r + ' ' + unit;
   }
 
+  // A flat-pack box is listed with its thickness as its height: "upright" would lie it flat and "on its
+  // back" would stand it on its edge. For such an item the carry is named by the side that ends up on
+  // top: the shortest lies flat, the longest stands on end, the middle one stands on its edge.
+  function carryLabel(item, carry) {
+    if (item.h > Math.min(item.w, item.d)) return carry.label;
+    var sides = [item.w, item.d, item.h].sort(function (a, b) { return a - b; });
+    var up = item[carry.up], along = item[carry.along];
+    var pose = up <= sides[0] ? 'Lying flat' : up >= sides[2] ? 'On its end' : 'On its edge';
+    return pose + (along >= sides[2] ? ', lengthwise' : ', across');
+  }
+
   // The app's boot check (BootCheck.kt): a straight carry, else a floor diagonal whose full
   // projected width clears the opening and the wheel arches. Under 2 cm to spare is tight; a
   // diagonal load stays "tight, measure first" here, since it leaves little room to steer.
@@ -172,10 +183,11 @@
       openingWidthCm: car.ow, openingHeightCm: car.oh, lengthCm: seatsDown ? car.lDown : car.lUp,
       widthCm: car.w, heightCm: car.h
     }, { carries: carries });
-    var label = CARRIES.filter(function (c) { return c.id === v.carry; })[0].label;
+    var label = carryLabel(item, CARRIES.filter(function (c) { return c.id === v.carry; })[0]);
     if (v.fits && v.diagonal) {
       var deg = Math.round(v.angleDeg);
-      return { status: 'tight', margin: v.marginCm, carry: label + ' (angled ' + deg + '°)', note: 'Angled load (' + deg + '°)' };
+      // Turned on the floor, it is neither across nor lengthwise: only how it stands is named.
+      return { status: 'tight', margin: v.marginCm, carry: label.split(',')[0] + ' (angled ' + deg + '°)', note: 'Angled load (' + deg + '°)' };
     }
     if (v.fits) return { status: v.isTight ? 'tight' : 'ok', margin: v.marginCm, carry: label, note: '' };
     var limit = v.limit === 'LENGTH' ? 'too long' : (v.limit === 'OPENING_HEIGHT' || v.limit === 'HEIGHT') ? 'too tall' : 'too wide';

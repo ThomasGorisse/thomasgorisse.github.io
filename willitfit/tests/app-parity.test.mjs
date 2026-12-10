@@ -1,14 +1,14 @@
 // The website's checks against the Will It Fit app's own test cases, so the site never answers
 // "it fits" where the app says no. vectors/door.json is will-it-fit testdata/door.json (#169,
 // 4238f25), read by the app's SharedVectorsTest on Android and iOS. The other cases are copied
-// from the app's LiftCheckTest, StairsCheckTest, BootCheckTest and CarBootCheckTest (main, 10/12).
+// from the app's HallCheckTest, LiftCheckTest, StairsCheckTest, BootCheckTest and CarBootCheckTest (main, 10/12).
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const core = require('../fit-core.js');
-const { checkDoor, checkLift, liftFloor, checkStairs, turn, checkBoot, checkCarBoot, BOOT_PRESETS, PRESETS, TYPICAL_STAIRS } = core;
+const { checkDoor, checkHall, checkLift, liftFloor, checkStairs, turn, checkBoot, checkCarBoot, BOOT_PRESETS, PRESETS, TYPICAL_STAIRS } = core;
 const f = Math.fround;
 const obj = (widthCm, depthCm, heightCm) => ({ widthCm, depthCm, heightCm });
 const near = (actual, expected, tol, msg) => assert.ok(Math.abs(actual - expected) <= tol, `${msg}: ${actual}, expected ${expected}`);
@@ -25,6 +25,27 @@ for (const [i, c] of doorVectors.cases.entries()) {
   near(v.marginCm, c.expected.marginCm, doorVectors.toleranceCm, `${name}: margin`);
   assert.equal(v.isTight, c.expected.isTight, `${name}: tight`);
   pass(name);
+}
+
+// ---- Hallway: HallCheckTest ----
+{
+  const dims = id => obj(...PRESETS[id]);
+  const hall = (widthCm, turnWidthCm, ceilingCm) => ({ widthCm, turnWidthCm, ceilingCm });
+  const sq2 = f(Math.sqrt(2));
+  near(turn(100, 100, 0).longestCm, 200 * sq2, 0.01, 'thin pole, square corner'); near(turn(100, 100, 0).angleDeg, 45, 0.1, 'thin pole angle'); pass('pole');
+  near(turn(80, 120, 0).longestCm, f((80 ** (2 / 3) + 120 ** (2 / 3)) ** 1.5), 0.01, 'thin pole, uneven corner'); pass('uneven');
+  near(turn(90, 90, 80).longestCm, 2 * (90 * sq2 - 80), 0.01, 'wider object, shorter length'); pass('wider');
+  assert.ok(turn(90, 70, 80).longestCm < 0, 'too wide for one hallway'); pass('too wide turn');
+  let v = checkHall(dims('washer'), hall(78, 78, 240));
+  assert.deepEqual([v.fits, v.carry, v.limit, v.isTight], [true, 'UPRIGHT', 'WIDTH', false]); near(v.marginCm, 18, 0.01, 'washer turn'); pass('washer');
+  v = checkHall(dims('sofa2'), hall(100, 100, 240));
+  assert.deepEqual([v.fits, v.carry], [true, 'ON_ITS_SIDE']); near(v.marginCm, 15, 0.01, 'sofa2 turn'); pass('sofa2');
+  v = checkHall(dims('sofa3'), hall(90, 90, 240));
+  assert.deepEqual([v.fits, v.carry, v.limit], [false, 'ON_ITS_SIDE', 'TURN']); near(v.marginCm, 2 * (90 * sq2 - 85) - 95, 0.01, 'sofa3 turn'); pass('sofa3');
+  v = checkHall(dims('wardrobe'), hall(90, 90, 200));
+  assert.deepEqual([v.fits, v.carry, v.limit], [false, 'UPRIGHT_SIDEWAYS', 'CEILING']); near(v.marginCm, -1, 0.01, 'wardrobe ceiling'); pass('wardrobe');
+  v = checkHall(obj(100, 100, 100), hall(90, 90, 240));
+  assert.deepEqual([v.fits, v.limit], [false, 'WIDTH']); near(v.marginCm, -10, 0.01, 'too wide hallway'); pass('too wide hall');
 }
 
 // ---- Lift: LiftCheckTest ----
@@ -249,4 +270,4 @@ assert.deepEqual(PRESETS.fridge, [60, 66, 186]);
 assert.deepEqual(PRESETS.sofa3, [220, 95, 85]);
 pass();
 
-console.log(`${count} app parity checks passed (door vectors, lift, stairs, boot, presets).`);
+console.log(`${count} app parity checks passed (door vectors, hallway, lift, stairs, boot, presets).`);

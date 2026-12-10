@@ -173,7 +173,8 @@ assert.ok(wifIndex.includes("var(--danger)"), 'willitfit/index.html SVG diagram 
 // 12. Item-in-car FAQ copy must match the comparison table specs and verdicts.
 assert.equal(deskInCar.includes('Tiguan (172 cm)'), false, 'desk-in-car FAQ must not keep stale Tiguan 172 cm');
 assert.equal(deskInCar.includes('3008 (167 cm)'), false, 'desk-in-car FAQ must not keep stale 3008 167 cm');
-assert.ok(deskInCar.includes('3008 (168 cm), so there it only goes in laid flat and angled'), 'desk-in-car FAQ must match the angled 3008 verdict');
+// The engine fits the KARLBY box there only on its 65 cm edge, angled (review of hub#56).
+assert.ok(deskInCar.includes('3008 (168 cm), so there it only goes in standing on its 65 cm edge, angled'), 'desk-in-car FAQ must match the angled 3008 verdict');
 assert.ok(deskInCar.includes('Tiguan (169 cm, 100.5 cm between the wheel arches)'), 'desk-in-car FAQ must match the Tiguan miss');
 
 const sofaInCar = readFileSync(join(WIF, 'sofa-in-car', 'index.html'), 'utf8');

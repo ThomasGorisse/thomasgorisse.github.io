@@ -256,6 +256,39 @@
     }));
   }
 
+  // The stairs pages ask for the landing apart from the flight. As in the app's checkStairs with a turn,
+  // one carry has to clear the whole climb: the narrowest of the stairs and the landing, the lower of the
+  // tilted headroom and the landing ceiling, and the turn. With a landing as wide as the stairs and a
+  // ceiling at the stair headroom, this is checkStairs({...stairs, turn: true}) exactly.
+  function checkStairsWithLanding(obj, stairs, landing) {
+    if (!objValid(obj) || !stairsValid(stairs) || !landing ||
+        !allValid([landing.widthCm, landing.turnWidthCm, landing.ceilingCm])) {
+      return { fits: false, carry: CARRIES[0].id, marginCm: 0, limit: 'WIDTH', pitchDeg: 0, turnAngleDeg: 0, isTight: false };
+    }
+    var width = f(stairs.widthCm), headroom = f(stairs.headroomCm);
+    var pitch = stairsPitchDeg(stairs);
+    var clearance = f(headroom * f(Math.cos(pitch * (Math.PI / 180))));
+    var ceiling = f(landing.ceilingCm);
+    var landingNarrowest = Math.min(f(landing.widthCm), f(landing.turnWidthCm));
+    var narrowest = Math.min(width, landingNarrowest);
+    var widthLimit = landingNarrowest < width ? 'LANDING_WIDTH' : 'WIDTH';
+    var headLimit = ceiling < clearance ? 'CEILING' : 'HEADROOM';
+    return pick(CARRIES.map(function (carry) {
+      var across = side(obj, carry.across);
+      var widthGap = f(narrowest - across);
+      var headGap = f(Math.min(clearance, ceiling) - side(obj, carry.up));
+      var corner = turn(landing.widthCm, landing.turnWidthCm, Math.min(across, narrowest));
+      var turnGap = f(corner.longestCm - side(obj, carry.along));
+      var gaps = [{ limit: headLimit, gap: headGap }, { limit: widthLimit, gap: widthGap }];
+      if (widthGap >= 0) gaps.push({ limit: 'TURN', gap: turnGap });
+      var t = minGap(gaps);
+      return {
+        fits: t.gap >= 0, carry: carry, marginCm: t.gap, limit: t.limit, pitchDeg: pitch,
+        turnAngleDeg: corner.angleDeg, missing: negativeSum([widthGap, headGap, turnGap])
+      };
+    }));
+  }
+
   // ---- Car boot (BootCheck.kt) ----
   // openingWidthCm, openingHeightCm, lengthCm (seats up), widthCm (between wheel arches),
   // heightCm (usable height, to the shelf), seatsDownLengthCm (optional).
@@ -388,6 +421,7 @@
     turn: turn, checkHall: checkHall,
     liftFloor: liftFloor, liftEntry: liftEntry, checkLift: checkLift,
     stairsValid: stairsValid, stairsPitchDeg: stairsPitchDeg, checkStairs: checkStairs,
+    checkStairsWithLanding: checkStairsWithLanding,
     bootValid: bootValid, bootFootprint: bootFootprint, bootPlacement: bootPlacement,
     bootDiagonalAngle: bootDiagonalAngle, checkBoot: checkBoot, checkCarBoot: checkCarBoot
   });

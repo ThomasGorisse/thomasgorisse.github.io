@@ -6,7 +6,7 @@ const f = Math.fround;
 
 export const {
   TIGHT_CM, CM_PER_INCH, CARRIES, PRESETS, BOOT_PRESETS, TYPICAL_STAIRS,
-  checkDoor, turn, checkHall, liftFloor, checkLift, checkStairs, stairsValid,
+  checkDoor, turn, checkHall, liftFloor, checkLift, checkStairs, checkStairsWithLanding, stairsValid,
   checkBoot, checkCarBoot,
 } = core;
 

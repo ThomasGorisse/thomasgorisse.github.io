@@ -706,10 +706,13 @@
       var v = state.unit === 'in' ? cm / CM_PER_IN : cm;
       return Math.round(v * 10) / 10;
     }
+    // As the app reads a length (Dimensions.kt): a Float, inches times 2.54 in Float, 1 to 1,000 cm.
     function fromDisp(v) {
-      var n = parseFloat(v);
-      if (!isFinite(n) || n <= 0) return NaN;
-      return state.unit === 'in' ? n * CM_PER_IN : n;
+      var text = String(v).trim().replace(',', '.');
+      if (!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(text)) return NaN;
+      var n = Math.fround(Number(text));
+      var cm = state.unit === 'in' ? Math.fround(n * core.CM_PER_INCH) : n;
+      return cm >= core.MIN_CM && cm <= core.MAX_CM ? cm : NaN;
     }
     function fmt(cm) {
       var v = Math.abs(state.unit === 'in' ? cm / CM_PER_IN : cm);
@@ -767,6 +770,7 @@
       document.getElementById('ow').value = toDisp(state.obj.w);
       document.getElementById('od').value = toDisp(state.obj.d);
       document.getElementById('oh').value = toDisp(state.obj.h);
+      ['ow', 'od', 'oh'].forEach(function (id) { document.getElementById(id).setAttribute('aria-invalid', 'false'); });
       document.querySelectorAll('.u-lbl').forEach(function (s) { s.textContent = state.unit; });
       renderPresets();
       renderSpaceFields();
@@ -812,7 +816,8 @@
       specs.forEach(function (sp) {
         document.getElementById(sp[0]).addEventListener('input', function (e) {
           var cm = fromDisp(e.target.value);
-          if (!isFinite(cm)) return;
+          e.target.setAttribute('aria-invalid', String(!isFinite(cm)));
+          if (!isFinite(cm)) { update(); return; }
           if (state.space === 'door') state.door[sp[0] === 'dw' ? 'w' : 'h'] = cm;
           if (state.space === 'hall') state.hall[sp[0] === 'hw' ? 'w' : sp[0] === 'ht' ? 't' : 'c'] = cm;
           if (state.space === 'lift') state.lift[sp[0].slice(1)] = cm;
@@ -899,6 +904,16 @@
 
     function update() {
       renderSharedItem();
+      // Like the app, a size it cannot read gives no verdict, rather than the last one still on screen.
+      var unread = document.querySelectorAll('#ow[aria-invalid="true"], #od[aria-invalid="true"], #oh[aria-invalid="true"], #space-fields [aria-invalid="true"]');
+      if (unread.length) {
+        document.getElementById('verdict-box').className = 'verdict';
+        document.getElementById('v-title').textContent = 'Check your sizes';
+        document.getElementById('v-detail').textContent = state.unit === 'in'
+          ? 'Use a size from 0.4 to 393.7 in in every field.' : 'Use a size from 1 to 1,000 cm in every field.';
+        document.getElementById('v-tip').textContent = '';
+        return;
+      }
       var v = state.space === 'door' ? checkDoor(state.obj, state.door)
             : state.space === 'hall' ? checkHall(state.obj, state.hall)
             : state.space === 'lift' ? checkLift(state.obj, state.lift)
@@ -933,7 +948,8 @@
       var key = ['w', 'd', 'h'][idx];
       document.getElementById(id).addEventListener('input', function (e) {
         var cm = fromDisp(e.target.value);
-        if (!isFinite(cm)) return;
+        e.target.setAttribute('aria-invalid', String(!isFinite(cm)));
+        if (!isFinite(cm)) { update(); return; }
         state.presetId = null;
         sharedItem = null;
         state.obj[key] = cm;
@@ -1059,7 +1075,7 @@
       sharedItem = sharedLinks.parseItem(params);
       if (sharedItem) { state.presetId = null; state.obj = sharedItem.obj; }
       var cr = CARS.find(function (c) { return c.id === params.get('car'); });
-      if (cr) { state.carId = cr.id; state.boot = { ow: cr.ow, oh: cr.oh, l: cr.l, w: cr.w, h: cr.h }; }
+      if (cr) { state.carId = cr.id; state.boot = carBoot(cr); }
       document.getElementById('sim-u-cm').setAttribute('aria-pressed', String(state.unit === 'cm'));
       document.getElementById('sim-u-in').setAttribute('aria-pressed', String(state.unit === 'in'));
       var calcDisc = document.getElementById('calculator-disclosure');
