@@ -129,10 +129,10 @@ assert.equal(kallax.boxes.length, 2, 'KALLAX 4x4 #302.758.61 must specify 2 boxe
 assert.equal(fm.checkBoxInCar(kallax, modelY, true, true).status, 'ok', 'KALLAX 4x4 2 boxes fit in Model Y');
 assert.equal(fm.checkBoxInCar(kallax, fm.CAR_DETAILS.clio, true, true).status, 'no', 'KALLAX 4x4 151cm box exceeds Clio 129.5cm floor');
 
-// Verify boot3d.js contains all 12 reference cars with matching dimensions
+// Verify boot3d.js has every reference car, on the same app catalogue entry (sizes come from fit-core.js)
 const allRefCars = new Map([...fm.CARS.map(c => [c.id, c]), ...Object.entries(fm.CAR_DETAILS)]);
 for (const [id, c] of allRefCars) {
-  const rowRe = new RegExp(`id:\\s*'${id}'[^\\n]*ow:\\s*${c.ow},\\s*oh:\\s*${c.oh},\\s*lUp:\\s*${c.lUp},\\s*lDown:\\s*${c.lDown},\\s*w:\\s*${c.w},\\s*h:\\s*${c.h}`);
+  const rowRe = new RegExp(`id:\\s*'${id}'[^\\n]*app:\\s*'${c.app}'`);
   assert.match(boot3dSrc, rowRe, `boot3d.js car '${id}' out of sync with fit-matrix.js`);
 }
 

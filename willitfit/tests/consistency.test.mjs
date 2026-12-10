@@ -17,12 +17,13 @@ assert.deepEqual(PRESETS.sofa3, [220, 95, 85], 'fit.js sofa3 must be 220x95x85')
 assert.match(boot3d, /id:\s*'sofa3'[^\n]*w:\s*220,\s*d:\s*95,\s*h:\s*85/, 'boot3d.js sofa3 must be 220x95x85');
 assert.match(wifIndex, /id:\s*'sofa3'[^\n]*w:\s*220,\s*d:\s*95,\s*h:\s*85/, 'willitfit/index.html sofa3 must be 220x95x85');
 
-assert.deepEqual(PRESETS.fridge, [60, 65, 185], 'fit.js fridge must be 60x65x185');
-assert.match(boot3d, /id:\s*'fridge'[^\n]*w:\s*60,\s*d:\s*65,\s*h:\s*185/, 'boot3d.js fridge must be 60x65x185');
-assert.match(wifIndex, /id:\s*'fridge'[^\n]*w:\s*60,\s*d:\s*65,\s*h:\s*185/, 'willitfit/index.html fridge must be 60x65x185');
+// The fridge is the app's preset (Presets.kt): 60 × 66 × 186 cm.
+assert.deepEqual(PRESETS.fridge, [60, 66, 186], 'fit.js fridge must be 60x66x186');
+assert.match(boot3d, /id:\s*'fridge'[^\n]*w:\s*60,\s*d:\s*66,\s*h:\s*186/, 'boot3d.js fridge must be 60x66x186');
+assert.match(wifIndex, /id:\s*'fridge'[^\n]*w:\s*60,\s*d:\s*66,\s*h:\s*186/, 'willitfit/index.html fridge must be 60x66x186');
 const fridgeDoor = readFileSync(join(WIF, 'will-my-fridge-fit-through-the-door', 'index.html'), 'utf8');
-assert.equal(fridgeDoor.includes('60 × 66 × 186'), false, 'fridge door page must not keep old 60x66x186');
-assert.ok(fridgeDoor.includes('60 × 65 × 185'), 'fridge door page must use canonical 60x65x185');
+assert.equal(fridgeDoor.includes('60 × 65 × 185'), false, 'fridge door page must not keep the old 60x65x185');
+assert.ok(fridgeDoor.includes('60 × 66 × 186'), 'fridge door page must use the app preset 60x66x186');
 
 assert.deepEqual(WEB_EXAMPLES.dryer, [60, 65, 85], 'fit.js dryer must be 60x65x85');
 assert.match(boot3d, /id:\s*'dryer'[^\n]*w:\s*60,\s*d:\s*65,\s*h:\s*85/, 'boot3d.js dryer must be 60x65x85');
@@ -137,10 +138,10 @@ for (const [dir, banned] of Object.entries(forbiddenByCar)) {
   }
 }
 
-// 6. Model Y page must show +41 cm KALLAX margin and washer green ok (+9 cm).
+// 6. Model Y page must show +37 cm KALLAX margin and washer green ok (+5 cm), with the app's 65 cm usable height.
 const modelYPage = readFileSync(join(WIF, 'will-it-fit-in-tesla-model-y', 'index.html'), 'utf8');
-assert.ok(modelYPage.includes('+41 cm'), 'Model Y page must show +41 cm KALLAX margin');
-assert.ok(modelYPage.includes('Likely fits · On its side (+9 cm)'), 'Model Y page must show green +9 cm washer verdict');
+assert.ok(modelYPage.includes('+37 cm'), 'Model Y page must show +37 cm KALLAX margin');
+assert.ok(modelYPage.includes('Likely fits · On its side (+5 cm)'), 'Model Y page must show green +5 cm washer verdict');
 
 // 7. No contradictory/mismatched app screenshot (7-verdict.jpg or 8-hall.jpg) rendered on door/hall/stairs/elevator pages.
 for (const dir of readdirSync(WIF).filter(d => d.startsWith('will-')).sort()) {
@@ -172,7 +173,8 @@ assert.ok(wifIndex.includes("var(--danger)"), 'willitfit/index.html SVG diagram 
 // 12. Item-in-car FAQ copy must match the comparison table specs and verdicts.
 assert.equal(deskInCar.includes('Tiguan (172 cm)'), false, 'desk-in-car FAQ must not keep stale Tiguan 172 cm');
 assert.equal(deskInCar.includes('3008 (167 cm)'), false, 'desk-in-car FAQ must not keep stale 3008 167 cm');
-assert.ok(deskInCar.includes('Tiguan (169 cm) or 3008 (168 cm)'), 'desk-in-car FAQ must match table 169 / 168 cm');
+assert.ok(deskInCar.includes('3008 (168 cm), so there it only goes in laid flat and angled'), 'desk-in-car FAQ must match the angled 3008 verdict');
+assert.ok(deskInCar.includes('Tiguan (169 cm, 100.5 cm between the wheel arches)'), 'desk-in-car FAQ must match the Tiguan miss');
 
 const sofaInCar = readFileSync(join(WIF, 'sofa-in-car', 'index.html'), 'utf8');
 for (const bad of ['64.5 cm', '74–83 cm', 'RAV4 2024 Hybrid', '167–193.5 cm']) {
@@ -182,10 +184,10 @@ assert.ok(sofaInCar.includes('168–193.5 cm'), 'sofa-in-car FAQ must list 168�
 
 const strollerInCar = readFileSync(join(WIF, 'stroller-in-car', 'index.html'), 'utf8');
 assert.equal(strollerInCar.includes('+10.5 cm margin turned sideways'), false, 'stroller-in-car FAQ must not contradict Golf +12.5 cm verdict');
-assert.equal(strollerInCar.includes('+25 cm upright turned sideways'), false, 'stroller-in-car FAQ must not contradict Model Y upright, lengthwise (+25 cm) verdict');
-assert.ok(strollerInCar.includes('+25 cm upright, lengthwise'), 'stroller-in-car FAQ must match Model Y upright, lengthwise (+25 cm) verdict');
-assert.ok(strollerInCar.includes('+12.5 cm flat on its back'), 'stroller-in-car FAQ must match Golf +12.5 cm verdict');
-assert.ok(strollerInCar.includes('+9 cm flat on its back'), 'stroller-in-car FAQ must match Clio +9 cm verdict');
+assert.equal(strollerInCar.includes('+25 cm upright turned sideways'), false, 'stroller-in-car FAQ must not keep the old turned-sideways wording');
+assert.ok(strollerInCar.includes('+21 cm upright, lengthwise'), 'stroller-in-car FAQ must match Model Y upright, lengthwise (+21 cm) verdict');
+assert.ok(strollerInCar.includes('+10.5 cm upright, across'), 'stroller-in-car FAQ must match Golf +10.5 cm verdict');
+assert.ok(strollerInCar.includes('0.5 cm too long upright'), 'stroller-in-car FAQ must match the Clio miss');
 
 const tvInCar = readFileSync(join(WIF, 'tv-in-car', 'index.html'), 'utf8');
 assert.ok(tvInCar.includes('176 cm folded floor length of a passenger 2023 Renault Kangoo (8 cm too short'), 'tv-in-car FAQ must note Kangoo 176 cm floor is 8 cm too short for 184 cm 75" TV box');

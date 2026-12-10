@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Will my couch fit up the stairs? Width &amp; landing checker</title>
-  <meta name="description" content="Check your couch against stair width and a right-angle landing turn in cm or inches. Flight tilting, handrails and headroom over the steps are not simulated.">
+  <meta name="description" content="Check your couch against stair width, the headroom along the slope and a right-angle landing turn, in cm or inches. Handrail shapes and spiral stairs are not simulated.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/will-my-couch-fit-up-the-stairs/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Will It Fit">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/will-my-couch-fit-up-the-stairs/">
   <meta property="og:title" content="Will my couch fit up the stairs? Width &amp; landing checker">
-  <meta property="og:description" content="Check your couch against stair width and a right-angle landing turn in cm or inches. Flight tilting, handrails and headroom over the steps are not simulated.">
+  <meta property="og:description" content="Check your couch against stair width, the headroom along the slope and a right-angle landing turn, in cm or inches. Handrail shapes and spiral stairs are not simulated.">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
@@ -58,7 +58,7 @@
       "name": "Can this tell me for sure that my couch will go upstairs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The width check only compares the narrowest object side with the clear stair width. It does not check the height of that carrying position, tilting along the slope, the handrail’s shape or headroom above the steps. Even if both results match, you still need to confirm the whole route and room to change orientation."
+        "text": "No. The flight check compares the couch with the clear stair width and with the headroom it keeps once tilted to the slope of the stairs, as the Will It Fit app does. It does not model the handrail’s shape, getting the couch into position or turning it over on the landing. Even if both results match, confirm the whole route and the room to change orientation."
       }
     },
     {
@@ -145,9 +145,12 @@
                 </div>
               </fieldset>
               <fieldset>
-                <legend>Stair flight · width only</legend>
+                <legend>Stair flight</legend>
                 <div class="fields two">
                   <label for="space-stair">Narrowest clear width (<span data-unit>cm</span>)<input id="space-stair" data-size type="text" inputmode="decimal" value="90" data-inches="36" autocomplete="off" spellcheck="false" aria-describedby="stairs-help size-help"></label>
+                  <label for="space-stair-headroom">Headroom above a step (<span data-unit>cm</span>)<input id="space-stair-headroom" data-size type="text" inputmode="decimal" value="200" data-inches="80" autocomplete="off" spellcheck="false" aria-describedby="stairs-help size-help"></label>
+                  <label for="space-stair-rise">Step rise (<span data-unit>cm</span>)<input id="space-stair-rise" data-size type="text" inputmode="decimal" value="18" data-inches="8" autocomplete="off" spellcheck="false" aria-describedby="stairs-help size-help"></label>
+                  <label for="space-stair-going">Step depth (<span data-unit>cm</span>)<input id="space-stair-going" data-size type="text" inputmode="decimal" value="25" data-inches="10" autocomplete="off" spellcheck="false" aria-describedby="stairs-help size-help"></label>
                 </div>
               </fieldset>
               <fieldset>
@@ -158,7 +161,7 @@
                   <label for="space-ceiling">Landing headroom (<span data-unit>cm</span>)<input id="space-ceiling" data-size type="text" inputmode="decimal" value="240" data-inches="96" autocomplete="off" spellcheck="false" aria-describedby="landing-help size-help"></label>
                 </div>
               </fieldset>
-              <p class="help" id="stairs-help">Measure the narrowest usable width along the flight, including handrails and posts. This compares width only.</p>
+              <p class="help" id="stairs-help">Measure the narrowest usable width along the flight, including handrails and posts, the headroom straight up from a step’s nose to the ceiling, and one step’s rise and depth. The couch rests on the step noses, tilted to the slope.</p>
               <p class="help" id="landing-help">Use the clear approach widths before and after one 90° landing turn, and the lowest headroom above the landing. This uses the hallway turn check. It does not check the flight or the full shape of a landing.</p>
               <p class="help" id="size-help">Use positive sizes from 1 to 1,000 cm (about 0.4 to 393.7 in). Decimals are welcome. The answer updates as you type.</p>
             </fieldset>
@@ -170,9 +173,9 @@
               <p class="small" id="overall-detail">Both checks below must pass for the sofa to clear the staircase.</p>
             </div>
             <div class="stair-detail" id="width-verdict" aria-live="polite" aria-atomic="true">
-              <h4 id="width-title">Stair flight width</h4>
+              <h4 id="width-title">Stair flight</h4>
               <p id="width-margin">Enter your sizes to compare the narrowest object side.</p>
-              <p class="small" id="width-carry">Flight headroom and tilting are not checked.</p>
+              <p class="small" id="width-carry">The object rests on the step noses, tilted to the slope.</p>
             </div>
             <div class="stair-detail" id="verdict" aria-live="polite" aria-atomic="true">
               <h4 id="verdict-title">90° landing turn</h4>
@@ -180,11 +183,11 @@
               <p class="small" id="verdict-carry">The geometric orientation will appear here.</p>
             </div>
           </div>
-          <p class="small"><strong>Note:</strong> Even when both checks clear, getting into position, tilting along the slope, flight headroom, and changing orientation on the landing are not simulated.</p>
+          <p class="small"><strong>Note:</strong> Even when both checks clear, getting into position and changing orientation on the landing are not simulated.</p>
           <noscript><p>This checker needs JavaScript enabled. The measuring advice on this page still applies.</p></noscript>
           <p class="small">Your measurements stay in this browser. Nothing is saved or sent.</p>
         </div>
-        <p class="small limitations"><strong>What these check:</strong> stair width against the object’s narrowest side across the same six box orientations, plus a level 90° turn using the hallway calculation with the approach widths and landing headroom. Margins are total gaps; less than 2 cm is “tight”. <strong>Not simulated:</strong> tilting on the flight, the handrail’s shape, headroom over the flight itself, finite landing depth, steps or changes of orientation. Account for rails in your clear-width measurements and measure the ceiling over every step.</p>
+        <p class="small limitations"><strong>What these check:</strong> the stair flight across the same six box orientations, as in the Will It Fit app: the clear width, and the headroom left once the object is tilted to the slope set by the step rise and depth. Plus a level 90° turn using the hallway calculation with the approach widths and landing headroom. Margins are total gaps; less than 2 cm is “tight”. <strong>Not simulated:</strong> the handrail’s shape, winders and spiral stairs, finite landing depth or changes of orientation. Account for rails in your clear-width measurements and measure the lowest ceiling over the flight.</p>
       </section>
       <section class="app-section" aria-labelledby="app-title">
         <div class="app-copy">
@@ -197,7 +200,7 @@
       <section class="faq" aria-labelledby="faq-title">
         <h2 id="faq-title">Before you move it</h2>
         <h3>Can this tell me for sure that my couch will go upstairs?</h3>
-        <p>No. The width check only compares the narrowest object side with the clear stair width. It does not check the height of that carrying position, tilting along the slope, the handrail’s shape or headroom above the steps. Even if both results match, you still need to confirm the whole route and room to change orientation.</p>
+        <p>No. The flight check compares the couch with the clear stair width and with the headroom it keeps once tilted to the slope of the stairs, as the Will It Fit app does. It does not model the handrail’s shape, getting the couch into position or turning it over on the landing. Even if both results match, confirm the whole route and the room to change orientation.</p>
         <h3>How do I check an L-shaped or U-shaped staircase landing?</h3>
         <p>For one right-angle landing turn, enter the clear approach width before it, the width after it and the lowest headroom above the landing. This is the same level-turn calculation as a hallway. An L-shaped stair normally has one such turn. If a U-shaped stair has two right-angle turns, check each separately with its own measurements; a complete 180-degree turn, finite landing depth and the transition between turns are not simulated.</p>
         <h3>Where should I measure the stairs?</h3>

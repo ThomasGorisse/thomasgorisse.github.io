@@ -1,0 +1,20 @@
+{
+  "about": "checkDoor(object, door): fits, carry, margin and tight flag. Sizes in cm. Read by SharedVectorsTest on Android (app/src/test) and on iOS (ios/WillItFitCore/Tests). Android's DoorVerdict.limit has no iOS counterpart, so it is not part of the vectors.",
+  "toleranceCm": 0.001,
+  "cases": [
+    {"object": {"widthCm": 60, "depthCm": 60, "heightCm": 85}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "UPRIGHT", "marginCm": 18, "isTight": false}},
+    {"object": {"widthCm": 100, "depthCm": 60, "heightCm": 201}, "door": {"widthCm": 78, "heightCm": 204}, "expected": {"fits": true, "carry": "UPRIGHT_SIDEWAYS", "marginCm": 3, "isTight": false}},
+    {"object": {"widthCm": 100, "depthCm": 60, "heightCm": 201}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "ON_ITS_SIDE_SIDEWAYS", "marginCm": 18, "isTight": false}},
+    {"object": {"widthCm": 70, "depthCm": 60, "heightCm": 210}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "ON_ITS_SIDE_SIDEWAYS", "marginCm": 18, "isTight": false}},
+    {"object": {"widthCm": 77, "depthCm": 40, "heightCm": 199}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "UPRIGHT", "marginCm": 1, "isTight": true}},
+    {"object": {"widthCm": 78, "depthCm": 50, "heightCm": 200}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "UPRIGHT", "marginCm": 0, "isTight": true}},
+    {"object": {"widthCm": 76, "depthCm": 76, "heightCm": 198}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "UPRIGHT", "marginCm": 2, "isTight": false}},
+    {"object": {"widthCm": 78.1, "depthCm": 78.1, "heightCm": 200.1}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": false, "carry": "ON_ITS_SIDE_SIDEWAYS", "marginCm": -0.1, "isTight": false}},
+    {"object": {"widthCm": 220, "depthCm": 95, "heightCm": 85}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": false, "carry": "ON_ITS_BACK_SIDEWAYS", "marginCm": -7, "isTight": false}},
+    {"object": {"widthCm": 220, "depthCm": 95, "heightCm": 85}, "door": {"widthCm": 90, "heightCm": 204}, "expected": {"fits": true, "carry": "ON_ITS_BACK_SIDEWAYS", "marginCm": 5, "isTight": false}},
+    {"object": {"widthCm": 170, "depthCm": 90, "heightCm": 85}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": false, "carry": "ON_ITS_SIDE", "marginCm": -7, "isTight": false}},
+    {"object": {"widthCm": 120, "depthCm": 90, "heightCm": 60}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": true, "carry": "ON_ITS_SIDE", "marginCm": 18, "isTight": false}},
+    {"object": {"widthCm": 80, "depthCm": 90, "heightCm": 120}, "door": {"widthCm": 78, "heightCm": 200}, "expected": {"fits": false, "carry": "UPRIGHT", "marginCm": -2, "isTight": false}},
+    {"object": {"widthCm": 60.96, "depthCm": 60.96, "heightCm": 83.82}, "door": {"widthCm": 76.2, "heightCm": 203.2}, "expected": {"fits": true, "carry": "UPRIGHT", "marginCm": 15.24, "isTight": false}}
+  ]
+}

@@ -1,4 +1,4 @@
-import { checkDoor, checkHall, checkLift, checkStairWidth, presetDimensions, CM_PER_INCH } from './fit.js';
+import { checkDoor, checkHall, checkLift, checkStairs, stairsValid, presetDimensions, CM_PER_INCH } from './fit.js';
 
 const form = document.querySelector('[data-checker]');
 const mode = form.dataset.checker;
@@ -60,20 +60,36 @@ function gapText(cm) {
   return `${rounded} ${unit}`;
 }
 
+const FLIGHT_FIELDS = ['space-stair', 'space-stair-headroom', 'space-stair-rise', 'space-stair-going'];
+const flightLimits = {
+  WIDTH: gap => `${gap} too wide for the stairs`,
+  HEADROOM: gap => `${gap} too tall for the stair ceiling, tilted to the slope`,
+};
+
+// The app's stairs check (StairsCheck.kt): the object rests on the step noses, tilted to the pitch.
 function updateStairWidth(obj) {
-  const invalid = ['object-width', 'object-depth', 'object-height', 'space-stair']
-    .some(id => values.get(id) === null);
-  if (invalid) {
-    document.querySelector('#width-title').textContent = 'Stair flight width';
-    document.querySelector('#width-margin').textContent = 'Enter the object sizes and the narrowest clear stair width.';
-    document.querySelector('#width-carry').textContent = 'Flight headroom and tilting are not checked.';
+  const fields = ['object-width', 'object-depth', 'object-height', ...FLIGHT_FIELDS];
+  const present = FLIGHT_FIELDS.every(id => document.getElementById(id));
+  const invalid = !present || fields.some(id => values.get(id) === null);
+  const stairs = present ? {
+    widthCm: values.get('space-stair'), headroomCm: values.get('space-stair-headroom'),
+    riseCm: values.get('space-stair-rise'), goingCm: values.get('space-stair-going'), turn: false,
+  } : null;
+  document.querySelector('#width-title').textContent = 'Stair flight';
+  if (invalid || !stairsValid(stairs)) {
+    document.querySelector('#width-margin').textContent = invalid
+      ? 'Enter the object sizes, the narrowest clear stair width, the headroom and one step.'
+      : 'A step is 10 to 30 cm high and 15 to 40 cm deep (about 4 to 12 in and 6 to 16 in).';
+    document.querySelector('#width-carry').textContent = 'The object rests on the step noses, tilted to the slope.';
     return null;
   }
-  const w = checkStairWidth(obj, values.get('space-stair'));
+  const w = checkStairs(obj, stairs);
   const [across, up] = axes[w.carry];
-  document.querySelector('#width-title').textContent = 'Stair flight width';
-  document.querySelector('#width-margin').textContent = `${gapText(w.marginCm)} ${w.fits ? 'to spare' : 'too wide'} · narrowest object side: ${gapText(obj[across])}`;
-  document.querySelector('#width-carry').textContent = `Width-only orientation: ${carries[w.carry]}. Object ${sideNames[across]} across, ${sideNames[up]} up. Flight headroom and tilting are not checked.`;
+  const gap = gapText(w.marginCm);
+  document.querySelector('#width-margin').textContent = w.fits
+    ? `${gap} to spare · ${w.limit === 'HEADROOM' ? 'headroom' : 'stair width'}`
+    : flightLimits[w.limit](gap);
+  document.querySelector('#width-carry').textContent = `${w.fits ? 'Carry it' : 'Closest orientation:'} ${carries[w.carry]}, tilted ${Math.round(w.pitchDeg)}° to the slope. Object ${sideNames[across]} across, ${sideNames[up]} up.`;
   return w;
 }
 
@@ -92,28 +108,28 @@ function updateOverallStairs(w, v) {
   if (!w.fits && !v.fits) {
     overallStatus.dataset.state = 'no';
     oTitle.textContent = "No, it won't fit up these stairs";
-    oMargin.textContent = 'Both the stair flight width and the 90° landing turn block this size.';
+    oMargin.textContent = 'Both the stair flight and the 90° landing turn block this size.';
     oDetail.textContent = 'See the exact clearances for both checks below.';
   } else if (!w.fits) {
     overallStatus.dataset.state = 'no';
-    oTitle.textContent = 'No, the stair flight is too narrow';
-    oMargin.textContent = 'The stair flight width blocks this size, even though the 90° landing turn clears.';
+    oTitle.textContent = w.limit === 'HEADROOM' ? 'No, the stair ceiling is too low' : 'No, the stair flight is too narrow';
+    oMargin.textContent = 'The stair flight blocks this size, even though the 90° landing turn clears.';
     oDetail.textContent = 'Both checks below must pass for the object to go upstairs.';
   } else if (!v.fits) {
     overallStatus.dataset.state = 'no';
     oTitle.textContent = 'No, the landing turn blocks it';
-    oMargin.textContent = 'The 90° landing turn blocks this size, even though the stair flight width clears.';
+    oMargin.textContent = 'The 90° landing turn blocks this size, even though the stair flight clears.';
     oDetail.textContent = 'Both checks below must pass for the object to go upstairs.';
   } else if (w.isTight || v.isTight) {
     overallStatus.dataset.state = 'tight';
     oTitle.textContent = "Yes, but it's a tight fit";
-    oMargin.textContent = 'Both stair flight width and the 90° landing turn clear, with under 2 cm margin.';
-    oDetail.textContent = 'See individual clearances below; flight headroom and tilting are not simulated.';
+    oMargin.textContent = 'The stair flight and the 90° landing turn both clear, one with under 2 cm to spare.';
+    oDetail.textContent = 'See each clearance below. Getting it into position and turning it on the landing are not simulated.';
   } else {
     overallStatus.dataset.state = 'yes';
     oTitle.textContent = 'Yes, it clears both stairs and landing';
-    oMargin.textContent = 'Both the stair flight width and the 90° landing turn clear.';
-    oDetail.textContent = 'See individual clearances below; flight headroom and tilting are not simulated.';
+    oMargin.textContent = 'Both the stair flight and the 90° landing turn clear.';
+    oDetail.textContent = 'See each clearance below. Getting it into position and turning it on the landing are not simulated.';
   }
 }
 
@@ -121,7 +137,7 @@ function update() {
   const obj = { widthCm: values.get('object-width'), depthCm: values.get('object-depth'), heightCm: values.get('object-height') };
   const stairW = mode === 'stairs' ? updateStairWidth(obj) : null;
   // Each stair check depends only on its own measurements.
-  const invalid = inputs.filter(input => input.id !== 'space-stair' && values.get(input.id) === null);
+  const invalid = inputs.filter(input => !FLIGHT_FIELDS.includes(input.id) && values.get(input.id) === null);
   for (const input of inputs) input.setAttribute('aria-invalid', String(values.get(input.id) === null));
   if (invalid.length) {
     if (mode === 'stairs') updateOverallStairs(stairW, null);
@@ -166,6 +182,7 @@ function update() {
     DOOR_HEIGHT: 'elevator door height',
     CABIN_HEIGHT: 'elevator cabin ceiling',
     CABIN_FLOOR: 'elevator cabin floor',
+    ENTRY: 'room to get it in through the door',
   };
   const failReasons = {
     WIDTH: `${gap} too wide for the ${mode === 'stairs' ? 'landing approach' : 'hallway'}`,
@@ -175,6 +192,7 @@ function update() {
     DOOR_HEIGHT: `${gap} too tall for the elevator door`,
     CABIN_HEIGHT: `${gap} too tall for the elevator cabin`,
     CABIN_FLOOR: `${gap} too long for the elevator floor (even diagonally)`,
+    ENTRY: 'It fits inside the cabin, but there is not enough room to get it in through the door',
   };
   margin.textContent = v.fits
     ? `${gap} to spare${mode !== 'door' ? ` · ${limits[v.limit]}` : ''}${v.diagonal ? ` · diagonal (${Math.round(v.angleDeg)}°)` : ''}`

@@ -86,7 +86,7 @@
       <section class="intro" aria-labelledby="question-title">
         <p class="eyebrow">Mattress stair &amp; landing checker</p>
         <h1 id="question-title">Will my mattress fit up the stairs?</h1>
-        <p class="lead">Measure the narrowest stair width, the landing turn and the headroom. The checker treats your mattress or box spring as a rigid box and checks the flight width and one level turn separately.</p>
+        <p class="lead">Measure the narrowest stair width, the landing turn and the headroom. The checker treats your mattress or box spring as a rigid box and checks the flight, width and headroom along the slope, and one level turn separately.</p>
         <p>Measure inside the handrails and allow for the ceiling above the stairs. Consult the mattress instructions before bending or folding it.</p>
       </section>
       <section aria-labelledby="checker-title">
@@ -122,9 +122,12 @@
                 </div>
               </fieldset>
               <fieldset>
-                <legend>Stair flight · width only</legend>
+                <legend>Stair flight</legend>
                 <div class="fields two">
                   <label for="space-stair">Narrowest clear width (<span data-unit>cm</span>)<input id="space-stair" data-size type="text" inputmode="decimal" value="90" data-inches="35" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-stair-headroom">Headroom above a step (<span data-unit>cm</span>)<input id="space-stair-headroom" data-size type="text" inputmode="decimal" value="200" data-inches="80" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-stair-rise">Step rise (<span data-unit>cm</span>)<input id="space-stair-rise" data-size type="text" inputmode="decimal" value="18" data-inches="8" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
+                  <label for="space-stair-going">Step depth (<span data-unit>cm</span>)<input id="space-stair-going" data-size type="text" inputmode="decimal" value="25" data-inches="10" autocomplete="off" spellcheck="false" aria-describedby="size-help"></label>
                 </div>
               </fieldset>
               <fieldset>
@@ -145,9 +148,9 @@
               <p class="small" id="overall-detail">Both checks below must pass for the mattress to clear the staircase.</p>
             </div>
             <div class="stair-detail" id="width-verdict" aria-live="polite" aria-atomic="true">
-              <h4 id="width-title">Stair flight width</h4>
+              <h4 id="width-title">Stair flight</h4>
               <p id="width-margin">Enter your sizes to compare the narrowest side.</p>
-              <p class="small" id="width-carry">Flight headroom and tilting are not checked.</p>
+              <p class="small" id="width-carry">The object rests on the step noses, tilted to the slope.</p>
             </div>
             <div class="stair-detail" id="verdict" aria-live="polite" aria-atomic="true">
               <h4 id="verdict-title">90° landing turn</h4>
