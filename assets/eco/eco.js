@@ -1,4 +1,5 @@
-/* Shared studio theme preference, unified masthead menu and mobile 3D guard; no network or analytics. */
+/* Shared studio theme preference, unified masthead menu and mobile 3D guard. It also loads the page counter
+ * (analytics.js, GA4 storing nothing on the device); nothing else here goes to the network. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -179,4 +180,9 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+
+  var counter = document.createElement('script');
+  counter.src = '/assets/eco/analytics.js';
+  counter.async = true;
+  (document.head || document.documentElement).appendChild(counter);
 })();
