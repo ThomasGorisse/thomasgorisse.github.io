@@ -1,0 +1,7 @@
+{
+  "about": "Verbatim copies of the Will It Fit app's shared test vectors (github.com/ThomasGorisse/will-it-fit, testdata/), read by SharedVectorsTest on Android and iOS. app-parity.test.mjs refuses a copy whose SHA-256 differs from this record; check-upstream.mjs compares them with the app's main branch. To update: copy the file from the app, then set its commit and sha256 here.",
+  "files": {
+    "door.json": {"commit": "4238f25", "pr": 169, "sha256": "830022efaee3132c6787430f9793f21ab2239ebe0c832cf8c1fb128d9ce8f033"},
+    "stairs.json": {"commit": "04c488b", "pr": 182, "sha256": "f8bff20f4917b32b739acd78e1278f8542161087228b50bb8ab97750599d7e69"}
+  }
+}

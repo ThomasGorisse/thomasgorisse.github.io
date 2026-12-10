@@ -1,8 +1,11 @@
 // The website's checks against the Will It Fit app's own test cases, so the site never answers
-// "it fits" where the app says no. vectors/door.json is will-it-fit testdata/door.json (#169,
-// 4238f25), read by the app's SharedVectorsTest on Android and iOS. The other cases are copied
-// from the app's HallCheckTest, LiftCheckTest, StairsCheckTest, BootCheckTest and CarBootCheckTest (main, 10/12).
+// "it fits" where the app says no. vectors/door.json and vectors/stairs.json are will-it-fit
+// testdata/ (#169 and #182), read by the app's SharedVectorsTest on Android and iOS; vectors/SOURCE.json
+// records the commit and SHA-256 of each copy, and vectors/check-upstream.mjs compares them with the
+// app's main branch. The other cases are copied from the app's HallCheckTest, LiftCheckTest,
+// StairsCheckTest, BootCheckTest and CarBootCheckTest (main, 10/12).
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
@@ -14,6 +17,14 @@ const obj = (widthCm, depthCm, heightCm) => ({ widthCm, depthCm, heightCm });
 const near = (actual, expected, tol, msg) => assert.ok(Math.abs(actual - expected) <= tol, `${msg}: ${actual}, expected ${expected}`);
 let count = 0;
 const pass = name => { count++; };
+
+// ---- The shared vectors are the app's files, unedited ----
+const vectorSource = JSON.parse(readFileSync(new URL('./vectors/SOURCE.json', import.meta.url), 'utf8'));
+for (const [file, record] of Object.entries(vectorSource.files)) {
+  const sha256 = createHash('sha256').update(readFileSync(new URL(`./vectors/${file}`, import.meta.url))).digest('hex');
+  assert.equal(sha256, record.sha256, `vectors/${file} differs from the app's copy at ${record.commit}: copy it again from will-it-fit testdata/ and update SOURCE.json`);
+  pass(`${file} source`);
+}
 
 // ---- Door: the shared vectors ----
 const doorVectors = JSON.parse(readFileSync(new URL('./vectors/door.json', import.meta.url), 'utf8'));
@@ -120,6 +131,19 @@ checkLift(obj(0, 1, 1), LIFT); pass();
   assert.equal(checkLift(o, lift(60, 100, 80, 60, 100)).fits, false);
   const v = checkLift(o, lift(60, 100, 60, 80, 100));
   assert.ok(v.fits && v.isTight); assert.equal(v.angleDeg, 0); pass();
+}
+
+// ---- Stairs: the shared vectors (one carry clears the flight and the landing) ----
+const stairsVectors = JSON.parse(readFileSync(new URL('./vectors/stairs.json', import.meta.url), 'utf8'));
+for (const c of stairsVectors.cases) {
+  const v = checkStairs(c.object, c.stairs);
+  const name = `stairs vector "${c.name}"`;
+  assert.equal(v.fits, c.expected.fits, `${name}: fits`);
+  assert.equal(v.carry, c.expected.carry, `${name}: carry`);
+  near(v.marginCm, c.expected.marginCm, stairsVectors.toleranceCm, `${name}: margin`);
+  assert.equal(v.limit, c.expected.limit, `${name}: limit`);
+  assert.equal(v.isTight, c.expected.isTight, `${name}: tight`);
+  pass(name);
 }
 
 // ---- Stairs: StairsCheckTest ----
@@ -270,4 +294,4 @@ assert.deepEqual(PRESETS.fridge, [60, 66, 186]);
 assert.deepEqual(PRESETS.sofa3, [220, 95, 85]);
 pass();
 
-console.log(`${count} app parity checks passed (door vectors, hallway, lift, stairs, boot, presets).`);
+console.log(`${count} app parity checks passed (vector sources, door and stairs vectors, hallway, lift, stairs, boot, presets).`);
