@@ -2,7 +2,13 @@ name: Design coherence
 
 on:
   push:
+    branches: [main]
   pull_request:
+
+# A pushed pull request branch ran this twice (push and pull_request); a newer push cancels the older run.
+concurrency:
+  group: coherence-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   coherence:
