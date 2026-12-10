@@ -258,8 +258,10 @@
 
   // The stairs pages ask for the landing apart from the flight. As in the app's checkStairs with a turn,
   // one carry has to clear the whole climb: the narrowest of the stairs and the landing, the lower of the
-  // tilted headroom and the landing ceiling, and the turn. With a landing as wide as the stairs and a
-  // ceiling at the stair headroom, this is checkStairs({...stairs, turn: true}) exactly.
+  // tilted headroom and the landing ceiling, and the turn. The app turns at the stair width, so a landing
+  // wider than the stairs counts as the stair width: the landing fields can only make the answer stricter.
+  // With a landing as wide as the stairs and a ceiling at the stair headroom, this is
+  // checkStairs({...stairs, turn: true}) exactly.
   function checkStairsWithLanding(obj, stairs, landing) {
     if (!objValid(obj) || !stairsValid(stairs) || !landing ||
         !allValid([landing.widthCm, landing.turnWidthCm, landing.ceilingCm])) {
@@ -277,7 +279,7 @@
       var across = side(obj, carry.across);
       var widthGap = f(narrowest - across);
       var headGap = f(Math.min(clearance, ceiling) - side(obj, carry.up));
-      var corner = turn(landing.widthCm, landing.turnWidthCm, Math.min(across, narrowest));
+      var corner = turn(Math.min(f(landing.widthCm), width), Math.min(f(landing.turnWidthCm), width), Math.min(across, narrowest));
       var turnGap = f(corner.longestCm - side(obj, carry.along));
       var gaps = [{ limit: headLimit, gap: headGap }, { limit: widthLimit, gap: widthGap }];
       if (widthGap >= 0) gaps.push({ limit: 'TURN', gap: turnGap });

@@ -97,7 +97,7 @@ for (const dir of dirs) {
       const allowFlat = mode !== 'upright';
       const tbody = html.match(/<tbody data-matrix-rows>([\s\S]*?)<\/tbody>/)?.[1] || '';
       for (const car of fm.CARS) {
-        const expectedPill = fm.pillHtml(fm.checkBoxInCar(activeDims, car, seatsDown, allowFlat), 'cm');
+        const expectedPill = fm.pillHtml(fm.checkBoxInCar(activeDims, car, seatsDown, allowFlat, fm.isFlatPack(first)), 'cm');
         assert.ok(tbody.includes(expectedPill), `${dir}: static HTML pill mismatch for ${car.id} (expected ${expectedPill})`);
       }
     }

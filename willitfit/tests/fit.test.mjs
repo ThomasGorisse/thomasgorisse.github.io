@@ -70,6 +70,9 @@ const fridge = checkStairsWithLanding(obj([60, 66, 186]), couch, hall([90, 90, 2
 assert.deepEqual([fridge.fits, fridge.limit, Math.round(fridge.marginCm * 10) / 10], [false, 'HEADROOM', -23.7]);
 const mattress = checkStairsWithLanding(obj([160, 200, 25]), { ...couch, widthCm: 80 }, hall([80, 80, 240]));
 assert.deepEqual([mattress.fits, mattress.limit, Math.round(mattress.marginCm * 10) / 10], [false, 'TURN', -23.7]);
+// A landing wider than the stairs is no more generous than the app, which turns at the stair width.
+const wide = checkStairsWithLanding(obj([160, 200, 25]), { ...couch, widthCm: 80 }, hall([90, 90, 240]));
+assert.deepEqual([wide.fits, wide.limit, Math.round(wide.marginCm * 10) / 10], [false, 'TURN', -23.7]);
 // A narrower landing or a lower landing ceiling is what stops it, named as such.
 assert.equal(checkStairsWithLanding(obj([60, 60, 85]), couch, hall([55, 90, 240])).limit, 'LANDING_WIDTH');
 assert.equal(checkStairsWithLanding(obj([85, 85, 120]), couch, hall([90, 90, 100])).limit, 'CEILING');

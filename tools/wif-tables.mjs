@@ -23,7 +23,7 @@ export function itemPage(html) {
   const dims = selected[mode] || selected;
   const seatsDown = mode !== 'seatsUp';
   const rows = fm.CARS.map(car => row(car.name, fm.fmtDims(seatsDown ? car.lDown : car.lUp, car.w, car.h, UNIT),
-    fm.checkBoxInCar(dims, car, seatsDown, mode !== 'upright'),
+    fm.checkBoxInCar(dims, car, seatsDown, mode !== 'upright', fm.isFlatPack(selected)),
     `<button type="button" class="load-3d-btn" data-load-car="${car.id}">3D check</button>`));
   const readout = selected.label + ': ' + fm.fmtItemDims(dims, UNIT) + (selected.note ? ' — ' + selected.note : '');
   return { rows, readout, carCol: seatsDown ? 'Car (rear seats folded)' : 'Car (rear seats up)' };

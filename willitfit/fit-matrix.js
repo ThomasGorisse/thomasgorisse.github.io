@@ -163,11 +163,14 @@
     return r + ' ' + unit;
   }
 
-  // A flat-pack box is listed with its thickness as its height: "upright" would lie it flat and "on its
-  // back" would stand it on its edge. For such an item the carry is named by the side that ends up on
-  // top: the shortest lies flat, the longest stands on end, the middle one stands on its edge.
-  function carryLabel(item, carry) {
-    if (item.h > Math.min(item.w, item.d)) return carry.label;
+  // A flat-pack box or a mattress is listed with its thickness as its height: "upright" would lie it flat
+  // and "on its back" would stand it on its edge. For these the carry is named by the side that ends up
+  // on top: the shortest lies flat, the longest stands on end, the middle one stands on its edge. A sofa
+  // or a stroller keeps the usual names, even when its height is its shortest side.
+  var FLAT_PACK = ['billy', 'kallax', 'pax201', 'desk', 'friheten', 'mattress'];
+  function isFlatPack(item) { return !!item && FLAT_PACK.indexOf(item.preset || item.id) >= 0; }
+  function carryLabel(item, carry, flat) {
+    if (!flat) return carry.label;
     var sides = [item.w, item.d, item.h].sort(function (a, b) { return a - b; });
     var up = item[carry.up], along = item[carry.along];
     var pose = up <= sides[0] ? 'Lying flat' : up >= sides[2] ? 'On its end' : 'On its edge';
@@ -177,13 +180,13 @@
   // The app's boot check (BootCheck.kt): a straight carry, else a floor diagonal whose full
   // projected width clears the opening and the wheel arches. Under 2 cm to spare is tight; a
   // diagonal load stays "tight, measure first" here, since it leaves little room to steer.
-  function checkSingleBoxInCar(item, car, seatsDown, allowFlat) {
+  function checkSingleBoxInCar(item, car, seatsDown, allowFlat, flat) {
     var carries = core.CARRIES.filter(function (c) { return allowFlat || c.isUpright; });
     var v = core.checkBoot({ widthCm: item.w, depthCm: item.d, heightCm: item.h }, {
       openingWidthCm: car.ow, openingHeightCm: car.oh, lengthCm: seatsDown ? car.lDown : car.lUp,
       widthCm: car.w, heightCm: car.h
     }, { carries: carries });
-    var label = carryLabel(item, CARRIES.filter(function (c) { return c.id === v.carry; })[0]);
+    var label = carryLabel(item, CARRIES.filter(function (c) { return c.id === v.carry; })[0], flat);
     if (v.fits && v.diagonal) {
       var deg = Math.round(v.angleDeg);
       // Turned on the floor, it is neither across nor lengthwise: only how it stands is named.
@@ -194,7 +197,10 @@
     return { status: 'no', margin: v.marginCm, carry: label, note: limit };
   }
 
-  function checkBoxInCar(item, car, seatsDown, allowFlat) {
+  // flat: the item is a flat-pack box or a mattress (isFlatPack), given by the caller when item is
+  // one of its variants' sizes.
+  function checkBoxInCar(item, car, seatsDown, allowFlat, flat) {
+    if (flat === undefined) flat = isFlatPack(item);
     if (item && item.boxes && item.boxes.length > 1) {
       var b1 = item.boxes[0];
       var b2 = item.boxes[1];
@@ -208,8 +214,8 @@
         d: b1.d + b2.d,
         h: Math.max(b1.h, b2.h)
       };
-      var rStack = checkSingleBoxInCar(stacked, car, seatsDown, allowFlat);
-      var rSide = checkSingleBoxInCar(sideBySide, car, seatsDown, allowFlat);
+      var rStack = checkSingleBoxInCar(stacked, car, seatsDown, allowFlat, flat);
+      var rSide = checkSingleBoxInCar(sideBySide, car, seatsDown, allowFlat, flat);
       var best = null;
       if (rStack.status !== 'no' && rSide.status !== 'no') {
         if (rStack.status === 'ok' && rSide.status !== 'ok') best = { res: rStack, pack: '2 boxes stacked' };
@@ -231,7 +237,7 @@
       };
       return out;
     }
-    return checkSingleBoxInCar(item, car, seatsDown, allowFlat);
+    return checkSingleBoxInCar(item, car, seatsDown, allowFlat, flat);
   }
 
   function pillHtml(verdict, unit) {
@@ -301,7 +307,7 @@
 
       if (rowsEl) {
         rowsEl.innerHTML = CARS.map(function (car) {
-          var v = checkBoxInCar(activeDims, car, seatsDown, allowFlat);
+          var v = checkBoxInCar(activeDims, car, seatsDown, allowFlat, isFlatPack(selected));
           var cargoL = seatsDown ? car.lDown : car.lUp;
           var simBtn = '<button type="button" class="load-3d-btn" data-load-car="' + car.id + '">3D check</button>';
           return '<tr><td><strong>' + car.name + '</strong></td><td>' + fmtDims(cargoL, car.w, car.h, unit) + '</td><td>' + pillHtml(v, unit) + '</td><td>' + simBtn + '</td></tr>';
@@ -311,7 +317,7 @@
           btn.addEventListener('click', function () {
             if (window.WillItFitSim) {
               var car = CARS.find(function (entry) { return entry.id === btn.dataset.loadCar; });
-              var dims = checkBoxInCar(activeDims, car, seatsDown, allowFlat).packedDimensions || activeDims;
+              var dims = checkBoxInCar(activeDims, car, seatsDown, allowFlat, isFlatPack(selected)).packedDimensions || activeDims;
               window.WillItFitSim.setItem({ w: dims.w, d: dims.d, h: dims.h, name: selected.label, id: selected.preset || selected.id, uprightOnly: mode === 'upright' });
               window.WillItFitSim.setSeatsDown(seatsDown);
               window.WillItFitSim.setCar(btn.dataset.loadCar);
@@ -432,6 +438,7 @@
     fmtItemDims: fmtItemDims,
     fmtMargin: fmtMargin,
     checkBoxInCar: checkBoxInCar,
+    isFlatPack: isFlatPack,
     pillHtml: pillHtml
   };
 
