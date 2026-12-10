@@ -17,6 +17,15 @@
   box-shadow: none;
 }
 
+/* boot3d.js builds the simulator after the first paint. Until then the empty mount holds one
+ * screen, so the sections below it are already off screen when it fills and nothing visible
+ * jumps (CLS 0.52-0.62 on the guides before). 940px stays under the shortest filled simulator
+ * (955px from 1060px wide; 1401px or more under 640px), so nothing moves back up either.
+ * Without scripting the mount stays empty and takes no room. */
+@media (scripting: enabled) {
+  #boot3d-mount:empty { min-height: min(100vh, 940px); }
+}
+
 .sim-topbar {
   display: flex;
   align-items: center;
