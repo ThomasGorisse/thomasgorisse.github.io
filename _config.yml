@@ -2,3 +2,8 @@
 # .well-known/assetlinks.json lets Will It Fit open its shared links (/willitfit/check/).
 include:
   - .well-known
+exclude:
+  - DESIGN.md
+  - tools
+  - _og
+  - _hub-src

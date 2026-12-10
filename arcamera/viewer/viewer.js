@@ -57,9 +57,9 @@
         return;
       }
     }
-    var fitScale = entry.scale;
-    var base = Math.max(1.4, 2.2 * fitScale);
-    viewer.setCameraOrbit({ target: [0, 0.15, 0], radius: base, height: 0.55, fov: 45, angle: 0.6 });
+    if (typeof viewer.frameModel === 'function') {
+      viewer.frameModel({ fill: 0.78 }).setCameraOrbit({ angle: 0.6 });
+    }
   }
 
   async function renderModel() {
