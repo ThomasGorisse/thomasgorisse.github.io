@@ -38,7 +38,8 @@ function canonicalPath(c) {
   const ref = manualYears.get(key);
   const range = years(c).match(/\d{4}/g)?.map(Number) || [];
   const first = range[0], last = range[1] ?? (/[-–—]\s*$/.test(years(c)) ? Infinity : first);
-  return ref >= first && ref <= last ? handmade.get(key) || path(c) : path(c);
+  // A generation that ends the year the hand-made page's car starts keeps its own page (Golf Mk7 vs Mk8).
+  return ref >= first && (ref < last || first === last) ? handmade.get(key) || path(c) : path(c);
 }
 const guides = ['tv', 'ikea', 'fridge', 'stroller'];
 function source(c, index) {

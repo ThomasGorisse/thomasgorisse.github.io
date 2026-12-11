@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-a-class-2018",
+  "make": "Mercedes-Benz",
+  "model": "A-Class",
+  "generation": "4th generation W177 (2018–)",
+  "years": "2018–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz A-Class",
+    "en-GB": "Mercedes-Benz A-Class",
+    "fr-FR": "Mercedes-Benz Classe A"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 935 mm"
+    },
+    "openingHeight": {
+      "value": 73.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 734 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 818 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1510 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes Benz A 180 d 5dr hatch 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022115419/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/180-d-5dr-hatch-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

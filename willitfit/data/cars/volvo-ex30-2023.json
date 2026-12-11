@@ -1,0 +1,69 @@
+{
+  "id": "volvo-ex30-2023",
+  "make": "Volvo",
+  "model": "EX30",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Volvo EX30",
+    "en-GB": "Volvo EX30",
+    "fr-FR": "Volvo EX30"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1006 mm"
+    },
+    "openingHeight": {
+      "value": 76.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 762 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 705 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1450 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo EX30 Single Motor Extended Range 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208121603/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ex30-single-motor-extended-range-5dr-saloon-2024?manufacturer=Volvo",
+      "read": "2026-12-11"
+    }
+  ]
+}

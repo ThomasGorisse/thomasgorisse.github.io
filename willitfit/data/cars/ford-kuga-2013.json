@@ -1,0 +1,69 @@
+{
+  "id": "ford-kuga-2013",
+  "make": "Ford",
+  "model": "Kuga",
+  "generation": "2nd generation (2013–2019)",
+  "years": "2013–2019",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Ford Kuga",
+    "en-GB": "Ford Kuga",
+    "fr-FR": "Ford Kuga"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1077 mm"
+    },
+    "openingHeight": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 830 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 847 mm"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1030 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1703 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Kuga 2.0 Vignal 5dr saloon 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210614211615/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kuga-20-vignal-5dr-saloon-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

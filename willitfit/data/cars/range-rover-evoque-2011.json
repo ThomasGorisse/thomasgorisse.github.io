@@ -1,0 +1,69 @@
+{
+  "id": "range-rover-evoque-2011",
+  "make": "Land Rover",
+  "model": "Range Rover Evoque",
+  "generation": "1st generation L538 (2011–2018)",
+  "years": "2011–2018",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Range Rover Evoque",
+    "en-GB": "Range Rover Evoque",
+    "fr-FR": "Range Rover Evoque"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 974 mm"
+    },
+    "openingHeight": {
+      "value": 69.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 698 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 787 mm"
+    },
+    "floorWidth": {
+      "value": 99.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 991 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 154.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1549 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Land Rover Range Rover Evoque TD4 HSE Automatik 5dr saloon 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210228071417/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/range-rover-evoque-td4-hse-automatik-5dr-saloon",
+      "read": "2026-12-11"
+    }
+  ]
+}

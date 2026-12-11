@@ -1,0 +1,69 @@
+{
+  "id": "ds-7-2018",
+  "make": "DS Automobiles",
+  "model": "DS 7",
+  "generation": "1st generation Crossback (2018–)",
+  "years": "2018–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "DS 7",
+    "en-GB": "DS 7",
+    "fr-FR": "DS 7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1084 mm"
+    },
+    "openingHeight": {
+      "value": 78.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 781 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 975 mm"
+    },
+    "floorWidth": {
+      "value": 95.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 951 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1775 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – DS Automobiles DS 7 Crossback 5dr saloon 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201130042458/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ds-7-crossback-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

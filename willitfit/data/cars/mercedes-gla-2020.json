@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-gla-2020",
+  "make": "Mercedes-Benz",
+  "model": "GLA",
+  "generation": "2nd generation H247 (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLA",
+    "en-GB": "Mercedes-Benz GLA",
+    "fr-FR": "Mercedes-Benz GLA"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1056 mm"
+    },
+    "openingHeight": {
+      "value": 81.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 811 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 800 mm"
+    },
+    "floorWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1052 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1570 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes Benz GLA 200 d 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208131724/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gla-200-d-5dr-saloon-2020?manufacturer=Mercedes-Benz",
+      "read": "2026-12-11"
+    }
+  ]
+}

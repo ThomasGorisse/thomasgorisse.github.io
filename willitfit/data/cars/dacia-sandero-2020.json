@@ -1,0 +1,69 @@
+{
+  "id": "dacia-sandero-2020",
+  "make": "Dacia",
+  "model": "Sandero",
+  "generation": "3rd generation (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Dacia Sandero",
+    "en-GB": "Dacia Sandero",
+    "fr-FR": "Dacia Sandero"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 952 mm"
+    },
+    "openingHeight": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 860 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 800 mm"
+    },
+    "floorWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1025 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1380 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Dacia Sandero Stepway TCe 90 Essential 5dr hatch 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208111735/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sandero-stepway-tce-90-essential-5dr-hatch-2021?manufacturer=Dacia",
+      "read": "2026-12-11"
+    }
+  ]
+}

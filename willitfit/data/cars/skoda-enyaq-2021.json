@@ -1,0 +1,70 @@
+{
+  "id": "skoda-enyaq-2021",
+  "make": "Škoda",
+  "model": "Enyaq",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Enyaq",
+    "en-GB": "Skoda Enyaq",
+    "fr-FR": "Škoda Enyaq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1026 mm"
+    },
+    "openingHeight": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 818 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 990 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1720 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Enyaq 85x L&K 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250208151354/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/enyaq-85x-lk-5dr-saloon-2024?manufacturer=Skoda",
+      "read": "2026-12-11"
+    }
+  ]
+}

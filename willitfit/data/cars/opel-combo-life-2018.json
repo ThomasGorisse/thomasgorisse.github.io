@@ -1,0 +1,70 @@
+{
+  "id": "opel-combo-life-2018",
+  "make": "Opel",
+  "model": "Combo Life",
+  "generation": "5th generation E (2018–)",
+  "years": "2018–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Combo Life",
+    "en-GB": "Vauxhall Combo Life",
+    "fr-FR": "Opel Combo Life"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1198 mm"
+    },
+    "openingHeight": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1000 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 990 mm"
+    },
+    "floorWidth": {
+      "value": 119.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1198 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1755 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Combo-e Life Ultimate 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208120657/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/combo-e-life-ultimate-5dr-saloon-2022?manufacturer=Vauxhall",
+      "read": "2026-12-11"
+    }
+  ]
+}

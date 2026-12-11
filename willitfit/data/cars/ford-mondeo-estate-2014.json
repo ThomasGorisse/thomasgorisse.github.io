@@ -1,0 +1,69 @@
+{
+  "id": "ford-mondeo-estate-2014",
+  "make": "Ford",
+  "model": "Mondeo Estate",
+  "generation": "4th/5th generation Mk5 Estate (2014–2022)",
+  "years": "2014–2022",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Ford Mondeo Estate",
+    "en-GB": "Ford Mondeo Estate",
+    "fr-FR": "Ford Mondeo SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1104 mm"
+    },
+    "openingHeight": {
+      "value": 71.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 711 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1112 mm"
+    },
+    "floorWidth": {
+      "value": 104.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1044 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1931 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Mondeo Turnier 2.0 TDCi Titanium 5dr estate 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022090303/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mondeo-turnier-20-tdci-titanium-5dr-estate-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

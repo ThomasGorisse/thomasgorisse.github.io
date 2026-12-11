@@ -1,0 +1,69 @@
+{
+  "id": "hyundai-kona-2017",
+  "make": "Hyundai",
+  "model": "Kona",
+  "generation": "1st generation OS (2017–2023)",
+  "years": "2017–2023",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai Kona",
+    "en-GB": "Hyundai Kona",
+    "fr-FR": "Hyundai Kona"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 939 mm"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 700 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 725 mm"
+    },
+    "floorWidth": {
+      "value": 101.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1013 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 141.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1415 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai Kona 1.6 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705114357/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kona-16-5dr-saloon-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

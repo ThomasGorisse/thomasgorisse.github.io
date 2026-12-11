@@ -1,0 +1,69 @@
+{
+  "id": "hyundai-i20-2020",
+  "make": "Hyundai",
+  "model": "i20",
+  "generation": "3rd generation BC3 (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai i20",
+    "en-GB": "Hyundai i20",
+    "fr-FR": "Hyundai i20"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 950 mm"
+    },
+    "openingHeight": {
+      "value": 76.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 762 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 605 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1385 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai i20 1.0 T-GDI Trend 5dr hatch 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713173440/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/i20-10-t-gdi-trend-5dr-hatch-2024?manufacturer=Hyundai",
+      "read": "2026-12-11"
+    }
+  ]
+}

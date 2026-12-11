@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-golf-estate-2020",
+  "make": "Volkswagen",
+  "model": "Golf Estate",
+  "generation": "8th generation Estate (2020–)",
+  "years": "2020–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf Estate",
+    "en-GB": "Volkswagen Golf Estate",
+    "fr-FR": "Volkswagen Golf SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 998 mm"
+    },
+    "openingHeight": {
+      "value": 77.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 776 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1085 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 186.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1865 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Golf Variant 2.0 R-Line 5dr estate 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208115444/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/golf-variant-20-r-line-5dr-estate-2021?manufacturer=Volkswagen",
+      "read": "2026-12-11"
+    }
+  ]
+}

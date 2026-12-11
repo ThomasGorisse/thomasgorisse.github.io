@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-polo-2017",
+  "make": "Volkswagen",
+  "model": "Polo",
+  "generation": "6th generation Mk6 (2017–)",
+  "years": "2017–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Polo",
+    "en-GB": "Volkswagen Polo",
+    "fr-FR": "Volkswagen Polo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 924 mm"
+    },
+    "openingHeight": {
+      "value": 68.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 686 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 660 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1380 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Polo 1.0 TSI OPF Style DSG 5dr hatch 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240914175613/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/polo-10-tsi-opf-style-dsg-5dr-hatch-2021?manufacturer=Volkswagen",
+      "read": "2026-12-11"
+    }
+  ]
+}

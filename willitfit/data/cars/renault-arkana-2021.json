@@ -1,0 +1,69 @@
+{
+  "id": "renault-arkana-2021",
+  "make": "Renault",
+  "model": "Arkana",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Arkana",
+    "en-GB": "Renault Arkana",
+    "fr-FR": "Renault Arkana"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 892 mm"
+    },
+    "openingHeight": {
+      "value": 62.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 620 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 985 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1760 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Arkana E-TECH Hybrid 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240914162522/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/arkana-e-tech-hybrid-5dr-saloon-2022?manufacturer=Renault",
+      "read": "2026-12-11"
+    }
+  ]
+}
