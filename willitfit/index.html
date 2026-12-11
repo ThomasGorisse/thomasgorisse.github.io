@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will It Fit? — 3D Car Boot, Door, Hallway Corner &amp; Elevator Fit Simulator</title>
-  <meta name="description" content="Free interactive 3D car boot and doorway fit simulator. Check instantly if a 65-inch TV box, IKEA BILLY, sofa, fridge, or washing machine fits in a car boot, through a door, around a 90° hallway turn, or into an elevator. Calculates in your browser; open the app on a compatible Android phone, iPhone or iPad to measure with your camera.">
+  <meta name="apple-itunes-app" content="app-id=6843017159">
+  <title>Will It Fit? — 3D Car Trunk, Door, Hallway Corner &amp; Elevator Fit Simulator</title>
+  <meta name="description" content="Free interactive 3D car trunk (car boot) and doorway fit simulator. Check instantly if a 65-inch TV box, IKEA BILLY, sofa, fridge, or washing machine fits in a car trunk, through a door, around a 90° hallway turn, or into an elevator. Calculates in your browser; open the app on a compatible Android phone, iPhone or iPad to measure with your camera.">
   <link rel="canonical" href="https://thomasgorisse.github.io/willitfit/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Will It Fit? — Live 3D Car Boot &amp; Doorway Fit Simulator">
-  <meta property="og:description" content="Drag in 3D to check whether your TV box, IKEA furniture, sofa, or appliance fits in your car boot (seats up or down), doorway, 90° hallway turn, or lift — with an AR tape measure on compatible Android phones, iPhones and iPads.">
+  <meta property="og:title" content="Will It Fit? — Live 3D Car Trunk &amp; Doorway Fit Simulator">
+  <meta property="og:description" content="Drag in 3D to check whether your TV box, IKEA furniture, sofa, or appliance fits in your car trunk (seats up or down), doorway, 90° hallway turn, or elevator — with an AR tape measure on compatible Android phones, iPhones and iPads.">
   <meta property="og:url" content="https://thomasgorisse.github.io/willitfit/">
   <meta property="og:image" content="https://thomasgorisse.github.io/willitfit/og-willitfit.png">
   <meta property="og:image:alt" content="Will It Fit showing a wardrobe and a doorway">
@@ -21,11 +22,11 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Will It Fit — 3D Car Boot & Furniture Clearance Simulator",
+    "name": "Will It Fit — 3D Car Trunk & Furniture Clearance Simulator",
     "url": "https://thomasgorisse.github.io/willitfit/",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Web",
-    "description": "Interactive 3D simulator and calculator to check whether a sofa, TV box, IKEA flat-pack, bed, wardrobe, or appliance fits inside a car boot, through a doorway, around a 90-degree hallway corner, or into an elevator cabin.",
+    "description": "Interactive 3D simulator and calculator to check whether a sofa, TV box, IKEA flat-pack, bed, wardrobe, or appliance fits inside a car trunk, through a doorway, around a 90-degree hallway corner, or into an elevator cabin.",
     "isAccessibleForFree": true
   }
   </script>
@@ -34,13 +35,13 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Will It Fit",
-    "alternateName": ["Will It Fit: Furniture & Ruler", "Will It Fit: Door & Car Boot"],
+    "alternateName": ["Will It Fit: Furniture & Trunk", "Will It Fit: Door & Car Boot", "Will It Fit: Furniture & Ruler"],
     "url": "https://thomasgorisse.github.io/willitfit/",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Android, iOS",
     "identifier": "com.gorisse.thomas.willitfit",
-    "description": "Checks whether a sofa, bed, wardrobe, appliance or TV box physically fits through a doorway, along a hallway turn, into a lift or a car boot, in 3D and at real size in AR.",
-    "disambiguatingDescription": "A physical clearance checker for moving furniture: doorway, hallway, lift and car boot. On Android, the Stairs check covers straight flights and quarter landings. No ads, no account, works offline and without ARCore.",
+    "description": "Checks whether a sofa, bed, wardrobe, appliance or TV box physically fits through a doorway, along a hallway turn, into an elevator or a car trunk, in 3D and at real size in AR.",
+    "disambiguatingDescription": "A physical clearance checker for moving furniture: doorway, hallway, elevator and car trunk. On Android, the Stairs check covers straight flights and quarter landings. No ads, no account, works offline and without ARCore.",
     "author": {
       "@type": "Person",
       "name": "Thomas Gorisse",
@@ -341,7 +342,7 @@
 
     <div class="hero-head">
       <div>
-        <h1>Will it fit in your car boot or doorway?</h1>
+        <h1>Will it fit in your car trunk or doorway?</h1>
         <p class="sub">Drag to orbit in 3D, fold rear seats, open the tailgate, and test vehicle presets or any doorway against your TV box, IKEA flat-pack, sofa, or washing machine — before you leave the store.</p>
         <div class="hero-ctas">
           <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero">Get Will It Fit on Google Play</a>
@@ -351,12 +352,12 @@
     </div>
 
     <!-- =================================================================== -->
-    <!-- INTERACTIVE 3D CAR BOOT & DOORWAY SIMULATOR                         -->
+    <!-- INTERACTIVE 3D CAR TRUNK & DOORWAY SIMULATOR                        -->
     <!-- =================================================================== -->
-    <section class="sim-shell" aria-label="Interactive 3D Car Boot and Doorway Simulator">
+    <section class="sim-shell" aria-label="Interactive 3D Car Trunk and Doorway Simulator">
       <div class="sim-topbar">
         <div class="sim-mode-tabs" role="tablist" aria-label="3D Simulator Mode">
-          <button type="button" class="sim-mode-tab" role="tab" data-sim-mode="boot" aria-selected="true">Car Boot 3D</button>
+          <button type="button" class="sim-mode-tab" role="tab" data-sim-mode="boot" aria-selected="true">Car Trunk 3D</button>
           <button type="button" class="sim-mode-tab" role="tab" data-sim-mode="door" aria-selected="false">Doorway 3D</button>
         </div>
         <div class="unit-toggle" role="group" aria-label="Simulator units">
@@ -369,7 +370,7 @@
         <!-- Left: 3D Canvas Viewport + Live Verdict + Share PNG & Play CTA -->
         <div class="sim-viewport-col">
           <div class="sim-stage">
-            <canvas id="boot3d-canvas" aria-label="Interactive 3D car boot and doorway fit simulator"></canvas>
+            <canvas id="boot3d-canvas" aria-label="Interactive 3D car trunk and doorway fit simulator"></canvas>
 
             <div class="sim-hud-top">
               <div class="sim-hud-pill" id="sim-hud-space">Tesla Model Y · 193.5cm L × 95cm W × 64.5cm H</div>
@@ -470,7 +471,7 @@
       <div>
         <span class="ar-showcase-kicker">Android &amp; iOS · Offline AR Room Placement</span>
         <h2>See your furniture at true 1:1 scale in your room</h2>
-        <p>Measure any real doorway, hallway, lift, or car boot with your phone camera offline, place your furniture at real scale in your room, and check clearance before you carry it.</p>
+        <p>Measure any real doorway, hallway, elevator, or car trunk with your phone camera offline, place your furniture at real scale in your room, and check clearance before you carry it.</p>
         <div class="ctas">
           <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_hero%26utm_medium%3Dvideo_demo%26utm_campaign%3Dreal_3d">Get Will It Fit on Google Play</a>
           <a class="btn btn--secondary" href="https://apps.apple.com/app/id6843017159">App Store (iOS)</a>
@@ -485,7 +486,7 @@
     <details class="panel seller-disclosure" id="calculator-disclosure">
       <summary id="calculator-summary">Check a 90° hallway turn, elevator, or custom dimensions</summary>
       <div class="seller-body" id="calculator">
-        <p class="hint" style="margin-top:0;margin-bottom:var(--space-16);">Enter custom object and opening dimensions for exact 90° hallway turn, elevator diagonal, doorway or car boot clearance.</p>
+        <p class="hint" style="margin-top:0;margin-bottom:var(--space-16);">Enter custom object and opening dimensions for exact 90° hallway turn, elevator diagonal, doorway or car trunk clearance.</p>
         <div class="grid">
       <section class="panel" aria-label="Dimensions">
         <p class="section-label">1. Pick a preset or enter object size</p>
@@ -502,7 +503,7 @@
           <button class="tab" role="tab" data-space="door" aria-selected="true">Door</button>
           <button class="tab" role="tab" data-space="hall" aria-selected="false">Hall turn</button>
           <button class="tab" role="tab" data-space="lift" aria-selected="false">Elevator</button>
-          <button class="tab" role="tab" data-space="boot" aria-selected="false">Car boot</button>
+          <button class="tab" role="tab" data-space="boot" aria-selected="false">Car trunk</button>
         </div>
         <div id="space-fields"></div>
       </section>
@@ -569,7 +570,7 @@
       </details>
       <details>
         <summary>What kind of clearance does Will It Fit check, and does it work offline without ARCore?</summary>
-        <p>Will It Fit is a <strong>physical furniture and box clearance checker</strong> for moving bulky items—testing front doors, 90° hallway corners, elevators, and car boots. On Android, the Stairs check covers straight flights and quarter landings. The mobile app works offline. This calculator runs in your browser once the page has loaded; phones without ARCore still run every 3D orientation and clearance calculation via manual dimensions.</p>
+        <p>Will It Fit is a <strong>physical furniture and box clearance checker</strong> for moving bulky items—testing front doors, 90° hallway corners, elevators, and car trunks. On Android, the Stairs check covers straight flights and quarter landings. The mobile app works offline. This calculator runs in your browser once the page has loaded; phones without ARCore still run every 3D orientation and clearance calculation via manual dimensions.</p>
       </details>
     </section>
 
@@ -578,7 +579,7 @@
       <p>Expand a category for pre-configured 3D checks and dimension tables.</p>
       <div class="guides-groups">
         <details class="guides-group">
-          <summary>Car boot by item (13 guides)</summary>
+          <summary>Car trunk by item (13 guides)</summary>
           <ul>
             <li><a href="/willitfit/tv-in-car/">55″, 65″, 75″ &amp; 85″ TV box in car</a></li>
             <li><a href="/willitfit/ikea-in-car/">IKEA BILLY, PAX &amp; KALLAX in car</a></li>
@@ -613,7 +614,7 @@
           </ul>
         </details>
         <details class="guides-group">
-          <summary>Car boot by vehicle (9 guides)</summary>
+          <summary>Car trunk by vehicle (9 guides)</summary>
           <ul>
             <li><a href="/willitfit/will-it-fit-in-tesla-model-y/">Tesla Model Y boot fit guide</a></li>
             <li><a href="/willitfit/will-it-fit-in-tesla-model-3/">Tesla Model 3 trunk fit guide</a></li>
