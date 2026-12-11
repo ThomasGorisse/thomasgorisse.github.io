@@ -43,10 +43,8 @@
       "note": "km77 measured minimum boot width between wheel arches"
     },
     "height": {
-      "value": 27.0,
-      "estimated": false,
-      "src": 0,
-      "note": "km77 measured minimum boot height to tonneau cover (PHEV raised floor; ICE estate up to 640 L)"
+      "value": null,
+      "note": "Dropped on review: the only source gives 27.0 cm to the tonneau cover on a plug-in hybrid with a raised floor, not representative of the estate."
     },
     "floorLengthSeatsDown": {
       "value": null
