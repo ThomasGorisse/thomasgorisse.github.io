@@ -1,0 +1,70 @@
+{
+  "id": "opel-insignia-2017",
+  "make": "Opel",
+  "model": "Insignia",
+  "generation": "2nd generation Grand Sport (2017–2022)",
+  "years": "2017–2022",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Insignia",
+    "en-GB": "Vauxhall Insignia Grand Sport",
+    "fr-FR": "Opel Insignia Grand Sport"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 970 mm"
+    },
+    "openingHeight": {
+      "value": 72.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 723 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1091 mm"
+    },
+    "floorWidth": {
+      "value": 99.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 996 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 188.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1880 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Insignia Grand 5dr hatch 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210728193041/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/insignia-grand-5dr-hatch-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

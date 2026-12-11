@@ -1,0 +1,70 @@
+{
+  "id": "opel-grandland-2017",
+  "make": "Opel",
+  "model": "Grandland",
+  "generation": "1st generation (2017–2024)",
+  "years": "2017–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Grandland",
+    "en-GB": "Vauxhall Grandland",
+    "fr-FR": "Opel Grandland"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1084 mm"
+    },
+    "openingHeight": {
+      "value": 81.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 811 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 885 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 168.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1685 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Grandland 1.2 DI Turbo Business Edition 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705114031/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/grandland-12-di-turbo-business-edition-5dr-saloon",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "fiat-500x-2015",
+  "make": "Fiat",
+  "model": "500X",
+  "generation": "1st generation 334 (2015–2024)",
+  "years": "2015–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Fiat 500X",
+    "en-GB": "Fiat 500X",
+    "fr-FR": "Fiat 500X"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 928 mm"
+    },
+    "openingHeight": {
+      "value": 73.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 733 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 751 mm"
+    },
+    "floorWidth": {
+      "value": 96.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 962 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1451 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat 500X 1.4 MultiAir Start&Stopp Lounge 4x2 5dr saloon 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201031191057/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/500x-14-multiair-startstopp-lounge-4x2-5dr-saloon",
+      "read": "2026-12-11"
+    }
+  ]
+}

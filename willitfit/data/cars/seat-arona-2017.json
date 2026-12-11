@@ -1,0 +1,70 @@
+{
+  "id": "seat-arona-2017",
+  "make": "SEAT",
+  "model": "Arona",
+  "generation": "1st generation (2017–)",
+  "years": "2017–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Arona",
+    "en-GB": "SEAT Arona",
+    "fr-FR": "SEAT Arona"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1028 mm"
+    },
+    "openingHeight": {
+      "value": 83.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 832 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 730 mm"
+    },
+    "floorWidth": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 985 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 149.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1490 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Arona 1.0 TSI Xperience 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208113525/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/arona-10-tsi-xperience-5dr-saloon-2022?manufacturer=SEAT",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-golf-2012",
+  "make": "Volkswagen",
+  "model": "Golf",
+  "generation": "7th generation Mk7 (2012–2020)",
+  "years": "2012–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf",
+    "en-GB": "Volkswagen Golf",
+    "fr-FR": "Volkswagen Golf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1019 mm"
+    },
+    "openingHeight": {
+      "value": 69.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 699 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 74.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 745 mm"
+    },
+    "floorWidth": {
+      "value": 101.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1013 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1510 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Golf 1.5 5dr hatch 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220119202713/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/golf-15-5dr-hatch-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

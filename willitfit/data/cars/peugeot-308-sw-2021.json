@@ -1,0 +1,64 @@
+{
+  "id": "peugeot-308-sw-2021",
+  "make": "Peugeot",
+  "model": "308 SW",
+  "generation": "3rd generation SW (2021–)",
+  "years": "2021–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 308 SW",
+    "en-GB": "Peugeot 308 SW",
+    "fr-FR": "Peugeot 308 SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Peugeot width between wheel housings (1029 mm); tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Peugeot spec sheet boot length with rear seat back up, converted from 1026 mm"
+    },
+    "floorWidth": {
+      "value": 102.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Peugeot spec sheet width between wheel housings, converted from 1029 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 608,
+    "cuFtSeatsUp": 21.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Peugeot – All-New 308 & 308 SW Specification Sheet (PDF)",
+      "kind": "brochure",
+      "url": "https://www.jpmg.ie/site/uploads/New%20Cars/Peugeot/308/2022/308-spec-sheet.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

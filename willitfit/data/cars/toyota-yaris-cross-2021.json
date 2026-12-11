@@ -1,0 +1,70 @@
+{
+  "id": "toyota-yaris-cross-2021",
+  "make": "Toyota",
+  "model": "Yaris Cross",
+  "generation": "1st generation XP210 (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Toyota Yaris Cross",
+    "en-GB": "Toyota Yaris Cross",
+    "fr-FR": "Toyota Yaris Cross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 140.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Toyota UK loadspace max width (1402 mm); narrowest width between wheel arches and tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": 85.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Toyota UK loadspace height (852 mm); tailgate aperture height not separately published"
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace length rear seats up, converted from 816 mm"
+    },
+    "floorWidth": {
+      "value": 140.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace maximum width (wider than narrowest wheel-arch gap), converted from 1402 mm"
+    },
+    "height": {
+      "value": 85.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace height, converted from 852 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 397,
+    "cuFtSeatsUp": 14.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota UK Media – Yaris Cross Technical Specifications (PDF)",
+      "kind": "manufacturer",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/221110M-Yaris-Cross-Tech-Spec.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

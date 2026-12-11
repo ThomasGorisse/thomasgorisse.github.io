@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-id-4-2020",
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID.4",
+    "en-GB": "Volkswagen ID.4",
+    "fr-FR": "Volkswagen ID.4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1070 mm"
+    },
+    "openingHeight": {
+      "value": 79.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 795 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 935 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1690 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen ID.4 Pro Performance (77 kWh) Max 5dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705114912/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/id4-pro-performance-77-kwh-max-5dr-saloon-2021-2",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "volvo-xc90-2015",
+  "make": "Volvo",
+  "model": "XC90",
+  "generation": "2nd generation (2015–)",
+  "years": "2015–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Volvo XC90",
+    "en-GB": "Volvo XC90",
+    "fr-FR": "Volvo XC90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1156 mm"
+    },
+    "openingHeight": {
+      "value": 80.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 802 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright (124.0 cm behind 2nd row with 3rd row folded), converted from 555 mm"
+    },
+    "floorWidth": {
+      "value": 113.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1135 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 204.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 2nd and 3rd rows folded down, converted from 2045 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo XC90 5dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210301071930/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/xc90-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

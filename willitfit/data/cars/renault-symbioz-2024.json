@@ -1,0 +1,69 @@
+{
+  "id": "renault-symbioz-2024",
+  "make": "Renault",
+  "model": "Symbioz",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Symbioz",
+    "en-GB": "Renault Symbioz",
+    "fr-FR": "Renault Symbioz"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1032 mm"
+    },
+    "openingHeight": {
+      "value": 79.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 791 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 825 mm"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1020 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 161.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1610 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Symbioz E-Tech Full Hybrid 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713170457/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/symbioz-e-tech-full-hybrid-5dr-saloon-2024",
+      "read": "2026-12-11"
+    }
+  ]
+}

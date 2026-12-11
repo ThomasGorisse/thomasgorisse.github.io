@@ -1,0 +1,69 @@
+{
+  "id": "nissan-x-trail-2022",
+  "make": "Nissan",
+  "model": "X-Trail",
+  "generation": "4th generation T33 (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Nissan X-Trail",
+    "en-GB": "Nissan X-Trail",
+    "fr-FR": "Nissan X-Trail"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1114 mm"
+    },
+    "openingHeight": {
+      "value": 79.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 798 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 985 mm"
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1090 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1780 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan X-Trail 1.5 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250321031102/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x-trail-15-5dr-saloon-2023?manufacturer=Nissan",
+      "read": "2026-12-11"
+    }
+  ]
+}

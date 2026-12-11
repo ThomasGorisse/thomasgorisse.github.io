@@ -1,0 +1,69 @@
+{
+  "id": "polestar-2-2020",
+  "make": "Polestar",
+  "model": "2",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Polestar 2",
+    "en-GB": "Polestar 2",
+    "fr-FR": "Polestar 2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 952 mm"
+    },
+    "openingHeight": {
+      "value": 64.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 646 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1010 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1770 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Polestar 2 Long Range Dual Motor (78 kWh) 5dr hatch 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705113620/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/2-long-range-dual-motor-78-kwh-5dr-hatch-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

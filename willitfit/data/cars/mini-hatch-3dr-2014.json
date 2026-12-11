@@ -1,0 +1,69 @@
+{
+  "id": "mini-hatch-3dr-2014",
+  "make": "MINI",
+  "model": "Hatch 3-Door",
+  "generation": "3rd generation F56 (2014–2024)",
+  "years": "2014–2024",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "MINI Cooper 2-Door",
+    "en-GB": "MINI 3-Door Hatch",
+    "fr-FR": "MINI 3 portes"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 860 mm"
+    },
+    "openingHeight": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 640 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 58.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 585 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1003 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1245 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – MINI 3-Turer Cooper XL 3dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210918133216/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/3-turer-cooper-xl-3dr-hatch-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

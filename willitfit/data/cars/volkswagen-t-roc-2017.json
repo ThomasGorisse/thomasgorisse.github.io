@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-t-roc-2017",
+  "make": "Volkswagen",
+  "model": "T-Roc",
+  "generation": "1st generation (2017–2025)",
+  "years": "2017–2025",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen T-Roc",
+    "en-GB": "Volkswagen T-Roc",
+    "fr-FR": "Volkswagen T-Roc"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1127 mm"
+    },
+    "openingHeight": {
+      "value": 86.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 862 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 780 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 147.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1475 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen T-Roc 1.5 TSI R-Line 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250603171828/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/t-roc-15-tsi-r-line-5dr-saloon-2023",
+      "read": "2026-12-11"
+    }
+  ]
+}

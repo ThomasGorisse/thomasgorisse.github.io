@@ -1,0 +1,70 @@
+{
+  "id": "opel-astra-2021",
+  "make": "Opel",
+  "model": "Astra",
+  "generation": "6th generation Astra L (2021–)",
+  "years": "2021–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Astra",
+    "en-GB": "Vauxhall Astra",
+    "fr-FR": "Opel Astra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 952 mm"
+    },
+    "openingHeight": {
+      "value": 71.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 710 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 730 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 153.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1535 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Astra 1.2 5dr hatch 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240914175010/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/astra-12-5dr-hatch-2022?manufacturer=Vauxhall",
+      "read": "2026-12-11"
+    }
+  ]
+}

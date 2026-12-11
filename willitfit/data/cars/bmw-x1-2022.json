@@ -1,0 +1,70 @@
+{
+  "id": "bmw-x1-2022",
+  "make": "BMW",
+  "model": "X1",
+  "generation": "3rd generation U11 (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "BMW X1",
+    "en-GB": "BMW X1",
+    "fr-FR": "BMW X1"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1085 mm"
+    },
+    "openingHeight": {
+      "value": 72.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 721 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 900 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 161.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1615 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW iX1 xDrive30 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208112658/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ix1-xdrive30-5dr-saloon-2023?manufacturer=BMW",
+      "read": "2026-12-11"
+    }
+  ]
+}

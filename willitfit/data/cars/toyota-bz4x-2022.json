@@ -1,0 +1,69 @@
+{
+  "id": "toyota-bz4x-2022",
+  "make": "Toyota",
+  "model": "bZ4X",
+  "generation": "1st generation (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Toyota bZ4X",
+    "en-GB": "Toyota bZ4X",
+    "fr-FR": "Toyota bZ4X"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 943 mm"
+    },
+    "openingHeight": {
+      "value": 83.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 832 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 985 mm"
+    },
+    "floorWidth": {
+      "value": 97.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 977 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1820 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota bZ4X Comfort-Paket 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240625023135/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bz4x-comfort-paket-5dr-saloon-2023?manufacturer=Toyota",
+      "read": "2026-12-11"
+    }
+  ]
+}

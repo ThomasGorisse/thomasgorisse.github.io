@@ -1,0 +1,69 @@
+{
+  "id": "renault-captur-2019",
+  "make": "Renault",
+  "model": "Captur",
+  "generation": "2nd generation (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Captur",
+    "en-GB": "Renault Captur",
+    "fr-FR": "Renault Captur"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 935 mm"
+    },
+    "openingHeight": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 818 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 665 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1440 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Captur Mild Hybrid 160 Esprit Alpine 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713171753/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/captur-mild-hybrid-160-esprit-alpine-5dr-saloon",
+      "read": "2026-12-11"
+    }
+  ]
+}

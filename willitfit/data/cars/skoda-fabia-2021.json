@@ -1,0 +1,70 @@
+{
+  "id": "skoda-fabia-2021",
+  "make": "Škoda",
+  "model": "Fabia",
+  "generation": "4th generation Mk4 (2021–)",
+  "years": "2021–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia",
+    "en-GB": "Skoda Fabia",
+    "fr-FR": "Škoda Fabia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1001 mm"
+    },
+    "openingHeight": {
+      "value": 82.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 823 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 74.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 740 mm"
+    },
+    "floorWidth": {
+      "value": 92.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 927 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 141.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1410 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Fabia 1.0 TSI Style 5dr hatch 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713173846/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fabia-10-tsi-style-5dr-hatch-2023?manufacturer=Skoda",
+      "read": "2026-12-11"
+    }
+  ]
+}

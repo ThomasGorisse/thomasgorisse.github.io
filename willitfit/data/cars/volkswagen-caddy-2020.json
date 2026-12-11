@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-caddy-2020",
+  "make": "Volkswagen",
+  "model": "Caddy",
+  "generation": "5th generation SB (2020–)",
+  "years": "2020–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy",
+    "en-GB": "Volkswagen Caddy Life",
+    "fr-FR": "Volkswagen Caddy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 118.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1185 mm"
+    },
+    "openingHeight": {
+      "value": 112.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1127 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1070 mm"
+    },
+    "floorWidth": {
+      "value": 118.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1185 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1720 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – VW Nutzfahrzeuge Caddy 1.5 TSI OPF Life 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705105309/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/caddy-15-tsi-opf-life-5dr-saloon-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

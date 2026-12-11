@@ -1,0 +1,69 @@
+{
+  "id": "peugeot-208-2019",
+  "make": "Peugeot",
+  "model": "208",
+  "generation": "2nd generation (2019–)",
+  "years": "2019–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 208",
+    "en-GB": "Peugeot 208",
+    "fr-FR": "Peugeot 208"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1023 mm"
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 813 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 735 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 152.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1525 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 208 5dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250321044755/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/208-5dr-hatch-2020?manufacturer=PEUGEOT",
+      "read": "2026-12-11"
+    }
+  ]
+}

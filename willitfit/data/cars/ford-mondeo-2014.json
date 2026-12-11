@@ -1,0 +1,69 @@
+{
+  "id": "ford-mondeo-2014",
+  "make": "Ford",
+  "model": "Mondeo",
+  "generation": "4th/5th generation Mk5 Hatchback (2014–2022)",
+  "years": "2014–2022",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Ford Mondeo",
+    "en-GB": "Ford Mondeo",
+    "fr-FR": "Ford Mondeo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 83.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 837 mm"
+    },
+    "openingHeight": {
+      "value": 76.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 764 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1175 mm"
+    },
+    "floorWidth": {
+      "value": 87.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 879 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1930 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Mondeo 1.5 TDCi Titanium 5dr hatch 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220812063047/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mondeo-15-tdci-titanium-5dr-hatch-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

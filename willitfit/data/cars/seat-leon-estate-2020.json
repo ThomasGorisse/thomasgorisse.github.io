@@ -1,0 +1,70 @@
+{
+  "id": "seat-leon-estate-2020",
+  "make": "SEAT",
+  "model": "Leon Estate",
+  "generation": "4th generation Estate (2020–)",
+  "years": "2020–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Leon Estate",
+    "en-GB": "SEAT Leon Estate",
+    "fr-FR": "SEAT León Sportstourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1021 mm"
+    },
+    "openingHeight": {
+      "value": 78.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 782 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1035 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 184.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1840 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Leon Sportstourer 1.5 estate 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210416202936/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/leon-sportstourer-15-estate-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}
