@@ -1,0 +1,68 @@
+{
+  "id": "fiat-500e-2020",
+  "make": "Fiat",
+  "model": "500e",
+  "generation": "Electric 332 (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Fiat 500e",
+    "en-GB": "Fiat 500e",
+    "fr-FR": "Fiat 500e"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 185,
+    "cuFtSeatsUp": 6.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Fiat 500 3 puertas (2021) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251122210953/https://www.km77.com/coches/fiat/500/2021/3-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

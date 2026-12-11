@@ -1,0 +1,67 @@
+{
+  "id": "renault-megane-e-tech-2022",
+  "make": "Renault",
+  "model": "Mégane E-Tech",
+  "generation": "1st generation Electric (2022–)",
+  "years": "2022–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Megane E-Tech",
+    "en-GB": "Renault Megane E-Tech",
+    "fr-FR": "Renault Mégane E-Tech"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 389,
+    "cuFtSeatsUp": 13.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Mégane Berlina (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251217062929/https://www.km77.com/coches/renault/megane/2022/berlina/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "audi-q4-e-tron-2021",
+  "make": "Audi",
+  "model": "Q4 e-tron",
+  "generation": "1st generation FZ (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi Q4 e-tron",
+    "en-GB": "Audi Q4 e-tron",
+    "fr-FR": "Audi Q4 e-tron"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi Q4 (2021) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251006121630/https://www.km77.com/coches/audi/q4/2021/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

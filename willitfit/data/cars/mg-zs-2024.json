@@ -1,0 +1,67 @@
+{
+  "id": "mg-zs-2024",
+  "make": "MG",
+  "model": "ZS Hybrid+",
+  "generation": "2nd generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "MG ZS Hybrid+",
+    "en-GB": "MG ZS Hybrid+",
+    "fr-FR": "MG ZS Hybrid+"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (82–87 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 120 cm)"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 358,
+    "cuFtSeatsUp": 12.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MG ZS (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251216214053/https://www.km77.com/coches/mg/zs/2025/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
