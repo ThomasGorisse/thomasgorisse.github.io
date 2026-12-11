@@ -13,6 +13,7 @@ concurrency:
 jobs:
   coherence:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,4 +22,4 @@ jobs:
       - name: Check design coherence
         run: node tools/check-coherence.mjs
       - name: Run Will It Fit and 3D AR Viewer tests
-        run: node --test willitfit/tests/*.test.mjs arcamera/tests/*.test.mjs
+        run: node --test willitfit/tests/*.test.mjs arcamera/tests/*.test.mjs assets/eco/*.test.mjs
