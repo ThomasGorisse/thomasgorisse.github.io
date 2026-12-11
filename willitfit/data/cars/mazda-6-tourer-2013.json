@@ -1,0 +1,67 @@
+{
+  "id": "mazda-6-tourer-2013",
+  "make": "Mazda",
+  "model": "6 Tourer",
+  "generation": "3rd generation GJ/GL Estate (2013–2023)",
+  "years": "2013–2023",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mazda 6 Wagon",
+    "en-GB": "Mazda 6 Tourer",
+    "fr-FR": "Mazda 6 Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 522,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda Mazda6 Wagon (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260308162457/https://www.km77.com/coches/mazda/mazda6/2015/wagon/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

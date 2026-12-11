@@ -1,0 +1,68 @@
+{
+  "id": "alfa-romeo-tonale-2022",
+  "make": "Alfa Romeo",
+  "model": "Tonale",
+  "generation": "1st generation 965 (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Alfa Romeo Tonale",
+    "en-GB": "Alfa Romeo Tonale",
+    "fr-FR": "Alfa Romeo Tonale"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Alfa Romeo Tonale (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260118045457/https://www.km77.com/coches/alfa-romeo/tonale/2022/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

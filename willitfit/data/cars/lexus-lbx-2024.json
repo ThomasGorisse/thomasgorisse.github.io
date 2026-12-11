@@ -1,0 +1,64 @@
+{
+  "id": "lexus-lbx-2024",
+  "make": "Lexus",
+  "model": "LBX",
+  "generation": "1st generation AY10 (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Lexus LBX",
+    "en-GB": "Lexus LBX",
+    "fr-FR": "Lexus LBX"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 128 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 332,
+    "cuFtSeatsUp": 11.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Lexus LBX (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260521193947/https://www.km77.com/coches/lexus/lbx/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

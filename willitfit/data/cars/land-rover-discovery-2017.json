@@ -1,0 +1,67 @@
+{
+  "id": "land-rover-discovery-2017",
+  "make": "Land Rover",
+  "model": "Discovery",
+  "generation": "5th generation L462 (2017–)",
+  "years": "2017–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Land Rover Discovery",
+    "en-GB": "Land Rover Discovery",
+    "fr-FR": "Land Rover Discovery"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
+    },
+    "floorWidth": {
+      "value": 122.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 135 cm)"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 723,
+    "cuFtSeatsUp": 25.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Land Rover Discovery (2017) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260216141058/https://www.km77.com/coches/land-rover/discovery/2017/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

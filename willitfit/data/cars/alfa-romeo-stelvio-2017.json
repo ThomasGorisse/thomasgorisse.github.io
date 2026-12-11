@@ -1,0 +1,68 @@
+{
+  "id": "alfa-romeo-stelvio-2017",
+  "make": "Alfa Romeo",
+  "model": "Stelvio",
+  "generation": "1st generation 949 (2017–)",
+  "years": "2017–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Alfa Romeo Stelvio",
+    "en-GB": "Alfa Romeo Stelvio",
+    "fr-FR": "Alfa Romeo Stelvio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (93–99 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 117 cm)"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 525,
+    "cuFtSeatsUp": 18.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Alfa Romeo Stelvio (2017) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260209140111/https://www.km77.com/coches/alfa-romeo/stelvio/2017/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

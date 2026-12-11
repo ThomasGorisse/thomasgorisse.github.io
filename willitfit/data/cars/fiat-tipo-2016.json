@@ -1,0 +1,68 @@
+{
+  "id": "fiat-tipo-2016",
+  "make": "Fiat",
+  "model": "Tipo",
+  "generation": "2nd generation 356 Hatchback (2016–)",
+  "years": "2016–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Fiat Tipo",
+    "en-GB": "Fiat Tipo",
+    "fr-FR": "Fiat Tipo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (80–83 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 102 cm)"
+    },
+    "height": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 440,
+    "cuFtSeatsUp": 15.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Fiat Tipo 5 puertas (2016) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251216141112/https://www.km77.com/coches/fiat/tipo/2016/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
