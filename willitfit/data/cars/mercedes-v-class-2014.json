@@ -1,0 +1,64 @@
+{
+  "id": "mercedes-v-class-2014",
+  "make": "Mercedes-Benz",
+  "model": "V-Class",
+  "generation": "3rd generation W447 Long (2014–)",
+  "years": "2014–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz V-Class",
+    "en-GB": "Mercedes-Benz V-Class",
+    "fr-FR": "Mercedes-Benz Classe V"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row (Long wheelbase)"
+    },
+    "floorWidth": {
+      "value": 119.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase V Largo (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260219095723/https://www.km77.com/coches/mercedes/clase-v/2014/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
