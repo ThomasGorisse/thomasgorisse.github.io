@@ -16,6 +16,9 @@
   var MEASUREMENT_ID = 'G-HX1JWGSMTH';
   if (navigator.doNotTrack === '1' || window.doNotTrack === '1' ||
       navigator.msDoNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+  // A page shown inside another (the 3D viewer under "View in 3D", an embed on someone else's
+  // site) is not a visit of its own: only the page around it counts.
+  if (window.top !== window.self) return;
 
   var clientId = Math.floor(1e9 * Math.random()) + '.' + Math.floor(1e9 * Math.random());
   var jar = typeof Document !== 'undefined' && Object.getOwnPropertyDescriptor(Document.prototype, 'cookie');
@@ -46,8 +49,10 @@
     allow_ad_personalization_signals: false,
     client_id: clientId,
     cookie_expires: 1,
-    // No query string or fragment: viewer links can carry a model address.
-    page_location: location.origin + location.pathname
+    // No query string or fragment, here or in the referring page's address (the tag would
+    // send it whole): viewer links carry a model address, Will It Fit seller links an object.
+    page_location: location.origin + location.pathname,
+    page_referrer: document.referrer.split(/[?#]/)[0]
   });
 
   var tag = document.createElement('script');
