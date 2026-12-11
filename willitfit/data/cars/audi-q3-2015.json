@@ -1,0 +1,64 @@
+{
+  "id": "audi-q3-2015",
+  "make": "Audi",
+  "model": "Q3",
+  "generation": "1st generation 8U (2015–2018 US)",
+  "years": "2015–2018",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi Q3"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1078 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 92.2,
+      "estimated": true,
+      "src": 0,
+      "note": "922 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "870 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 99.4,
+      "estimated": true,
+      "src": 0,
+      "note": "994 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1600 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi Q3 1.4 TFSI5dr saloon 2014 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q3-14-tfsi5dr-saloon-2014",
+      "read": "2026-12-11"
+    }
+  ]
+}

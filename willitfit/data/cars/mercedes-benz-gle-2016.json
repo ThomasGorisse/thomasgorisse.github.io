@@ -1,0 +1,64 @@
+{
+  "id": "mercedes-benz-gle-2016",
+  "make": "Mercedes-Benz",
+  "model": "GLE",
+  "generation": "W166 facelift renamed GLE (2016–2019 US)",
+  "years": "2016–2019",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLE"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1107 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 84.1,
+      "estimated": true,
+      "src": 0,
+      "note": "841 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1021 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 103.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1035 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1706 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – GLE 250 d 9G-TRONIC 5dr saloon 2016 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gle-250-d-9g-tronic-5dr-saloon-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

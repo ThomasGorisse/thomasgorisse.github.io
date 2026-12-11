@@ -1,0 +1,64 @@
+{
+  "id": "kia-soul-2014",
+  "make": "Kia",
+  "model": "Soul",
+  "generation": "2nd generation PS (2014–2019), combustion engine",
+  "years": "2014–2019",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Soul"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.3,
+      "estimated": true,
+      "src": 0,
+      "note": "953 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 81.1,
+      "estimated": true,
+      "src": 0,
+      "note": "811 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 65.4,
+      "estimated": true,
+      "src": 0,
+      "note": "654 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 101.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1016 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1424 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-soul-16-crdi-spirit-5dr-4x4-2014",
+      "read": "2026-12-11"
+    }
+  ]
+}

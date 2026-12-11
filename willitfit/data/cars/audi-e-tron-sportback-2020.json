@@ -1,0 +1,64 @@
+{
+  "id": "audi-e-tron-sportback-2020",
+  "make": "Audi",
+  "model": "Q8 e-tron Sportback",
+  "generation": "1st generation GE Sportback (2020–), facelift renamed Q8 e-tron in US MY2024",
+  "years": "2024–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi Q8 e-tron Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1062 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 69.0,
+      "estimated": true,
+      "src": 0,
+      "note": "690 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1075 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": true,
+      "src": 0,
+      "note": "995 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 188.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1885 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Q8 e-tron Sportback 55 advanced quattro 5dr saloon 2023 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q8-e-tron-sportback-55-advanced-quattro-5dr-saloon",
+      "read": "2026-12-11"
+    }
+  ]
+}

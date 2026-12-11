@@ -1,0 +1,64 @@
+{
+  "id": "mini-countryman-2011",
+  "make": "MINI",
+  "model": "Countryman",
+  "generation": "1st generation R60 (2011–2016)",
+  "years": "2011–2016",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "MINI Countryman"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.5,
+      "estimated": true,
+      "src": 0,
+      "note": "985 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 73.6,
+      "estimated": true,
+      "src": 0,
+      "note": "736 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.6,
+      "estimated": true,
+      "src": 0,
+      "note": "606 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1006 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1420 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mini Countryman SD 2.0 D 5dr 4x4 2012 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mini-countryman-sd-20-d-5dr-4x4-2012",
+      "read": "2026-12-11"
+    }
+  ]
+}

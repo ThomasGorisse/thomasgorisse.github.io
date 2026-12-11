@@ -1,0 +1,64 @@
+{
+  "id": "toyota-prius-2004",
+  "make": "Toyota",
+  "model": "Prius",
+  "generation": "2nd generation XW20 (2004–2009)",
+  "years": "2004–2009",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Prius"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.8,
+      "estimated": true,
+      "src": 0,
+      "note": "948 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 67.6,
+      "estimated": true,
+      "src": 0,
+      "note": "676 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.9,
+      "estimated": true,
+      "src": 0,
+      "note": "889 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "970 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1746 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Prius T Spirit 1.5 5dr hatch (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-t-spirit-15-5dr-hatch",
+      "read": "2026-12-11"
+    }
+  ]
+}

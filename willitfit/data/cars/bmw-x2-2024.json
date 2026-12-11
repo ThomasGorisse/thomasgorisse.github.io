@@ -1,0 +1,64 @@
+{
+  "id": "bmw-x2-2024",
+  "make": "BMW",
+  "model": "X2",
+  "generation": "2nd generation U10 (2024–)",
+  "years": "2024–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X2"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.5,
+      "estimated": true,
+      "src": 0,
+      "note": "985 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 66.0,
+      "estimated": true,
+      "src": 0,
+      "note": "660 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.5,
+      "estimated": true,
+      "src": 0,
+      "note": "925 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1000 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1655 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – X2 sDrive20i M Sportpaket 5dr saloon 2025 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x2-sdrive20i-m-sportpaket-5dr-saloon-2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

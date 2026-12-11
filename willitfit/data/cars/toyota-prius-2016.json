@@ -1,0 +1,64 @@
+{
+  "id": "toyota-prius-2016",
+  "make": "Toyota",
+  "model": "Prius",
+  "generation": "4th generation XW50 (2016–2022), non-Prime",
+  "years": "2016–2022",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Prius"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.2,
+      "estimated": true,
+      "src": 0,
+      "note": "962 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 53.2,
+      "estimated": true,
+      "src": 0,
+      "note": "532 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.0,
+      "estimated": true,
+      "src": 0,
+      "note": "840 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 95.6,
+      "estimated": true,
+      "src": 0,
+      "note": "956 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1670 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Prius 1.8 5dr hatch 2017 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/prius-18-5dr-hatch-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bmw-x6-2015",
+  "make": "BMW",
+  "model": "X6",
+  "generation": "2nd generation F16 (2015–2019)",
+  "years": "2015–2019",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X6"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1055 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 70.9,
+      "estimated": true,
+      "src": 0,
+      "note": "709 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1004 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 109.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1091 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1760 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – X6 xDrive30d Steptronic 5dr saloon 2015 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x6-xdrive30d-steptronic-5dr-saloon-2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

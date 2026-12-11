@@ -1,0 +1,64 @@
+{
+  "id": "volvo-xc60-2010",
+  "make": "Volvo",
+  "model": "XC60",
+  "generation": "1st generation (2010–2017 US)",
+  "years": "2010–2017",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo XC60"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1151 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 74.5,
+      "estimated": true,
+      "src": 0,
+      "note": "745 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "960 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 112.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1126 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 183.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1837 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-xc-60-summum-awd-geartronic-24-d5-5dr-4x4",
+      "read": "2026-12-11"
+    }
+  ]
+}

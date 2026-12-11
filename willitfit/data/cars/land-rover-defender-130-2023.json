@@ -1,0 +1,64 @@
+{
+  "id": "land-rover-defender-130-2023",
+  "make": "Land Rover",
+  "model": "Defender 130",
+  "generation": "L663 (2023–), eight seats; third row upright",
+  "years": "2023–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Land Rover Defender 130"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated US aperture proxy using smaller European loadspace width, 1149 mm ÷ 10. Door opening unmeasured; manufacturer width inconsistency and US trim require on-vehicle checks."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 39.8,
+      "estimated": true,
+      "src": 0,
+      "note": "398 mm ÷ 10; length behind rearmost row; eight seats; third row upright. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 114.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1149 mm ÷ 10; conservative US floor-width proxy from smaller published general loadspace width. European sheet also lists 1254 mm between arches, an unresolved inconsistency; verify on vehicle."
+    },
+    "height": {
+      "value": 82.9,
+      "estimated": true,
+      "src": 0,
+      "note": "829 mm ÷ 10; loadspace height. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    },
+    "floorLengthSeatsDown": {
+      "value": 207.2,
+      "estimated": true,
+      "src": 0,
+      "note": "2072 mm ÷ 10; length behind first row, all rear rows folded; eight seats; third row upright. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Land Rover – MY2025 Defender technical data, 130 dimensions",
+      "kind": "press-kit",
+      "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Defender-TD-Insert-1L6632500000GBEN01P.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

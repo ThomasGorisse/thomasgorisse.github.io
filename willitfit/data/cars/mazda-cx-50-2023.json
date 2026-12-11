@@ -1,0 +1,68 @@
+{
+  "id": "mazda-cx-50-2023",
+  "make": "Mazda",
+  "model": "CX-50 (gasoline)",
+  "generation": "1st generation (2023–), non-hybrid",
+  "years": "2023–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-50 (gasoline)"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.9,
+      "estimated": false,
+      "src": 0,
+      "note": "41.7 in × 2.54; rear tailgate opening width."
+    },
+    "openingHeight": {
+      "value": 69.8,
+      "estimated": false,
+      "src": 0,
+      "note": "27.5 in × 2.54; rear tailgate opening height."
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.2,
+      "estimated": false,
+      "src": 0,
+      "note": "42.6 in × 2.54; length after second row; 2.5 S non-hybrid."
+    },
+    "floorWidth": {
+      "value": 102.1,
+      "estimated": false,
+      "src": 0,
+      "note": "40.2 in × 2.54; between rear tire houses; non-hybrid."
+    },
+    "height": {
+      "value": 76.7,
+      "estimated": false,
+      "src": 0,
+      "note": "30.2 in × 2.54; floor to roof; 2.5 S without panoramic roof; roof-equipped trims differ."
+    },
+    "floorLengthSeatsDown": {
+      "value": 191.5,
+      "estimated": false,
+      "src": 0,
+      "note": "75.4 in × 2.54; length to first row, rear seats folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 889.1,
+    "cuFtSeatsUp": 31.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Mazda USA – 2025 CX-50 final specification deck, cargo table p. 10",
+      "kind": "press-kit",
+      "url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/224645/download/2025-CX-50%20Spec%20Deck.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

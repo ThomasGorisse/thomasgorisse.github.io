@@ -1,0 +1,61 @@
+{
+  "id": "toyota-corolla-sedan-2020",
+  "make": "Toyota",
+  "model": "Corolla Sedan",
+  "generation": "12th generation E210 sedan (2020– US)",
+  "years": "2020–2025",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Corolla Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated US aperture proxy from km77 European sedan minimum internal trunk width, 100 cm. Opening not measured; a sedan lid can be much narrower. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85,
+      "estimated": true,
+      "src": 0,
+      "note": "85 cm; km77 European Corolla hybrid sedan minimum trunk depth. Estimated US transfer; US trim, spare and drivetrain equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "100 cm; km77 European Corolla hybrid sedan minimum trunk width. Estimated US transfer; US trim, spare and drivetrain equivalence unverified."
+    },
+    "height": {
+      "value": 47,
+      "estimated": true,
+      "src": 0,
+      "note": "47 cm; km77 European Corolla hybrid sedan floor-to-cover height. Estimated US transfer; US trim, spare and drivetrain equivalence unverified."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Corolla Sedan (2019), measured trunk table",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/toyota/corolla/2019/sedan/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

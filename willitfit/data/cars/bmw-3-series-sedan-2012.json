@@ -1,0 +1,64 @@
+{
+  "id": "bmw-3-series-sedan-2012",
+  "make": "BMW",
+  "model": "3 Series Sedan",
+  "generation": "6th generation F30 (2012–2018)",
+  "years": "2012–2018",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 3 Series Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.7,
+      "estimated": true,
+      "src": 0,
+      "note": "957 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 50.1,
+      "estimated": true,
+      "src": 0,
+      "note": "501 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.6,
+      "estimated": true,
+      "src": 0,
+      "note": "986 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 75.6,
+      "estimated": true,
+      "src": 0,
+      "note": "756 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1801 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW 320d 2.0d 4dr saloon 2012 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-320d-20d-4dr-saloon-2012",
+      "read": "2026-12-11"
+    }
+  ]
+}

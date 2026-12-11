@@ -1,0 +1,64 @@
+{
+  "id": "tesla-model-x-2016",
+  "make": "Tesla",
+  "model": "Model X (seven-seat)",
+  "generation": "1st generation (2016–), pre-2021 interior update",
+  "years": "2016–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Tesla Model X (seven-seat)"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1051 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 68.9,
+      "estimated": true,
+      "src": 0,
+      "note": "689 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 44.5,
+      "estimated": true,
+      "src": 0,
+      "note": "445 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified. Behind upright third row."
+    },
+    "floorWidth": {
+      "value": 111.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1115 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 114.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1140 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified. Third row ONLY folded; second row upright, not all rear seats down."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Model X 5dr saloon 2018 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-x-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

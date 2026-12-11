@@ -1,0 +1,61 @@
+{
+  "id": "hyundai-elantra-2017",
+  "make": "Hyundai",
+  "model": "Elantra",
+  "generation": "6th generation AD (2017–2020 US)",
+  "years": "2017–2020",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Hyundai Elantra"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using European Elantra minimum internal width, 107 cm. Sedan opening itself unmeasured; it may be substantially narrower."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90,
+      "estimated": true,
+      "src": 0,
+      "note": "90 cm; measured European Elantra minimum trunk depth. Estimated US transfer; US trim/drivetrain equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 107,
+      "estimated": true,
+      "src": 0,
+      "note": "107 cm; measured European Elantra minimum trunk width. Estimated US transfer; US trim/drivetrain equivalence unverified."
+    },
+    "height": {
+      "value": 46,
+      "estimated": true,
+      "src": 0,
+      "note": "46 cm; measured European Elantra floor-to-cover height. Estimated US transfer; US trim/drivetrain equivalence unverified."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai Elantra 4 puertas (2016), measured trunk table",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/elantra/2016/4-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

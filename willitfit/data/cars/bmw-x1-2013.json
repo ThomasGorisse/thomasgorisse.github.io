@@ -1,0 +1,64 @@
+{
+  "id": "bmw-x1-2013",
+  "make": "BMW",
+  "model": "X1",
+  "generation": "1st generation E84 (2013–2015 US)",
+  "years": "2013–2015",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X1"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.5,
+      "estimated": true,
+      "src": 0,
+      "note": "985 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 74.0,
+      "estimated": true,
+      "src": 0,
+      "note": "740 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.8,
+      "estimated": true,
+      "src": 0,
+      "note": "878 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 93.5,
+      "estimated": true,
+      "src": 0,
+      "note": "935 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1594 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW X1 sDrive - xLine 18d 5dr 4x4 2013 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x1-sdrive-xline-18d-5dr-4x4-2013",
+      "read": "2026-12-11"
+    }
+  ]
+}

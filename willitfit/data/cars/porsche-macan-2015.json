@@ -1,0 +1,64 @@
+{
+  "id": "porsche-macan-2015",
+  "make": "Porsche",
+  "model": "Macan (gasoline)",
+  "generation": "1st generation 95B (2015–), combustion engine",
+  "years": "2015–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Macan (gasoline)"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1067 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 73.2,
+      "estimated": true,
+      "src": 0,
+      "note": "732 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "960 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1040 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1675 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Macan 5dr saloon 2019 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/macan-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

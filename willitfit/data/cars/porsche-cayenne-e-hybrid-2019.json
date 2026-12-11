@@ -1,0 +1,64 @@
+{
+  "id": "porsche-cayenne-e-hybrid-2019",
+  "make": "Porsche",
+  "model": "Cayenne E-Hybrid",
+  "generation": "3rd generation 9YA (2019–), MY2024 facelift PHEV sample",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Cayenne E-Hybrid"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1082 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 71.0,
+      "estimated": true,
+      "src": 0,
+      "note": "710 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1035 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1070 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1875 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Cayenne E-Hybrid 5dr saloon 2024 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cayenne-e-hybrid-5dr-saloon-2024",
+      "read": "2026-12-11"
+    }
+  ]
+}

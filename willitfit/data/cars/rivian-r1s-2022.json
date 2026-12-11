@@ -1,0 +1,65 @@
+{
+  "id": "rivian-r1s-2022",
+  "make": "Rivian",
+  "model": "R1S",
+  "generation": "1st body generation (2022–), MY2025 Gen 2 sample",
+  "years": "2022–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Rivian R1S"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (51.1 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 53.3,
+      "estimated": false,
+      "src": 0,
+      "note": "21 in × 2.54; Cargo Space/Area Length Behind Third Row (inches); sampled 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs. All three rows upright."
+    },
+    "floorWidth": {
+      "value": 129.8,
+      "estimated": false,
+      "src": 0,
+      "note": "51.1 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs."
+    },
+    "height": {
+      "value": 85.6,
+      "estimated": false,
+      "src": 0,
+      "note": "33.7 in × 2.54; Cargo Bed Height (inches); sampled 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs."
+    },
+    "floorLengthSeatsDown": {
+      "value": 215.1,
+      "estimated": false,
+      "src": 0,
+      "note": "84.7 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs. Both rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 501.2,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/rivian/r1s/specs/2025/rivian_r1s_rivian-r1s_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

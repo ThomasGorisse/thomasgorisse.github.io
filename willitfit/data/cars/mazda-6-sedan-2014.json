@@ -1,0 +1,64 @@
+{
+  "id": "mazda-6-sedan-2014",
+  "make": "Mazda",
+  "model": "6 Sedan",
+  "generation": "3rd generation GJ/GL (2014–2021 US)",
+  "years": "2014–2021",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda 6 Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.4,
+      "estimated": true,
+      "src": 0,
+      "note": "964 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 54.3,
+      "estimated": true,
+      "src": 0,
+      "note": "543 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1171 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1007 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 196.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1966 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mazda-6-22-skyactiv-d-150-i-eloop-center-line-4dr",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "jaguar-e-pace-2018",
+  "make": "Jaguar",
+  "model": "E-Pace",
+  "generation": "1st generation X540 (2018–)",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jaguar E-Pace"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.7,
+      "estimated": true,
+      "src": 0,
+      "note": "997 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 71.1,
+      "estimated": true,
+      "src": 0,
+      "note": "711 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.0,
+      "estimated": true,
+      "src": 0,
+      "note": "860 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 103.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1039 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1590 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – E-Pace 5dr saloon 2019 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-pace-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

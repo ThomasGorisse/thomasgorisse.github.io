@@ -1,0 +1,64 @@
+{
+  "id": "ford-mustang-mach-e-2021",
+  "make": "Ford",
+  "model": "Mustang Mach-E",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Mustang Mach-E"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1082 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": true,
+      "src": 0,
+      "note": "780 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "870 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1040 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1780 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mustang Mach-E Extended Range 5dr saloon 2022 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mustang-mach-e-extended-range-5dr-saloon-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

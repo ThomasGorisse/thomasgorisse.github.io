@@ -1,0 +1,65 @@
+{
+  "id": "mazda-cx-90-2024",
+  "make": "Mazda",
+  "model": "CX-90",
+  "generation": "1st generation (2024–), inline-six eight-seat sample",
+  "years": "2024–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-90"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "43.5 in × 2.54; rear tailgate opening width."
+    },
+    "openingHeight": {
+      "value": 74.2,
+      "estimated": false,
+      "src": 0,
+      "note": "29.2 in × 2.54; rear tailgate opening height."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "43.7 in × 2.54; between rear tire houses."
+    },
+    "height": {
+      "value": 77.2,
+      "estimated": false,
+      "src": 0,
+      "note": "30.4 in × 2.54; floor to roof; standard PT Select/Preferred; Premium/Premium Plus/High PT 30.1 in."
+    },
+    "floorLengthSeatsDown": {
+      "value": 243.8,
+      "estimated": false,
+      "src": 0,
+      "note": "96 in × 2.54; length to first row, FRONT SEATS FULLY FORWARD; both rear rows folded; maximum, not normal driving position."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 421.9,
+    "cuFtSeatsUp": 14.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Mazda USA – 2024 CX-90 specification deck, cargo table p. 13",
+      "kind": "press-kit",
+      "url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/223263/download/2024%20CX-90%20Spec%20Deck.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

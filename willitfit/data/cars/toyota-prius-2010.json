@@ -1,0 +1,64 @@
+{
+  "id": "toyota-prius-2010",
+  "make": "Toyota",
+  "model": "Prius",
+  "generation": "3rd generation XW30 (2010–2015 US)",
+  "years": "2010–2015",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Prius"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "870 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 63.8,
+      "estimated": true,
+      "src": 0,
+      "note": "638 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.3,
+      "estimated": true,
+      "src": 0,
+      "note": "883 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 97.7,
+      "estimated": true,
+      "src": 0,
+      "note": "977 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1703 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Prius 1.8 Hybrid 5dr Hatchback 2009 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatchback-2009",
+      "read": "2026-12-11"
+    }
+  ]
+}

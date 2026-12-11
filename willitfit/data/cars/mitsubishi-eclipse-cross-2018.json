@@ -1,0 +1,64 @@
+{
+  "id": "mitsubishi-eclipse-cross-2018",
+  "make": "Mitsubishi",
+  "model": "Eclipse Cross",
+  "generation": "1st generation (2018–), pre-2022 extended rear body",
+  "years": "2018–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Eclipse Cross"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "990 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 76.3,
+      "estimated": true,
+      "src": 0,
+      "note": "763 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.5,
+      "estimated": true,
+      "src": 0,
+      "note": "805 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": true,
+      "src": 0,
+      "note": "995 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 158.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1580 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Eclipse Cross 5dr saloon 2018 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/eclipse-cross-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}
