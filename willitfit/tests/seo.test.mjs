@@ -14,6 +14,8 @@ const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m 
 
 const hubHtml = readFileSync(join(WIF, 'index.html'), 'utf8');
 const hubLinks = new Set([...hubHtml.matchAll(/href="(\/willitfit\/[^"#?]+)"/g)].map(m => m[1]));
+const APPLE_BANNER = '<meta name="apple-itunes-app" content="app-id=6843017159">';
+assert.ok(hubHtml.includes(APPLE_BANNER), 'willitfit/index.html: missing iOS Smart App Banner');
 
 const dirs = readdirSync(WIF, { withFileTypes: true })
   .filter(d => d.isDirectory() && existsSync(join(WIF, d.name, 'index.html')))
@@ -46,6 +48,7 @@ for (const dir of dirs) {
 
   if (dir !== 'privacy') {
     assert.ok(hubLinks.has(expectedPath), `${dir}: orphan page not linked from /willitfit/index.html`);
+    assert.ok(html.includes(APPLE_BANNER), `${dir}: missing iOS Smart App Banner`);
     assert.ok(html.includes('data-brand="willitfit"'), `${dir}: missing 2026 brand attribute`);
     assert.ok(html.includes('/assets/eco/eco.css'), `${dir}: missing eco.css`);
     assert.ok(html.includes('/assets/eco/eco.js'), `${dir}: missing eco.js`);
