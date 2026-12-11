@@ -1,0 +1,70 @@
+{
+  "id": "opel-insignia-sports-tourer-2017",
+  "make": "Opel",
+  "model": "Insignia Sports Tourer",
+  "generation": "2nd generation Estate (2017–2022)",
+  "years": "2017–2022",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Insignia Sports Tourer",
+    "en-GB": "Vauxhall Insignia Sports Tourer",
+    "fr-FR": "Opel Insignia Sports Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1030 mm"
+    },
+    "openingHeight": {
+      "value": 71.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 710 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1175 mm"
+    },
+    "floorWidth": {
+      "value": 101.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1014 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 200.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 2005 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Insignia Sports Tourer 5dr estate 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220630185145/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/insignia-sports-tourer-5dr-estate-2021",
+      "read": "2026-12-11"
+    }
+  ]
+}
