@@ -1,0 +1,68 @@
+{
+  "id": "mercedes-eqb-2021",
+  "make": "Mercedes-Benz",
+  "model": "EQB",
+  "generation": "1st generation X243 (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz EQB",
+    "en-GB": "Mercedes-Benz EQB",
+    "fr-FR": "Mercedes-Benz EQB"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth behind 2nd row (76–90 cm with sliding 2nd row)"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 115 cm)"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 495,
+    "cuFtSeatsUp": 17.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz EQB (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260125050722/https://www.km77.com/coches/mercedes/eqb/2022/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

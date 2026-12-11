@@ -1,0 +1,67 @@
+{
+  "id": "kia-rio-2017",
+  "make": "Kia",
+  "model": "Rio",
+  "generation": "4th generation YB (2017–2023)",
+  "years": "2017–2023",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Kia Rio",
+    "en-GB": "Kia Rio",
+    "fr-FR": "Kia Rio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 325,
+    "cuFtSeatsUp": 11.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA Rio 5 puertas (2017) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260421170737/https://www.km77.com/coches/kia/rio/2017/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

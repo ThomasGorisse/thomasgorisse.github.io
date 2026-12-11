@@ -1,0 +1,67 @@
+{
+  "id": "hyundai-i20-2014",
+  "make": "Hyundai",
+  "model": "i20",
+  "generation": "2nd generation GB (2014–2020)",
+  "years": "2014–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai i20",
+    "en-GB": "Hyundai i20",
+    "fr-FR": "Hyundai i20"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 326,
+    "cuFtSeatsUp": 11.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai i20 5 puertas (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251022214311/https://www.km77.com/coches/hyundai/i20/2015/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

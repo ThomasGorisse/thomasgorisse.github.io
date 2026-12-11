@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-tiguan-allspace-2017",
+  "make": "Volkswagen",
+  "model": "Tiguan Allspace",
+  "generation": "2nd generation Mk2 LWB (2017–2024)",
+  "years": "2017–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Tiguan Allspace",
+    "en-GB": "Volkswagen Tiguan Allspace",
+    "fr-FR": "Volkswagen Tiguan Allspace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (102–105 cm)"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 139 cm)"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 685,
+    "cuFtSeatsUp": 24.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Tiguan Allspace (2018) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260411231205/https://www.km77.com/coches/volkswagen/tiguan/2018/allspace/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

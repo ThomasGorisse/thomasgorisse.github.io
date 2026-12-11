@@ -1,0 +1,68 @@
+{
+  "id": "mercedes-e-class-estate-2016",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Estate",
+  "generation": "5th generation S213 Estate (2016–2023)",
+  "years": "2016–2023",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Wagon",
+    "en-GB": "Mercedes-Benz E-Class Estate",
+    "fr-FR": "Mercedes-Benz Classe E Break"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 27.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot height to tonneau cover (PHEV raised floor; ICE estate up to 640 L)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 640,
+    "cuFtSeatsUp": 22.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase E Estate (2020) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260114042432/https://www.km77.com/coches/mercedes/clase-e/2020/estate/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

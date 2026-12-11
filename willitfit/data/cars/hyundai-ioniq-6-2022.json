@@ -1,0 +1,67 @@
+{
+  "id": "hyundai-ioniq-6-2022",
+  "make": "Hyundai",
+  "model": "Ioniq 6",
+  "generation": "1st generation CE (2022–)",
+  "years": "2022–2026",
+  "body": "sedan",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai Ioniq 6",
+    "en-GB": "Hyundai Ioniq 6",
+    "fr-FR": "Hyundai Ioniq 6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured interior boot height"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 401,
+    "cuFtSeatsUp": 14.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai IONIQ 6 (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260418224328/https://www.km77.com/coches/hyundai/ioniq-6/2023/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

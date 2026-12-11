@@ -1,0 +1,68 @@
+{
+  "id": "audi-a1-2010",
+  "make": "Audi",
+  "model": "A1 Sportback",
+  "generation": "1st generation 8X (2010–2018)",
+  "years": "2010–2018",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A1 Sportback",
+    "en-GB": "Audi A1 Sportback",
+    "fr-FR": "Audi A1 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (57–63 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 270,
+    "cuFtSeatsUp": 9.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A1 Sportback (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260716233314/https://www.km77.com/coches/audi/a1/2015/sportback/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

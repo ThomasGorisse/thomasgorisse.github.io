@@ -1,0 +1,67 @@
+{
+  "id": "ford-focus-estate-2011",
+  "make": "Ford",
+  "model": "Focus Estate",
+  "generation": "3rd generation Mk3 Estate (2011–2018)",
+  "years": "2011–2018",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Ford Focus Estate",
+    "en-GB": "Ford Focus Estate",
+    "fr-FR": "Ford Focus SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 490,
+    "cuFtSeatsUp": 17.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Focus Sportbreak (2011) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20211202013623/https://www.km77.com/coches/ford/focus/2011/sportbreak/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
