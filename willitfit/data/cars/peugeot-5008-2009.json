@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-5008-2009",
+  "make": "Peugeot",
+  "model": "5008",
+  "generation": "1st generation MPV (2009–2017)",
+  "years": "2009–2017",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 5008",
+    "en-GB": "Peugeot 5008",
+    "fr-FR": "Peugeot 5008"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (26 cm behind 3rd row upright)"
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 579,
+    "cuFtSeatsUp": 20.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Peugeot 5008 (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20211019044650/https://www.km77.com/coches/peugeot/5008/2014/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

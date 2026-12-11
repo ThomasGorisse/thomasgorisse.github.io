@@ -1,0 +1,67 @@
+{
+  "id": "citroen-c3-aircross-2024",
+  "make": "Citroën",
+  "model": "C3 Aircross",
+  "generation": "2nd generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën C3 Aircross",
+    "en-GB": "Citroen C3 Aircross",
+    "fr-FR": "Citroën C3 Aircross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (5-seat config)"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 126 cm)"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Citroën C3 Aircross (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260504192540/https://www.km77.com/coches/citroen/c3-aircross/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

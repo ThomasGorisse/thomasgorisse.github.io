@@ -1,0 +1,68 @@
+{
+  "id": "ford-tourneo-courier-2024",
+  "make": "Ford",
+  "model": "Tourneo Courier",
+  "generation": "2nd generation (2024–)",
+  "years": "2024–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Ford Tourneo Courier",
+    "en-GB": "Ford Tourneo Courier",
+    "fr-FR": "Ford Tourneo Courier"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 113.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 58.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 570,
+    "cuFtSeatsUp": 20.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Tourneo Courier (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260421105529/https://www.km77.com/coches/ford/tourneo-courier/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

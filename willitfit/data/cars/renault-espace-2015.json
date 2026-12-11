@@ -1,0 +1,67 @@
+{
+  "id": "renault-espace-2015",
+  "make": "Renault",
+  "model": "Espace",
+  "generation": "5th generation (2015–2023)",
+  "years": "2015–2023",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Renault Espace",
+    "en-GB": "Renault Espace",
+    "fr-FR": "Renault Espace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (7-seat config)"
+    },
+    "floorWidth": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 614,
+    "cuFtSeatsUp": 21.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Espace (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251214083428/https://www.km77.com/coches/renault/espace/2015/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

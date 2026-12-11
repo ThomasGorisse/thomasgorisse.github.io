@@ -1,0 +1,67 @@
+{
+  "id": "citroen-c4-x-2022",
+  "make": "Citroën",
+  "model": "C4 X",
+  "generation": "1st generation fastback saloon (2022–)",
+  "years": "2022–2026",
+  "body": "sedan",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën C4 X",
+    "en-GB": "Citroen C4 X",
+    "fr-FR": "Citroën C4 X"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured interior boot height"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 510,
+    "cuFtSeatsUp": 18.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Citroën C4 X (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260212221355/https://www.km77.com/coches/citroen/c4-x/2023/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "renault-koleos-2017",
+  "make": "Renault",
+  "model": "Koleos",
+  "generation": "2nd generation (2017–2023)",
+  "years": "2017–2023",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Koleos",
+    "en-GB": "Renault Koleos",
+    "fr-FR": "Renault Koleos"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (75–89 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 130 cm)"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 498,
+    "cuFtSeatsUp": 17.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Koleos (2017) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260215204614/https://www.km77.com/coches/renault/koleos/2017/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

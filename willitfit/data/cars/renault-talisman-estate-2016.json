@@ -1,0 +1,67 @@
+{
+  "id": "renault-talisman-estate-2016",
+  "make": "Renault",
+  "model": "Talisman Estate",
+  "generation": "1st generation Estate / Sport Tourer (2016–2022)",
+  "years": "2016–2022",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Renault Talisman Estate",
+    "en-GB": "Renault Talisman Sport Tourer",
+    "fr-FR": "Renault Talisman Estate"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 492,
+    "cuFtSeatsUp": 17.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Talisman Sport Tourer (2016) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251216090945/https://www.km77.com/coches/renault/talisman/2016/sport-tourer/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
