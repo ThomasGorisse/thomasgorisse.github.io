@@ -1,0 +1,69 @@
+{
+  "id": "nissan-qashqai-2014",
+  "make": "Nissan",
+  "model": "Qashqai",
+  "generation": "2nd generation J11 (2014–2021)",
+  "years": "2014–2021",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Nissan Qashqai",
+    "en-GB": "Nissan Qashqai",
+    "fr-FR": "Nissan Qashqai"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1153 mm"
+    },
+    "openingHeight": {
+      "value": 82.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 822 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 832 mm"
+    },
+    "floorWidth": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1105 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 161.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1615 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan Qashqai 1.3 saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208132417/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/qashqai-13-saloon-2019?manufacturer=Audi",
+      "read": "2026-12-11"
+    }
+  ]
+}
