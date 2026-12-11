@@ -1,0 +1,70 @@
+{
+  "id": "skoda-octavia-2013",
+  "make": "Škoda",
+  "model": "Octavia",
+  "generation": "3rd generation Mk3 Hatch (2013–2020)",
+  "years": "2013–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Octavia",
+    "en-GB": "Skoda Octavia",
+    "fr-FR": "Škoda Octavia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 927 mm"
+    },
+    "openingHeight": {
+      "value": 83.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 836 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1105 mm"
+    },
+    "floorWidth": {
+      "value": 101.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1011 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 186.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1865 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Skoda Octavia Elegance 1.2 TSI Green tec 5dr hatch 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210328113211/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-octavia-elegance-12-tsi-green-tec-5dr-hatch",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "bmw-1-series-2019",
+  "make": "BMW",
+  "model": "1 Series",
+  "generation": "3rd generation F40 (2019–2024)",
+  "years": "2019–2024",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "BMW 1 Series",
+    "en-GB": "BMW 1 Series",
+    "fr-FR": "BMW Série 1"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 948 mm"
+    },
+    "openingHeight": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 660 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 74.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 745 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1460 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW 118i 5dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208122753/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/118i-5dr-hatch-2020?manufacturer=BMW",
+      "read": "2026-12-11"
+    }
+  ]
+}

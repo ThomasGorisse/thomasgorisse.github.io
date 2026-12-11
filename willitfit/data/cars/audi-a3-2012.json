@@ -1,0 +1,70 @@
+{
+  "id": "audi-a3-2012",
+  "make": "Audi",
+  "model": "A3 Sportback",
+  "generation": "3rd generation 8V (2012–2020)",
+  "years": "2012–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A3 Sportback",
+    "en-GB": "Audi A3 Sportback",
+    "fr-FR": "Audi A3 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 953 mm"
+    },
+    "openingHeight": {
+      "value": 79.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 791 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 780 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1455 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A3 5dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201025172400/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a3-5dr-hatch-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "audi-a1-2018",
+  "make": "Audi",
+  "model": "A1 Sportback",
+  "generation": "2nd generation GB (2018–)",
+  "years": "2018–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A1 Sportback",
+    "en-GB": "Audi A1 Sportback",
+    "fr-FR": "Audi A1 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 988 mm"
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 780 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 665 mm"
+    },
+    "floorWidth": {
+      "value": 95.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 955 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 134.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1345 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A1 Sportback 5dr hatch 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240229221129/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a1-sportback-5dr-hatch-2019?manufacturer=Audi",
+      "read": "2026-12-11"
+    }
+  ]
+}

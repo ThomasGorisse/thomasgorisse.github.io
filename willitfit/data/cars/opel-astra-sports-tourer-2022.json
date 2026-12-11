@@ -1,0 +1,70 @@
+{
+  "id": "opel-astra-sports-tourer-2022",
+  "make": "Opel",
+  "model": "Astra Sports Tourer",
+  "generation": "6th generation Astra L Estate (2022–)",
+  "years": "2022–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Astra Sports Tourer",
+    "en-GB": "Vauxhall Astra Sports Tourer",
+    "fr-FR": "Opel Astra Sports Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1068 mm"
+    },
+    "openingHeight": {
+      "value": 84.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 845 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1020 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1780 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Astra Sports Tourer 1.5 5dr estate 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240229230237/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/astra-sports-tourer-15-5dr-estate-2022?manufacturer=Vauxhall",
+      "read": "2026-12-11"
+    }
+  ]
+}

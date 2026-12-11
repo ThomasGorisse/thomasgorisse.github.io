@@ -1,0 +1,70 @@
+{
+  "id": "skoda-superb-estate-2015",
+  "make": "Škoda",
+  "model": "Superb Estate",
+  "generation": "3rd generation Estate (2015–2024)",
+  "years": "2015–2024",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Superb Estate",
+    "en-GB": "Skoda Superb Estate",
+    "fr-FR": "Škoda Superb Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1032 mm"
+    },
+    "openingHeight": {
+      "value": 72.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 721 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 118.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1180 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 206.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 2060 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Superb Combi 1.4 TSI iV 5dr estate 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220706165138/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/superb-combi-14-tsi-iv-5dr-estate-2021",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "audi-a4-avant-2015",
+  "make": "Audi",
+  "model": "A4 Avant",
+  "generation": "5th generation B9 Estate (2015–2024)",
+  "years": "2015–2024",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A4 Avant",
+    "en-GB": "Audi A4 Avant",
+    "fr-FR": "Audi A4 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 997 mm"
+    },
+    "openingHeight": {
+      "value": 69.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 690 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1054 mm"
+    },
+    "floorWidth": {
+      "value": 98.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 984 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1800 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A4 Avant 5dr estate 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191120130503/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a4-avant-5dr-estate-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "skoda-karoq-2017",
+  "make": "Škoda",
+  "model": "Karoq",
+  "generation": "1st generation (2017–)",
+  "years": "2017–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Karoq",
+    "en-GB": "Skoda Karoq",
+    "fr-FR": "Škoda Karoq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1043 mm"
+    },
+    "openingHeight": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 920 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 755 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1570 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Karoq 1.5 TSI 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240723113600/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/karoq-15-tsi-5dr-saloon-2022?manufacturer=Skoda",
+      "read": "2026-12-11"
+    }
+  ]
+}

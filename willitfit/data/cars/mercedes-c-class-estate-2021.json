@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-c-class-estate-2021",
+  "make": "Mercedes-Benz",
+  "model": "C-Class Estate",
+  "generation": "5th generation S206 Estate (2021–)",
+  "years": "2021–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz C-Class Estate",
+    "en-GB": "Mercedes-Benz C-Class Estate",
+    "fr-FR": "Mercedes-Benz Classe C Break"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1031 mm"
+    },
+    "openingHeight": {
+      "value": 70.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 702 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1030 mm"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 940 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1870 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz C 300 d T-Modell Avantgarde 9G-TRONIC 5dr estate 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705120417/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/c-300-d-t-modell-avantgarde-9g-tronic-5dr-estate",
+      "read": "2026-12-11"
+    }
+  ]
+}

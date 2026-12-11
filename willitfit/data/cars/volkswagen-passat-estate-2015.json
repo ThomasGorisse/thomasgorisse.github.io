@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-passat-estate-2015",
+  "make": "Volkswagen",
+  "model": "Passat Estate",
+  "generation": "8th generation B8 Estate (2015–2023)",
+  "years": "2015–2023",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Estate",
+    "en-GB": "Volkswagen Passat Estate",
+    "fr-FR": "Volkswagen Passat SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1025 mm"
+    },
+    "openingHeight": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 800 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1155 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 197.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1970 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Passat Variant 5dr estate 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210128114036/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/passat-variant-5dr-estate-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

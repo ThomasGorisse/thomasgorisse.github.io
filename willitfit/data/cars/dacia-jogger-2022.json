@@ -1,0 +1,67 @@
+{
+  "id": "dacia-jogger-2022",
+  "make": "Dacia",
+  "model": "Jogger",
+  "generation": "1st generation (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Dacia Jogger",
+    "en-GB": "Dacia Jogger",
+    "fr-FR": "Dacia Jogger"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 88.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Dacia press kit minimum boot entrance width (max 103.4 cm), converted from 885 mm"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Dacia press kit boot floor length behind 2nd row (3rd row removed), converted from 1100 mm"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Dacia press kit interior width between wheel arches, converted from 1020 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Dacia press kit boot length with 2nd row folded and 3rd row removed (200.0 cm max to 1st row), converted from 1500 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 708,
+    "cuFtSeatsUp": 25.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Dacia – Press kit Nouveau Dacia Jogger (PDF, Renault Group Switzerland)",
+      "kind": "press-kit",
+      "url": "https://media.renault.ch/__/142677.66ae1df1.dl",
+      "read": "2026-12-11"
+    }
+  ]
+}

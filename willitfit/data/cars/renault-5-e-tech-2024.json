@@ -1,0 +1,69 @@
+{
+  "id": "renault-5-e-tech-2024",
+  "make": "Renault",
+  "model": "5 E-Tech",
+  "generation": "E-Tech Electric (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault 5 E-Tech",
+    "en-GB": "Renault 5 E-Tech",
+    "fr-FR": "Renault 5 E-Tech"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 980 mm"
+    },
+    "openingHeight": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 820 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 605 mm"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 980 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 125.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1255 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault R5 E-Tech Electric 150 Comfort Range (52 kWh) 5dr hatch 2025 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713182434/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/r5-e-tech-electric-150-comfort-range-52-kwh-5dr",
+      "read": "2026-12-11"
+    }
+  ]
+}

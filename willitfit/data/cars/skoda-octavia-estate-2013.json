@@ -1,0 +1,70 @@
+{
+  "id": "skoda-octavia-estate-2013",
+  "make": "Škoda",
+  "model": "Octavia Estate",
+  "generation": "3rd generation Estate (2013–2020)",
+  "years": "2013–2020",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Octavia Estate",
+    "en-GB": "Skoda Octavia Estate",
+    "fr-FR": "Škoda Octavia Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1035 mm"
+    },
+    "openingHeight": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 826 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1089 mm"
+    },
+    "floorWidth": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1004 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1870 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Octavia 5dr estate 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191120130453/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/octavia-5dr-estate-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}

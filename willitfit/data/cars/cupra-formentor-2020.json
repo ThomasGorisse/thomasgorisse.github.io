@@ -1,0 +1,70 @@
+{
+  "id": "cupra-formentor-2020",
+  "make": "Cupra",
+  "model": "Formentor",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Cupra Formentor",
+    "en-GB": "Cupra Formentor",
+    "fr-FR": "Cupra Formentor"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 988 mm"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 700 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 810 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1590 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – CUPRA Formentor VZ 2.0 TSI 4Drive DSG 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250621224124/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/formentor-vz-20-tsi-4drive-dsg-5dr-saloon-2022?manufacturer=Cupra",
+      "read": "2026-12-11"
+    }
+  ]
+}

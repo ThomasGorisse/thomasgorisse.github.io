@@ -1,0 +1,70 @@
+{
+  "id": "audi-q2-2016",
+  "make": "Audi",
+  "model": "Q2",
+  "generation": "1st generation GA (2016–)",
+  "years": "2016–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi Q2",
+    "en-GB": "Audi Q2",
+    "fr-FR": "Audi Q2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 943 mm"
+    },
+    "openingHeight": {
+      "value": 84.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 842 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 835 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1450 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi Q2 1.4 5dr saloon 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20240229225340/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q2-14-5dr-saloon-2017?manufacturer=Audi",
+      "read": "2026-12-11"
+    }
+  ]
+}

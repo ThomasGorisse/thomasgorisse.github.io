@@ -1,0 +1,73 @@
+{
+  "id": "range-rover-evoque-2019",
+  "make": "Land Rover",
+  "model": "Range Rover Evoque",
+  "generation": "2nd generation L551 (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Range Rover Evoque",
+    "en-GB": "Range Rover Evoque",
+    "fr-FR": "Range Rover Evoque"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Land Rover loadspace width between arches (1053 mm); tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": 70.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Land Rover loadspace height (702 mm); tailgate aperture height not separately published"
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover length behind 2nd row, converted from 798 mm"
+    },
+    "floorWidth": {
+      "value": 105.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover loadspace width between arches (max width 130.1 cm), converted from 1053 mm"
+    },
+    "height": {
+      "value": 70.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover loadspace height, converted from 702 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover length behind 1st row, converted from 1576 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 472,
+    "cuFtSeatsUp": 16.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Land Rover – Range Rover Evoque Technical Data Insert (PDF)",
+      "kind": "manufacturer",
+      "url": "https://www.landrover.com/content/dam/lrdx/pdfs/xi/Land-Rover-Range-Rover-Evoque-TD-Insert-1L5512600000XIEN01P.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

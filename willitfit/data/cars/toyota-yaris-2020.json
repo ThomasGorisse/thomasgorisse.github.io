@@ -1,0 +1,70 @@
+{
+  "id": "toyota-yaris-2020",
+  "make": "Toyota",
+  "model": "Yaris",
+  "generation": "4th generation XP210 (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Toyota Yaris",
+    "en-GB": "Toyota Yaris",
+    "fr-FR": "Toyota Yaris"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Toyota UK loadspace max width (1004 mm); tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": 83.7,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Toyota UK loadspace height (837 mm); tailgate aperture height not separately published"
+    },
+    "floorLengthSeatsUp": {
+      "value": 63.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace length rear seats up, converted from 630 mm"
+    },
+    "floorWidth": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace max width, converted from 1004 mm"
+    },
+    "height": {
+      "value": 83.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota UK loadspace height, converted from 837 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 286,
+    "cuFtSeatsUp": 10.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota UK Media – Yaris Technical Specifications (PDF)",
+      "kind": "manufacturer",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/230301-Yaris-Tech-Specs.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

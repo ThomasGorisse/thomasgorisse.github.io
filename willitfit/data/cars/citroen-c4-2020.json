@@ -1,0 +1,69 @@
+{
+  "id": "citroen-c4-2020",
+  "make": "Citroën",
+  "model": "C4",
+  "generation": "3rd generation (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën C4",
+    "en-GB": "Citroën C4",
+    "fr-FR": "Citroën C4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 999 mm"
+    },
+    "openingHeight": {
+      "value": 73.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 736 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 780 mm"
+    },
+    "floorWidth": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 945 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1560 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroen C4 BlueHDi 130 Shine EAT8 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220813051630/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/c4-bluehdi-130-shine-eat8-5dr-saloon-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

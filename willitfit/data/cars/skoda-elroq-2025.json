@@ -1,0 +1,70 @@
+{
+  "id": "skoda-elroq-2025",
+  "make": "Škoda",
+  "model": "Elroq",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Elroq",
+    "en-GB": "Skoda Elroq",
+    "fr-FR": "Škoda Elroq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1025 mm"
+    },
+    "openingHeight": {
+      "value": 76.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 762 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 800 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1670 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Elroq 85 5dr saloon 2025 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250621232610/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/elroq-85-5dr-saloon-2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

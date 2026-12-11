@@ -1,0 +1,69 @@
+{
+  "id": "peugeot-508-sw-2019",
+  "make": "Peugeot",
+  "model": "508 SW",
+  "generation": "2nd generation SW Estate (2019–)",
+  "years": "2019–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 508 SW",
+    "en-GB": "Peugeot 508 SW",
+    "fr-FR": "Peugeot 508 SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1020 mm"
+    },
+    "openingHeight": {
+      "value": 67.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 673 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1050 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 185.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1850 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 508 SW 1.5 5dr estate 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210118160416/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/508-sw-15-5dr-estate-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

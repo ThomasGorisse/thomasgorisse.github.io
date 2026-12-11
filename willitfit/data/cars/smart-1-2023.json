@@ -1,0 +1,70 @@
+{
+  "id": "smart-1-2023",
+  "make": "Smart",
+  "model": "#1",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Smart #1",
+    "en-GB": "Smart #1",
+    "fr-FR": "Smart #1"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1000 mm"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 700 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 800 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1575 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Smart #1 Premium (22 kW OBC) 5dr saloon 2025 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250621224337/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/1-premium-22-kw-obc-5dr-saloon-2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

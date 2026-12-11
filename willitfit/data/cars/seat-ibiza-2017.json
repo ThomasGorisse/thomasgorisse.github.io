@@ -1,0 +1,70 @@
+{
+  "id": "seat-ibiza-2017",
+  "make": "SEAT",
+  "model": "Ibiza",
+  "generation": "5th generation Mk5 (2017–)",
+  "years": "2017–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Ibiza",
+    "en-GB": "SEAT Ibiza",
+    "fr-FR": "SEAT Ibiza"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 876 mm"
+    },
+    "openingHeight": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 815 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 680 mm"
+    },
+    "floorWidth": {
+      "value": 98.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 987 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 141.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1410 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Ibiza 1.5 TSI FR DSG (7-Gang) 5dr hatch 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241208132534/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ibiza-15-tsi-fr-dsg-7-gang-5dr-hatch-2022?manufacturer=SEAT",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "seat-leon-2012",
+  "make": "SEAT",
+  "model": "Leon",
+  "generation": "3rd generation Mk3 (2012–2020)",
+  "years": "2012–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Leon",
+    "en-GB": "SEAT Leon",
+    "fr-FR": "SEAT León"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1090 mm"
+    },
+    "openingHeight": {
+      "value": 79.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 795 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 830 mm"
+    },
+    "floorWidth": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 810 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 148.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1485 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Leon 5dr hatch 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211201105229/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/leon-5dr-hatch-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "dacia-sandero-2012",
+  "make": "Dacia",
+  "model": "Sandero",
+  "generation": "2nd generation (2012–2020)",
+  "years": "2012–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Dacia Sandero",
+    "en-GB": "Dacia Sandero",
+    "fr-FR": "Dacia Sandero"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 951 mm"
+    },
+    "openingHeight": {
+      "value": 81.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 817 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 794 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1421 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Dacia Sandero 5dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210412031934/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sandero-5dr-hatch-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}
