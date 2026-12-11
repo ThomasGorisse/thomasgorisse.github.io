@@ -1,0 +1,70 @@
+{
+  "id": "audi-a3-2020",
+  "make": "Audi",
+  "model": "A3 Sportback",
+  "generation": "4th generation 8Y (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A3 Sportback",
+    "en-GB": "Audi A3 Sportback",
+    "fr-FR": "Audi A3 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 969 mm"
+    },
+    "openingHeight": {
+      "value": 77.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 774 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 765 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 148.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1485 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A3 Sportback 35 TDI S tronic 5dr hatch 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250118184543/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a3-sportback-35-tdi-s-tronic-5dr-hatch-2024?manufacturer=Audi",
+      "read": "2026-12-11"
+    }
+  ]
+}
