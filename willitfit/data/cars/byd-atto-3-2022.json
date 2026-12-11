@@ -1,0 +1,69 @@
+{
+  "id": "byd-atto-3-2022",
+  "make": "BYD",
+  "model": "Atto 3",
+  "generation": "1st generation (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Atto 3",
+    "en-GB": "BYD Atto 3",
+    "fr-FR": "BYD Atto 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1020 mm"
+    },
+    "openingHeight": {
+      "value": 82.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 829 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 805 mm"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 960 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1605 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BYD Atto 3 Design 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250515221648/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/atto-3-design-5dr-saloon-2023?manufacturer=BYD",
+      "read": "2026-12-11"
+    }
+  ]
+}

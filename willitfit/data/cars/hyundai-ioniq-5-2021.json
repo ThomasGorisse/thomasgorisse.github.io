@@ -1,0 +1,69 @@
+{
+  "id": "hyundai-ioniq-5-2021",
+  "make": "Hyundai",
+  "model": "Ioniq 5",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai Ioniq 5",
+    "en-GB": "Hyundai Ioniq 5",
+    "fr-FR": "Hyundai Ioniq 5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1010 mm"
+    },
+    "openingHeight": {
+      "value": 73.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 739 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1060 mm"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1040 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1810 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai IONIQ 5 (77,4 kWh) 2WD 5dr saloon 2023 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20251008060001/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ioniq-5-774-kwh-2wd-5dr-saloon-2023?manufacturer=Hyundai",
+      "read": "2026-12-11"
+    }
+  ]
+}
