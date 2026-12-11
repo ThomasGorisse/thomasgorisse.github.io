@@ -1,0 +1,65 @@
+{
+  "id": "subaru-solterra-2023",
+  "make": "Subaru",
+  "model": "Solterra",
+  "generation": "1st generation (2023–), pre-2026 update",
+  "years": "2023–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Solterra"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (38.1 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.3,
+      "estimated": false,
+      "src": 0,
+      "note": "38.3 in × 2.54; Cargo Space/Area Length Behind Second Row (inches); sampled 2025 Subaru Solterra  Premium AWD  Features and Specs."
+    },
+    "floorWidth": {
+      "value": 96.8,
+      "estimated": false,
+      "src": 0,
+      "note": "38.1 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2025 Subaru Solterra  Premium AWD  Features and Specs."
+    },
+    "height": {
+      "value": 82.8,
+      "estimated": false,
+      "src": 0,
+      "note": "32.6 in × 2.54; Cargo Bed Height (inches); sampled 2025 Subaru Solterra  Premium AWD  Features and Specs."
+    },
+    "floorLengthSeatsDown": {
+      "value": 185.4,
+      "estimated": false,
+      "src": 0,
+      "note": "73 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2025 Subaru Solterra  Premium AWD  Features and Specs."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 673.9,
+    "cuFtSeatsUp": 23.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Subaru Solterra  Premium AWD  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/solterra/specs/2025/subaru_solterra_subaru-solterra_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

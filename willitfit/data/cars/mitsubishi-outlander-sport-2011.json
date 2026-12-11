@@ -1,0 +1,64 @@
+{
+  "id": "mitsubishi-outlander-sport-2011",
+  "make": "Mitsubishi",
+  "model": "Outlander Sport",
+  "generation": "1st generation GA (2011–), European ASX donor test",
+  "years": "2011–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Outlander Sport"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1022 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 74.3,
+      "estimated": true,
+      "src": 0,
+      "note": "743 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.3,
+      "estimated": true,
+      "src": 0,
+      "note": "823 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1003 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1590 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-asx-instyle-4wd-22-di-d-5dr-4x4-2013",
+      "read": "2026-12-11"
+    }
+  ]
+}

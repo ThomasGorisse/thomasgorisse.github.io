@@ -1,0 +1,64 @@
+{
+  "id": "tesla-model-s-2012",
+  "make": "Tesla",
+  "model": "Model S",
+  "generation": "1st generation (2012–), pre-2021 interior update",
+  "years": "2012–2020",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Tesla Model S"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1025 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 72.5,
+      "estimated": true,
+      "src": 0,
+      "note": "725 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1135 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 97.5,
+      "estimated": true,
+      "src": 0,
+      "note": "975 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1905 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/print/pdf/node/3609",
+      "read": "2026-12-11"
+    }
+  ]
+}

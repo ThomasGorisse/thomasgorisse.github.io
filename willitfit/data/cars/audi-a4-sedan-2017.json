@@ -1,0 +1,64 @@
+{
+  "id": "audi-a4-sedan-2017",
+  "make": "Audi",
+  "model": "A4 Sedan",
+  "generation": "5th generation B9 (2017–2025 US)",
+  "years": "2017–2025",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A4 Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.8,
+      "estimated": true,
+      "src": 0,
+      "note": "988 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 50.3,
+      "estimated": true,
+      "src": 0,
+      "note": "503 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1074 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "970 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1820 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – A4 2.0 TDI sport S tronic 4dr saloon 2016 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a4-20-tdi-sport-s-tronic-4dr-saloon-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

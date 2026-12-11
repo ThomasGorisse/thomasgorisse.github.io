@@ -1,0 +1,64 @@
+{
+  "id": "kia-ev9-2024",
+  "make": "Kia",
+  "model": "EV9",
+  "generation": "1st generation MV (2024–), GT-Line six-seat sample",
+  "years": "2024–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia EV9"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1255 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 75.5,
+      "estimated": true,
+      "src": 0,
+      "note": "755 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.0,
+      "estimated": true,
+      "src": 0,
+      "note": "600 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified. Behind upright third row."
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1060 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 221.0,
+      "estimated": true,
+      "src": 0,
+      "note": "2210 mm ÷ 10; RiDC middle-row-folded length, both rear rows folded. Estimated US transfer from European 2024 GT-Line six-seat EV9; US seat/floor equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – EV9 GT-Line (6-Seater) 5dr saloon 2024 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ev9-gt-line-6-seater-5dr-saloon-2024",
+      "read": "2026-12-11"
+    }
+  ]
+}

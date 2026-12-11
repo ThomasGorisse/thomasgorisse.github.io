@@ -1,0 +1,64 @@
+{
+  "id": "lexus-nx-2015",
+  "make": "Lexus",
+  "model": "NX",
+  "generation": "1st generation AZ10 (2015–2021)",
+  "years": "2015–2021",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus NX"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1011 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 68.4,
+      "estimated": true,
+      "src": 0,
+      "note": "684 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.9,
+      "estimated": true,
+      "src": 0,
+      "note": "939 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 113.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1131 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1769 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – NX 300h Executive E-FOUR Auto 5dr saloon 2015 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nx-300h-executive-e-four-auto-5dr-saloon-2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

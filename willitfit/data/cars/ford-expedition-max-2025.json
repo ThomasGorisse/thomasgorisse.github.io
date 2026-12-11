@@ -1,0 +1,68 @@
+{
+  "id": "ford-expedition-max-2025",
+  "make": "Ford",
+  "model": "Expedition MAX",
+  "generation": "5th generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Expedition MAX"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.8,
+      "estimated": false,
+      "src": 0,
+      "note": "50.3 in × 2.54; lower rear opening width."
+    },
+    "openingHeight": {
+      "value": 86.1,
+      "estimated": false,
+      "src": 0,
+      "note": "33.9 in × 2.54; rear opening height."
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.1,
+      "estimated": false,
+      "src": 0,
+      "note": "33.1 in × 2.54; floor length behind upright third row; MY2026 4x2."
+    },
+    "floorWidth": {
+      "value": 130.6,
+      "estimated": false,
+      "src": 0,
+      "note": "51.4 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "36 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 259.6,
+      "estimated": false,
+      "src": 0,
+      "note": "102.2 in × 2.54; floor length behind first row, both rear rows folded; MY2026 4x2."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1022.2,
+    "cuFtSeatsUp": 36.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford Media – 2026 Expedition technical specifications, cargo table p. 5",
+      "kind": "press-kit",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Expedition_Technical_Specfications.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

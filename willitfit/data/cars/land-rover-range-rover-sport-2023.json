@@ -1,0 +1,64 @@
+{
+  "id": "land-rover-range-rover-sport-2023",
+  "make": "Land Rover",
+  "model": "Range Rover Sport",
+  "generation": "3rd generation L461 (2023–)",
+  "years": "2023–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Land Rover Range Rover Sport"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.3,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated US aperture proxy from European width between arches, 1103 mm ÷ 10. Tailgate aperture unmeasured; not a minimum clearance."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "970 mm ÷ 10; length behind second row. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 110.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1103 mm ÷ 10; width between arches. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    },
+    "height": {
+      "value": 84.4,
+      "estimated": true,
+      "src": 0,
+      "note": "844 mm ÷ 10; loadspace height. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1827 mm ÷ 10; length behind first row, rear seats folded. Estimated US transfer of European specification; US trim/configuration equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Land Rover – new Range Rover Sport MY2023 technical data, dimensions",
+      "kind": "press-kit",
+      "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Range-Rover-Sport-WLTP-Insert-1L4612300000WGBEN01P.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

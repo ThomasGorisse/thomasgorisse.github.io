@@ -1,0 +1,65 @@
+{
+  "id": "nissan-murano-2025",
+  "make": "Nissan",
+  "model": "Murano",
+  "generation": "4th generation Z53 (2025–)",
+  "years": "2025–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Murano"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 142.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy from Nissan general cargo width, 55.9 in × 2.54. Neither narrowest floor width nor opening is measured; both may be substantially narrower. Measure before any fit decision."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.8,
+      "estimated": false,
+      "src": 0,
+      "note": "39.7 in × 2.54; length behind second row."
+    },
+    "floorWidth": {
+      "value": 142.0,
+      "estimated": true,
+      "src": 0,
+      "note": "55.9 in × 2.54; estimated floor-width proxy from Nissan general cargo width behind row two. Narrowest/wheelhouse width is NOT specified; this can overstate usable width. Comparator labels it wheelhouse width without primary support."
+    },
+    "height": {
+      "value": 75.7,
+      "estimated": false,
+      "src": 0,
+      "note": "29.8 in × 2.54; cargo height behind second row; SV."
+    },
+    "floorLengthSeatsDown": {
+      "value": 183.4,
+      "estimated": false,
+      "src": 0,
+      "note": "72.2 in × 2.54; length behind first row, rear seats folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 931.6,
+    "cuFtSeatsUp": 32.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Nissan USA – 2025 Murano specifications, SV FWD cargo dimensions",
+      "kind": "manufacturer",
+      "url": "https://usa.nissannews.com/en-US/releases/2025-nissan-murano-specifications",
+      "read": "2026-12-11"
+    }
+  ]
+}

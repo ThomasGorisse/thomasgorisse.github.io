@@ -1,0 +1,64 @@
+{
+  "id": "mercedes-benz-gla-2015",
+  "make": "Mercedes-Benz",
+  "model": "GLA",
+  "generation": "1st generation X156 (2015–2020 US)",
+  "years": "2015–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLA"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1044 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 71.1,
+      "estimated": true,
+      "src": 0,
+      "note": "711 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.5,
+      "estimated": true,
+      "src": 0,
+      "note": "805 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1040 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1500 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gla-220-style-4matic-7g-dct-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

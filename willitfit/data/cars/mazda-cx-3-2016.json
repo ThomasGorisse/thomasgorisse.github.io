@@ -1,0 +1,62 @@
+{
+  "id": "mazda-cx-3-2016",
+  "make": "Mazda",
+  "model": "CX-3",
+  "generation": "1st generation DK (2016–2021 US)",
+  "years": "2016–2021",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-3"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (39.4 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.5,
+      "estimated": false,
+      "src": 0,
+      "note": "30.9 in × 2.54; Cargo Space/Area Length Behind Second Row (inches); sampled 2021 Mazda CX-3  Sport FWD  Features and Specs."
+    },
+    "floorWidth": {
+      "value": 100.1,
+      "estimated": false,
+      "src": 0,
+      "note": "39.4 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2021 Mazda CX-3  Sport FWD  Features and Specs."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.0,
+      "estimated": false,
+      "src": 0,
+      "note": "56.7 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2021 Mazda CX-3  Sport FWD  Features and Specs."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 504.0,
+    "cuFtSeatsUp": 17.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2021 Mazda CX-3  Sport FWD  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/mazda/cx-3/specs/2021/mazda_cx-3_mazda-cx-3_2021",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "lincoln-navigator-l-2025",
+  "make": "Lincoln",
+  "model": "Navigator L",
+  "generation": "5th generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Lincoln Navigator L"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.8,
+      "estimated": false,
+      "src": 0,
+      "note": "50.3 in × 2.54; lower rear opening width."
+    },
+    "openingHeight": {
+      "value": 86.1,
+      "estimated": false,
+      "src": 0,
+      "note": "33.9 in × 2.54; rear opening height."
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.1,
+      "estimated": false,
+      "src": 0,
+      "note": "33.1 in × 2.54; floor length behind upright third row."
+    },
+    "floorWidth": {
+      "value": 130.6,
+      "estimated": false,
+      "src": 0,
+      "note": "51.4 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "37.4 in × 2.54; maximum cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 256.5,
+      "estimated": false,
+      "src": 0,
+      "note": "101 in × 2.54; floor length behind first row, both rear rows folded."
+    }
+  },
+  "volume": {
+    "cuFtSeatsUp": 36.1,
+    "litresSeatsUp": 1022.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Lincoln Media – 2026 Navigator specifications, cargo table p. 4",
+      "kind": "press-kit",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Lincoln_Navigator_Specs.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

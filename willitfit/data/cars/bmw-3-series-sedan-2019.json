@@ -1,0 +1,64 @@
+{
+  "id": "bmw-3-series-sedan-2019",
+  "make": "BMW",
+  "model": "3 Series Sedan",
+  "generation": "7th generation G20 (2019–)",
+  "years": "2019–2025",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 3 Series Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "960 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 50.7,
+      "estimated": true,
+      "src": 0,
+      "note": "507 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1005 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": true,
+      "src": 0,
+      "note": "965 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1750 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – 320d 4dr saloon 2019 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/320d-4dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "nissan-armada-2017",
+  "make": "Nissan",
+  "model": "Armada",
+  "generation": "2nd generation Y62 (2017–2024)",
+  "years": "2017–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Armada"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (48.8 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 51.6,
+      "estimated": false,
+      "src": 0,
+      "note": "20.3 in × 2.54; Cargo Space/Area Length Behind Third Row (inches); sampled 2020 Nissan Armada  SV 4x2  Features and Specs. All three rows upright."
+    },
+    "floorWidth": {
+      "value": 124.0,
+      "estimated": false,
+      "src": 0,
+      "note": "48.8 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2020 Nissan Armada  SV 4x2  Features and Specs."
+    },
+    "height": {
+      "value": 93.2,
+      "estimated": false,
+      "src": 0,
+      "note": "36.7 in × 2.54; Cargo Bed Height (inches); sampled 2020 Nissan Armada  SV 4x2  Features and Specs."
+    },
+    "floorLengthSeatsDown": {
+      "value": 218.9,
+      "estimated": false,
+      "src": 0,
+      "note": "86.2 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2020 Nissan Armada  SV 4x2  Features and Specs. Both rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 467.2,
+    "cuFtSeatsUp": 16.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Nissan Armada  SV 4x2  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/armada/specs/2020/nissan_armada_nissan-armada_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

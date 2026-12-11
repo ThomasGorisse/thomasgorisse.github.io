@@ -1,0 +1,65 @@
+{
+  "id": "nissan-murano-2015",
+  "make": "Nissan",
+  "model": "Murano",
+  "generation": "3rd generation Z52 (2015–2024)",
+  "years": "2015–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Murano"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (43 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "37 in × 2.54; Cargo Space/Area Length Behind Second Row (inches); sampled 2020 Nissan Murano  S FWD  Features and Specs."
+    },
+    "floorWidth": {
+      "value": 109.2,
+      "estimated": false,
+      "src": 0,
+      "note": "43 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2020 Nissan Murano  S FWD  Features and Specs."
+    },
+    "height": {
+      "value": 85.6,
+      "estimated": false,
+      "src": 0,
+      "note": "33.7 in × 2.54; Cargo Bed Height (inches); sampled 2020 Nissan Murano  S FWD  Features and Specs."
+    },
+    "floorLengthSeatsDown": {
+      "value": 189.0,
+      "estimated": false,
+      "src": 0,
+      "note": "74.4 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2020 Nissan Murano  S FWD  Features and Specs."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 909.0,
+    "cuFtSeatsUp": 32.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Nissan Murano  S FWD  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/murano/specs/2020/nissan_murano_nissan-murano_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

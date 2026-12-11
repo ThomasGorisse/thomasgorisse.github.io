@@ -1,0 +1,64 @@
+{
+  "id": "lexus-nx-2022",
+  "make": "Lexus",
+  "model": "NX",
+  "generation": "2nd generation AZ20 (2022–)",
+  "years": "2022–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus NX"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1022 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European NX 350h Luxury AWD 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 71.6,
+      "estimated": true,
+      "src": 0,
+      "note": "716 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European NX 350h Luxury AWD 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "960 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European NX 350h Luxury AWD 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1003 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European NX 350h Luxury AWD 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1790 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European NX 350h Luxury AWD 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – NX 350h Luxury AWD 5dr saloon 2022 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nx-350h-luxury-awd-5dr-saloon-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

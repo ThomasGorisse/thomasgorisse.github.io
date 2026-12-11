@@ -1,0 +1,65 @@
+{
+  "id": "lincoln-corsair-2020",
+  "make": "Lincoln",
+  "model": "Corsair",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Lincoln Corsair"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture proxy using the published wheelhouse floor width (41.3 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.2,
+      "estimated": false,
+      "src": 0,
+      "note": "35.1 in × 2.54; Cargo Space/Area Length Behind Second Row (inches); sampled 2025 Lincoln Corsair  Premiere AWD  Features and Specs."
+    },
+    "floorWidth": {
+      "value": 104.9,
+      "estimated": false,
+      "src": 0,
+      "note": "41.3 in × 2.54; Cargo Bed Width Between Wheelhousings (inches); sampled 2025 Lincoln Corsair  Premiere AWD  Features and Specs."
+    },
+    "height": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "32.2 in × 2.54; Cargo Bed Height (inches); sampled 2025 Lincoln Corsair  Premiere AWD  Features and Specs."
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.5,
+      "estimated": false,
+      "src": 0,
+      "note": "67.9 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2025 Lincoln Corsair  Premiere AWD  Features and Specs."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 781.5,
+    "cuFtSeatsUp": 27.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Lincoln Corsair  Premiere AWD  Features and Specs",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/lincoln/corsair/specs/2025/lincoln_corsair_lincoln-corsair_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

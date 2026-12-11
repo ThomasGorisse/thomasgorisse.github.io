@@ -1,0 +1,64 @@
+{
+  "id": "jeep-renegade-2015",
+  "make": "Jeep",
+  "model": "Renegade",
+  "generation": "1st generation BU (2015–2023 US)",
+  "years": "2015–2023",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Renegade"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.2,
+      "estimated": true,
+      "src": 0,
+      "note": "982 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 89.1,
+      "estimated": true,
+      "src": 0,
+      "note": "891 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.2,
+      "estimated": true,
+      "src": 0,
+      "note": "772 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 95.5,
+      "estimated": true,
+      "src": 0,
+      "note": "955 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 152.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1527 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renegade-20-multijet-limited-active-drive-low",
+      "read": "2026-12-11"
+    }
+  ]
+}

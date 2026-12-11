@@ -1,0 +1,61 @@
+{
+  "id": "audi-a4-sedan-2009",
+  "make": "Audi",
+  "model": "A4 Sedan",
+  "generation": "4th generation B8 (2009–2016 US)",
+  "years": "2009–2016",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A4 Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.7,
+      "estimated": true,
+      "src": 0,
+      "note": "977 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 50.3,
+      "estimated": true,
+      "src": 0,
+      "note": "503 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1058 mm ÷ 10; rear seats upright. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1000 mm ÷ 10; narrowest floor width. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A4 Ambition 2.0TDI 4dr saloon 2013 (European test vehicle)",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a4-ambition-20tdi-4dr-saloon-2013",
+      "read": "2026-12-11"
+    }
+  ]
+}
