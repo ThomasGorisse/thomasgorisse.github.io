@@ -353,9 +353,18 @@
     render();
   }
 
+  // Shared by the static compiler and the interactive table, including source annotations.
+  function carRowsHtml(car, seatsDown, unit) {
+    return CAR_CHECK_ITEMS.map(function (item) {
+      var v = checkBoxInCar(item, car, seatsDown, true);
+      var sources = car.pageDefined ? ' · <a href="/willitfit/fit-matrix.js">Typical app package</a>' : '';
+      return '<tr><td><strong>' + item.label + '</strong></td><td>' + fmtItemDims(item, unit) + sources + '</td><td>' + pillHtml(v, unit) + (car.provenanceHtml || '') + '</td><td><button type="button" class="load-3d-btn" data-load-item="' + item.id + '">Load in 3D</button></td></tr>';
+    }).join('');
+  }
+
   function initCarFit(root) {
     var carId = root.dataset.carId;
-    var car = CAR_DETAILS[carId];
+    var car = rootScope.WillItFitCar && rootScope.WillItFitCar.id === carId ? rootScope.WillItFitCar : CAR_DETAILS[carId];
     if (!car) return;
     var seatsDown = root.dataset.defaultSeats !== 'up';
     var unit = /^en-US$/i.test(navigator.language || '') ? 'in' : 'cm';
@@ -374,7 +383,7 @@
       });
 
       var cargoL = seatsDown ? car.lDown : car.lUp;
-      if (dimEl) {
+      if (dimEl && !car.pageDefined) {
         var openWord = carId === 'model3' ? 'boot opening ' : 'tailgate opening ';
         dimEl.textContent = car.name + ' · ' + car.trim + ' (' + (seatsDown ? 'rear seats folded' : 'rear seats up') + '): ' +
           fmtDims(cargoL, car.w, car.h, unit) + ' · ' + openWord +
@@ -383,10 +392,7 @@
       }
 
       if (rowsEl) {
-        rowsEl.innerHTML = CAR_CHECK_ITEMS.map(function (item) {
-          var v = checkBoxInCar(item, car, seatsDown, true);
-          return '<tr><td><strong>' + item.label + '</strong></td><td>' + fmtItemDims(item, unit) + '</td><td>' + pillHtml(v, unit) + '</td><td><button type="button" class="load-3d-btn" data-load-item="' + item.id + '">Load in 3D</button></td></tr>';
-        }).join('');
+        rowsEl.innerHTML = carRowsHtml(car, seatsDown, unit);
 
         rowsEl.querySelectorAll('[data-load-item]').forEach(function (btn) {
           btn.addEventListener('click', function () {
@@ -430,6 +436,7 @@
   }
 
   var api = {
+    carRowsHtml: carRowsHtml,
     CARS: CARS,
     CAR_DETAILS: CAR_DETAILS,
     CAR_CHECK_ITEMS: CAR_CHECK_ITEMS,

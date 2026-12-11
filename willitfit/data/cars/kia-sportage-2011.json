@@ -1,0 +1,67 @@
+{
+  "id": "kia-sportage-2011",
+  "make": "Kia",
+  "model": "Sportage",
+  "generation": "SL (2011–2016 US model years)",
+  "years": "2011–2016",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia Sportage",
+    "en-GB": "Kia Sportage"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1039 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 69.5,
+      "estimated": true,
+      "src": 0,
+      "note": "695 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.5,
+      "estimated": true,
+      "src": 0,
+      "note": "885 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1010 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1590 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KIA Sportage 1.6 GDI Vision 2WD 5dr 4x4 2014",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-sportage-16-gdi-vision-2wd-5dr-4x4-2014",
+      "read": "2026-12-11"
+    }
+  ]
+}

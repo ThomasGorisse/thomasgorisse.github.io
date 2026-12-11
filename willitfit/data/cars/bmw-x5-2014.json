@@ -1,0 +1,67 @@
+{
+  "id": "bmw-x5-2014",
+  "make": "BMW",
+  "model": "X5",
+  "generation": "F15 (2014–2018 US model years)",
+  "years": "2014–2018",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW X5",
+    "en-GB": "BMW X5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1116 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 81.2,
+      "estimated": true,
+      "src": 0,
+      "note": "812 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1014 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 109.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1093 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1795 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW X5 xDrive 30d Blue Performance 5dr 4x4 2013",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x5-xdrive-30d-blue-performance-5dr-4x4-2013",
+      "read": "2026-12-11"
+    }
+  ]
+}

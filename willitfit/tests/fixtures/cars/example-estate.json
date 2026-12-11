@@ -1,0 +1,60 @@
+{
+  "id": "example-estate",
+  "make": "Example",
+  "model": "Tourer",
+  "generation": "Fixture generation",
+  "years": "2024\u20132026",
+  "body": "estate",
+  "markets": [
+    "UK"
+  ],
+  "names": {
+    "en": "Example Tourer"
+  },
+  "trunkWord": {
+    "en": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0
+    },
+    "openingHeight": {
+      "value": 80,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsUp": {
+      "value": 95,
+      "estimated": false,
+      "src": 0
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180,
+      "estimated": false,
+      "src": 0
+    }
+  },
+  "sources": [
+    {
+      "name": "Fixture measurement sheet",
+      "kind": "measurement",
+      "url": "https://example.com/example-estate",
+      "read": "2026-12-11"
+    }
+  ],
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": null,
+    "src": 0
+  }
+}

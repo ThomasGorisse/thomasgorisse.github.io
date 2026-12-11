@@ -1,0 +1,65 @@
+{
+  "id": "subaru-outback-2015",
+  "make": "Subaru",
+  "model": "Outback",
+  "generation": "5th generation (2015–2019)",
+  "years": "2015–2019",
+  "body": "estate",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Outback"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 42.5 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.2,
+      "estimated": false,
+      "src": 0,
+      "note": "41.8 in × 2.54; floor behind rearmost upright row. 2015 Subaru Outback 2.5i Premium 4dr Wgn."
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.5 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "32.5 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 197.4,
+      "estimated": false,
+      "src": 0,
+      "note": "77.7 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1005.2,
+    "cuFtSeatsUp": 35.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2015 Subaru Outback 2.5i Premium 4dr Wgn specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/outback/specs/2015/subaru_outback_subaru-outback_2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

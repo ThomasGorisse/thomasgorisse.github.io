@@ -1,0 +1,65 @@
+{
+  "id": "chevrolet-suburban-2015",
+  "make": "Chevrolet",
+  "model": "Suburban",
+  "generation": "11th generation (2015–2020)",
+  "years": "2015–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Suburban"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 49.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.3,
+      "estimated": false,
+      "src": 0,
+      "note": "31.6 in × 2.54; floor behind rearmost upright row. 2020 Chevrolet Suburban LS 2WD 4dr."
+    },
+    "floorWidth": {
+      "value": 125.2,
+      "estimated": false,
+      "src": 0,
+      "note": "49.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 88.7,
+      "estimated": false,
+      "src": 0,
+      "note": "34.92 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 254.8,
+      "estimated": false,
+      "src": 0,
+      "note": "100.3 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1112.9,
+    "cuFtSeatsUp": 39.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Chevrolet Suburban LS 2WD 4dr specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/suburban/specs/2020/chevrolet_suburban_chevrolet-suburban_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

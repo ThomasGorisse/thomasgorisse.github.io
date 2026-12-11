@@ -1,0 +1,58 @@
+{
+  "id": "subaru-outback-2026",
+  "make": "Subaru",
+  "model": "Outback",
+  "generation": "7th generation (2026–)",
+  "years": "2026–2026",
+  "body": "estate",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Outback"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.3,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using floor width 45.8″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.4,
+      "estimated": false,
+      "src": 0,
+      "note": "41.5 in × 2.54; US vehicle; measured July 2026; AWD. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 116.3,
+      "estimated": false,
+      "src": 0,
+      "note": "45.8 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2026+ Subaru Outback?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/subaru-outback",
+      "read": "2026-12-11"
+    }
+  ]
+}

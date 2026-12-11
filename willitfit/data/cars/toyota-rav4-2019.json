@@ -1,0 +1,62 @@
+{
+  "id": "toyota-rav4-2019",
+  "make": "Toyota",
+  "model": "RAV4",
+  "generation": "5th generation, non-Prime cargo floor (2019–2025)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota RAV4"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using minimum cargo width 39.4 in × 2.54 as aperture-width proxy. Opening unmeasured; verify hatch taper and trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "40 in × 2.54; cargo length behind rear seats; MY2024 LE gasoline. Prime has a different floor/height."
+    },
+    "floorWidth": {
+      "value": 100.1,
+      "estimated": false,
+      "src": 0,
+      "note": "39.4 in × 2.54; minimum cargo width; MY2024 LE gasoline. Prime has a different floor/height."
+    },
+    "height": {
+      "value": 87.6,
+      "estimated": false,
+      "src": 0,
+      "note": "34.5 in × 2.54; minimum cargo height; MY2024 LE gasoline. Prime has a different floor/height."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1064.7,
+    "cuFtSeatsUp": 37.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota USA – 2024 RAV4 brochure, specifications page 27",
+      "kind": "brochure",
+      "url": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

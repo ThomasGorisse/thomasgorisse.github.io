@@ -1,0 +1,67 @@
+{
+  "id": "tesla-model-3-2017",
+  "make": "Tesla",
+  "model": "Model 3",
+  "generation": "1st generation, before Highland update (2017–2023 coverage)",
+  "years": "2017–2023",
+  "body": "sedan",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Tesla Model 3",
+    "en-GB": "Tesla Model 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.5,
+      "estimated": true,
+      "src": 0,
+      "note": "995 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 51.3,
+      "estimated": true,
+      "src": 0,
+      "note": "513 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1065 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 94.5,
+      "estimated": true,
+      "src": 0,
+      "note": "945 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 184.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1845 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Model 3 5dr hatch 2019",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-3-5dr-hatch-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

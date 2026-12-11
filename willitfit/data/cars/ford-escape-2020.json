@@ -1,0 +1,65 @@
+{
+  "id": "ford-escape-2020",
+  "make": "Ford",
+  "model": "Escape",
+  "generation": "4th generation (2020–)",
+  "years": "2020–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Escape"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 41.4 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "37.8 in × 2.54; floor behind rearmost upright row. 2025 Ford Escape Active FWD."
+    },
+    "floorWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "41.4 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 88.4,
+      "estimated": false,
+      "src": 0,
+      "note": "34.8 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.0,
+      "estimated": false,
+      "src": 0,
+      "note": "68.5 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1061.9,
+    "cuFtSeatsUp": 37.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Ford Escape Active FWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/ford/escape/specs/2025/ford_escape_ford-escape_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

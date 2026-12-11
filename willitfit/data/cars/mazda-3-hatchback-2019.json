@@ -1,0 +1,67 @@
+{
+  "id": "mazda-3-hatchback-2019",
+  "make": "Mazda",
+  "model": "3 Hatchback",
+  "generation": "BP five-door hatchback (2019–)",
+  "years": "2019–2025",
+  "body": "hatchback",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mazda 3 Hatchback",
+    "en-GB": "Mazda 3 Hatchback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.3,
+      "estimated": true,
+      "src": 0,
+      "note": "913 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 70.9,
+      "estimated": true,
+      "src": 0,
+      "note": "709 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.0,
+      "estimated": true,
+      "src": 0,
+      "note": "840 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1000 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1510 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – 3 SKYACTIV-X 2.0 5dr hatch 2019",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/3-skyactiv-x-20-5dr-hatch-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

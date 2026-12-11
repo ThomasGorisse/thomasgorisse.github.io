@@ -1,0 +1,67 @@
+{
+  "id": "bmw-x3-2011",
+  "make": "BMW",
+  "model": "X3",
+  "generation": "F25 (2011–2017)",
+  "years": "2011–2017",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW X3",
+    "en-GB": "BMW X3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1119 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 80.2,
+      "estimated": true,
+      "src": 0,
+      "note": "802 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.5,
+      "estimated": true,
+      "src": 0,
+      "note": "945 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1090 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 171.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1715 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW X3 xDrive 2.0i 5dr 4x4 2012",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x3-xdrive-20i-5dr-4x4-2012",
+      "read": "2026-12-11"
+    }
+  ]
+}

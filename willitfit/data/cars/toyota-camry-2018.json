@@ -1,0 +1,64 @@
+{
+  "id": "toyota-camry-2018",
+  "make": "Toyota",
+  "model": "Camry",
+  "generation": "XV70 (2018–2024)",
+  "years": "2018–2024",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Camry"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 83.8,
+      "estimated": false,
+      "src": 0,
+      "note": "33 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "openingHeight": {
+      "value": 40.6,
+      "estimated": false,
+      "src": 0,
+      "note": "16 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "42 in × 2.54; US vehicle; measured July 2026; FWD. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "37 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "height": {
+      "value": 48.3,
+      "estimated": false,
+      "src": 0,
+      "note": "19 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2018–2024 Toyota Camry?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/toyota-camry",
+      "read": "2026-12-11"
+    }
+  ]
+}

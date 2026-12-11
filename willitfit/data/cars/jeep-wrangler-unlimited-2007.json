@@ -1,0 +1,67 @@
+{
+  "id": "jeep-wrangler-unlimited-2007",
+  "make": "Jeep",
+  "model": "Wrangler Unlimited",
+  "generation": "JK four-door (2007–2018; excludes JL and two-door JK)",
+  "years": "2007–2018",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Jeep Wrangler Unlimited",
+    "en-GB": "Jeep Wrangler Unlimited"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.7,
+      "estimated": true,
+      "src": 0,
+      "note": "897 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+    },
+    "openingHeight": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "990 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": true,
+      "src": 0,
+      "note": "940 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+    },
+    "floorWidth": {
+      "value": 90.1,
+      "estimated": true,
+      "src": 0,
+      "note": "901 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.2,
+      "estimated": true,
+      "src": 0,
+      "note": "1602 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – 2011 Wrangler Unlimited Rubicon 2.8 CRD",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jeep-wrangler-unlimited-rubicon-28-crd-5dr-4x4-2011",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "example-hatch",
+  "make": "Example",
+  "model": "City",
+  "generation": "Fixture generation",
+  "years": "2024\u20132026",
+  "body": "suv",
+  "markets": [
+    "FR"
+  ],
+  "names": {
+    "en": "Example City"
+  },
+  "trunkWord": {
+    "en": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null,
+      "estimated": false,
+      "src": 0
+    },
+    "openingHeight": {
+      "value": null,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsUp": {
+      "value": 65,
+      "estimated": false,
+      "src": 0
+    },
+    "floorWidth": {
+      "value": 95,
+      "estimated": false,
+      "src": 0
+    },
+    "height": {
+      "value": null,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsDown": {
+      "value": null,
+      "estimated": false,
+      "src": 0
+    }
+  },
+  "sources": [
+    {
+      "name": "Fixture measurement sheet",
+      "kind": "measurement",
+      "url": "https://example.com/example-hatch",
+      "read": "2026-12-11"
+    }
+  ]
+}

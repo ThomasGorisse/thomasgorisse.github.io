@@ -1,0 +1,65 @@
+{
+  "id": "nissan-kicks-2018",
+  "make": "Nissan",
+  "model": "Kicks",
+  "generation": "1st generation (2018–2024 US model years)",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Kicks"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.3,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 38.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.9,
+      "estimated": false,
+      "src": 0,
+      "note": "35.4 in × 2.54; floor behind rearmost upright row. 2020 Nissan Kicks S FWD."
+    },
+    "floorWidth": {
+      "value": 97.3,
+      "estimated": false,
+      "src": 0,
+      "note": "38.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 80.3,
+      "estimated": false,
+      "src": 0,
+      "note": "31.6 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.8,
+      "estimated": false,
+      "src": 0,
+      "note": "57 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 716.4,
+    "cuFtSeatsUp": 25.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Nissan Kicks S FWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/kicks/specs/2020/nissan_kicks_nissan-kicks_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

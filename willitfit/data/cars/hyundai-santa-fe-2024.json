@@ -1,0 +1,67 @@
+{
+  "id": "hyundai-santa-fe-2024",
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "generation": "5th generation (2024– US model years)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Hyundai Santa Fe"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": false,
+      "src": 0,
+      "note": "48 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0,
+      "note": "32 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 45.7,
+      "estimated": false,
+      "src": 0,
+      "note": "18 in × 2.54; US vehicle; measured July 2026; AWD. All three rows upright. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "height": {
+      "value": 83.8,
+      "estimated": false,
+      "src": 0,
+      "note": "33 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": 105.4,
+      "estimated": false,
+      "src": 0,
+      "note": "41.5 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026; AWD. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2024+ Hyundai Santa Fe?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/hyundai-santa-fe",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -139,5 +139,5 @@ for (const [id, c] of allRefCars) {
   assert.match(boot3dSrc, rowRe, `boot3d.js car '${id}' out of sync with fit-matrix.js`);
 }
 
-assert.equal(indexedCount, 34, `Expected 34 indexed pSEO guide pages, found ${indexedCount}`);
+assert.equal(indexedCount, 35, `Expected 35 indexed pSEO guide pages, found ${indexedCount}`);
 console.log(`PASS SEO, canonical, JSON-LD, matrix parity, boot3d sync, UTM, sitemap & link audit across ${indexedCount} pSEO pages.`);

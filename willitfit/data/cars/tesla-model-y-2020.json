@@ -1,0 +1,67 @@
+{
+  "id": "tesla-model-y-2020",
+  "make": "Tesla",
+  "model": "Model Y",
+  "generation": "1st generation, before Juniper update (2020–2024 coverage)",
+  "years": "2020–2024",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Tesla Model Y",
+    "en-GB": "Tesla Model Y"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1005 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 69.0,
+      "estimated": true,
+      "src": 0,
+      "note": "690 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1110 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "950 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1935 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Model Y Maximum Range 5dr saloon 2023",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-y-maximum-range-5dr-saloon-2023",
+      "read": "2026-12-11"
+    }
+  ]
+}

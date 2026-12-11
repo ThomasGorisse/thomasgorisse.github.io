@@ -1,0 +1,64 @@
+{
+  "id": "jeep-grand-cherokee-2022",
+  "make": "Jeep",
+  "model": "Grand Cherokee",
+  "generation": "WL two-row (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Grand Cherokee"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "31 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.9,
+      "estimated": false,
+      "src": 0,
+      "note": "40.5 in × 2.54; US vehicle; measured July 2026; AWD. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 105.4,
+      "estimated": false,
+      "src": 0,
+      "note": "41.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "height": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "32.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2022+ Jeep Grand Cherokee?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-grand-cherokee",
+      "read": "2026-12-11"
+    }
+  ]
+}

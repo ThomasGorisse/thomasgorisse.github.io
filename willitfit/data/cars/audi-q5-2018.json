@@ -1,0 +1,67 @@
+{
+  "id": "audi-q5-2018",
+  "make": "Audi",
+  "model": "Q5",
+  "generation": "FY SUV (2018–2025 US model years)",
+  "years": "2018–2025",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi Q5",
+    "en-GB": "Audi Q5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1125 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": true,
+      "src": 0,
+      "note": "787 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.3,
+      "estimated": true,
+      "src": 0,
+      "note": "953 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 102.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1027 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1658 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Q5 2.0 quattro 5dr saloon 2017",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q5-20-quattro-5dr-saloon-2017",
+      "read": "2026-12-11"
+    }
+  ]
+}
