@@ -52,14 +52,13 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><a href="/willitfit/cars/">Browse all cars →</a></div>
+    <div class="eco-context"><a href="/willitfit/">Will It Fit</a> <span aria-hidden="true">/</span> <a href="/willitfit/cars/">All cars</a></div>
     <!-- car-content:start -->
     <p class="eyebrow">{{name}} {{word}} dimensions</p>
     <h1>{{title}}</h1>
     <p class="sub">{{name}} · {{years}} · {{generation}}. Compare the published measurements, then try your item in the simulator.</p>
-    <div class="car-specs" aria-label="Reference dimensions">{{specs}}</div>
+    <div class="car-specs car-specs--grid" aria-label="Reference dimensions">{{specs}}</div>
     <p class="spec-source">Measurements apply to the source vehicle and trim. Check your own {{word}}, seat position and trim before loading. Missing measurements are never treated as measured dimensions.</p>
-    <section class="panel" id="calculation-inputs"><h2>Inputs used for the fit estimate</h2>{{inputs}}</section>
     <section id="boot3d-mount" class="sim-shell" data-default-preset="tv65" data-default-car="{{id}}" data-default-seats="down" data-utm-medium="car_{{id}}" aria-label="Interactive cargo simulator"></section>
     <section class="panel" data-matrix="car-fit" data-car-id="{{id}}" data-default-seats="down" aria-labelledby="matrix-title">
       <h2 id="matrix-title">What fits inside {{name}}?</h2>
@@ -86,6 +85,7 @@
       <p class="notice">The simulator models a rectangular cargo space. Verdicts are planning estimates, including any estimated inputs above. Check the actual package, loading path and transport instructions; appliances may need to travel upright.</p>
       <div class="ctas"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcar_{{id}}" data-ios="Measure in iPhone AR">Measure in Android AR</a></div>
     </section>
+    <section class="panel" id="calculation-inputs"><h2>Inputs used for the fit estimate</h2>{{inputs}}</section>
     <section class="faq-section" aria-labelledby="faq-title"><h2 id="faq-title">Loading questions</h2>{{faq}}</section>
     <section class="related-section" aria-labelledby="related-title"><h2 id="related-title">Related vehicles &amp; guides</h2><ul class="related-grid">{{related}}</ul></section>
     <!-- car-content:end -->

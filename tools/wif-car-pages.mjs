@@ -147,6 +147,60 @@ function block(html, content, before) {
   if (!html.includes(before)) throw Error(`Missing insertion point ${before}`);
   return html.replace(before, `${region}\n${before}`);
 }
+const slugId = x => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const BODY_LABELS = { suv: 'SUV', mpv: 'MPV', hatchback: 'Hatchback', sedan: 'Sedan', estate: 'Wagon / Estate', van: 'Van', crossover: 'Crossover', pickup: 'Pickup' };
+const bodyLabel = b => BODY_LABELS[String(b || '').toLowerCase()] || String(b || '');
+const bodyKind = b => {
+  const s = String(b || '').toLowerCase();
+  if (/suv|crossover/.test(s)) return 'suv';
+  if (/hatch/.test(s)) return 'hatchback';
+  if (/sedan/.test(s)) return 'sedan';
+  if (/estate|wagon/.test(s)) return 'estate';
+  if (/van|mpv|pickup/.test(s)) return 'van';
+  return 'other';
+};
+function cardDims(c) {
+  const parts = [];
+  const ow = c.cm?.openingWidth?.value, oh = c.cm?.openingHeight?.value;
+  if (ow != null && oh != null) parts.push(`${ow} × ${oh} cm opening`);
+  else if (ow != null) parts.push(`${ow} cm wide opening`);
+  const lDown = c.cm?.floorLengthSeatsDown?.value, lUp = c.cm?.floorLengthSeatsUp?.value;
+  if (lDown != null) parts.push(`${lDown} cm folded`);
+  else if (lUp != null) parts.push(`${lUp} cm floor`);
+  return parts.join(' · ') || bodyLabel(c.body);
+}
+const DIRECTORY_SCRIPT = `  <script>
+  (() => {
+    const q = document.getElementById('car-search');
+    const chips = [...document.querySelectorAll('[data-body-filter]')];
+    const cards = [...document.querySelectorAll('.car-card')];
+    const groups = [...document.querySelectorAll('.make-group')];
+    const count = document.getElementById('cars-count');
+    const empty = document.getElementById('cars-empty');
+    if (!q || !cards.length) return;
+    let body = 'all';
+    const apply = () => {
+      const needle = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const card of cards) {
+        const matchBody = body === 'all' || card.dataset.body === body;
+        const matchText = !needle || card.dataset.search.includes(needle);
+        const ok = matchBody && matchText;
+        card.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const g of groups) g.hidden = !g.querySelector('.car-card:not([hidden])');
+      if (count) count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' vehicles';
+      if (empty) empty.hidden = shown > 0;
+    };
+    q.addEventListener('input', apply);
+    for (const c of chips) c.addEventListener('click', () => {
+      body = c.dataset.bodyFilter;
+      for (const x of chips) x.setAttribute('aria-pressed', String(x === c));
+      apply();
+    });
+  })();
+  </script>`;
 export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'), template = readFileSync(join(ROOT, 'willitfit/cars/_template.html'), 'utf8')} = {}) {
   const cars = readCars(dataDir);
   const out = new Map();
@@ -158,14 +212,28 @@ export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'),
   const mainEnd = hub.indexOf('    <!-- car-content:end -->');
   if (mainStart < 0 || mainEnd < 0) throw Error('Template must retain car-content markers');
   const makes = [...new Set(cars.map(c => c.make))];
-  const listing = makes.map(make => `<section class="panel"><h2>${escape(make)}</h2><ul>${cars.filter(c => c.make === make).map(c => `<li>${link(path(c), `${label(c)} (${years(c)})`)} — ${escape(c.body)}</li>`).join('\n')}</ul></section>`).join('\n');
-  hub = hub.slice(0, mainStart) + `<h1>Car trunk and boot dimensions</h1><p>Browse ${cars.length} cars with sourced dimensions and fit estimates.</p>${listing || '<p>New car measurements will appear here as they are collected.</p>'}<section class="panel"><h2>Existing vehicle guides</h2><ul>${[...handmade].map(([name,p]) => `<li>${link(p, handmadeName.get(p) || p)}</li>`).join('')}</ul></section><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcars" data-ios="Measure in iPhone AR">Measure in Android AR</a>\n` + hub.slice(mainEnd);
-  hub = hub.replace(/<title>.*?<\/title>/, '<title>Car trunk and boot dimensions — Will It Fit</title>')
+  const brandNav = makes.length ? `<nav class="brand-nav" aria-label="Jump to brand">${makes.map(make => {
+    const n = cars.filter(c => c.make === make).length;
+    return `<a class="brand-pill" href="#make-${slugId(make)}">${escape(make)} <span>(${n})</span></a>`;
+  }).join('')}</nav>` : '';
+  const bodyFilters = [
+    ['all', 'All'], ['suv', 'SUV'], ['hatchback', 'Hatchback'], ['sedan', 'Sedan'], ['estate', 'Wagon / Estate'], ['van', 'Minivan / Van']
+  ].filter(([k]) => k === 'all' || cars.some(c => bodyKind(c.body) === k));
+  const toolbar = cars.length ? `<section class="panel cars-toolbar" aria-label="Filter cars"><label for="car-search" class="eyebrow" style="margin:0">Search by make, model, or year</label><input id="car-search" class="cars-search" type="search" placeholder="e.g. Honda CR-V, Subaru, 2024…" autocomplete="off"><div class="cars-filter-row"><div class="chips" role="group" aria-label="Body type">${bodyFilters.map(([k, lbl], i) => `<button type="button" class="chip" data-body-filter="${k}" aria-pressed="${i === 0}">${lbl}</button>`).join('')}</div><p class="cars-count" id="cars-count" aria-live="polite">Showing ${cars.length} of ${cars.length} vehicles</p></div></section>` : '';
+  const listing = makes.map(make => {
+    const groupCars = cars.filter(c => c.make === make);
+    const cards = groupCars.map(c => `<a class="car-card" href="${escape(path(c))}" data-body="${bodyKind(c.body)}" data-search="${escape(`${c.make} ${c.model} ${years(c)} ${c.generation || ''} ${bodyLabel(c.body)}`.toLowerCase())}"><div class="car-card__head"><div><span class="car-card__title">${escape(label(c))}</span><span class="car-card__years">${escape(years(c))}</span></div><span class="car-card__badge">${escape(bodyLabel(c.body))}</span></div><p class="car-card__dims">${escape(cardDims(c))}</p></a>`).join('\n');
+    return `<section class="panel make-group" id="make-${slugId(make)}"><h2>${escape(make)} <span>(${groupCars.length})</span></h2><div class="cars-grid">${cards}</div></section>`;
+  }).join('\n');
+  hub = hub.slice(0, mainStart) + `<p class="eyebrow">Will It Fit · Vehicle database</p><h1>Car trunk and boot dimensions</h1><p class="sub">Browse ${cars.length} vehicles with sourced opening widths, floor lengths, and instant 3D cargo fit estimates.</p>${toolbar}${brandNav}${listing || '<p class="panel">New car measurements will appear here as they are collected.</p>'}<p class="panel cars-empty" id="cars-empty" hidden>No matching cars found. Clear your search or switch body filter to see all ${cars.length} vehicles.</p><section class="related-section" aria-labelledby="existing-guides-title"><h2 id="existing-guides-title">Curated popular guides</h2><ul class="related-grid">${[...handmade].map(([name,p]) => `<li>${link(p, handmadeName.get(p) || p)}</li>`).join('')}</ul></section><div class="ctas"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcars" data-ios="Measure in iPhone AR">Measure in Android AR</a></div>\n` + hub.slice(mainEnd);
+  hub = hub.replace('<div class="eco-context"><a href="/willitfit/">Will It Fit</a> <span aria-hidden="true">/</span> <a href="/willitfit/cars/">All cars</a></div>', '<div class="eco-context"><a href="/willitfit/">← Back to 3D Fit Simulator</a></div>')
+    .replace(/<title>.*?<\/title>/, '<title>Car trunk and boot dimensions — Will It Fit</title>')
     .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, '$1Browse sourced car trunk and boot dimensions, opening widths and fit estimates for TVs, furniture and appliances.')
     .replace(/(<meta property="og:title" content=")[^"]*/g, '$1Car trunk and boot dimensions — Will It Fit')
     .replace(/(<(?:link rel="canonical" href|meta property="og:url" content)=")[^"]*/g, `$1${ORIGIN}/willitfit/cars/`)
     .replace(/  <script>window.WillItFitCar = .*?;<\/script>\n/, '')
-    .replace(/  <script type="application\/ld\+json">[\s\S]*?<\/script>\n/g, '');
+    .replace(/  <script type="application\/ld\+json">[\s\S]*?<\/script>\n/g, '')
+    .replace('</body>', `${DIRECTORY_SCRIPT}\n</body>`);
   hub = hub.replace('</head>', `<script type="application/ld+json">${json({'@context':'https://schema.org','@type':'CollectionPage', name:'Car trunk and boot dimensions', url:ORIGIN+'/willitfit/cars/'})}</script>\n<script type="application/ld+json">${json({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Will It Fit',item:ORIGIN+'/willitfit/'},{'@type':'ListItem',position:2,name:'All cars',item:ORIGIN+'/willitfit/cars/'}]})}</script>\n</head>`);
   out.set(join(root, 'willitfit/cars/index.html'), hub);
   const home = join(root, 'willitfit/index.html');
