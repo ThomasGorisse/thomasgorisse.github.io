@@ -25,11 +25,13 @@ const years = c => Array.isArray(c.years) ? c.years.join('–') : String(c.years
 const path = c => `/willitfit/cars/${c.id}/`;
 const slug = x => x.toLowerCase().replace(/volkswagen/g, 'vw').replace(/[^a-z0-9]/g, '');
 // Match the existing vehicle identity rather than collector-specific ids/generation suffixes.
-const handmade = new Map([
+const HANDMADE = [
   ['Honda CR-V', 'honda-crv'], ['Toyota RAV4', 'toyota-rav4'], ['Tesla Model Y', 'tesla-model-y'],
   ['Tesla Model 3', 'tesla-model-3'], ['VW Golf', 'vw-golf'], ['VW Tiguan', 'vw-tiguan'],
   ['Dacia Duster', 'dacia-duster'], ['Peugeot 3008', 'peugeot-3008'], ['Renault Clio', 'renault-clio']
-].map(([name, url]) => [slug(name), `/willitfit/will-it-fit-in-${url}/`]));
+];
+const handmade = new Map(HANDMADE.map(([name, url]) => [slug(name), `/willitfit/will-it-fit-in-${url}/`]));
+const handmadeName = new Map(HANDMADE.map(([name, url]) => [`/willitfit/will-it-fit-in-${url}/`, name]));
 const manualYears = new Map(Object.values(fm.CAR_DETAILS).map(c => [slug(c.name), Number(c.trim.slice(0,4))]));
 function canonicalPath(c) {
   const key = slug(label(c));
@@ -156,7 +158,7 @@ export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'),
   if (mainStart < 0 || mainEnd < 0) throw Error('Template must retain car-content markers');
   const makes = [...new Set(cars.map(c => c.make))];
   const listing = makes.map(make => `<section class="panel"><h2>${escape(make)}</h2><ul>${cars.filter(c => c.make === make).map(c => `<li>${link(path(c), `${label(c)} (${years(c)})`)} — ${escape(c.body)}</li>`).join('\n')}</ul></section>`).join('\n');
-  hub = hub.slice(0, mainStart) + `<h1>Car trunk and boot dimensions</h1><p>Browse ${cars.length} cars with sourced dimensions and fit estimates.</p>${listing || '<p>New car measurements will appear here as they are collected.</p>'}<section class="panel"><h2>Existing vehicle guides</h2><ul>${[...handmade].map(([name,p]) => `<li>${link(p, p.split('will-it-fit-in-')[1].replace(/\//g,'').replace(/-/g,' '))}</li>`).join('')}</ul></section><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcars" data-ios="Measure in iPhone AR">Measure in Android AR</a>\n` + hub.slice(mainEnd);
+  hub = hub.slice(0, mainStart) + `<h1>Car trunk and boot dimensions</h1><p>Browse ${cars.length} cars with sourced dimensions and fit estimates.</p>${listing || '<p>New car measurements will appear here as they are collected.</p>'}<section class="panel"><h2>Existing vehicle guides</h2><ul>${[...handmade].map(([name,p]) => `<li>${link(p, handmadeName.get(p) || p)}</li>`).join('')}</ul></section><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcars" data-ios="Measure in iPhone AR">Measure in Android AR</a>\n` + hub.slice(mainEnd);
   hub = hub.replace(/<title>.*?<\/title>/, '<title>Car trunk and boot dimensions — Will It Fit</title>')
     .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, '$1Browse sourced car trunk and boot dimensions, opening widths and fit estimates for TVs, furniture and appliances.')
     .replace(/(<meta property="og:title" content=")[^"]*/g, '$1Car trunk and boot dimensions — Will It Fit')
