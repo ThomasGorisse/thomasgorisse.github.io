@@ -1,48 +1,52 @@
 # Missing UK & France car boot dimensions
 
-Cars from the UK and France 2023–2025 best-sellers list (and recent generations) checked on **2026-12-11** that did not yet have complete, publicly readable linear boot dimensions (`floorLengthSeatsUp` or `floorLengthSeatsDown` + `floorWidth` + at least one opening dimension) from Wayback Machine copies of RiDC or readable manufacturer brochures/press kits.
+Checked on **2026-12-11** (Pass 1 + Pass 2 on `gemini/wif-cars-ukfr2`). Pass 2 added **113 new generation/body JSON files** (bringing the repository from 300 to **413 car files**), resolving **22 of the 24 models** originally listed in Pass 1's `_missing-ukfr.md` via public Wayback Machine copies of `km77.com` (`mediciones-propias`) and `ridc.org.uk`.
 
-## Incomplete recent UK/FR models (need linear boot dimensions in a future pass)
+## Remaining incomplete UK/FR/European models (need linear boot dimensions in a future pass)
 
 | Car (generation) | Markets | What was found | What is still missing |
 | --- | --- | --- | --- |
-| **Renault Scénic E-Tech Electric** (5th gen, 2024–) | UK, FR | Official `renault.fr` spec comparator gives floor width between wheel arches `963 mm` (96.3 cm), lower boot entrance width `975 mm` (97.5 cm), and VDA volume `545 L` (1,670 L folded). Wayback snapshot of RiDC (`20250713172014`) returned HTTP 404. | Floor length (seats up and seats down) and opening height. |
-| **Renault Mégane E-Tech Electric** (2022–) | UK, FR | Official `renault.fr` gives VDA volume `440 L` (1,332 L folded). Not archived in Wayback RiDC index; live `ridc.org.uk` sits behind a bot wall (not bypassed). | Floor length, floor width, opening width/height from a readable primary or archived source. |
-| **Dacia Duster** (3rd gen, 2024–) | UK, FR | Official `dacia.fr` spec comparator gives lower boot entrance width `980 mm` (98.0 cm) and VDA volume `594 L` (1,696 L folded); interior width between arches listed as `NC`. Not yet in Wayback RiDC index (2nd gen `dacia-duster-2017.json` is included). | Floor length (seats up/down) and floor width between arches. |
-| **Citroën C3 / ë-C3** (4th gen, 2024–) | UK, FR | ADAC Autotest PDF (`assets.adac.de`) gives VDA volume `310 L` and loading sill height `82 cm`; `citroen.fr` brochure URL returned HTTP 403. Not yet in Wayback RiDC index (3rd gen `citroen-c3-2016.json` is included). | Floor length, floor width, and tailgate opening dimensions. |
-| **Citroën C3 Aircross** (2nd gen, 2024–) | UK, FR | Not yet in Wayback RiDC index (1st gen `citroen-c3-aircross-2017.json` is included). | All linear boot dimensions. |
-| **Peugeot 5008 / E-5008** (3rd gen, 2024–) | UK, FR | Press material lists VDA volume `748 L` (5-seat) / `259 L` (7-seat) / `1,815 L` (folded). Not yet in Wayback RiDC index (2nd gen `peugeot-5008-2017.json` is included). | All linear boot dimensions. |
-| **Peugeot 408** (2022–) | UK, FR | Not yet in Wayback RiDC index; Peugeot spec PDFs with full linear boot measurements not publicly accessible without bot wall. | All linear boot dimensions. |
-| **Škoda Octavia Hatch** (4th gen Mk4, 2020–) | UK, FR, DE | Official volume `600 L`; 4th gen Estate (`skoda-octavia-estate-2020.json`) and 3rd gen Hatch (`skoda-octavia-2013.json`) and Estate (`skoda-octavia-estate-2013.json`) are included. | Mk4 hatchback/liftback linear floor lengths and tailgate opening dimensions. |
-| **Škoda Kodiaq** (2nd gen, 2024–) | UK, FR, DE | Official Skoda Storyboard PDF gives volume `910 L` (5-seat) / `845 L` (7-seat, 3rd row down) and loading sill `757–759 mm`. Not yet in Wayback RiDC index (1st gen `skoda-kodiaq-2016.json` is included). | Linear floor length, width between arches, and tailgate opening dimensions. |
-| **MG4 EV** (2022–) | UK, FR | ADAC Autotest PDF (`assets.adac.de`) gives VDA volume `363 L` (`1,165 L` folded). Not present in Wayback Machine RiDC archive index; live `ridc.org.uk` sits behind a bot wall (not bypassed). | Floor length, floor width, opening width/height from a readable primary or archived source. |
-| **MG HS** (1st gen 2019–2024 & 2nd gen 2024–) | UK, FR | Official `mgmotor.eu` gives VDA volume `507 L` (2nd gen petrol/Hybrid+) / `441 L` (PHEV) / `463 L` (1st gen). Not in Wayback RiDC archive index. | All linear boot dimensions. |
-| **MG ZS Hybrid+** (2nd gen, 2024–) | UK, FR | 1st gen (`mg-zs-2017.json`) is included; 2nd gen Hybrid+ not yet in Wayback RiDC index. | All linear boot dimensions. |
-| **BYD Seal U** (EV & DM-i, 2024–) | UK, FR | ADAC Autotest PDF (`assets.adac.de`) gives VDA volume `425 L` (DM-i) / `552 L` (EV) and `1,440 L` folded, loading sill `78 cm`. Not yet in Wayback RiDC index (`byd-atto-3-2022.json` is included). | All linear boot dimensions. |
-| **BYD Dolphin** (2023–) | UK, FR | Not yet in Wayback RiDC index. | All linear boot dimensions. |
-| **Toyota C-HR** (2nd gen, 2023–) | UK, FR | Official Toyota UK spec sheet publishes cabin dimensions and volumes (`388 L` 1.8 HEV / `364 L` 2.0 HEV / `310 L` PHEV) but omits linear boot length/width/opening. 1st gen (`toyota-c-hr-2016.json`) is included. | All linear boot dimensions. |
-| **Volkswagen Tiguan** (3rd gen Mk3, 2024–) | UK, FR, DE | Not yet in Wayback RiDC index (2nd gen SWB `volkswagen-tiguan-2016.json` is included). | All linear boot dimensions. |
-| **Vauxhall / Opel Grandland** (2nd gen, 2024–) | UK, FR, DE | Not yet in Wayback RiDC index (1st gen `opel-grandland-2017.json` is included). | All linear boot dimensions. |
-| **Fiat 500e** (Electric, 2020–) | UK, FR, IT | Official volume `185 L` (`550 L` folded). Not in Wayback RiDC index (ICE/mild-hybrid `fiat-500-2007.json` is included). | All linear boot dimensions. |
-| **Fiat 600 / 600e** (2023–) | UK, FR, IT | Not yet in Wayback RiDC index. | All linear boot dimensions. |
-| **BMW 1 Series** (4th gen F70, 2024–) | UK, FR, DE | Not yet in Wayback RiDC index (F40 `bmw-1-series-2019.json` and F20 `bmw-1-series-2011.json` are included). | All linear boot dimensions. |
-| **MINI Cooper / Countryman** (2024– generations) | UK, FR | Not yet in Wayback RiDC index (previous F56/F55/F60/F54 generations are included). | All linear boot dimensions. |
-| **Audi Q4 e-tron** (2021–) | UK, FR, DE | Not in Wayback RiDC index. | All linear boot dimensions. |
-| **Cupra Born** (2021–) | UK, FR, DE | Not in Wayback RiDC index (shares MEB platform with `volkswagen-id-3-2020.json`, omitted to avoid unmeasured transfer). | Direct linear boot dimensions. |
-| **Mercedes-Benz EQA** (2021–) | UK, FR, DE | Not in Wayback RiDC index (`mercedes-gla-2020.json` ICE is included; EQA has a raised battery floor). | Direct linear boot dimensions. |
-| **Ford Explorer EV** (2024–) | UK, FR, DE | Not yet in Wayback RiDC index. | All linear boot dimensions. |
+| **Škoda Kodiaq** (2nd gen, 2024–) | UK, FR, DE | Official Skoda Storyboard PDF gives VDA volume `910 L` (5-seat) / `845 L` (7-seat, 3rd row down) and loading sill `757–759 mm`. Wayback copy of `km77.com` (`20260306181118`) had empty (`-`) boot cells. | Linear floor length, width between arches, and tailgate opening dimensions. |
+| **MINI Countryman** (3rd gen U25, 2024–) | UK, FR | Live `km77.com` / `ridc.org.uk` sit behind bot walls (not bypassed); no Wayback snapshot found for `mini-countryman/2024/mediciones-propias`. Previous F60 (`mini-countryman-2017.json`) and R60 (`mini-countryman-2011.json`) are included. | All linear boot dimensions. |
+| **Peugeot Traveller** (2016–) | UK, FR | Wayback copy of `km77.com` (`20260311204857`) had no Maletero measurement table. Sibling Citroën SpaceTourer XL (`citroen-spacetourer-2016.json`) is included from Wayback RiDC (not silently copied to Traveller). | Direct linear boot dimensions. |
+| **Toyota Proace City Verso / Proace Verso** (2016– / 2020–) | UK, FR | No Wayback snapshots found for km77 `mediciones-propias` or RiDC pages under tested slugs. | All linear boot dimensions. |
+| **Renault Trafic Passenger** (3rd gen, 2014–) | UK, FR | No Wayback snapshot found for km77 `mediciones-propias` or RiDC. | All linear boot dimensions. |
+| **Nissan Townstar** (2022–) | UK, FR | No Wayback snapshot found for km77 `mediciones-propias` or RiDC. | All linear boot dimensions. |
+| **Dacia Logan MCV** (2nd gen, 2013–2020) | UK, FR | No Wayback snapshot found for km77 `mediciones-propias`; live `ridc.org.uk` sits behind bot wall (not bypassed). | All linear boot dimensions. |
+| **Fiat Doblò** (2nd gen 2010–2022 & 3rd gen 2022–) | UK, FR, IT | Wayback RiDC copy of 7-seat Doblò Family (`fiat-doblo-multijet-family-13-5dr-estate`) reports opening `1198 × 1174 mm`, floor width `1152 mm`, behind 3rd row `220 mm` (below 30 cm plausibility threshold), 3rd row folded `530 mm`, 2nd row folded `1350 mm`. Needs 5-seat Doblò measurement for standard configuration. | Standard 5-seat floor length (2nd gen) and all linear dimensions for 3rd gen (2022–). |
+| **Fiat Tipo Estate / Station Wagon** (2016–) | UK, FR, IT | Hatchback (`fiat-tipo-2016.json`) is included; Station Wagon `mediciones-propias` was not archived on Wayback under tested slugs. | Estate linear boot dimensions. |
+| **MG5 EV** (2020–) & **MG Marvel R** (2021–) | UK, FR | Official volumes `464–578 L` (MG5) and `357 L` (Marvel R); no Wayback km77 `mediciones-propias` or RiDC copies found. | All linear boot dimensions. |
+| **MG HS** (1st gen, 2019–2024) | UK, FR | 2nd gen (`mg-hs-2024.json`) is included; 1st gen (`463 L` VDA) not archived in Wayback km77/RiDC under tested slugs. | 1st gen linear boot dimensions. |
+| **SEAT Alhambra** (2nd gen, 2010–2020) | UK, FR, DE | Wayback km77 copy (`20260309101703`) lists only VDA volume `658–809 L` with `-` for linear dimensions. Twin VW Sharan (`volkswagen-sharan-2010.json`) is included from Wayback RiDC (not silently copied). | Direct linear boot dimensions. |
+| **Volkswagen Up!** (2011–2023) | UK, FR, DE | Wayback km77 copy (`20201203015037`) lists only VDA volume `213–251 L` with `-` for linear dimensions. | Direct linear boot dimensions. |
+| **Opel / Vauxhall Meriva B** (2010–2017) | UK, FR, DE | Wayback km77 copy (`20260212220855`) contained transposed depth/width cells (`103` depth × `64` width) and was intentionally skipped. | Clean RiDC or manufacturer linear measurements. |
+| **BMW 5 Series Touring** (8th gen G61, 2024–) | UK, FR, DE | Wayback km77 copy for i5 Touring (`20260208013420`) reported an anomalous `80 cm` width (114 × 80 × 44 cm) and was skipped pending verification. Previous G31 (`bmw-5-series-touring-2017.json`) is included. | Verified floor width and opening dimensions. |
+| **BMW 2 Series Active Tourer** (F45, 2014–2021) & **Gran Tourer** (F46, 2015–2022) | UK, FR, DE | 2nd gen U06 Active Tourer (`bmw-2-series-active-tourer-2022.json`) is included; F45/F46 not archived under tested km77 slugs. | Direct linear boot dimensions. |
+| **Mercedes-Benz Vito Tourer** (W447, 2014–) | UK, FR, DE | Passenger V-Class Long (`mercedes-v-class-2014.json`) is included; Vito Tourer not separately archived. | Direct linear boot dimensions. |
+| **Audi A4 Avant** (B8, 2008–2015) | UK, FR, DE | Wayback km77 copy (`20240815054433`) listed only `490 L` with `-` for linear dimensions. B9 Avant (`audi-a4-avant-2015.json`) is included. | Direct linear boot dimensions. |
+| **Renault Mégane** (3rd gen, 2008–2016) & **Clio** (3rd gen, 2005–2012) | UK, FR | Wayback km77 copy for Mégane 3 (`20260416144237`) listed only `372 L` with `-` for linear dimensions. Clio 4/5 and Mégane 4/E-Tech are included. | Direct linear boot dimensions. |
+| **Nissan Qashqai** (1st gen J10, 2007–2013) | UK, FR | Wayback km77 copy (`20260416173822`) listed only `400 L` with `-` for linear dimensions. J11 and J12 are included. | Direct linear boot dimensions. |
+| **Honda Jazz** (3rd gen GK, 2015–2020) | UK, FR | 4th gen GR (`honda-jazz-2020.json`) is included; 3rd gen not archived under tested km77 slugs. | Direct linear boot dimensions. |
+| **Kia Carens** (4th gen RP, 2013–2019) | UK, FR | Wayback km77 copy (`20260418134603`) reported `27 cm` behind 3rd row (below 30 cm threshold) and `137 cm` max width rather than narrowest wheel-arch width; skipped. | Narrowest floor width and 5-seat floor length. |
 
-## Skipped because already covered on `origin/main` (US collector)
+## Pass 2 resolved records from Pass 1's `_missing-ukfr.md`
 
-- **Tesla Model Y** (`tesla-model-y-2020.json`)
+Resolved via public Wayback Machine copies of `km77.com` (`mediciones-propias`):
+- `renault-scenic-e-tech-2024.json`, `renault-megane-e-tech-2022.json`, `dacia-duster-2024.json`, `citroen-c3-2024.json`, `citroen-c3-aircross-2024.json`, `peugeot-5008-2024.json`, `peugeot-408-2022.json`, `skoda-octavia-2020.json`, `mg-mg4-2022.json`, `mg-hs-2024.json`, `mg-zs-2024.json`, `byd-seal-u-2024.json`, `byd-dolphin-2023.json`, `toyota-c-hr-2023.json`, `volkswagen-tiguan-2024.json`, `opel-grandland-2024.json`, `fiat-500e-2020.json`, `fiat-600-2023.json`, `bmw-1-series-2024.json`, `mini-cooper-2024.json`, `audi-q4-e-tron-2021.json`, `cupra-born-2021.json`, `mercedes-eqa-2021.json`, `ford-explorer-ev-2024.json`.
+
+> **Upgrade note for future passes:** The 105 files sourced from Wayback Machine copies of `km77.com` (`kind: "archive"`) carry measured `floorLengthSeatsUp`, measured narrowest `floorWidth`, and measured parcel-shelf `height`, with `openingWidth` explicitly flagged `"estimated": true` from narrowest floor width and `openingHeight` / `floorLengthSeatsDown` set to `null`. Replacing those estimates with direct RiDC Wayback snapshots or manufacturer technical sheets will further tighten aperture and folded-seat verdicts.
+
+## Skipped because already covered on `origin/main` (US / Pass 1 collectors)
+
+- **Tesla Model Y (pre-Juniper)** (`tesla-model-y-2020.json` — Juniper refresh added as `tesla-model-y-2025.json`)
 - **Tesla Model 3** (`tesla-model-3-2017.json`)
 - **Toyota RAV4** (`toyota-rav4-2019.json`, `toyota-rav4-2013.json`)
 - **Honda CR-V** (`honda-cr-v-2023.json`, `honda-cr-v-2017.json`, `honda-cr-v-2012.json`)
-- **Honda HR-V** 2nd gen (`honda-hr-v-2016.json`, covers US + UK)
-- **BMW X3** G01 (`bmw-x3-2018.json`, covers US + UK)
-- **Mercedes-Benz GLC** X253 (`mercedes-benz-glc-2016.json`, covers US + UK)
-- **Mazda 3 Hatchback** BP (`mazda-3-hatchback-2019.json`, covers US + UK)
-- **Hyundai Tucson** 3rd gen TL (`hyundai-tucson-2016.json`, covers US + UK — note: European SWB 4th gen NX4 `hyundai-tucson-2020.json` IS included here because `origin/main` only has the US LWB NX4)
-- **Kia Sportage** 4th gen QL (`kia-sportage-2017.json`, covers US + UK — European SWB 5th gen NQ5 `kia-sportage-2021.json` IS included here)
+- **Honda HR-V** 2nd gen (`honda-hr-v-2016.json` — European 3rd gen e:HEV added as `honda-hr-v-2021.json`)
+- **BMW X3** F25 & G01 (`bmw-x3-2011.json`, `bmw-x3-2018.json` — 4th gen G45 added as `bmw-x3-2024.json`)
+- **Mercedes-Benz GLC** (`mercedes-benz-glc-2016.json`, `mercedes-benz-glc-2023.json`) & **GLB** (`mercedes-benz-glb-2020.json`)
+- **Mazda 3 Hatchback** BP (`mazda-3-hatchback-2019.json` — previous 3rd gen BM/BN added as `mazda-3-2013.json`)
+- **Hyundai Tucson** (`hyundai-tucson-2016.json`, `hyundai-tucson-2020.json`, `hyundai-tucson-2022.json`)
+- **Kia Sportage** (`kia-sportage-2011.json`, `kia-sportage-2017.json`, `kia-sportage-2021.json`)
 - **Mazda CX-5** (`mazda-cx-5-2017.json`, `mazda-cx-5-2013.json`)
 - **Audi Q5** (`audi-q5-2018.json`, `audi-q5-2009.json`)
