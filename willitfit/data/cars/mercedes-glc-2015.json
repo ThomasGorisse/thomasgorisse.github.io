@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-glc-2015",
+  "make": "Mercedes-Benz",
+  "model": "GLC",
+  "generation": "1st generation X253 (2015–2022)",
+  "years": "2015–2022",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLC",
+    "en-GB": "Mercedes-Benz GLC",
+    "fr-FR": "Mercedes-Benz GLC"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1104 mm"
+    },
+    "openingHeight": {
+      "value": 75.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 755 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 925 mm"
+    },
+    "floorWidth": {
+      "value": 109.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1098 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1746 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes Benz GLC 220 d 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210121090100/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-220-d-5dr-saloon-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}
