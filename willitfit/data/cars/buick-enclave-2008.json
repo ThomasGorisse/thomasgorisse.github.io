@@ -1,0 +1,62 @@
+{
+  "id": "buick-enclave-2008",
+  "make": "Buick",
+  "model": "Enclave",
+  "generation": "1st generation (2008–2017)",
+  "years": "2008–2017",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Buick Enclave"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 118.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 46.7 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.2,
+      "estimated": false,
+      "src": 0,
+      "note": "24.5 in × 2.54; floor behind rearmost upright row. 2015 Buick Enclave Convenience FWD 4dr."
+    },
+    "floorWidth": {
+      "value": 118.6,
+      "estimated": false,
+      "src": 0,
+      "note": "46.7 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 220.7,
+      "estimated": false,
+      "src": 0,
+      "note": "86.9 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 659.8,
+    "cuFtSeatsUp": 23.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2015 Buick Enclave Convenience FWD 4dr specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/buick/enclave/specs/2015/buick_enclave_buick-enclave_2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

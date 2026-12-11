@@ -1,0 +1,67 @@
+{
+  "id": "lexus-rx-2016",
+  "make": "Lexus",
+  "model": "RX",
+  "generation": "4th generation, standard-length five-seat body (2016–2022)",
+  "years": "2016–2022",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Lexus RX",
+    "en-GB": "Lexus RX"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1146 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 72.5,
+      "estimated": true,
+      "src": 0,
+      "note": "725 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.6,
+      "estimated": true,
+      "src": 0,
+      "note": "996 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 113.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1137 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1796 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – RX 450h Luxury AWD CVT 5dr saloon 2016",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rx-450h-luxury-awd-cvt-5dr-saloon-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

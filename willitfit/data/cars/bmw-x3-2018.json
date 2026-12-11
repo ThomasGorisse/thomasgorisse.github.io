@@ -1,0 +1,67 @@
+{
+  "id": "bmw-x3-2018",
+  "make": "BMW",
+  "model": "X3",
+  "generation": "G01 (2018–2024 US model years)",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW X3",
+    "en-GB": "BMW X3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1120 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": true,
+      "src": 0,
+      "note": "787 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.2,
+      "estimated": true,
+      "src": 0,
+      "note": "952 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 109.6,
+      "estimated": true,
+      "src": 0,
+      "note": "1096 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1720 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – X3 5dr saloon 2018",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x3-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

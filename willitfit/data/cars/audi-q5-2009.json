@@ -1,0 +1,67 @@
+{
+  "id": "audi-q5-2009",
+  "make": "Audi",
+  "model": "Q5",
+  "generation": "8R (2009–2017 US model years)",
+  "years": "2009–2017",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi Q5",
+    "en-GB": "Audi Q5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1081 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 79.7,
+      "estimated": true,
+      "src": 0,
+      "note": "797 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.1,
+      "estimated": true,
+      "src": 0,
+      "note": "911 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 105.1,
+      "estimated": true,
+      "src": 0,
+      "note": "1051 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1675 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi Q5 3.0 TDI clean diesel quattro S tronic 5dr 4x4 2014",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q5-30-tdi-clean-diesel-quattro-s-tronic-5dr",
+      "read": "2026-12-11"
+    }
+  ]
+}

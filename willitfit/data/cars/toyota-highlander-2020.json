@@ -1,0 +1,67 @@
+{
+  "id": "toyota-highlander-2020",
+  "make": "Toyota",
+  "model": "Highlander",
+  "generation": "XU70 (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Highlander"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "44 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "openingHeight": {
+      "value": 77.5,
+      "estimated": false,
+      "src": 0,
+      "note": "30.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 40.6,
+      "estimated": false,
+      "src": 0,
+      "note": "16 in × 2.54; US vehicle; measured July 2026; AWD. All three rows upright. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 114.3,
+      "estimated": false,
+      "src": 0,
+      "note": "45 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "height": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "32.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "42 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026; AWD. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2020+ Toyota Highlander?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/toyota-highlander",
+      "read": "2026-12-11"
+    }
+  ]
+}

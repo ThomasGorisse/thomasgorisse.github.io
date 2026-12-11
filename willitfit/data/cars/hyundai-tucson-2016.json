@@ -1,0 +1,67 @@
+{
+  "id": "hyundai-tucson-2016",
+  "make": "Hyundai",
+  "model": "Tucson",
+  "generation": "TL (2016–2021 US model years)",
+  "years": "2016–2021",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai Tucson",
+    "en-GB": "Hyundai Tucson"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1070 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "870 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": true,
+      "src": 0,
+      "note": "900 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1030 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 168.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1680 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Tucson 2.0 5dr saloon 2019",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-20-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

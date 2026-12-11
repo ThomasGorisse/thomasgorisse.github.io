@@ -1,0 +1,62 @@
+{
+  "id": "mazda-cx-5-2017",
+  "make": "Mazda",
+  "model": "CX-5",
+  "generation": "2nd generation (2017–2025)",
+  "years": "2017–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-5"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 41.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "37.4 in × 2.54; floor behind rearmost upright row. 2025 Mazda CX-5 2.5 S Select Package AWD."
+    },
+    "floorWidth": {
+      "value": 104.9,
+      "estimated": false,
+      "src": 0,
+      "note": "41.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 82.3,
+      "estimated": false,
+      "src": 0,
+      "note": "32.4 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 824.0,
+    "cuFtSeatsUp": 29.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Mazda CX-5 2.5 S Select Package AWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/mazda/cx-5/specs/2025/mazda_cx-5_mazda-cx-5_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

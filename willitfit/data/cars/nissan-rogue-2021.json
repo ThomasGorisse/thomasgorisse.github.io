@@ -1,0 +1,74 @@
+{
+  "id": "nissan-rogue-2021",
+  "make": "Nissan",
+  "model": "Rogue",
+  "generation": "3rd generation, T33 (2021–)",
+  "years": "2021–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Rogue"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.4,
+      "estimated": true,
+      "src": 1,
+      "note": "1114 mm ÷ 10; measured on UK Nissan X-Trail T33. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 79.8,
+      "estimated": true,
+      "src": 1,
+      "note": "798 mm ÷ 10; measured on UK Nissan X-Trail T33. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "36.8 in × 2.54; MY2025 US S FWD; rear seats upright."
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 1,
+      "note": "1090 mm ÷ 10; measured on UK Nissan X-Trail T33. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "height": {
+      "value": 86.9,
+      "estimated": false,
+      "src": 0,
+      "note": "34.2 in × 2.54; MY2025 US S FWD; rear seats upright."
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.9,
+      "estimated": false,
+      "src": 0,
+      "note": "72 in × 2.54; MY2025 US S FWD; rear seats folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1033.6,
+    "cuFtSeatsUp": 36.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – MY2025 Nissan Rogue S FWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/rogue/specs/2025/nissan_rogue_nissan-rogue_2025",
+      "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2023 X-Trail 1.5, five-seat T33",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x-trail-15-5dr-saloon-2023",
+      "read": "2026-12-11"
+    }
+  ]
+}

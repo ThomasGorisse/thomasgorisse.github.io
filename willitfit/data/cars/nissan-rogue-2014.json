@@ -1,0 +1,74 @@
+{
+  "id": "nissan-rogue-2014",
+  "make": "Nissan",
+  "model": "Rogue",
+  "generation": "2nd generation, T32 (2014–2020)",
+  "years": "2014–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Rogue"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.3,
+      "estimated": true,
+      "src": 1,
+      "note": "1123 mm ÷ 10; measured on UK Nissan X-Trail T32. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "openingHeight": {
+      "value": 79.4,
+      "estimated": true,
+      "src": 1,
+      "note": "794 mm ÷ 10; measured on UK Nissan X-Trail T32. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.2,
+      "estimated": false,
+      "src": 0,
+      "note": "42.6 in × 2.54; MY2020 US S FWD; rear seats upright."
+    },
+    "floorWidth": {
+      "value": 97.9,
+      "estimated": true,
+      "src": 1,
+      "note": "979 mm ÷ 10; measured on UK Nissan X-Trail T32. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+    },
+    "height": {
+      "value": 96.3,
+      "estimated": false,
+      "src": 0,
+      "note": "37.9 in × 2.54; MY2020 US S FWD; rear seats upright."
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.0,
+      "estimated": false,
+      "src": 0,
+      "note": "68.9 in × 2.54; MY2020 US S FWD; rear seats folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1112.9,
+    "cuFtSeatsUp": 39.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – MY2020 Nissan Rogue S FWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/rogue/specs/2020/nissan_rogue_nissan-rogue_2020",
+      "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2014 X-Trail 1.6 dCi Tekna, T32",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nissan-x-trail-16-dci-tekna-4x4i-5dr-4x4-2014",
+      "read": "2026-12-11"
+    }
+  ]
+}

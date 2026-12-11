@@ -1,0 +1,64 @@
+{
+  "id": "chevrolet-tahoe-2015",
+  "make": "Chevrolet",
+  "model": "Tahoe",
+  "generation": "4th generation (2015–2020)",
+  "years": "2015–2020",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Tahoe"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 49.30 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null,
+      "src": 0,
+      "note": "11.10 in × 2.54; floor behind rearmost upright row. 2020 Chevrolet Tahoe LS 2WD 4dr. Below 30 cm validation minimum; verify."
+    },
+    "floorWidth": {
+      "value": 125.2,
+      "estimated": false,
+      "src": 0,
+      "note": "49.30 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 86.2,
+      "estimated": false,
+      "src": 0,
+      "note": "33.94 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 202.9,
+      "estimated": false,
+      "src": 0,
+      "note": "79.90 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 433.2,
+    "cuFtSeatsUp": 15.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Chevrolet Tahoe LS 2WD 4dr specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/tahoe/specs/2020/chevrolet_tahoe_chevrolet-tahoe_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

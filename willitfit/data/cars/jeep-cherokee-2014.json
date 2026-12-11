@@ -1,0 +1,58 @@
+{
+  "id": "jeep-cherokee-2014",
+  "make": "Jeep",
+  "model": "Cherokee",
+  "generation": "KL (2014–2023)",
+  "years": "2014–2023",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Cherokee"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 72.4,
+      "estimated": false,
+      "src": 0,
+      "note": "28.5 in × 2.54; US vehicle; measured July 2026."
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "32.2 in × 2.54; US vehicle; measured July 2026. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "39.5 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2014–2023 Jeep Cherokee?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-cherokee-kl",
+      "read": "2026-12-11"
+    }
+  ]
+}

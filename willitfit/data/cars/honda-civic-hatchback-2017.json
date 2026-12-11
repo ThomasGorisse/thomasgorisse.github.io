@@ -1,0 +1,67 @@
+{
+  "id": "honda-civic-hatchback-2017",
+  "make": "Honda",
+  "model": "Civic Hatchback",
+  "generation": "10th generation hatchback (2017–2021 US model years)",
+  "years": "2017–2021",
+  "body": "hatchback",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda Civic Hatchback",
+    "en-GB": "Honda Civic Hatchback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.4,
+      "estimated": true,
+      "src": 0,
+      "note": "924 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 70.5,
+      "estimated": true,
+      "src": 0,
+      "note": "705 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.5,
+      "estimated": true,
+      "src": 0,
+      "note": "925 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 86.0,
+      "estimated": true,
+      "src": 0,
+      "note": "860 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1700 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Civic 5dr hatch 2020",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/civic-5dr-hatch-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

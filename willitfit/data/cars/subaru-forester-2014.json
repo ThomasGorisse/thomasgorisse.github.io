@@ -1,0 +1,65 @@
+{
+  "id": "subaru-forester-2014",
+  "make": "Subaru",
+  "model": "Forester",
+  "generation": "4th generation (2014–2018 US model years)",
+  "years": "2014–2018",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Forester"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 42.2 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.2,
+      "estimated": false,
+      "src": 0,
+      "note": "37.1 in × 2.54; floor behind rearmost upright row. 2015 Subaru Forester 2.0XT Touring 4dr CVT."
+    },
+    "floorWidth": {
+      "value": 107.2,
+      "estimated": false,
+      "src": 0,
+      "note": "42.2 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "31.9 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.6,
+      "estimated": false,
+      "src": 0,
+      "note": "71.9 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 892.0,
+    "cuFtSeatsUp": 31.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2015 Subaru Forester 2.0XT Touring 4dr CVT specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/forester/specs/2015/subaru_forester_subaru-forester_2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

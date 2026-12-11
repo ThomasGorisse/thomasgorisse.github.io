@@ -1,0 +1,58 @@
+{
+  "id": "honda-odyssey-2018",
+  "make": "Honda",
+  "model": "Odyssey",
+  "generation": "5th generation, North American body (2018–)",
+  "years": "2018–2026",
+  "body": "mpv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Odyssey"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using floor width 48.8″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 124.0,
+      "estimated": false,
+      "src": 0,
+      "note": "48.8 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 123.2,
+      "estimated": false,
+      "src": 0,
+      "note": "48.5 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026; FWD. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2018+ Honda Odyssey?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/honda-odyssey",
+      "read": "2026-12-11"
+    }
+  ]
+}

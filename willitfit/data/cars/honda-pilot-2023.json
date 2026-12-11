@@ -1,0 +1,67 @@
+{
+  "id": "honda-pilot-2023",
+  "make": "Honda",
+  "model": "Pilot",
+  "generation": "4th generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Pilot"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.8,
+      "estimated": false,
+      "src": 0,
+      "note": "46 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "openingHeight": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "31.5 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "floorLengthSeatsUp": {
+      "value": 49.5,
+      "estimated": false,
+      "src": 0,
+      "note": "19.5 in × 2.54; US vehicle; measured July 2026; AWD; lower floor. All three rows upright. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 114.3,
+      "estimated": false,
+      "src": 0,
+      "note": "45 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "height": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "34 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "floorLengthSeatsDown": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "43.5 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026; AWD; lower floor. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2023+ Honda Pilot?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/honda-pilot",
+      "read": "2026-12-11"
+    }
+  ]
+}

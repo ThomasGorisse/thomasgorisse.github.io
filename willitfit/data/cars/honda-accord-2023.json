@@ -1,0 +1,64 @@
+{
+  "id": "honda-accord-2023",
+  "make": "Honda",
+  "model": "Accord",
+  "generation": "11th generation (2023–)",
+  "years": "2023–2026",
+  "body": "sedan",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Accord"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0,
+      "note": "32 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "openingHeight": {
+      "value": 41.9,
+      "estimated": false,
+      "src": 0,
+      "note": "16.5 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "44 in × 2.54; US vehicle; measured July 2026; FWD. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 87.6,
+      "estimated": false,
+      "src": 0,
+      "note": "34.5 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "height": {
+      "value": 52.1,
+      "estimated": false,
+      "src": 0,
+      "note": "20.5 in × 2.54; US vehicle; measured July 2026; FWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2023+ Honda Accord?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/honda-accord",
+      "read": "2026-12-11"
+    }
+  ]
+}

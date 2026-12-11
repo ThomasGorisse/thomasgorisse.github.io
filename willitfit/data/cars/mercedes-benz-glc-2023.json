@@ -1,0 +1,67 @@
+{
+  "id": "mercedes-benz-glc-2023",
+  "make": "Mercedes-Benz",
+  "model": "GLC",
+  "generation": "X254 SUV (2023–)",
+  "years": "2023–2025",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLC",
+    "en-GB": "Mercedes-Benz GLC"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1093 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 74.0,
+      "estimated": true,
+      "src": 0,
+      "note": "740 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "990 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1080 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1815 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – GLC 220 d AMG Line 5dr saloon 2023",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-220-d-amg-line-5dr-saloon-2023",
+      "read": "2026-12-11"
+    }
+  ]
+}

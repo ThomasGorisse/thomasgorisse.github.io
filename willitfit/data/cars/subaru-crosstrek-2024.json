@@ -1,0 +1,65 @@
+{
+  "id": "subaru-crosstrek-2024",
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "generation": "3rd generation (2024–)",
+  "years": "2024–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Crosstrek"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 42.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "32.1 in × 2.54; floor behind rearmost upright row. 2025 Subaru Crosstrek AWD."
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.9 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 74.4,
+      "estimated": false,
+      "src": 0,
+      "note": "29.3 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.3,
+      "estimated": false,
+      "src": 0,
+      "note": "63.9 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 563.5,
+    "cuFtSeatsUp": 19.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Subaru Crosstrek AWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/crosstrek/specs/2025/subaru_crosstrek_subaru-crosstrek_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

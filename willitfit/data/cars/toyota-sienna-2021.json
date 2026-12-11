@@ -1,0 +1,58 @@
+{
+  "id": "toyota-sienna-2021",
+  "make": "Toyota",
+  "model": "Sienna",
+  "generation": "XL40 (2021–)",
+  "years": "2021–2026",
+  "body": "mpv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Sienna"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using floor width 49″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "49 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 119.4,
+      "estimated": false,
+      "src": 0,
+      "note": "47 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2021+ Toyota Sienna?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/toyota-sienna",
+      "read": "2026-12-11"
+    }
+  ]
+}

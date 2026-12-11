@@ -1,0 +1,64 @@
+{
+  "id": "toyota-corolla-hatchback-2019",
+  "make": "Toyota",
+  "model": "Corolla Hatchback",
+  "generation": "E210 hatchback (2019– US model years)",
+  "years": "2019–2026",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Corolla Hatchback"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "38 in × 2.54; US vehicle; measured July 2026; FWD; lower floor."
+    },
+    "openingHeight": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "26 in × 2.54; US vehicle; measured July 2026; FWD; lower floor."
+    },
+    "floorLengthSeatsUp": {
+      "value": 71.1,
+      "estimated": false,
+      "src": 0,
+      "note": "28 in × 2.54; US vehicle; measured July 2026; FWD; lower floor. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "38 in × 2.54; US vehicle; measured July 2026; FWD; lower floor."
+    },
+    "height": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "26 in × 2.54; US vehicle; measured July 2026; FWD; lower floor."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2019+ Toyota Corolla Hatchback?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/toyota-corolla-hatchback",
+      "read": "2026-12-11"
+    }
+  ]
+}
