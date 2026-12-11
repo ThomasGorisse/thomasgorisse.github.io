@@ -1,0 +1,68 @@
+{
+  "id": "toyota-corolla-cross-2022",
+  "make": "Toyota",
+  "model": "Corolla Cross",
+  "generation": "1st generation XG10 (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Toyota Corolla Cross",
+    "en-GB": "Toyota Corolla Cross",
+    "fr-FR": "Toyota Corolla Cross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (67–83 cm depending on floor height), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 137 cm)"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 414,
+    "cuFtSeatsUp": 14.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Corolla Cross (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251206180549/https://www.km77.com/coches/toyota/corolla-cross/2023/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

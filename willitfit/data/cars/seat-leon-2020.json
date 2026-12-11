@@ -1,0 +1,68 @@
+{
+  "id": "seat-leon-2020",
+  "make": "SEAT",
+  "model": "Leon",
+  "generation": "4th generation Mk4 Hatch (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Leon",
+    "en-GB": "SEAT Leon",
+    "fr-FR": "SEAT Leon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (PHEV/standard range 270–380 L), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 380,
+    "cuFtSeatsUp": 13.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SEAT León 5 puertas (2020) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260617161750/https://www.km77.com/coches/seat/leon/2020/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

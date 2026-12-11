@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-id-buzz-2022",
+  "make": "Volkswagen",
+  "model": "ID. Buzz",
+  "generation": "1st generation SWB 5-seat (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID. Buzz",
+    "en-GB": "Volkswagen ID. Buzz",
+    "fr-FR": "Volkswagen ID. Buzz"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 132.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (132–136 cm with sliding rear bench), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1121,
+    "cuFtSeatsUp": 39.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen ID. Buzz (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251212004327/https://www.km77.com/coches/volkswagen/id-buzz/2022/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

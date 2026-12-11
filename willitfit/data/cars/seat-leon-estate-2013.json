@@ -1,0 +1,68 @@
+{
+  "id": "seat-leon-estate-2013",
+  "make": "SEAT",
+  "model": "Leon Estate",
+  "generation": "3rd generation Mk3 ST Estate (2013–2020)",
+  "years": "2013–2020",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Leon Estate",
+    "en-GB": "SEAT Leon Estate",
+    "fr-FR": "SEAT Leon ST"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 587,
+    "cuFtSeatsUp": 20.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SEAT León ST (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260314054531/https://www.km77.com/coches/seat/leon/2014/st/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

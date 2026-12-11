@@ -1,0 +1,68 @@
+{
+  "id": "opel-astra-2009",
+  "make": "Opel",
+  "model": "Astra",
+  "generation": "4th generation Astra J (2009–2015)",
+  "years": "2009–2015",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Astra",
+    "en-GB": "Vauxhall Astra",
+    "fr-FR": "Opel Astra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 370,
+    "cuFtSeatsUp": 13.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Opel Astra 5 puertas (2010) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20231130170427/https://www.km77.com/coches/opel/astra/2010/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

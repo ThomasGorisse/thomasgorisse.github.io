@@ -1,0 +1,68 @@
+{
+  "id": "seat-ibiza-2008",
+  "make": "SEAT",
+  "model": "Ibiza",
+  "generation": "4th generation Mk4 (2008–2017)",
+  "years": "2008–2017",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Ibiza",
+    "en-GB": "SEAT Ibiza",
+    "fr-FR": "SEAT Ibiza"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 292,
+    "cuFtSeatsUp": 10.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SEAT Ibiza 5 puertas (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20210228043557/https://www.km77.com/coches/seat/ibiza/2015/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

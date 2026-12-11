@@ -1,0 +1,67 @@
+{
+  "id": "volvo-v90-2016",
+  "make": "Volvo",
+  "model": "V90",
+  "generation": "1st generation (2016–2025)",
+  "years": "2016–2025",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Volvo V90",
+    "en-GB": "Volvo V90",
+    "fr-FR": "Volvo V90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (117–121 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 124 cm)"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 560,
+    "cuFtSeatsUp": 19.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volvo V90 (2016) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260422151509/https://www.km77.com/coches/volvo/v90/2016/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
