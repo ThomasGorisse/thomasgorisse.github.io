@@ -1,0 +1,64 @@
+{
+  "id": "kia-ev3-2024",
+  "make": "Kia",
+  "model": "EV3",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Kia EV3",
+    "en-GB": "Kia EV3",
+    "fr-FR": "Kia EV3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA EV3 (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251210044828/https://www.km77.com/coches/kia/ev3/2025/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

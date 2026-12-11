@@ -1,0 +1,70 @@
+{
+  "id": "skoda-yeti-2009",
+  "make": "Škoda",
+  "model": "Yeti",
+  "generation": "1st generation 5L (2009–2017)",
+  "years": "2009–2017",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Yeti",
+    "en-GB": "Skoda Yeti",
+    "fr-FR": "Škoda Yeti"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1025 mm"
+    },
+    "openingHeight": {
+      "value": 99.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 997 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 761 mm"
+    },
+    "floorWidth": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 935 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 126.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down or removed, converted from 1265 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Yeti Outdoor 2.0 TDI 4x4 DSG 5dr 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210803231435/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-yeti-outdoor-20-tdi-l-k-4x4-dsg-5dr-4x4-2014",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "renault-kadjar-2015",
+  "make": "Renault",
+  "model": "Kadjar",
+  "generation": "1st generation (2015–2022)",
+  "years": "2015–2022",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Kadjar",
+    "en-GB": "Renault Kadjar",
+    "fr-FR": "Renault Kadjar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 472,
+    "cuFtSeatsUp": 16.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault KADJAR (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20241108235640/https://www.km77.com/coches/renault/kadjar/2015/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

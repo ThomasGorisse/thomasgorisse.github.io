@@ -1,0 +1,64 @@
+{
+  "id": "hyundai-santa-fe-2018",
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "generation": "4th generation TM (2018–2023)",
+  "years": "2018–2023",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai Santa Fe",
+    "en-GB": "Hyundai Santa Fe",
+    "fr-FR": "Hyundai Santa Fe"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 547,
+    "cuFtSeatsUp": 19.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai Santa Fe (2018) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251210141555/https://www.km77.com/coches/hyundai/santa-fe/2018/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

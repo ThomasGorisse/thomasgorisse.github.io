@@ -1,0 +1,68 @@
+{
+  "id": "audi-q7-2015",
+  "make": "Audi",
+  "model": "Q7",
+  "generation": "2nd generation 4M (2015–)",
+  "years": "2015–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi Q7",
+    "en-GB": "Audi Q7",
+    "fr-FR": "Audi Q7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 770,
+    "cuFtSeatsUp": 27.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi Q7 (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260521020523/https://www.km77.com/coches/audi/q7/2015/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

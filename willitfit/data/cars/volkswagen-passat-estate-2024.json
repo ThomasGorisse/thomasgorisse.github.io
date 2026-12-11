@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-passat-estate-2024",
+  "make": "Volkswagen",
+  "model": "Passat Estate",
+  "generation": "9th generation B9 Estate (2024–)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Estate",
+    "en-GB": "Volkswagen Passat Estate",
+    "fr-FR": "Volkswagen Passat SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 690,
+    "cuFtSeatsUp": 24.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Passat Variant (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260208133822/https://www.km77.com/coches/volkswagen/passat/2024/variant/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

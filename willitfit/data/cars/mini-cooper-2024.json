@@ -1,0 +1,67 @@
+{
+  "id": "mini-cooper-2024",
+  "make": "MINI",
+  "model": "Cooper 3-Door",
+  "generation": "4th generation F66 / J01 (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "MINI Cooper 3-Door",
+    "en-GB": "MINI Cooper 3-Door",
+    "fr-FR": "MINI Cooper 3 portes"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 210,
+    "cuFtSeatsUp": 7.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MINI MINI 3 puertas (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260207132122/https://www.km77.com/coches/mini/mini/2024/3-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

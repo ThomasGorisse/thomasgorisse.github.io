@@ -1,0 +1,64 @@
+{
+  "id": "tesla-model-y-2025",
+  "make": "Tesla",
+  "model": "Model Y",
+  "generation": "Juniper refresh (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Tesla Model Y (Juniper)",
+    "en-GB": "Tesla Model Y (Juniper)",
+    "fr-FR": "Tesla Model Y (Juniper)"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (103–110 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 157 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Tesla Model Y (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260519060436/https://www.km77.com/coches/tesla/model-y/2025/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

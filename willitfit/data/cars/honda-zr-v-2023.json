@@ -1,0 +1,67 @@
+{
+  "id": "honda-zr-v-2023",
+  "make": "Honda",
+  "model": "ZR-V",
+  "generation": "1st generation e:HEV (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Honda ZR-V",
+    "en-GB": "Honda ZR-V",
+    "fr-FR": "Honda ZR-V"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 142 cm)"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 380,
+    "cuFtSeatsUp": 13.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Honda ZR-V (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260215112416/https://www.km77.com/coches/honda/zr-v/2023/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

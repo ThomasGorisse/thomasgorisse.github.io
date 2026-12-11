@@ -1,0 +1,67 @@
+{
+  "id": "toyota-c-hr-2023",
+  "make": "Toyota",
+  "model": "C-HR",
+  "generation": "2nd generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Toyota C-HR",
+    "en-GB": "Toyota C-HR",
+    "fr-FR": "Toyota C-HR"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 63.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (63–82 cm depending on floor height/powertrain)"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 123 cm)"
+    },
+    "height": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 388,
+    "cuFtSeatsUp": 13.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota C-HR (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251206183500/https://www.km77.com/coches/toyota/c-hr/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

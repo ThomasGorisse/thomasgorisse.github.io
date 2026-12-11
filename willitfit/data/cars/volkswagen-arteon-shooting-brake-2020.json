@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-arteon-shooting-brake-2020",
+  "make": "Volkswagen",
+  "model": "Arteon Shooting Brake",
+  "generation": "1st generation Shooting Brake (2020–2024)",
+  "years": "2020–2024",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Arteon Shooting Brake",
+    "en-GB": "Volkswagen Arteon Shooting Brake",
+    "fr-FR": "Volkswagen Arteon Shooting Brake"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 565,
+    "cuFtSeatsUp": 20.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Arteon Shooting Brake (2021) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251208104359/https://www.km77.com/coches/volkswagen/arteon/2021/shooting-brake/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

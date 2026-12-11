@@ -1,0 +1,68 @@
+{
+  "id": "seat-tarraco-2018",
+  "make": "SEAT",
+  "model": "Tarraco",
+  "generation": "1st generation (2018–2024)",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Tarraco",
+    "en-GB": "SEAT Tarraco",
+    "fr-FR": "SEAT Tarraco"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 760,
+    "cuFtSeatsUp": 26.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SEAT Tarraco (2019) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251210144728/https://www.km77.com/coches/seat/tarraco/2019/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

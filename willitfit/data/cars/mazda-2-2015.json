@@ -1,0 +1,67 @@
+{
+  "id": "mazda-2-2015",
+  "make": "Mazda",
+  "model": "2",
+  "generation": "4th generation DJ (2015–)",
+  "years": "2015–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mazda 2",
+    "en-GB": "Mazda 2",
+    "fr-FR": "Mazda 2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 280,
+    "cuFtSeatsUp": 9.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda Mazda2 5 puertas (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20241104021818/https://www.km77.com/coches/mazda/mazda2/2015/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

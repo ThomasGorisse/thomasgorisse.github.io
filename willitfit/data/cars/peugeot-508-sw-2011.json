@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-508-sw-2011",
+  "make": "Peugeot",
+  "model": "508 SW",
+  "generation": "1st generation SW Estate (2011–2018)",
+  "years": "2011–2018",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 508 SW",
+    "en-GB": "Peugeot 508 SW",
+    "fr-FR": "Peugeot 508 SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 512,
+    "cuFtSeatsUp": 18.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Peugeot 508 SW (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20230329005300/https://www.km77.com/coches/peugeot/508/2015/sw/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

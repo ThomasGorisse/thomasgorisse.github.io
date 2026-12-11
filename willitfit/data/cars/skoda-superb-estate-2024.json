@@ -1,0 +1,68 @@
+{
+  "id": "skoda-superb-estate-2024",
+  "make": "Škoda",
+  "model": "Superb Estate",
+  "generation": "4th generation Estate (2024–)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Superb Estate",
+    "en-GB": "Skoda Superb Estate",
+    "fr-FR": "Škoda Superb Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (110–116 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 152 cm)"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 690,
+    "cuFtSeatsUp": 24.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Skoda Superb Combi (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251216050242/https://www.km77.com/coches/skoda/superb/2024/combi/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

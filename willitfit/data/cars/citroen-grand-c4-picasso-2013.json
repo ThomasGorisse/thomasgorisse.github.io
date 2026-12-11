@@ -1,0 +1,67 @@
+{
+  "id": "citroen-grand-c4-picasso-2013",
+  "make": "Citroën",
+  "model": "Grand C4 Picasso / SpaceTourer",
+  "generation": "2nd generation 7-seat (2013–2022)",
+  "years": "2013–2022",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën Grand C4 Picasso",
+    "en-GB": "Citroen Grand C4 Picasso / SpaceTourer",
+    "fr-FR": "Citroën Grand C4 Picasso / SpaceTourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 30.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (7-seat config)"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 645,
+    "cuFtSeatsUp": 22.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Citroën Grand C4 Picasso (2013) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260118041453/https://www.km77.com/coches/citroen/grand-c4-picasso/2013/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

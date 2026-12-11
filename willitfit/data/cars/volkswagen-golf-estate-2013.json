@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-golf-estate-2013",
+  "make": "Volkswagen",
+  "model": "Golf Estate",
+  "generation": "7th generation Mk7 Estate (2013–2020)",
+  "years": "2013–2020",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf SportWagen",
+    "en-GB": "Volkswagen Golf Estate",
+    "fr-FR": "Volkswagen Golf SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 605,
+    "cuFtSeatsUp": 21.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Golf Variant (2017) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251208131830/https://www.km77.com/coches/volkswagen/golf/2017/variant/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

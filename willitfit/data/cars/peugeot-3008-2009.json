@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-3008-2009",
+  "make": "Peugeot",
+  "model": "3008",
+  "generation": "1st generation (2009–2016)",
+  "years": "2009–2016",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 3008",
+    "en-GB": "Peugeot 3008",
+    "fr-FR": "Peugeot 3008"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 432,
+    "cuFtSeatsUp": 15.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Peugeot 3008 (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260213171359/https://www.km77.com/coches/peugeot/3008/2014/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

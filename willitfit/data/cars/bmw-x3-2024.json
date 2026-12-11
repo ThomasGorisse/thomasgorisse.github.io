@@ -1,0 +1,65 @@
+{
+  "id": "bmw-x3-2024",
+  "make": "BMW",
+  "model": "X3",
+  "generation": "4th generation G45 (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "BMW X3",
+    "en-GB": "BMW X3",
+    "fr-FR": "BMW X3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (90.5–95 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 138 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 570,
+    "cuFtSeatsUp": 20.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW X3 (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260118142942/https://www.km77.com/coches/bmw/x3/2025/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

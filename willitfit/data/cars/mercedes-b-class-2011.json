@@ -1,0 +1,68 @@
+{
+  "id": "mercedes-b-class-2011",
+  "make": "Mercedes-Benz",
+  "model": "B-Class",
+  "generation": "2nd generation W246 (2011–2018)",
+  "years": "2011–2018",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz B-Class",
+    "en-GB": "Mercedes-Benz B-Class",
+    "fr-FR": "Mercedes-Benz Classe B"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 61.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 486,
+    "cuFtSeatsUp": 17.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase B (2012) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260312023451/https://www.km77.com/coches/mercedes/clase-b/2012/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

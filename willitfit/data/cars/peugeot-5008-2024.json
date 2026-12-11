@@ -1,0 +1,64 @@
+{
+  "id": "peugeot-5008-2024",
+  "make": "Peugeot",
+  "model": "5008",
+  "generation": "3rd generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 5008",
+    "en-GB": "Peugeot 5008",
+    "fr-FR": "Peugeot 5008"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (102–114 cm with sliding 2nd row)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 748,
+    "cuFtSeatsUp": 26.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Peugeot 5008 (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260412225535/https://www.km77.com/coches/peugeot/5008/2025/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

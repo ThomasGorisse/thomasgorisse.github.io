@@ -1,0 +1,67 @@
+{
+  "id": "volvo-v40-2012",
+  "make": "Volvo",
+  "model": "V40",
+  "generation": "1st generation hatchback (2012–2019)",
+  "years": "2012–2019",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Volvo V40",
+    "en-GB": "Volvo V40",
+    "fr-FR": "Volvo V40"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 335,
+    "cuFtSeatsUp": 11.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volvo V40 (2016) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251021134421/https://www.km77.com/coches/volvo/v40/2016/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

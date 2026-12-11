@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-sharan-2010",
+  "make": "Volkswagen",
+  "model": "Sharan",
+  "generation": "2nd generation 7N (2010–2022)",
+  "years": "2010–2022",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Sharan",
+    "en-GB": "Volkswagen Sharan",
+    "fr-FR": "Volkswagen Sharan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1090 mm"
+    },
+    "openingHeight": {
+      "value": 112.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1128 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 47.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright (124.0 cm behind 2nd row with 3rd row folded), converted from 475 mm"
+    },
+    "floorWidth": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1085 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 205.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 2nd and 3rd rows folded down, converted from 2050 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Sharan DSG 5dr mpv 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201025184826/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sharan-dsg-5dr-mpv-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

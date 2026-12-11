@@ -1,0 +1,67 @@
+{
+  "id": "ford-fiesta-2008",
+  "make": "Ford",
+  "model": "Fiesta",
+  "generation": "6th/7th generation Mk7 (2008–2017)",
+  "years": "2008–2017",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Ford Fiesta",
+    "en-GB": "Ford Fiesta",
+    "fr-FR": "Ford Fiesta"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 290,
+    "cuFtSeatsUp": 10.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Fiesta 5 puertas (2013) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251205094221/https://www.km77.com/coches/ford/fiesta/2013/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

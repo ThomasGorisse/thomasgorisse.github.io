@@ -1,0 +1,67 @@
+{
+  "id": "mazda-3-2013",
+  "make": "Mazda",
+  "model": "3",
+  "generation": "3rd generation BM/BN Hatchback (2013–2019)",
+  "years": "2013–2019",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mazda 3 Hatchback",
+    "en-GB": "Mazda 3",
+    "fr-FR": "Mazda 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 364,
+    "cuFtSeatsUp": 12.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda Mazda3 5 puertas (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260115023327/https://www.km77.com/coches/mazda/mazda3/2014/5-puertas/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

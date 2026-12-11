@@ -1,0 +1,69 @@
+{
+  "id": "citroen-c4-cactus-2014",
+  "make": "Citroën",
+  "model": "C4 Cactus",
+  "generation": "1st generation (2014–2020)",
+  "years": "2014–2020",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën C4 Cactus",
+    "en-GB": "Citroen C4 Cactus",
+    "fr-FR": "Citroën C4 Cactus"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 864 mm"
+    },
+    "openingHeight": {
+      "value": 80.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 802 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 803 mm"
+    },
+    "floorWidth": {
+      "value": 95.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 952 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1468 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën C4 Cactus PureTech 110 5dr 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220125052803/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c4-cactus-puretech-110-stop-start-5dr-4x4",
+      "read": "2026-12-11"
+    }
+  ]
+}

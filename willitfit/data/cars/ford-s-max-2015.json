@@ -1,0 +1,70 @@
+{
+  "id": "ford-s-max-2015",
+  "make": "Ford",
+  "model": "S-Max",
+  "generation": "2nd generation (2015–2023)",
+  "years": "2015–2023",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Ford S-Max",
+    "en-GB": "Ford S-Max",
+    "fr-FR": "Ford S-Max"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1154 mm"
+    },
+    "openingHeight": {
+      "value": 79.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 794 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 39.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright (120.9 cm behind 2nd row with 3rd row folded), converted from 396 mm"
+    },
+    "floorWidth": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1130 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 197.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 2nd and 3rd rows folded down, converted from 1975 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford S-MAX 2.0 TDCi Allrad 5dr mpv 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201130082114/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/s-max-20-tdci-allrad-5dr-mpv-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

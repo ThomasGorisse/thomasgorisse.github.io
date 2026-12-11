@@ -1,0 +1,67 @@
+{
+  "id": "ford-tourneo-connect-2022",
+  "make": "Ford",
+  "model": "Tourneo Connect",
+  "generation": "3rd generation (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Ford Tourneo Connect",
+    "en-GB": "Ford Tourneo Connect",
+    "fr-FR": "Ford Tourneo Connect"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 140.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (Grand Tourneo Connect / 5-seat config)"
+    },
+    "floorWidth": {
+      "value": 119.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Tourneo Connect (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251210205402/https://www.km77.com/coches/ford/tourneo-connect/2022/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

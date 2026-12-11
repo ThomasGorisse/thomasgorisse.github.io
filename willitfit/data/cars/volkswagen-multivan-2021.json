@@ -1,0 +1,67 @@
+{
+  "id": "volkswagen-multivan-2021",
+  "make": "Volkswagen",
+  "model": "Multivan",
+  "generation": "T7 MPV (2021–)",
+  "years": "2021–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Multivan",
+    "en-GB": "Volkswagen Multivan",
+    "fr-FR": "Volkswagen Multivan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (7-seat config)"
+    },
+    "floorWidth": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to luggage shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen T7 Multivan (2022) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260217060225/https://www.km77.com/coches/volkswagen/t7/2022/multivan/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

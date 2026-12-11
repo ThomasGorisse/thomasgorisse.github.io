@@ -1,0 +1,67 @@
+{
+  "id": "dacia-lodgy-2012",
+  "make": "Dacia",
+  "model": "Lodgy",
+  "generation": "1st generation (2012–2022)",
+  "years": "2012–2022",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Dacia Lodgy",
+    "en-GB": "Dacia Lodgy",
+    "fr-FR": "Dacia Lodgy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 32.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (7-seat config)"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 62.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 827,
+    "cuFtSeatsUp": 29.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Dacia Lodgy (2012) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251217121453/https://www.km77.com/coches/dacia/lodgy/2012/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

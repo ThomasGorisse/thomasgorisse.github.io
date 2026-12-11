@@ -1,0 +1,67 @@
+{
+  "id": "renault-scenic-e-tech-2024",
+  "make": "Renault",
+  "model": "Scénic E-Tech",
+  "generation": "5th generation Electric (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Scenic E-Tech",
+    "en-GB": "Renault Scenic E-Tech",
+    "fr-FR": "Renault Scénic E-Tech"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 440,
+    "cuFtSeatsUp": 15.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Scenic (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251208112202/https://www.km77.com/coches/renault/scenic/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

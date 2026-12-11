@@ -1,0 +1,68 @@
+{
+  "id": "bmw-i3-2013",
+  "make": "BMW",
+  "model": "i3",
+  "generation": "1st generation I01 (2013–2022)",
+  "years": "2013–2022",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "BMW i3",
+    "en-GB": "BMW i3",
+    "fr-FR": "BMW i3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 260,
+    "cuFtSeatsUp": 9.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW i3 (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260217233804/https://www.km77.com/coches/bmw/i3/2014/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

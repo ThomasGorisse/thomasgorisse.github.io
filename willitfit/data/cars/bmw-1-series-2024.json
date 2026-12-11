@@ -1,0 +1,68 @@
+{
+  "id": "bmw-1-series-2024",
+  "make": "BMW",
+  "model": "1 Series",
+  "generation": "4th generation F70 (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "BMW 1 Series",
+    "en-GB": "BMW 1 Series",
+    "fr-FR": "BMW Série 1"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 380,
+    "cuFtSeatsUp": 13.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Serie 1 (2025) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260213231957/https://www.km77.com/coches/bmw/serie-1/2025/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

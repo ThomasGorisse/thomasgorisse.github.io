@@ -1,0 +1,65 @@
+{
+  "id": "volkswagen-caddy-2015",
+  "make": "Volkswagen",
+  "model": "Caddy",
+  "generation": "4th generation 2K facelift (2015–2020)",
+  "years": "2015–2020",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy",
+    "en-GB": "Volkswagen Caddy Life",
+    "fr-FR": "Volkswagen Caddy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (5-seat config)"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 750,
+    "cuFtSeatsUp": 26.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Caddy (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260305082540/https://www.km77.com/coches/volkswagen/caddy/2015/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

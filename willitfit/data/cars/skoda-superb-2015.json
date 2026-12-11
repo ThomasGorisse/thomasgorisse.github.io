@@ -1,0 +1,68 @@
+{
+  "id": "skoda-superb-2015",
+  "make": "Škoda",
+  "model": "Superb",
+  "generation": "3rd generation Hatch (2015–2024)",
+  "years": "2015–2024",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Superb",
+    "en-GB": "Skoda Superb",
+    "fr-FR": "Škoda Superb"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 625,
+    "cuFtSeatsUp": 22.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Skoda Superb Berlina (2015) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260122033547/https://www.km77.com/coches/skoda/superb/2015/berlina/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "suzuki-s-cross-2013",
+  "make": "Suzuki",
+  "model": "S-Cross",
+  "generation": "2nd generation JY (2013–2021)",
+  "years": "2013–2021",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Suzuki S-Cross",
+    "en-GB": "Suzuki SX4 S-Cross",
+    "fr-FR": "Suzuki S-Cross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 430,
+    "cuFtSeatsUp": 15.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Suzuki S-Cross (2014) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260216085942/https://www.km77.com/coches/suzuki/s-cross/2014/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

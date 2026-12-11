@@ -1,0 +1,67 @@
+{
+  "id": "lexus-ux-2019",
+  "make": "Lexus",
+  "model": "UX",
+  "generation": "1st generation ZA10 (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Lexus UX",
+    "en-GB": "Lexus UX",
+    "fr-FR": "Lexus UX"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (72–79 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 125 cm)"
+    },
+    "height": {
+      "value": 31.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 320,
+    "cuFtSeatsUp": 11.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Lexus UX (2019) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251206125229/https://www.km77.com/coches/lexus/ux/2019/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

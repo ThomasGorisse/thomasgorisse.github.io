@@ -1,0 +1,68 @@
+{
+  "id": "audi-a6-avant-2018",
+  "make": "Audi",
+  "model": "A6 Avant",
+  "generation": "5th generation C8 Estate (2018–2025)",
+  "years": "2018–2025",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Audi A6 Avant",
+    "en-GB": "Audi A6 Avant",
+    "fr-FR": "Audi A6 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (110–118 cm), rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 129 cm)"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 565,
+    "cuFtSeatsUp": 20.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A6 Avant (2018) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260219091844/https://www.km77.com/coches/audi/a6/2018/avant/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

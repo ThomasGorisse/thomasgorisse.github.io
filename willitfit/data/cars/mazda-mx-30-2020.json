@@ -1,0 +1,67 @@
+{
+  "id": "mazda-mx-30-2020",
+  "make": "Mazda",
+  "model": "MX-30",
+  "generation": "1st generation DR (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mazda MX-30",
+    "en-GB": "Mazda MX-30",
+    "fr-FR": "Mazda MX-30"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 366,
+    "cuFtSeatsUp": 12.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda MX-30 (2020) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251016034354/https://www.km77.com/coches/mazda/mx-30/2020/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

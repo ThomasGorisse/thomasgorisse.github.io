@@ -1,0 +1,67 @@
+{
+  "id": "byd-dolphin-2023",
+  "make": "BYD",
+  "model": "Dolphin",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Dolphin",
+    "en-GB": "BYD Dolphin",
+    "fr-FR": "BYD Dolphin"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 345,
+    "cuFtSeatsUp": 12.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Dolphin (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251215233104/https://www.km77.com/coches/byd/dolphin/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
