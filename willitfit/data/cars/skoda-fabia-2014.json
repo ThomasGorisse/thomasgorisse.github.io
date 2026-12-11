@@ -1,0 +1,70 @@
+{
+  "id": "skoda-fabia-2014",
+  "make": "Škoda",
+  "model": "Fabia",
+  "generation": "3rd generation Mk3 (2014–2021)",
+  "years": "2014–2021",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia",
+    "en-GB": "Skoda Fabia",
+    "fr-FR": "Škoda Fabia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 910 mm"
+    },
+    "openingHeight": {
+      "value": 85.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 854 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 720 mm"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 960 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 132.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1320 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Fabia 1.0 5dr hatch 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220522223642/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fabia-10-5dr-hatch-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

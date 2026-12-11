@@ -1,0 +1,70 @@
+{
+  "id": "skoda-kodiaq-2016",
+  "make": "Škoda",
+  "model": "Kodiaq",
+  "generation": "1st generation (2016–2024)",
+  "years": "2016–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Kodiaq",
+    "en-GB": "Skoda Kodiaq",
+    "fr-FR": "Škoda Kodiaq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1085 mm"
+    },
+    "openingHeight": {
+      "value": 72.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 726 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1125 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 195.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1950 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Skoda Kodiaq 5dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201204084304/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kodiaq-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}
