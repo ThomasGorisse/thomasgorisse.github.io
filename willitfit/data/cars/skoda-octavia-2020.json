@@ -1,0 +1,68 @@
+{
+  "id": "skoda-octavia-2020",
+  "make": "Škoda",
+  "model": "Octavia",
+  "generation": "4th generation Mk4 Hatch (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Škoda Octavia",
+    "en-GB": "Skoda Octavia",
+    "fr-FR": "Škoda Octavia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 600,
+    "cuFtSeatsUp": 21.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Skoda Octavia Berlina (2020) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251213124612/https://www.km77.com/coches/skoda/octavia/2020/berlina/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

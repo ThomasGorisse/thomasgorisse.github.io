@@ -1,0 +1,68 @@
+{
+  "id": "volkswagen-tiguan-2024",
+  "make": "Volkswagen",
+  "model": "Tiguan",
+  "generation": "3rd generation Mk3 (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Tiguan",
+    "en-GB": "Volkswagen Tiguan",
+    "fr-FR": "Volkswagen Tiguan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth with rear bench back (102 cm slid forward)"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 530,
+    "cuFtSeatsUp": 18.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Tiguan (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251215123236/https://www.km77.com/coches/volkswagen/tiguan/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

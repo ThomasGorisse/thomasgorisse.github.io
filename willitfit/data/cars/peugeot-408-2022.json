@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-408-2022",
+  "make": "Peugeot",
+  "model": "408",
+  "generation": "1st generation fastback (2022–)",
+  "years": "2022–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Peugeot 408",
+    "en-GB": "Peugeot 408",
+    "fr-FR": "Peugeot 408"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 536,
+    "cuFtSeatsUp": 18.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Peugeot 408 (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20251211204924/https://www.km77.com/coches/peugeot/408/2023/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

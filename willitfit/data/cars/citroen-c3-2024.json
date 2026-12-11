@@ -1,0 +1,67 @@
+{
+  "id": "citroen-c3-2024",
+  "make": "Citroën",
+  "model": "C3",
+  "generation": "4th generation (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Citroën C3",
+    "en-GB": "Citroen C3",
+    "fr-FR": "Citroën C3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 63.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 310,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Citroën C3 (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260510124128/https://www.km77.com/coches/citroen/c3/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

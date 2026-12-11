@@ -1,0 +1,64 @@
+{
+  "id": "mg-mg4-2022",
+  "make": "MG",
+  "model": "MG4 EV",
+  "generation": "1st generation (2022–)",
+  "years": "2022–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "MG MG4 EV",
+    "en-GB": "MG4 EV",
+    "fr-FR": "MG4 Electric"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 363,
+    "cuFtSeatsUp": 12.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MG MG4 (2023) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260118235231/https://www.km77.com/coches/mg/mg4/2023/estandar/mediciones-propias/detalle",
+      "read": "2026-12-11"
+    }
+  ]
+}

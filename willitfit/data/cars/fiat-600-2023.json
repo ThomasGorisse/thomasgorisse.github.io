@@ -1,0 +1,68 @@
+{
+  "id": "fiat-600-2023",
+  "make": "Fiat",
+  "model": "600",
+  "generation": "1st generation 600 / 600e (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Fiat 600",
+    "en-GB": "Fiat 600",
+    "fr-FR": "Fiat 600"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 360,
+    "cuFtSeatsUp": 12.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Fiat 600 (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260420132158/https://www.km77.com/coches/fiat/600/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "byd-seal-u-2024",
+  "make": "BYD",
+  "model": "Seal U",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Seal U",
+    "en-GB": "BYD Seal U",
+    "fr-FR": "BYD Seal U"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor depth (87–93 cm depending on seatback/powertrain)"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (max 122 cm)"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to tonneau cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 425,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Seal U (2024) Mediciones propias (Wayback Machine copy)",
+      "kind": "archive",
+      "url": "http://web.archive.org/web/20260516110401/https://www.km77.com/coches/byd/seal-u/2024/estandar/mediciones-propias",
+      "read": "2026-12-11"
+    }
+  ]
+}
