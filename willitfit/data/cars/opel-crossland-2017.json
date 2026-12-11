@@ -1,0 +1,70 @@
+{
+  "id": "opel-crossland-2017",
+  "make": "Opel",
+  "model": "Crossland",
+  "generation": "1st generation Crossland / Crossland X (2017–2024)",
+  "years": "2017–2024",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Crossland",
+    "en-GB": "Vauxhall Crossland",
+    "fr-FR": "Opel Crossland"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 989 mm"
+    },
+    "openingHeight": {
+      "value": 87.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 874 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 71.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 710 mm"
+    },
+    "floorWidth": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 945 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1465 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Crossland 1.2 5dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241113105033/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/crossland-12-5dr-saloon-2021?manufacturer=Vauxhall",
+      "read": "2026-12-11"
+    }
+  ]
+}

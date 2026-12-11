@@ -1,0 +1,70 @@
+{
+  "id": "opel-corsa-2014",
+  "make": "Opel",
+  "model": "Corsa",
+  "generation": "5th generation Corsa E (2014–2019)",
+  "years": "2014–2019",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Corsa",
+    "en-GB": "Vauxhall Corsa",
+    "fr-FR": "Opel Corsa"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 75.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 759 mm"
+    },
+    "openingHeight": {
+      "value": 84.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 848 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 625 mm"
+    },
+    "floorWidth": {
+      "value": 96.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 964 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 134.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1342 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Corsa 1.0 DI Turbo ecoFlex Start Stop Edition 5dr hatch 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210122121731/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/corsa-10-di-turbo-ecoflex-start-stop-edition-5dr",
+      "read": "2026-12-11"
+    }
+  ]
+}

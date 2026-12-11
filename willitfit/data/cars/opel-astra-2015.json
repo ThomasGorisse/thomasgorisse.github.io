@@ -1,0 +1,70 @@
+{
+  "id": "opel-astra-2015",
+  "make": "Opel",
+  "model": "Astra",
+  "generation": "5th generation Astra K (2015–2021)",
+  "years": "2015–2021",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Astra",
+    "en-GB": "Vauxhall Astra",
+    "fr-FR": "Opel Astra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1014 mm"
+    },
+    "openingHeight": {
+      "value": 68.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 686 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 765 mm"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1030 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1510 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Vauxhall Astra 1.2 DI 5dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201026135031/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/astra-12-di-5dr-hatch-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}
