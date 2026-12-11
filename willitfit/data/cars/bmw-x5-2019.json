@@ -1,0 +1,67 @@
+{
+  "id": "bmw-x5-2019",
+  "make": "BMW",
+  "model": "X5",
+  "generation": "G05 (2019–)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW X5",
+    "en-GB": "BMW X5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.4,
+      "estimated": true,
+      "src": 0,
+      "note": "1094 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 79.9,
+      "estimated": true,
+      "src": 0,
+      "note": "799 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1040 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1100 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 183.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1835 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – X5 5dr saloon 2020",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x5-5dr-saloon-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

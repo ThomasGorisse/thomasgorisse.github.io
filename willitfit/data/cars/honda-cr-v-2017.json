@@ -1,0 +1,67 @@
+{
+  "id": "honda-cr-v-2017",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "5th generation (2017–2022 US model years)",
+  "years": "2017–2022",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda CR-V",
+    "en-GB": "Honda CR-V"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1060 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 91.8,
+      "estimated": true,
+      "src": 0,
+      "note": "918 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "960 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 100.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1008 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1800 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – CR-V 1.5 5dr saloon 2019",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cr-v-15-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}

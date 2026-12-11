@@ -1,0 +1,67 @@
+{
+  "id": "mercedes-benz-glc-2016",
+  "make": "Mercedes-Benz",
+  "model": "GLC",
+  "generation": "X253 SUV (2016–2022 US model years)",
+  "years": "2016–2022",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLC",
+    "en-GB": "Mercedes-Benz GLC"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.3,
+      "estimated": true,
+      "src": 0,
+      "note": "1103 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 75.2,
+      "estimated": true,
+      "src": 0,
+      "note": "752 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.0,
+      "estimated": true,
+      "src": 0,
+      "note": "920 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 109.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1098 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1747 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – GLC 250 d 4MATIC 9G-TRONIC 5dr saloon 2015",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-250-d-4matic-9g-tronic-5dr-saloon-2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

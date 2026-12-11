@@ -1,0 +1,65 @@
+{
+  "id": "subaru-ascent-2019",
+  "make": "Subaru",
+  "model": "Ascent",
+  "generation": "1st generation (2019–)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Ascent"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 45.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 51.6,
+      "estimated": false,
+      "src": 0,
+      "note": "20.3 in × 2.54; floor behind rearmost upright row. 2025 Subaru Ascent Premium 8-Passenger."
+    },
+    "floorWidth": {
+      "value": 116.6,
+      "estimated": false,
+      "src": 0,
+      "note": "45.9 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "34 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 210.6,
+      "estimated": false,
+      "src": 0,
+      "note": "82.9 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 504.0,
+    "cuFtSeatsUp": 17.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Subaru Ascent Premium 8-Passenger specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/ascent/specs/2025/subaru_ascent_subaru-ascent_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

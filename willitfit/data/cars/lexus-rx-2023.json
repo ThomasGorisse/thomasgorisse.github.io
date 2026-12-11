@@ -1,0 +1,64 @@
+{
+  "id": "lexus-rx-2023",
+  "make": "Lexus",
+  "model": "RX",
+  "generation": "5th generation, AL30 (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus RX"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "41 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "openingHeight": {
+      "value": 68.6,
+      "estimated": false,
+      "src": 0,
+      "note": "27 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "40 in × 2.54; US vehicle; measured July 2026; AWD. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "42 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "height": {
+      "value": 72.4,
+      "estimated": false,
+      "src": 0,
+      "note": "28.5 in × 2.54; US vehicle; measured July 2026; AWD."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2023+ Lexus RX?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/lexus-rx",
+      "read": "2026-12-11"
+    }
+  ]
+}

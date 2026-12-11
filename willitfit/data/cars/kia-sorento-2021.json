@@ -1,0 +1,58 @@
+{
+  "id": "kia-sorento-2021",
+  "make": "Kia",
+  "model": "Sorento",
+  "generation": "MQ4 (2021– US model years)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Sorento"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "31 in × 2.54; US vehicle; measured July 2026."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.5 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "41.2 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2021+ Kia Sorento?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/kia-sorento",
+      "read": "2026-12-11"
+    }
+  ]
+}

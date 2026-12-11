@@ -1,0 +1,58 @@
+{
+  "id": "chevrolet-traverse-2024",
+  "make": "Chevrolet",
+  "model": "Traverse",
+  "generation": "3rd generation (2024–; excludes Traverse Limited)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Traverse"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 86.9,
+      "estimated": false,
+      "src": 0,
+      "note": "34.2 in × 2.54; US vehicle; measured July 2026."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 123.2,
+      "estimated": false,
+      "src": 0,
+      "note": "48.5 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.8,
+      "estimated": false,
+      "src": 0,
+      "note": "57.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2024+ Chevrolet Traverse?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/chevrolet-traverse",
+      "read": "2026-12-11"
+    }
+  ]
+}

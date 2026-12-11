@@ -1,0 +1,58 @@
+{
+  "id": "jeep-grand-cherokee-2011",
+  "make": "Jeep",
+  "model": "Grand Cherokee",
+  "generation": "WK2 (2011–2021; continued as WK for 2022)",
+  "years": "2011–2022",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Grand Cherokee"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 77.5,
+      "estimated": false,
+      "src": 0,
+      "note": "30.5 in × 2.54; US vehicle; measured July 2026."
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.7,
+      "estimated": false,
+      "src": 0,
+      "note": "36.5 in × 2.54; US vehicle; measured July 2026. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 114.8,
+      "estimated": false,
+      "src": 0,
+      "note": "45.2 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2011–2021 Jeep Grand Cherokee?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-grand-cherokee-wk2",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "mazda-cx-9-2016",
+  "make": "Mazda",
+  "model": "CX-9",
+  "generation": "2nd generation (2016–2023)",
+  "years": "2016–2023",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-9"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 40.2 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 54.6,
+      "estimated": false,
+      "src": 0,
+      "note": "21.5 in × 2.54; floor behind rearmost upright row. 2020 Mazda CX-9 Sport FWD."
+    },
+    "floorWidth": {
+      "value": 102.1,
+      "estimated": false,
+      "src": 0,
+      "note": "40.2 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "30.3 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 215.6,
+      "estimated": false,
+      "src": 0,
+      "note": "84.9 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 407.8,
+    "cuFtSeatsUp": 14.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Mazda CX-9 Sport FWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/mazda/cx-9/specs/2020/mazda_cx-9_mazda-cx-9_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

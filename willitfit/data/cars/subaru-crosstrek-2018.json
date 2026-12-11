@@ -1,0 +1,65 @@
+{
+  "id": "subaru-crosstrek-2018",
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "generation": "2nd generation (2018–2023)",
+  "years": "2018–2023",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Crosstrek"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 42.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "32.3 in × 2.54; floor behind rearmost upright row. 2020 Subaru Crosstrek Manual."
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "42.9 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 75.7,
+      "estimated": false,
+      "src": 0,
+      "note": "29.8 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 163.1,
+      "estimated": false,
+      "src": 0,
+      "note": "64.2 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 589.0,
+    "cuFtSeatsUp": 20.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Subaru Crosstrek Manual specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/crosstrek/specs/2020/subaru_crosstrek_subaru-crosstrek_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

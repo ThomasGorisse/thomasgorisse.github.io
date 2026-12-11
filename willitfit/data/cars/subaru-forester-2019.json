@@ -1,0 +1,65 @@
+{
+  "id": "subaru-forester-2019",
+  "make": "Subaru",
+  "model": "Forester",
+  "generation": "5th generation (2019–2024)",
+  "years": "2019–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Forester"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.7,
+      "estimated": false,
+      "src": 0,
+      "note": "35.7 in × 2.54; floor behind rearmost upright row. 2020 Subaru Forester CVT."
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "43.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 88.4,
+      "estimated": false,
+      "src": 0,
+      "note": "34.8 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.6,
+      "estimated": false,
+      "src": 0,
+      "note": "70.3 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 880.7,
+    "cuFtSeatsUp": 31.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2020 Subaru Forester CVT specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/forester/specs/2020/subaru_forester_subaru-forester_2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

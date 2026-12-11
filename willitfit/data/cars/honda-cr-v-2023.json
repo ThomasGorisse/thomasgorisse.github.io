@@ -1,0 +1,64 @@
+{
+  "id": "honda-cr-v-2023",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "6th generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda CR-V"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "42 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0,
+      "note": "32 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "41 in × 2.54; US vehicle; measured July 2026; AWD; lower floor. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "41 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "height": {
+      "value": 85.1,
+      "estimated": false,
+      "src": 0,
+      "note": "33.5 in × 2.54; US vehicle; measured July 2026; AWD; lower floor."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2023+ Honda CR-V?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/honda-cr-v",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "jeep-compass-2017",
+  "make": "Jeep",
+  "model": "Compass",
+  "generation": "MP (2017–; excludes previous-body Compass)",
+  "years": "2017–2025",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Jeep Compass",
+    "en-GB": "Jeep Compass"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1029 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 85.0,
+      "estimated": true,
+      "src": 0,
+      "note": "850 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.8,
+      "estimated": true,
+      "src": 0,
+      "note": "818 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 96.8,
+      "estimated": true,
+      "src": 0,
+      "note": "968 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 164.7,
+      "estimated": true,
+      "src": 0,
+      "note": "1647 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Compass 1.4 Multiair 140 Limited 5dr saloon 2018",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/compass-14-multiair-140-limited-5dr-saloon-2018",
+      "read": "2026-12-11"
+    }
+  ]
+}

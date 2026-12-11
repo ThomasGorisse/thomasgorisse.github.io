@@ -1,0 +1,67 @@
+{
+  "id": "honda-cr-v-2012",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "4th generation (2012–2016)",
+  "years": "2012–2016",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda CR-V",
+    "en-GB": "Honda CR-V"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.8,
+      "estimated": true,
+      "src": 0,
+      "note": "1078 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 91.0,
+      "estimated": true,
+      "src": 0,
+      "note": "910 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "970 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "970 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1620 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – CR-V 1.6 i-DTEC Executive 4WD 5dr saloon 2016",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cr-v-16-i-dtec-executive-4wd-5dr-saloon-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

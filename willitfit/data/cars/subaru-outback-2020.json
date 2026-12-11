@@ -1,0 +1,65 @@
+{
+  "id": "subaru-outback-2020",
+  "make": "Subaru",
+  "model": "Outback",
+  "generation": "6th generation (2020–2025)",
+  "years": "2020–2025",
+  "body": "estate",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Outback"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "42 in × 2.54; floor behind rearmost upright row. 2025 Subaru Outback AWD."
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "43.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "32.1 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.5,
+      "estimated": false,
+      "src": 0,
+      "note": "75 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 923.1,
+    "cuFtSeatsUp": 32.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Subaru Outback AWD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/subaru/outback/specs/2025/subaru_outback_subaru-outback_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

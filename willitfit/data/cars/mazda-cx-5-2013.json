@@ -1,0 +1,62 @@
+{
+  "id": "mazda-cx-5-2013",
+  "make": "Mazda",
+  "model": "CX-5",
+  "generation": "1st generation (2013–2016 US model years)",
+  "years": "2013–2016",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda CX-5"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 41.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.3,
+      "estimated": false,
+      "src": 0,
+      "note": "38.7 in × 2.54; floor behind rearmost upright row. 2015 Mazda CX-5 Sport FWD 4dr Man."
+    },
+    "floorWidth": {
+      "value": 104.9,
+      "estimated": false,
+      "src": 0,
+      "note": "41.3 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 87.9,
+      "estimated": false,
+      "src": 0,
+      "note": "34.6 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 965.6,
+    "cuFtSeatsUp": 34.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2015 Mazda CX-5 Sport FWD 4dr Man specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/mazda/cx-5/specs/2015/mazda_cx-5_mazda-cx-5_2015",
+      "read": "2026-12-11"
+    }
+  ]
+}

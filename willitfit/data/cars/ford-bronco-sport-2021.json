@@ -1,0 +1,68 @@
+{
+  "id": "ford-bronco-sport-2021",
+  "make": "Ford",
+  "model": "Bronco Sport",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Bronco Sport"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.2,
+      "estimated": false,
+      "src": 0,
+      "note": "42.6 in × 2.54; lower rear aperture; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    },
+    "openingHeight": {
+      "value": 82.8,
+      "estimated": false,
+      "src": 0,
+      "note": "32.6 in × 2.54; rear aperture height; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.4,
+      "estimated": false,
+      "src": 0,
+      "note": "35.6 in × 2.54; closed cargo length behind second row; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    },
+    "floorWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "41.4 in × 2.54; between wheelhouses; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    },
+    "height": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "38 in × 2.54; cargo height; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.1,
+      "estimated": false,
+      "src": 0,
+      "note": "65 in × 2.54; closed cargo length behind first row; MY2025 standard Big Bend 1.5L, tire mobility kit, no Sasquatch. Spare-equipped variants differ."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 920.3,
+    "cuFtSeatsUp": 32.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford Media – 2025 Bronco Sport technical specifications, page 3",
+      "kind": "press-kit",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Bronco-Sport-Technical-Specs.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

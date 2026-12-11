@@ -1,0 +1,68 @@
+{
+  "id": "ford-explorer-2020",
+  "make": "Ford",
+  "model": "Explorer",
+  "generation": "6th generation (2020–)",
+  "years": "2020–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Explorer"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.9,
+      "estimated": false,
+      "src": 0,
+      "note": "47.6 in × 2.54; lower rear aperture; MY2025 Active."
+    },
+    "openingHeight": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "31.5 in × 2.54; rear aperture height; MY2025 Active."
+    },
+    "floorLengthSeatsUp": {
+      "value": 52.8,
+      "estimated": false,
+      "src": 0,
+      "note": "20.8 in × 2.54; closed cargo length behind third row; all rows upright; MY2025 Active."
+    },
+    "floorWidth": {
+      "value": 122.2,
+      "estimated": false,
+      "src": 0,
+      "note": "48.1 in × 2.54; between wheelhouses; MY2025 Active."
+    },
+    "height": {
+      "value": 83.3,
+      "estimated": false,
+      "src": 0,
+      "note": "32.8 in × 2.54; cargo height; MY2025 Active."
+    },
+    "floorLengthSeatsDown": {
+      "value": 213.6,
+      "estimated": false,
+      "src": 0,
+      "note": "84.1 in × 2.54; closed cargo length behind front row; both rear rows folded; MY2025 Active."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 461.6,
+    "cuFtSeatsUp": 16.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford Media – 2025 Explorer technical specifications, cargo table",
+      "kind": "press-kit",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Explorer-Technical-Specs.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

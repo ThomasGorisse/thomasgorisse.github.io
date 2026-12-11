@@ -1,0 +1,65 @@
+{
+  "id": "nissan-pathfinder-2022",
+  "make": "Nissan",
+  "model": "Pathfinder",
+  "generation": "5th generation (2022–)",
+  "years": "2022–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Pathfinder"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated opening width from 45.7 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 51.1,
+      "estimated": false,
+      "src": 0,
+      "note": "20.1 in × 2.54; floor behind rearmost upright row. 2025 Nissan Pathfinder S 2WD."
+    },
+    "floorWidth": {
+      "value": 116.1,
+      "estimated": false,
+      "src": 0,
+      "note": "45.7 in × 2.54; between wheelhouses."
+    },
+    "height": {
+      "value": 84.6,
+      "estimated": false,
+      "src": 0,
+      "note": "33.3 in × 2.54; cargo height."
+    },
+    "floorLengthSeatsDown": {
+      "value": 202.7,
+      "estimated": false,
+      "src": 0,
+      "note": "79.8 in × 2.54; floor behind first row, rear rows folded."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 470.1,
+    "cuFtSeatsUp": 16.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Nissan Pathfinder S 2WD specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/nissan/pathfinder/specs/2025/nissan_pathfinder_nissan-pathfinder_2025",
+      "read": "2026-12-11"
+    }
+  ]
+}

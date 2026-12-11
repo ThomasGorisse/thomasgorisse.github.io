@@ -1,0 +1,67 @@
+{
+  "id": "toyota-rav4-2013",
+  "make": "Toyota",
+  "model": "RAV4",
+  "generation": "4th generation, hybrid measurement (2013–2018)",
+  "years": "2013–2018",
+  "body": "suv",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota RAV4",
+    "en-GB": "Toyota RAV4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.9,
+      "estimated": true,
+      "src": 0,
+      "note": "1089 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "openingHeight": {
+      "value": 85.6,
+      "estimated": true,
+      "src": 0,
+      "note": "856 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.5,
+      "estimated": true,
+      "src": 0,
+      "note": "965 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "1100 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 188.5,
+      "estimated": true,
+      "src": 0,
+      "note": "1885 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – RAV4 2.5 Hybrid Executive 4x4 5dr saloon 2016",
+      "kind": "ridc",
+      "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rav4-25-hybrid-executive-4x4-5dr-saloon-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jeep-grand-cherokee-l-2021",
+  "make": "Jeep",
+  "model": "Grand Cherokee L",
+  "generation": "WL long body, three-row (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Grand Cherokee L"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 80.8,
+      "estimated": false,
+      "src": 0,
+      "note": "31.8 in × 2.54; US vehicle; measured July 2026."
+    },
+    "floorLengthSeatsUp": {
+      "value": 45.7,
+      "estimated": false,
+      "src": 0,
+      "note": "18 in × 2.54; US vehicle; measured July 2026. All three rows upright. Length starts inside sill lip."
+    },
+    "floorWidth": {
+      "value": 119.4,
+      "estimated": false,
+      "src": 0,
+      "note": "47 in × 2.54; US vehicle; measured July 2026."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 118.9,
+      "estimated": false,
+      "src": 0,
+      "note": "46.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – Will a folding mobility scooter fit in a 2021+ Jeep Grand Cherokee L?",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-grand-cherokee-l",
+      "read": "2026-12-11"
+    }
+  ]
+}
