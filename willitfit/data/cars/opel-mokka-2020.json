@@ -1,0 +1,74 @@
+{
+  "id": "opel-mokka-2020",
+  "make": "Opel",
+  "model": "Mokka",
+  "generation": "2nd generation Mokka B (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Opel Mokka",
+    "en-GB": "Vauxhall Mokka",
+    "fr-FR": "Opel Mokka"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Vauxhall UK maximum loadspace width (1021 mm); tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Vauxhall UK maximum loadspace height (780 mm); tailgate aperture height not separately published"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Vauxhall UK maximum length behind rear seats, converted from 667 mm"
+    },
+    "floorWidth": {
+      "value": 102.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vauxhall UK maximum loadspace width, converted from 1021 mm"
+    },
+    "height": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Vauxhall UK maximum loadspace height, converted from 780 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 141.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Vauxhall UK maximum length with rear seats folded, converted from 1418 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 350,
+    "cuFtSeatsUp": 12.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vauxhall UK – Mokka & Mokka Electric Price and Specification Guide (PDF)",
+      "kind": "brochure",
+      "url": "https://nd-mediagallery2-public-production.s3.amazonaws.com/5a82179119b8a54a5cb816a13e518797/webmokkapricespecguide.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

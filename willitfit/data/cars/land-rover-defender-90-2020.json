@@ -1,0 +1,73 @@
+{
+  "id": "land-rover-defender-90-2020",
+  "make": "Land Rover",
+  "model": "Defender 90",
+  "generation": "L663 (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Land Rover Defender 90",
+    "en-GB": "Land Rover Defender 90",
+    "fr-FR": "Land Rover Defender 90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK taildoor aperture upper width (lower width 95.3 cm), converted from 898 mm"
+    },
+    "openingHeight": {
+      "value": 90.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK taildoor aperture height, converted from 904 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK length behind 2nd row, converted from 460 mm"
+    },
+    "floorWidth": {
+      "value": 112.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK loadspace width between arches (max width 118.3 cm), converted from 1124 mm"
+    },
+    "height": {
+      "value": 93.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK loadspace height, converted from 932 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 131.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK length behind 1st row, converted from 1313 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 297,
+    "cuFtSeatsUp": 10.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Land Rover UK – Defender Technical Data Insert (PDF)",
+      "kind": "manufacturer",
+      "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Defender-TD-Insert-1L6632600000GBEN01P.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}

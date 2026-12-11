@@ -1,0 +1,73 @@
+{
+  "id": "land-rover-defender-110-2020",
+  "make": "Land Rover",
+  "model": "Defender 110",
+  "generation": "L663 (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Land Rover Defender 110",
+    "en-GB": "Land Rover Defender 110",
+    "fr-FR": "Land Rover Defender 110"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK taildoor aperture upper width (lower width 95.3 cm), converted from 898 mm"
+    },
+    "openingHeight": {
+      "value": 90.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK taildoor aperture height, converted from 904 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK length behind 2nd row (5-seat; 90.0 cm in 7-seat), converted from 919 mm"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK loadspace width between arches (113.6 cm on P300e; max width 121.1 cm), converted from 1160 mm"
+    },
+    "height": {
+      "value": 93.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK loadspace height (89.6 cm on P300e), converted from 932 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Land Rover UK length behind 1st row (5-seat; 178.9 cm in 7-seat), converted from 1763 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 786,
+    "cuFtSeatsUp": 27.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Land Rover UK – Defender Technical Data Insert (PDF)",
+      "kind": "manufacturer",
+      "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Defender-TD-Insert-1L6632600000GBEN01P.pdf",
+      "read": "2026-12-11"
+    }
+  ]
+}
