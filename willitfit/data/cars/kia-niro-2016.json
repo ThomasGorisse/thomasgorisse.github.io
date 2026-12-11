@@ -1,0 +1,69 @@
+{
+  "id": "kia-niro-2016",
+  "make": "Kia",
+  "model": "Niro",
+  "generation": "1st generation DE (2016–2022)",
+  "years": "2016–2022",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Kia Niro",
+    "en-GB": "Kia Niro",
+    "fr-FR": "Kia Niro"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1045 mm"
+    },
+    "openingHeight": {
+      "value": 68.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 682 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 768 mm"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1050 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1560 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KIA e-Niro (64 kWh) 5dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210510073108/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-niro-64-kwh-5dr-saloon-2019",
+      "read": "2026-12-11"
+    }
+  ]
+}
