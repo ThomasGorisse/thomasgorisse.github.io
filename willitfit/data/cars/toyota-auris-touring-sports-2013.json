@@ -1,0 +1,69 @@
+{
+  "id": "toyota-auris-touring-sports-2013",
+  "make": "Toyota",
+  "model": "Auris Touring Sports",
+  "generation": "2nd generation E180 Estate (2013–2018)",
+  "years": "2013–2018",
+  "body": "estate",
+  "markets": [
+    "UK",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Toyota Auris Touring Sports",
+    "en-GB": "Toyota Auris Touring Sports",
+    "fr-FR": "Toyota Auris Touring Sports"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 921 mm"
+    },
+    "openingHeight": {
+      "value": 69.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 695 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1049 mm"
+    },
+    "floorWidth": {
+      "value": 94.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 949 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1819 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Auris Touring Sports 1.8 Hybrid 5dr estate 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220817011017/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-auris-touring-sports-18-hybrid-5dr-estate",
+      "read": "2026-12-11"
+    }
+  ]
+}

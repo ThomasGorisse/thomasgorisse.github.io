@@ -1,0 +1,70 @@
+{
+  "id": "ford-galaxy-2015",
+  "make": "Ford",
+  "model": "Galaxy",
+  "generation": "3rd generation (2015–2023)",
+  "years": "2015–2023",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Ford Galaxy",
+    "en-GB": "Ford Galaxy",
+    "fr-FR": "Ford Galaxy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1142 mm"
+    },
+    "openingHeight": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 900 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright (123.6 cm behind 2nd row with 3rd row folded), converted from 410 mm"
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1070 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 204.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 2nd and 3rd rows folded down, converted from 2040 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Galaxy 2.0 TDCi Titanium 5dr mpv 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201126144725/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/galaxy-20-tdci-startstopp-titanium-5dr-mpv-2016",
+      "read": "2026-12-11"
+    }
+  ]
+}
