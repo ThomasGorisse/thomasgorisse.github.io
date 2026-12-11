@@ -118,6 +118,11 @@
     car.w = b.widthCm; car.h = b.heightCm;
   });
 
+  // Generated pages provide already resolved, sourced calculation inputs before this script.
+  if (window.WillItFitCar) {
+    CARS = [window.WillItFitCar].concat(CARS.filter(function (c) { return c.id !== window.WillItFitCar.id; }));
+  }
+
   var ITEM_ALIASES = {
     tv65box: 'tv65',
     bed160: 'mattress'
@@ -1513,7 +1518,7 @@
         '<span>Opening <strong>' + fmtShort(car.ow) + ' × ' + fmtShort(car.oh) + '</strong></span>' +
         '<span>Seats up <strong>' + fmtShort(car.lUp) + '</strong></span>' +
         '<span>Seats down <strong>' + fmtShort(car.lDown) + '</strong></span>' +
-        '<span>Interior <strong>' + fmtShort(car.w) + ' × ' + fmtShort(car.h) + '</strong></span>';
+        '<span>Interior <strong>' + fmtShort(car.w) + ' × ' + fmtShort(car.h) + '</strong></span>' + (car.provenanceHtml || '');
     }
 
     // Update item preset chips
@@ -1533,7 +1538,7 @@
           : '&door=' + [state.door.w, state.door.h].join('x')) +
         (state.unit === 'in' ? '&u=in' : '');
       var playUrl = 'https://play.google.com/store/apps/details?id=' + PKG +
-        '&referrer=' + encodeURIComponent('utm_source=web_sim3d&utm_medium=' + (state.utmMedium || 'cta') + '&' + q);
+        '&referrer=' + encodeURIComponent('utm_source=' + (window.WillItFitCar ? 'web_seo' : 'web_sim3d') + '&utm_medium=' + (state.utmMedium || 'cta') + '&' + q);
       var store = storePlatform();
       var iosAlt = document.getElementById('sim-ios-alt');
       if (store === 'ios') {

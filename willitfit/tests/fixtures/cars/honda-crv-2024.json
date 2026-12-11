@@ -1,0 +1,57 @@
+{
+  "id": "honda-crv-2024",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "Fixture generation",
+  "years": "2024\u20132026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en": "Honda CR-V"
+  },
+  "trunkWord": {
+    "en": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.3,
+      "estimated": false,
+      "src": 0
+    },
+    "openingHeight": {
+      "value": 83,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsUp": {
+      "value": 88,
+      "estimated": false,
+      "src": 0
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0
+    },
+    "height": {
+      "value": 70,
+      "estimated": true,
+      "src": 0
+    },
+    "floorLengthSeatsDown": {
+      "value": 186,
+      "estimated": false,
+      "src": 0
+    }
+  },
+  "sources": [
+    {
+      "name": "Fixture measurement sheet",
+      "kind": "measurement",
+      "url": "https://example.com/honda-crv-2024",
+      "read": "2026-12-11"
+    }
+  ]
+}
