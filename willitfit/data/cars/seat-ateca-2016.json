@@ -1,0 +1,70 @@
+{
+  "id": "seat-ateca-2016",
+  "make": "SEAT",
+  "model": "Ateca",
+  "generation": "1st generation (2016–)",
+  "years": "2016–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "SEAT Ateca",
+    "en-GB": "SEAT Ateca",
+    "fr-FR": "SEAT Ateca"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1065 mm"
+    },
+    "openingHeight": {
+      "value": 90.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 905 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 860 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1595 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Ateca 1.5 TSI 5dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241004170707/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ateca-15-tsi-5dr-saloon-2021?manufacturer=Cupra",
+      "read": "2026-12-11"
+    }
+  ]
+}
