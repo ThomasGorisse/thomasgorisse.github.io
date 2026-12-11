@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-taigo-2021",
+  "make": "Volkswagen",
+  "model": "Taigo",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Taigo",
+    "en-GB": "Volkswagen Taigo",
+    "fr-FR": "Volkswagen Taigo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 991 mm"
+    },
+    "openingHeight": {
+      "value": 79.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 795 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 815 mm"
+    },
+    "floorWidth": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 985 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1560 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Taigo 1.0 TSI OPF Style DSG 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20241113123713/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/taigo-10-tsi-opf-style-dsg-5dr-saloon-2022?manufacturer=Volkswagen",
+      "read": "2026-12-11"
+    }
+  ]
+}

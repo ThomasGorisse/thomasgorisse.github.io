@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-touran-2015",
+  "make": "Volkswagen",
+  "model": "Touran",
+  "generation": "2nd generation (2015–)",
+  "years": "2015–2026",
+  "body": "mpv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen Touran",
+    "en-GB": "Volkswagen Touran",
+    "fr-FR": "Volkswagen Touran"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1038 mm"
+    },
+    "openingHeight": {
+      "value": 85.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 858 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row (3rd row folded; 34.0 cm behind 3rd row), converted from 1010 mm"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1050 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 2nd and 3rd rows folded down, converted from 1790 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Touran 1.5 TSI 5dr mpv 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713171521/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/touran-15-tsi-5dr-mpv-2022",
+      "read": "2026-12-11"
+    }
+  ]
+}

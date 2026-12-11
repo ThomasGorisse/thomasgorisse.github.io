@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-id-3-2020",
+  "make": "Volkswagen",
+  "model": "ID.3",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID.3",
+    "en-GB": "Volkswagen ID.3",
+    "fr-FR": "Volkswagen ID.3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 955 mm"
+    },
+    "openingHeight": {
+      "value": 74.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 747 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 790 mm"
+    },
+    "floorWidth": {
+      "value": 100.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1008 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 152.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1520 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen ID.3 Pro Performance (58 kWh) 5dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210823071903/https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/id3-pro-performance-58-kwh-5dr-hatch-2020",
+      "read": "2026-12-11"
+    }
+  ]
+}

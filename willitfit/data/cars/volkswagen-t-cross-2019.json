@@ -1,0 +1,70 @@
+{
+  "id": "volkswagen-t-cross-2019",
+  "make": "Volkswagen",
+  "model": "T-Cross",
+  "generation": "1st generation (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Volkswagen T-Cross",
+    "en-GB": "Volkswagen T-Cross",
+    "fr-FR": "Volkswagen T-Cross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 975 mm"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 700 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 660 mm"
+    },
+    "floorWidth": {
+      "value": 100.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1001 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1450 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen T-Cross 1.0 TSI 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713173518/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/t-cross-10-tsi-5dr-saloon-2024?manufacturer=Volkswagen",
+      "read": "2026-12-11"
+    }
+  ]
+}
