@@ -34,10 +34,10 @@
       "note": "RiDC vertical height of boot opening, converted from 858 mm"
     },
     "floorLengthSeatsUp": {
-      "value": 101.0,
+      "value": 34.0,
       "estimated": false,
       "src": 0,
-      "note": "RiDC behind 2nd row (3rd row folded; 34.0 cm behind 3rd row), converted from 1010 mm"
+      "note": "RiDC 7-seat behind 3rd row upright (101.0 cm behind 2nd row with 3rd row folded), converted from 340 mm"
     },
     "floorWidth": {
       "value": 105.0,
