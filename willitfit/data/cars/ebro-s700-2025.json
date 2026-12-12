@@ -1,0 +1,72 @@
+{
+  "id": "ebro-s700-2025",
+  "make": "Ebro",
+  "model": "s700",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES"
+  ],
+  "names": {
+    "en-US": "Ebro s700",
+    "en-GB": "Ebro s700",
+    "fr-FR": "Ebro s700",
+    "de-DE": "Ebro s700",
+    "it-IT": "Ebro s700",
+    "es-ES": "Ebro s700"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 369,
+    "cuFtSeatsUp": 13.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ebro s700 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ebro/s700/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

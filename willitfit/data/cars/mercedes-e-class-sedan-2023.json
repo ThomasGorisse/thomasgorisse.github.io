@@ -1,0 +1,77 @@
+{
+  "id": "mercedes-e-class-sedan-2023",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Sedan",
+  "generation": "6th generation W214 (2023–)",
+  "years": "2023–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Sedan",
+    "en-GB": "Mercedes-Benz E-Class Saloon",
+    "fr-FR": "Mercedes-Benz Classe E Berline",
+    "de-DE": "Mercedes-Benz E-Klasse Limousine",
+    "it-IT": "Mercedes-Benz Classe E Berlina",
+    "es-ES": "Mercedes-Benz Clase E Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 370,
+    "cuFtSeatsUp": 13.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase E Berlina (2023) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-e/2023/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

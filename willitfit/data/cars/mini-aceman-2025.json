@@ -1,0 +1,76 @@
+{
+  "id": "mini-aceman-2025",
+  "make": "MINI",
+  "model": "Aceman",
+  "generation": "1st generation J05 (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MINI Aceman",
+    "en-GB": "MINI Aceman",
+    "fr-FR": "MINI Aceman",
+    "de-DE": "MINI Aceman",
+    "it-IT": "MINI Aceman",
+    "es-ES": "MINI Aceman"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 300,
+    "cuFtSeatsUp": 10.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MINI Aceman (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mini/mini-aceman/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

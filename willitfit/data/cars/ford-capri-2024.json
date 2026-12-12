@@ -1,0 +1,76 @@
+{
+  "id": "ford-capri-2024",
+  "make": "Ford",
+  "model": "Capri",
+  "generation": "Electric SUV Coupé (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Capri",
+    "en-GB": "Ford Capri",
+    "fr-FR": "Ford Capri",
+    "de-DE": "Ford Capri",
+    "it-IT": "Ford Capri",
+    "es-ES": "Ford Capri"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 567,
+    "cuFtSeatsUp": 20.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Capri (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ford/capri/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
