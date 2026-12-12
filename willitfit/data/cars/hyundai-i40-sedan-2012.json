@@ -1,0 +1,86 @@
+{
+  "id": "hyundai-i40-sedan-2012",
+  "make": "Hyundai",
+  "model": "i40 Sedan",
+  "generation": "1st generation VF Saloon (2012–2019)",
+  "years": "2012–2019",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai i40 Sedan",
+    "en-GB": "Hyundai i40 Saloon",
+    "fr-FR": "Hyundai i40 Berline",
+    "de-DE": "Hyundai i40 Limousine",
+    "it-IT": "Hyundai i40 Berlina",
+    "es-ES": "Hyundai i40 Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 505,
+    "cuFtSeatsUp": 17.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai i40 Sedán (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/i40/2015/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

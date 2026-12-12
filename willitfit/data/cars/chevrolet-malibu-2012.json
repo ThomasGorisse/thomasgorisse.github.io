@@ -1,0 +1,87 @@
+{
+  "id": "chevrolet-malibu-2012",
+  "make": "Chevrolet",
+  "model": "Malibu",
+  "generation": "8th generation V300 European (2012–2015)",
+  "years": "2012–2015",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Malibu",
+    "en-GB": "Chevrolet Malibu",
+    "fr-FR": "Chevrolet Malibu",
+    "de-DE": "Chevrolet Malibu",
+    "it-IT": "Chevrolet Malibu",
+    "es-ES": "Chevrolet Malibu"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 545,
+    "cuFtSeatsUp": 19.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Chevrolet Malibu 4 puertas (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/chevrolet/malibu/2012/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

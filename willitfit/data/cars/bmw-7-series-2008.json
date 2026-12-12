@@ -1,0 +1,87 @@
+{
+  "id": "bmw-7-series-2008",
+  "make": "BMW",
+  "model": "7 Series",
+  "generation": "5th generation F01/F02 (2008–2015)",
+  "years": "2008–2015",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 7 Series",
+    "en-GB": "BMW 7 Series",
+    "fr-FR": "BMW Série 7",
+    "de-DE": "BMW 7er",
+    "it-IT": "BMW Serie 7",
+    "es-ES": "BMW Serie 7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Serie 7 (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-7/2012/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

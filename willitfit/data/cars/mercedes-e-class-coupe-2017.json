@@ -1,0 +1,87 @@
+{
+  "id": "mercedes-e-class-coupe-2017",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Coupé",
+  "generation": "5th generation C238 Coupé (2017–2023)",
+  "years": "2017–2023",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Coupé",
+    "en-GB": "Mercedes-Benz E-Class Coupé",
+    "fr-FR": "Mercedes-Benz Classe E Coupé",
+    "de-DE": "Mercedes-Benz E-Klasse Coupé",
+    "it-IT": "Mercedes-Benz Classe E Coupé",
+    "es-ES": "Mercedes-Benz Clase E Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 425,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase E Coupé (2021) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-e/2021/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

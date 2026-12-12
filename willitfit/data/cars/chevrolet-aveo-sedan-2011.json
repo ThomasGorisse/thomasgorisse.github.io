@@ -1,0 +1,82 @@
+{
+  "id": "chevrolet-aveo-sedan-2011",
+  "make": "Chevrolet",
+  "model": "Aveo Sedan",
+  "generation": "2nd generation T300 4-Door Saloon (2011–2015)",
+  "years": "2011–2015",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "ES",
+    "IT",
+    "PT",
+    "DE",
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Sonic Sedan",
+    "en-GB": "Chevrolet Aveo Sedan",
+    "fr-FR": "Chevrolet Aveo Sedan",
+    "de-DE": "Chevrolet Aveo Stufenheck",
+    "it-IT": "Chevrolet Aveo Sedan",
+    "es-ES": "Chevrolet Aveo Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 502,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Chevrolet Aveo Sedán (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/chevrolet/aveo/2011/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
