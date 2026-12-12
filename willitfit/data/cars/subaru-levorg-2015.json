@@ -1,0 +1,78 @@
+{
+  "id": "subaru-levorg-2015",
+  "make": "Subaru",
+  "model": "Levorg",
+  "generation": "1st generation VM (2015–2020)",
+  "years": "2015–2020",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Subaru Levorg",
+    "en-GB": "Subaru Levorg",
+    "fr-FR": "Subaru Levorg",
+    "de-DE": "Subaru Levorg",
+    "it-IT": "Subaru Levorg",
+    "es-ES": "Subaru Levorg"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1019 mm"
+    },
+    "openingHeight": {
+      "value": 70.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 702 mm (loading sill 60.9 cm / 609 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1050 mm"
+    },
+    "floorWidth": {
+      "value": 108.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1081 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 184.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1846 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Subaru Levorg 1.6 Turbo Sport Lineartronic 5dr estate 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191120180605/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/levorg-16-turbo-sport-lineartronic-5dr-estate-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

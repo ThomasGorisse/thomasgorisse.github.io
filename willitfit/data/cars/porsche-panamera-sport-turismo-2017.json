@@ -1,0 +1,79 @@
+{
+  "id": "porsche-panamera-sport-turismo-2017",
+  "make": "Porsche",
+  "model": "Panamera Sport Turismo",
+  "generation": "2nd generation 971 Estate (2017–2023)",
+  "years": "2017–2023",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Panamera Sport Turismo",
+    "en-GB": "Porsche Panamera Sport Turismo",
+    "fr-FR": "Porsche Panamera Sport Turismo",
+    "de-DE": "Porsche Panamera Sport Turismo",
+    "it-IT": "Porsche Panamera Sport Turismo",
+    "es-ES": "Porsche Panamera Sport Turismo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 895 mm"
+    },
+    "openingHeight": {
+      "value": 67.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 675 mm (loading sill 63.8 cm / 638 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1086 mm"
+    },
+    "floorWidth": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 860 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1870 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Porsche Panamera 5dr estate 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200811040954/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/panamera-5dr-estate-2018",
+      "read": "2026-12-12"
+    }
+  ]
+}

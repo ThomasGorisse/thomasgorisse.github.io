@@ -1,0 +1,78 @@
+{
+  "id": "land-rover-freelander-2-2006",
+  "make": "Land Rover",
+  "model": "Freelander 2",
+  "generation": "2nd generation L359 (2006–2014)",
+  "years": "2006–2014",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Land Rover Freelander 2",
+    "en-GB": "Land Rover Freelander 2",
+    "fr-FR": "Land Rover Freelander 2",
+    "de-DE": "Land Rover Freelander 2",
+    "it-IT": "Land Rover Freelander 2",
+    "es-ES": "Land Rover Freelander 2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1068 mm"
+    },
+    "openingHeight": {
+      "value": 79.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 796 mm (loading sill 81.7 cm / 817 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 865 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1003 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 153.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1531 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Land Rover Freelander SE Automatik Td4 5dr 4x4 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210115144850/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/land-rover-freelander-se-automatik-td4-5dr-4x4-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

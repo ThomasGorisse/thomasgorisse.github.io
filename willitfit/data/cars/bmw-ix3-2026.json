@@ -1,0 +1,77 @@
+{
+  "id": "bmw-ix3-2026",
+  "make": "BMW",
+  "model": "iX3",
+  "generation": "2nd generation NA5 Neue Klasse (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW iX3",
+    "en-GB": "BMW iX3",
+    "fr-FR": "BMW iX3",
+    "de-DE": "BMW iX3",
+    "it-IT": "BMW iX3",
+    "es-ES": "BMW iX3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 99–101 cm range)"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 138 cm)"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 79 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW iX3 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/ix3/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

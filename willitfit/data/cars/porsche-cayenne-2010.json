@@ -1,0 +1,79 @@
+{
+  "id": "porsche-cayenne-2010",
+  "make": "Porsche",
+  "model": "Cayenne",
+  "generation": "2nd generation 92A (2010–2017)",
+  "years": "2010–2017",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Cayenne",
+    "en-GB": "Porsche Cayenne",
+    "fr-FR": "Porsche Cayenne",
+    "de-DE": "Porsche Cayenne",
+    "it-IT": "Porsche Cayenne",
+    "es-ES": "Porsche Cayenne"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1112 mm"
+    },
+    "openingHeight": {
+      "value": 78.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 784 mm (loading sill 71.4 cm / 714 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 990 mm"
+    },
+    "floorWidth": {
+      "value": 105.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1055 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1790 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Porsche Cayenne Turbo 3.0 Diesel 180 kW 5dr 4x4 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191120180443/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/porsche-cayenne-turbo-30-diesel-180-kw-5dr-4x4-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

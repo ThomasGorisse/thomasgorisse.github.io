@@ -1,0 +1,79 @@
+{
+  "id": "land-rover-discovery-4-2009",
+  "make": "Land Rover",
+  "model": "Discovery 4",
+  "generation": "4th generation L319 (2009–2016)",
+  "years": "2009–2016",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Land Rover Discovery 4",
+    "en-GB": "Land Rover Discovery 4",
+    "fr-FR": "Land Rover Discovery 4",
+    "de-DE": "Land Rover Discovery 4",
+    "it-IT": "Land Rover Discovery 4",
+    "es-ES": "Land Rover Discovery 4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1113 mm"
+    },
+    "openingHeight": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 945 mm (loading sill 82.5 cm / 825 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 33.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row, 7-seat) upright, converted from 336 mm"
+    },
+    "floorWidth": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1150 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1105 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Land Rover Discovery 3.0 TDV6 SE 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022093523/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/land-rover-discovery-30-tdv6-se-5dr-estate-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}
