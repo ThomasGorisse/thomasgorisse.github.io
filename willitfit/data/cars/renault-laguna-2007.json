@@ -1,0 +1,78 @@
+{
+  "id": "renault-laguna-2007",
+  "make": "Renault",
+  "model": "Laguna",
+  "generation": "3rd generation X91 Hatchback (2007–2015)",
+  "years": "2007–2015",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Laguna",
+    "en-GB": "Renault Laguna",
+    "fr-FR": "Renault Laguna",
+    "de-DE": "Renault Laguna",
+    "it-IT": "Renault Laguna",
+    "es-ES": "Renault Laguna"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 918 mm"
+    },
+    "openingHeight": {
+      "value": 69.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 697 mm (loading sill 71.4 cm / 714 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 986 mm"
+    },
+    "floorWidth": {
+      "value": 99.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 999 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 184.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1842 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Laguna Dynamique 2.0 16V 140 E85 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220815040010/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-laguna-dynamique-20-16v-140-e85-5dr-hatch",
+      "read": "2026-12-12"
+    }
+  ]
+}

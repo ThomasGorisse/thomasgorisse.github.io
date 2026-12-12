@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-207-2006",
+  "make": "Peugeot",
+  "model": "207",
+  "generation": "1st generation (2006–2014)",
+  "years": "2006–2014",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 207",
+    "en-GB": "Peugeot 207",
+    "fr-FR": "Peugeot 207",
+    "de-DE": "Peugeot 207",
+    "it-IT": "Peugeot 207",
+    "es-ES": "Peugeot 207"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 903 mm"
+    },
+    "openingHeight": {
+      "value": 82.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 823 mm (loading sill 70.4 cm / 704 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 69.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 690 mm"
+    },
+    "floorWidth": {
+      "value": 104.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1042 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 129.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1292 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 207 Sport 1.4 5dr hatch (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413135823/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-207-sport-14-5dr-hatch",
+      "read": "2026-12-12"
+    }
+  ]
+}
