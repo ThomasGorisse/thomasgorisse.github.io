@@ -1,0 +1,73 @@
+{
+  "id": "kgm-torres-2024",
+  "make": "KGM",
+  "model": "Torres",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "KGM Torres",
+    "en-GB": "KGM Torres",
+    "fr-FR": "KGM Torres",
+    "de-DE": "KGM Torres",
+    "it-IT": "KGM Torres",
+    "es-ES": "KGM Torres"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 90–97 cm range)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 137 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 463,
+    "cuFtSeatsUp": 16.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KGM Torres (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kgm/torres/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

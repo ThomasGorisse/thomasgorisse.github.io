@@ -1,0 +1,75 @@
+{
+  "id": "cupra-raval-2026",
+  "make": "Cupra",
+  "model": "Raval",
+  "generation": "1st generation (2026–)",
+  "years": "2026–2026",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Cupra Raval",
+    "en-GB": "Cupra Raval",
+    "fr-FR": "Cupra Raval",
+    "de-DE": "Cupra Raval",
+    "it-IT": "Cupra Raval",
+    "es-ES": "Cupra Raval"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 34.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – CUPRA Raval (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/cupra/raval/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

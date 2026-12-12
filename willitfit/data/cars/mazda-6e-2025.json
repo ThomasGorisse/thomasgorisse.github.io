@@ -1,0 +1,76 @@
+{
+  "id": "mazda-6e-2025",
+  "make": "Mazda",
+  "model": "6e",
+  "generation": "1st generation Electric Liftback (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mazda 6e",
+    "en-GB": "Mazda 6e",
+    "fr-FR": "Mazda 6e",
+    "de-DE": "Mazda 6e",
+    "it-IT": "Mazda 6e",
+    "es-ES": "Mazda 6e"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 101.5–106 cm range)"
+    },
+    "floorWidth": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 103 cm)"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 69.5 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 336,
+    "cuFtSeatsUp": 11.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda 6e (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mazda/6e/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

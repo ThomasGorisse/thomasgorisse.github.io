@@ -1,0 +1,75 @@
+{
+  "id": "mitsubishi-outlander-2025",
+  "make": "Mitsubishi",
+  "model": "Outlander",
+  "generation": "4th generation GN PHEV (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Outlander",
+    "en-GB": "Mitsubishi Outlander",
+    "fr-FR": "Mitsubishi Outlander",
+    "de-DE": "Mitsubishi Outlander",
+    "it-IT": "Mitsubishi Outlander",
+    "es-ES": "Mitsubishi Outlander"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 79 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 490,
+    "cuFtSeatsUp": 17.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mitsubishi Outlander (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mitsubishi/outlander/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
