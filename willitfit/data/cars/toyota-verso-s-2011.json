@@ -1,0 +1,78 @@
+{
+  "id": "toyota-verso-s-2011",
+  "make": "Toyota",
+  "model": "Verso-S",
+  "generation": "1st generation XP120 (2011–2016)",
+  "years": "2011–2016",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Verso-S",
+    "en-GB": "Toyota Verso-S",
+    "fr-FR": "Toyota Verso-S",
+    "de-DE": "Toyota Verso-S",
+    "it-IT": "Toyota Verso-S",
+    "es-ES": "Toyota Verso-S"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 959 mm"
+    },
+    "openingHeight": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 950 mm (loading sill 63.3 cm / 633 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 664 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1440 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Verso S Start-Stop Life 1.33 5dr MPV 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413161627/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-verso-s-start-stop-life-133-5dr-mpv-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

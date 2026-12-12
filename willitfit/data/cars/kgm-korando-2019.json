@@ -1,0 +1,78 @@
+{
+  "id": "kgm-korando-2019",
+  "make": "KGM",
+  "model": "Korando",
+  "generation": "4th generation C300 SsangYong / KGM (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SsangYong Korando",
+    "en-GB": "KGM Korando",
+    "fr-FR": "KGM Korando",
+    "de-DE": "KGM Korando",
+    "it-IT": "KGM Korando",
+    "es-ES": "KGM Korando"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1099 mm"
+    },
+    "openingHeight": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 870 mm (loading sill 79.0 cm / 790 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 770 mm"
+    },
+    "floorWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1045 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1620 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KGM Korando 1.6 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200811041101/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/korando-16-5dr-saloon-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

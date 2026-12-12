@@ -1,0 +1,83 @@
+{
+  "id": "tesla-model-3-2024",
+  "make": "Tesla",
+  "model": "Model 3",
+  "generation": "Highland refresh (2024–)",
+  "years": "2024–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Tesla Model 3",
+    "en-GB": "Tesla Model 3",
+    "fr-FR": "Tesla Model 3",
+    "de-DE": "Tesla Model 3",
+    "it-IT": "Tesla Model 3",
+    "es-ES": "Tesla Model 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum tailgate opening width"
+    },
+    "openingHeight": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured maximum opening height (minimum 39 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 101–107 cm range)"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 137 cm)"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 68 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured length from boot edge to front seatback"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 425,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Tesla Model 3 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/tesla/model-3/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

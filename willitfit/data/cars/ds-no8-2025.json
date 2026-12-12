@@ -1,0 +1,75 @@
+{
+  "id": "ds-no8-2025",
+  "make": "DS Automobiles",
+  "model": "N°8",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "DS Automobiles N°8",
+    "en-GB": "DS Automobiles N°8",
+    "fr-FR": "DS Automobiles N°8",
+    "de-DE": "DS Automobiles N°8",
+    "it-IT": "DS Automobiles N°8",
+    "es-ES": "DS Automobiles N°8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – DS N°8 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ds/n8/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

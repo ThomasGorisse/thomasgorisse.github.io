@@ -1,0 +1,79 @@
+{
+  "id": "honda-civic-sedan-2017",
+  "make": "Honda",
+  "model": "Civic Sedan",
+  "generation": "10th generation FC Saloon (2017–2021)",
+  "years": "2017–2021",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Civic Sedan",
+    "en-GB": "Honda Civic Sedan",
+    "fr-FR": "Honda Civic Sedan",
+    "de-DE": "Honda Civic Sedan",
+    "it-IT": "Honda Civic Sedan",
+    "es-ES": "Honda Civic Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 874 mm"
+    },
+    "openingHeight": {
+      "value": 55.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 555 mm (loading sill 66.8 cm / 668 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 901 mm"
+    },
+    "floorWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1025 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1825 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda Civic Limousine 4dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200813201433/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/civic-limousine-4dr-saloon-2019",
+      "read": "2026-12-12"
+    }
+  ]
+}

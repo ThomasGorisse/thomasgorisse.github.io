@@ -1,0 +1,78 @@
+{
+  "id": "opel-antara-2006",
+  "make": "Opel",
+  "model": "Antara",
+  "generation": "1st generation (2006–2015)",
+  "years": "2006–2015",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Antara",
+    "en-GB": "Vauxhall Antara",
+    "fr-FR": "Opel Antara",
+    "de-DE": "Opel Antara",
+    "it-IT": "Opel Antara",
+    "es-ES": "Opel Antara"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 906 mm"
+    },
+    "openingHeight": {
+      "value": 75.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 756 mm (loading sill 81.5 cm / 815 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 905 mm"
+    },
+    "floorWidth": {
+      "value": 96.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 966 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1725 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Opel Vauxhall Antara Design Edition 2.2 CDTi 5dr 4x4 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220119202556/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-antara-design-edition-22-cdti-5dr-4x4-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

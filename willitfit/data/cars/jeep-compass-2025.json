@@ -1,0 +1,76 @@
+{
+  "id": "jeep-compass-2025",
+  "make": "Jeep",
+  "model": "Compass",
+  "generation": "3rd generation STLA Medium (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Jeep Compass",
+    "en-GB": "Jeep Compass",
+    "fr-FR": "Jeep Compass",
+    "de-DE": "Jeep Compass",
+    "it-IT": "Jeep Compass",
+    "es-ES": "Jeep Compass"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 85–89 cm range)"
+    },
+    "floorWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 79 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 515,
+    "cuFtSeatsUp": 18.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jeep Compass (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jeep/compass/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

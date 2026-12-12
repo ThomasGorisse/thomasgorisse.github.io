@@ -1,0 +1,75 @@
+{
+  "id": "fiat-tipo-sedan-2016",
+  "make": "Fiat",
+  "model": "Tipo Sedan",
+  "generation": "1st generation Tipo 356 4-Door Sedan (2016–2024)",
+  "years": "2016–2024",
+  "body": "sedan",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Fiat Tipo Sedan",
+    "en-GB": "Fiat Tipo Saloon",
+    "fr-FR": "Fiat Tipo 4 portes",
+    "de-DE": "Fiat Tipo Limousine",
+    "it-IT": "Fiat Tipo 4 Porte",
+    "es-ES": "Fiat Tipo Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Fiat Tipo 4 puertas (2021) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/fiat/tipo/2021/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

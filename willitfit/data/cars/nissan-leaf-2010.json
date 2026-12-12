@@ -1,0 +1,79 @@
+{
+  "id": "nissan-leaf-2010",
+  "make": "Nissan",
+  "model": "Leaf",
+  "generation": "1st generation ZE0 (2010–2017)",
+  "years": "2010–2017",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Nissan Leaf",
+    "en-GB": "Nissan Leaf",
+    "fr-FR": "Nissan Leaf",
+    "de-DE": "Nissan Leaf",
+    "it-IT": "Nissan Leaf",
+    "es-ES": "Nissan Leaf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 950 mm"
+    },
+    "openingHeight": {
+      "value": 76.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 768 mm (loading sill 75.8 cm / 758 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 846 mm"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 970 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1672 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan Leaf Acenta 5dr hatch 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210225200050/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/leaf-acenta-5dr-hatch-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

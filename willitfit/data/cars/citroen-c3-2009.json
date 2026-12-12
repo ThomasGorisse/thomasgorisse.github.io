@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c3-2009",
+  "make": "Citroën",
+  "model": "C3",
+  "generation": "2nd generation A51 (2009–2016)",
+  "years": "2009–2016",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "IT",
+    "ES",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C3",
+    "en-GB": "Citroën C3",
+    "fr-FR": "Citroën C3",
+    "de-DE": "Citroën C3",
+    "it-IT": "Citroën C3",
+    "es-ES": "Citroën C3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1010 mm"
+    },
+    "openingHeight": {
+      "value": 86.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 865 mm (loading sill 77.2 cm / 772 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 74.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 744 mm"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 950 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1447 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C3 Exclusive VTi 95 5dr Hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022115514/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c3-exclusive-vti-95-5dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c5-sedan-2008",
+  "make": "Citroën",
+  "model": "C5 Sedan",
+  "generation": "2nd generation X7 Saloon (2008–2017)",
+  "years": "2008–2017",
+  "body": "sedan",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C5 Sedan",
+    "en-GB": "Citroën C5 Sedan",
+    "fr-FR": "Citroën C5 Sedan",
+    "de-DE": "Citroën C5 Sedan",
+    "it-IT": "Citroën C5 Sedan",
+    "es-ES": "Citroën C5 Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 995 mm"
+    },
+    "openingHeight": {
+      "value": 52.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 522 mm (loading sill 76.7 cm / 767 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1047 mm"
+    },
+    "floorWidth": {
+      "value": 107.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1079 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1721 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C5 1.6HDi 4dr saloon 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020000506/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c5-16hdi-4dr-saloon-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

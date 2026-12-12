@@ -1,0 +1,78 @@
+{
+  "id": "seat-exeo-st-2009",
+  "make": "SEAT",
+  "model": "Exeo ST",
+  "generation": "1st generation 3R Estate (2009–2013)",
+  "years": "2009–2013",
+  "body": "estate",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SEAT Exeo ST",
+    "en-GB": "SEAT Exeo ST",
+    "fr-FR": "SEAT Exeo ST",
+    "de-DE": "SEAT Exeo ST",
+    "it-IT": "SEAT Exeo ST",
+    "es-ES": "SEAT Exeo ST"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 982 mm"
+    },
+    "openingHeight": {
+      "value": 70.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 705 mm (loading sill 64.7 cm / 647 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 985 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1655 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Seat Exeo ST Sport 2.0 TDI 105kW 5dr estate 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210512071154/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/seat-exeo-st-sport-20-tdi-105kw-5dr-estate-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

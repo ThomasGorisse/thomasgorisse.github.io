@@ -1,0 +1,76 @@
+{
+  "id": "fiat-ducato-van-2014",
+  "make": "Fiat",
+  "model": "Ducato Van",
+  "generation": "3rd generation X290 L1H1 Panel Van (2014–)",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Ducato Van",
+    "en-GB": "Fiat Ducato Panel Van",
+    "fr-FR": "Fiat Ducato Fourgon",
+    "de-DE": "Fiat Ducato Kastenwagen",
+    "it-IT": "Fiat Ducato Furgone",
+    "es-ES": "Fiat Ducato Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 142.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from width between wheel arches (1422 mm); rear door opening width not separately listed"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 267.0,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 load length at floor, converted from 2670 mm (2464 mm mid-height)"
+    },
+    "floorWidth": {
+      "value": 142.2,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1422 mm (max load width 1870 mm)"
+    },
+    "height": {
+      "value": 166.2,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 maximum load height, converted from 1662 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 8000,
+    "cuFtSeatsUp": 282.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Fiat Van Dimensions (Ducato L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/fiat-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

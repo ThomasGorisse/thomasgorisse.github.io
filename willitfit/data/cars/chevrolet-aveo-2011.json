@@ -1,0 +1,78 @@
+{
+  "id": "chevrolet-aveo-2011",
+  "make": "Chevrolet",
+  "model": "Aveo",
+  "generation": "2nd generation T300 Hatchback (2011–2015)",
+  "years": "2011–2015",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Chevrolet Aveo",
+    "en-GB": "Chevrolet Aveo",
+    "fr-FR": "Chevrolet Aveo",
+    "de-DE": "Chevrolet Aveo",
+    "it-IT": "Chevrolet Aveo",
+    "es-ES": "Chevrolet Aveo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 83.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 834 mm"
+    },
+    "openingHeight": {
+      "value": 70.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 706 mm (loading sill 70.4 cm / 704 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 607 mm"
+    },
+    "floorWidth": {
+      "value": 92.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 926 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 134.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1344 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Chevrolet Aveo 1.4 LT+ 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210615131943/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/chevrolet-aveo-14-lt-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

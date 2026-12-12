@@ -1,0 +1,75 @@
+{
+  "id": "jaecoo-5-2025",
+  "make": "Jaecoo",
+  "model": "5",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Jaecoo 5",
+    "en-GB": "Jaecoo 5",
+    "fr-FR": "Jaecoo 5",
+    "de-DE": "Jaecoo 5",
+    "it-IT": "Jaecoo 5",
+    "es-ES": "Jaecoo 5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 82–84 cm range)"
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 129 cm)"
+    },
+    "height": {
+      "value": 39.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 314,
+    "cuFtSeatsUp": 11.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jaecoo 5 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jaecoo/5/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

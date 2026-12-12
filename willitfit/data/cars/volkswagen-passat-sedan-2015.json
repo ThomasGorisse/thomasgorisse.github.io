@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-passat-sedan-2015",
+  "make": "Volkswagen",
+  "model": "Passat Sedan",
+  "generation": "8th generation B8 Saloon (2015–2022)",
+  "years": "2015–2022",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Sedan",
+    "en-GB": "Volkswagen Passat Saloon",
+    "fr-FR": "Volkswagen Passat Berline",
+    "de-DE": "Volkswagen Passat Limousine",
+    "it-IT": "Volkswagen Passat Berlina",
+    "es-ES": "Volkswagen Passat Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 932 mm"
+    },
+    "openingHeight": {
+      "value": 55.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 552 mm (loading sill 71.8 cm / 718 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1104 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 196.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1966 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Passat 2.0 TSI BMT Highline DSG 4dr saloon 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210730075204/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/passat-20-tsi-bmt-highline-dsg-4dr-saloon-2015",
+      "read": "2026-12-12"
+    }
+  ]
+}

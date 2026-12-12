@@ -1,0 +1,72 @@
+{
+  "id": "mercedes-t-class-2022",
+  "make": "Mercedes-Benz",
+  "model": "T-Class",
+  "generation": "1st generation W420 (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz T-Class",
+    "en-GB": "Mercedes-Benz T-Class",
+    "fr-FR": "Mercedes-Benz Classe T",
+    "de-DE": "Mercedes-Benz T-Klasse",
+    "it-IT": "Mercedes-Benz Classe T",
+    "es-ES": "Mercedes-Benz Clase T"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 126.0,
+      "estimated": false,
+      "src": 0,
+      "note": "tailgate opening width, converted from 1260 mm (loading sill 56.1 cm / 561 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 71.7,
+      "estimated": false,
+      "src": 0,
+      "note": "load compartment length behind rear seats, converted from 717 mm"
+    },
+    "floorWidth": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "narrowest width between rear wheel houses, converted from 1196 mm (interior width 1200 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 517,
+    "cuFtSeatsUp": 18.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "MBpassion – Die wichtigsten Laderaum-Abmessungen der T-Klasse von Mercedes",
+      "kind": "comparator",
+      "url": "https://mbpassion.de/2022/04/die-wichtigsten-laderaum-abmessungen-der-t-klasse-von-mercedes/",
+      "read": "2026-12-12"
+    }
+  ]
+}

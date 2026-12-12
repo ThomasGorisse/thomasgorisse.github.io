@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-ix20-2010",
+  "make": "Hyundai",
+  "model": "ix20",
+  "generation": "1st generation JC (2010–2019)",
+  "years": "2010–2019",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai ix20",
+    "en-GB": "Hyundai ix20",
+    "fr-FR": "Hyundai ix20",
+    "de-DE": "Hyundai ix20",
+    "it-IT": "Hyundai ix20",
+    "es-ES": "Hyundai ix20"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 910 mm"
+    },
+    "openingHeight": {
+      "value": 92.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 922 mm (loading sill 69.5 cm / 695 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 74.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 744 mm"
+    },
+    "floorWidth": {
+      "value": 107.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1075 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1445 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai ix20 1.6 CRDi blue Trend 5dr mpv 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201202095514/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ix20-16-crdi-blue-trend-5dr-mpv-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

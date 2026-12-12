@@ -1,0 +1,78 @@
+{
+  "id": "seat-altea-2004",
+  "make": "SEAT",
+  "model": "Altea",
+  "generation": "1st generation 5P (2004–2015)",
+  "years": "2004–2015",
+  "body": "mpv",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SEAT Altea",
+    "en-GB": "SEAT Altea",
+    "fr-FR": "SEAT Altea",
+    "de-DE": "SEAT Altea",
+    "it-IT": "SEAT Altea",
+    "es-ES": "SEAT Altea"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 948 mm"
+    },
+    "openingHeight": {
+      "value": 82.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 822 mm (loading sill 68.5 cm / 685 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 804 mm"
+    },
+    "floorWidth": {
+      "value": 102.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1027 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1622 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Seat Altea Stylance TDi 1.9 5dr MPV (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201125020608/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/seat-altea-stylance-tdi-19-5dr-mpv",
+      "read": "2026-12-12"
+    }
+  ]
+}

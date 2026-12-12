@@ -1,0 +1,76 @@
+{
+  "id": "byd-atto-2-2025",
+  "make": "BYD",
+  "model": "Atto 2",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BYD Atto 2",
+    "en-GB": "BYD Atto 2",
+    "fr-FR": "BYD Atto 2",
+    "de-DE": "BYD Atto 2",
+    "it-IT": "BYD Atto 2",
+    "es-ES": "BYD Atto 2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 400,
+    "cuFtSeatsUp": 14.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Atto 2 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/atto-2/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-108-2014",
+  "make": "Peugeot",
+  "model": "108",
+  "generation": "1st generation (2014–2022)",
+  "years": "2014–2022",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 108",
+    "en-GB": "Peugeot 108",
+    "fr-FR": "Peugeot 108",
+    "de-DE": "Peugeot 108",
+    "it-IT": "Peugeot 108",
+    "es-ES": "Peugeot 108"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 85.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 857 mm"
+    },
+    "openingHeight": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 820 mm (loading sill 80.2 cm / 802 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 46.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 465 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 107.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1075 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 108 Top PureTech 82 3dr hatch 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210920203435/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-108-top-puretech-82-3dr-hatch-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

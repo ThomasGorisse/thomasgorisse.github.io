@@ -1,0 +1,78 @@
+{
+  "id": "suzuki-celerio-2015",
+  "make": "Suzuki",
+  "model": "Celerio",
+  "generation": "1st generation (2015–2019)",
+  "years": "2015–2019",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Suzuki Celerio",
+    "en-GB": "Suzuki Celerio",
+    "fr-FR": "Suzuki Celerio",
+    "de-DE": "Suzuki Celerio",
+    "it-IT": "Suzuki Celerio",
+    "es-ES": "Suzuki Celerio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 83.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 836 mm"
+    },
+    "openingHeight": {
+      "value": 87.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 875 mm (loading sill 68.7 cm / 687 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 629 mm"
+    },
+    "floorWidth": {
+      "value": 98.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 989 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1210 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Suzuki Celerio 1.0 Comfort 5dr hatch 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201021050645/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/celerio-10-comfort-5dr-hatch-2015",
+      "read": "2026-12-12"
+    }
+  ]
+}

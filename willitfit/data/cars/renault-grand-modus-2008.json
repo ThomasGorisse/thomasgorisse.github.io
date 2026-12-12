@@ -1,0 +1,78 @@
+{
+  "id": "renault-grand-modus-2008",
+  "make": "Renault",
+  "model": "Grand Modus",
+  "generation": "1st generation Long (2008–2012)",
+  "years": "2008–2012",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "IT",
+    "ES",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Grand Modus",
+    "en-GB": "Renault Grand Modus",
+    "fr-FR": "Renault Grand Modus",
+    "de-DE": "Renault Grand Modus",
+    "it-IT": "Renault Grand Modus",
+    "es-ES": "Renault Grand Modus"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 966 mm"
+    },
+    "openingHeight": {
+      "value": 96.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 961 mm (loading sill 60.5 cm / 605 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 735 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 123.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1235 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Grand Modus Authentique 1.2 16v 5dr MPV 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201127082707/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-grand-modus-authentique-12-16v-5dr-mpv-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

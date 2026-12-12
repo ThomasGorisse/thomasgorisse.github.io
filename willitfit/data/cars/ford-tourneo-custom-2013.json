@@ -1,0 +1,78 @@
+{
+  "id": "ford-tourneo-custom-2013",
+  "make": "Ford",
+  "model": "Tourneo Custom",
+  "generation": "1st generation V362 (2013–2023)",
+  "years": "2013–2023",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Tourneo Custom",
+    "en-GB": "Ford Tourneo Custom",
+    "fr-FR": "Ford Tourneo Custom",
+    "de-DE": "Ford Tourneo Custom",
+    "it-IT": "Ford Tourneo Custom",
+    "es-ES": "Ford Tourneo Custom"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1222 mm"
+    },
+    "openingHeight": {
+      "value": 131.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1310 mm (loading sill 56.3 cm / 563 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row) upright, converted from 622 mm"
+    },
+    "floorWidth": {
+      "value": 121.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1215 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row) folded down, converted from 1503 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Tourneo Custom 300L Limited 2.2 TDCi 92kW 125 PS 5dr MPV 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210226155806/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-tourneo-custom-300l-limited-22-tdci-92kw-125",
+      "read": "2026-12-12"
+    }
+  ]
+}

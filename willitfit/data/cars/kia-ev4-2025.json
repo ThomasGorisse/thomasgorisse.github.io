@@ -1,0 +1,76 @@
+{
+  "id": "kia-ev4-2025",
+  "make": "Kia",
+  "model": "EV4",
+  "generation": "1st generation Hatchback (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia EV4",
+    "en-GB": "Kia EV4",
+    "fr-FR": "Kia EV4",
+    "de-DE": "Kia EV4",
+    "it-IT": "Kia EV4",
+    "es-ES": "Kia EV4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 377,
+    "cuFtSeatsUp": 13.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA EV4 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/ev4/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

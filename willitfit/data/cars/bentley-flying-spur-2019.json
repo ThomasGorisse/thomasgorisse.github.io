@@ -1,0 +1,76 @@
+{
+  "id": "bentley-flying-spur-2019",
+  "make": "Bentley",
+  "model": "Flying Spur",
+  "generation": "3rd generation (2019–)",
+  "years": "2019–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Bentley Flying Spur",
+    "en-GB": "Bentley Flying Spur",
+    "fr-FR": "Bentley Flying Spur",
+    "de-DE": "Bentley Flying Spur",
+    "it-IT": "Bentley Flying Spur",
+    "es-ES": "Bentley Flying Spur"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 73.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Kofferraum-Check measured boot width (73 cm)"
+    },
+    "openingHeight": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height at opening (48 cm; loading sill 77 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check boot depth behind rear seats (94 cm)"
+    },
+    "floorWidth": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check interior boot width (73 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check.de – Bentley Flying Spur Kofferraum Test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/bentley-flying-spur-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

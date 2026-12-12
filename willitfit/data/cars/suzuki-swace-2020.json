@@ -1,0 +1,76 @@
+{
+  "id": "suzuki-swace-2020",
+  "make": "Suzuki",
+  "model": "Swace",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "estate",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Suzuki Swace",
+    "en-GB": "Suzuki Swace",
+    "fr-FR": "Suzuki Swace",
+    "de-DE": "Suzuki Swace",
+    "it-IT": "Suzuki Swace",
+    "es-ES": "Suzuki Swace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 65 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 596,
+    "cuFtSeatsUp": 21.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Suzuki Swace (2023) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/suzuki/swace/2023/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

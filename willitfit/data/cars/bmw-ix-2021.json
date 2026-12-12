@@ -1,0 +1,79 @@
+{
+  "id": "bmw-ix-2021",
+  "make": "BMW",
+  "model": "iX",
+  "generation": "1st generation I20 (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW iX",
+    "en-GB": "BMW iX",
+    "fr-FR": "BMW iX",
+    "de-DE": "BMW iX",
+    "it-IT": "BMW iX",
+    "es-ES": "BMW iX"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1093 mm"
+    },
+    "openingHeight": {
+      "value": 72.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 729 mm (loading sill 77.0 cm / 770 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1050 mm"
+    },
+    "floorWidth": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1110 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 191.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1910 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW iX xDrive50 5dr saloon 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220706023343/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ix-xdrive50-5dr-saloon-2022",
+      "read": "2026-12-12"
+    }
+  ]
+}

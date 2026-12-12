@@ -1,0 +1,79 @@
+{
+  "id": "bmw-3-series-gt-2013",
+  "make": "BMW",
+  "model": "3 Series Gran Turismo",
+  "generation": "1st generation F34 (2013–2020)",
+  "years": "2013–2020",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 3 Series Gran Turismo",
+    "en-GB": "BMW 3 Series Gran Turismo",
+    "fr-FR": "BMW Série 3 Gran Turismo",
+    "de-DE": "BMW 3er Gran Turismo",
+    "it-IT": "BMW Serie 3 Gran Turismo",
+    "es-ES": "BMW Serie 3 Gran Turismo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1033 mm"
+    },
+    "openingHeight": {
+      "value": 69.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 699 mm (loading sill 69.7 cm / 697 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1028 mm"
+    },
+    "floorWidth": {
+      "value": 94.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 947 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 191.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1913 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW 318d GT Automatic 105kW 143 PS 5dr hatch 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210618045749/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-318d-gt-automatic-105kw-143-ps-5dr-hatch-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-touran-2003",
+  "make": "Volkswagen",
+  "model": "Touran",
+  "generation": "1st generation 1T (2003–2015)",
+  "years": "2003–2015",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Touran",
+    "en-GB": "Volkswagen Touran",
+    "fr-FR": "Volkswagen Touran",
+    "de-DE": "Volkswagen Touran",
+    "it-IT": "Volkswagen Touran",
+    "es-ES": "Volkswagen Touran"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 968 mm"
+    },
+    "openingHeight": {
+      "value": 88.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 886 mm (loading sill 61.5 cm / 615 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1179 mm"
+    },
+    "floorWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1045 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1777 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Touran Highline 1.4 TSi DSG 5dr MPV 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210514011259/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-touran-highline-14-tsi-dsg-5dr-mpv-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "opel-movano-van-2010",
+  "make": "Opel",
+  "model": "Movano Van",
+  "generation": "2nd generation B L1H1 FWD Panel Van (2010–2021)",
+  "years": "2010–2021",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Movano Van",
+    "en-GB": "Vauxhall Movano Van",
+    "fr-FR": "Opel Movano Van",
+    "de-DE": "Opel Movano Kastenwagen",
+    "it-IT": "Opel Movano Furgone",
+    "es-ES": "Opel Movano Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 157.7,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1577 mm"
+    },
+    "openingHeight": {
+      "value": 162.7,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 rear door opening height, converted from 1627 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 258.3,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 maximum load length at floor, converted from 2583 mm"
+    },
+    "floorWidth": {
+      "value": 138.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1380 mm (max load width 1765 mm)"
+    },
+    "height": {
+      "value": 170.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 FWD maximum load height, converted from 1700 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 7800,
+    "cuFtSeatsUp": 275.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Vauxhall Van Dimensions (Movano B L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/vauxhall-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

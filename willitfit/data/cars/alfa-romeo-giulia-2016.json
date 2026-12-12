@@ -1,0 +1,79 @@
+{
+  "id": "alfa-romeo-giulia-2016",
+  "make": "Alfa Romeo",
+  "model": "Giulia",
+  "generation": "Type 952 (2016–)",
+  "years": "2016–2026",
+  "body": "sedan",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Alfa Romeo Giulia",
+    "en-GB": "Alfa Romeo Giulia",
+    "fr-FR": "Alfa Romeo Giulia",
+    "de-DE": "Alfa Romeo Giulia",
+    "it-IT": "Alfa Romeo Giulia",
+    "es-ES": "Alfa Romeo Giulia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 946 mm"
+    },
+    "openingHeight": {
+      "value": 47.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 472 mm (loading sill 68.8 cm / 688 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 942 mm"
+    },
+    "floorWidth": {
+      "value": 66.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 668 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1725 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Alfa Romeo Giulia 2.2 4dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220703091100/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/giulia-22-4dr-saloon-2019",
+      "read": "2026-12-12"
+    }
+  ]
+}

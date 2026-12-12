@@ -1,0 +1,79 @@
+{
+  "id": "volvo-s60-2010",
+  "make": "Volvo",
+  "model": "S60",
+  "generation": "2nd generation Y20 (2010–2018)",
+  "years": "2010–2018",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo S60",
+    "en-GB": "Volvo S60",
+    "fr-FR": "Volvo S60",
+    "de-DE": "Volvo S60",
+    "it-IT": "Volvo S60",
+    "es-ES": "Volvo S60"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 942 mm"
+    },
+    "openingHeight": {
+      "value": 48.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 487 mm (loading sill 68.5 cm / 685 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 945 mm"
+    },
+    "floorWidth": {
+      "value": 94.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 946 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1783 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo S60 D4 Summum Geartronic 4dr saloon 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220815031645/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-s60-d4-summum-geartronic-4dr-saloon-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

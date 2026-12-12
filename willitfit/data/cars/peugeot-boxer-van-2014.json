@@ -1,0 +1,79 @@
+{
+  "id": "peugeot-boxer-van-2014",
+  "make": "Peugeot",
+  "model": "Boxer Van",
+  "generation": "2nd generation Facelift L1H1 Panel Van (2014–)",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Boxer Van",
+    "en-GB": "Peugeot Boxer Van",
+    "fr-FR": "Peugeot Boxer Van",
+    "de-DE": "Peugeot Boxer Kastenwagen",
+    "it-IT": "Peugeot Boxer Furgone",
+    "es-ES": "Peugeot Boxer Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 156.2,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1562 mm"
+    },
+    "openingHeight": {
+      "value": 152.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 rear door opening height, converted from 1520 mm (loading sill 53.5–56.5 cm / 535–565 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 267.0,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 load length at floor, converted from 2670 mm"
+    },
+    "floorWidth": {
+      "value": 142.2,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1422 mm (max load width 1870 mm)"
+    },
+    "height": {
+      "value": 166.2,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 maximum load height, converted from 1662 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 8000,
+    "cuFtSeatsUp": 282.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Peugeot Van Dimensions (Boxer L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/peugeot-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "mercedes-citan-2012",
+  "make": "Mercedes-Benz",
+  "model": "Citan Tourer",
+  "generation": "1st generation W415 (2012–2021)",
+  "years": "2012–2021",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Citan Tourer",
+    "en-GB": "Mercedes-Benz Citan Tourer",
+    "fr-FR": "Mercedes-Benz Citan Tourer",
+    "de-DE": "Mercedes-Benz Citan Tourer",
+    "it-IT": "Mercedes-Benz Citan Tourer",
+    "es-ES": "Mercedes-Benz Citan Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1167 mm"
+    },
+    "openingHeight": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1118 mm (loading sill 55.7 cm / 557 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 926 mm"
+    },
+    "floorWidth": {
+      "value": 115.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1157 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1698 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz Mercedes Benz Citan 109 long CDI 66kW 90PS 5dr estate 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705121250/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-citan-109-long-cdi-66kw-90ps-5dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

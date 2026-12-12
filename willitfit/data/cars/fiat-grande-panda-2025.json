@@ -1,0 +1,76 @@
+{
+  "id": "fiat-grande-panda-2025",
+  "make": "Fiat",
+  "model": "Grande Panda",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Grande Panda",
+    "en-GB": "Fiat Grande Panda",
+    "fr-FR": "Fiat Grande Panda",
+    "de-DE": "Fiat Grande Panda",
+    "it-IT": "Fiat Grande Panda",
+    "es-ES": "Fiat Grande Panda"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 64–71 cm range)"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 79 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 361,
+    "cuFtSeatsUp": 12.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Fiat Grande Panda (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/fiat/grande-panda/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

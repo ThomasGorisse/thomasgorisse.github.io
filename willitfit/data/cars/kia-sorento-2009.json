@@ -1,0 +1,79 @@
+{
+  "id": "kia-sorento-2009",
+  "make": "Kia",
+  "model": "Sorento",
+  "generation": "2nd generation XM (2009–2014)",
+  "years": "2009–2014",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Sorento",
+    "en-GB": "Kia Sorento",
+    "fr-FR": "Kia Sorento",
+    "de-DE": "Kia Sorento",
+    "it-IT": "Kia Sorento",
+    "es-ES": "Kia Sorento"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1076 mm"
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 780 mm (loading sill 76.8 cm / 768 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1043 mm"
+    },
+    "floorWidth": {
+      "value": 112.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1122 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1800 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Kia Sorento Spirit AWD 2.2 CRDi 145kW 5dr 4x4 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201024112925/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-sorento-spirit-awd-22-crdi-145kw-5dr-4x4-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

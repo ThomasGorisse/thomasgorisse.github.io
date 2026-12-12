@@ -1,0 +1,76 @@
+{
+  "id": "volkswagen-id-7-2023",
+  "make": "Volkswagen",
+  "model": "ID.7",
+  "generation": "1st generation Fastback (2023–)",
+  "years": "2023–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID.7",
+    "en-GB": "Volkswagen ID.7",
+    "fr-FR": "Volkswagen ID.7",
+    "de-DE": "Volkswagen ID.7",
+    "it-IT": "Volkswagen ID.7",
+    "es-ES": "Volkswagen ID.7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 102–107 cm range)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 130 cm)"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 532,
+    "cuFtSeatsUp": 18.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen ID.7 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/id7/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

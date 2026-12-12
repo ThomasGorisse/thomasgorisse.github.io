@@ -1,0 +1,75 @@
+{
+  "id": "mercedes-citan-van-2021",
+  "make": "Mercedes-Benz",
+  "model": "Citan Van",
+  "generation": "2nd generation W420 L1 Panel Van (2021–)",
+  "years": "2021–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Citan Van",
+    "en-GB": "Mercedes-Benz Citan Panel Van",
+    "fr-FR": "Mercedes-Benz Citan Fourgon",
+    "de-DE": "Mercedes-Benz Citan Kastenwagen",
+    "it-IT": "Mercedes-Benz Citan Furgone",
+    "es-ES": "Mercedes-Benz Citan Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.8,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from width between wheel arches (1248 mm); rear door aperture width not separately listed in table"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 180.6,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 load compartment length, converted from 1806 mm"
+    },
+    "floorWidth": {
+      "value": 124.8,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1248 mm (max width 1524 mm)"
+    },
+    "height": {
+      "value": 125.6,
+      "estimated": false,
+      "src": 0,
+      "note": "interior load height, converted from 1256 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Mercedes Van Dimensions (Citan W420 L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

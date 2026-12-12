@@ -1,0 +1,79 @@
+{
+  "id": "honda-cr-v-2007",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "3rd generation RE (2007–2012)",
+  "years": "2007–2012",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda CR-V",
+    "en-GB": "Honda CR-V",
+    "fr-FR": "Honda CR-V",
+    "de-DE": "Honda CR-V",
+    "it-IT": "Honda CR-V",
+    "es-ES": "Honda CR-V"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1090 mm"
+    },
+    "openingHeight": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 940 mm (loading sill 68.6 cm / 686 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 965 mm"
+    },
+    "floorWidth": {
+      "value": 106.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1065 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1428 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda CR-V Elegance 2.2 I-DTEC 5dr 4x4 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191115004339/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/honda-cr-v-elegance-22-i-dtec-5dr-4x4-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

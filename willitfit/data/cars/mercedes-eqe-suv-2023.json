@@ -1,0 +1,77 @@
+{
+  "id": "mercedes-eqe-suv-2023",
+  "make": "Mercedes-Benz",
+  "model": "EQE SUV",
+  "generation": "1st generation X294 (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz EQE SUV",
+    "en-GB": "Mercedes-Benz EQE SUV",
+    "fr-FR": "Mercedes-Benz EQE SUV",
+    "de-DE": "Mercedes-Benz EQE SUV",
+    "it-IT": "Mercedes-Benz EQE SUV",
+    "es-ES": "Mercedes-Benz EQE SUV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz EQE SUV (2023) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/eqe/2023/suv/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

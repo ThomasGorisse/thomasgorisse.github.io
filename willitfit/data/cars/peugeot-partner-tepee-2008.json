@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-partner-tepee-2008",
+  "make": "Peugeot",
+  "model": "Partner Tepee",
+  "generation": "2nd generation B9 (2008–2018)",
+  "years": "2008–2018",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Partner Tepee",
+    "en-GB": "Peugeot Partner Tepee",
+    "fr-FR": "Peugeot Partner Tepee",
+    "de-DE": "Peugeot Partner Tepee",
+    "it-IT": "Peugeot Partner Tepee",
+    "es-ES": "Peugeot Partner Tepee"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1197 mm"
+    },
+    "openingHeight": {
+      "value": 112.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1124 mm (loading sill 58.0 cm / 580 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 931 mm"
+    },
+    "floorWidth": {
+      "value": 120.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1201 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 135.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1356 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot Partner Tepee Active e-HDi 1.6 5dr estate 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211025012033/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-partner-tepee-active-e-hdi-16-5dr-estate",
+      "read": "2026-12-12"
+    }
+  ]
+}

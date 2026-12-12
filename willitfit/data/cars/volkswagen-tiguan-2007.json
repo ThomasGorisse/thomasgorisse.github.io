@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-tiguan-2007",
+  "make": "Volkswagen",
+  "model": "Tiguan",
+  "generation": "1st generation 5N (2007–2016)",
+  "years": "2007–2016",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Tiguan",
+    "en-GB": "Volkswagen Tiguan",
+    "fr-FR": "Volkswagen Tiguan",
+    "de-DE": "Volkswagen Tiguan",
+    "it-IT": "Volkswagen Tiguan",
+    "es-ES": "Volkswagen Tiguan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1037 mm"
+    },
+    "openingHeight": {
+      "value": 96.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 964 mm (loading sill 77.6 cm / 776 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1017 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1003 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 164.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1648 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Tiguan Sport & Style 1.4 TSi 5dr 4x4 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210118193549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-tiguan-sport-style-14-tsi-5dr-4x4-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

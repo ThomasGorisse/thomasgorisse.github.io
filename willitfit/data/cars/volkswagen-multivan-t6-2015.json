@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-multivan-t6-2015",
+  "make": "Volkswagen",
+  "model": "Multivan T6",
+  "generation": "T6 / T6.1 (2015–2024)",
+  "years": "2015–2024",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Multivan T6",
+    "en-GB": "Volkswagen Caravelle T6",
+    "fr-FR": "Volkswagen Multivan T6",
+    "de-DE": "Volkswagen Multivan T6",
+    "it-IT": "Volkswagen Multivan T6",
+    "es-ES": "Volkswagen Multivan T6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 126.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1263 mm"
+    },
+    "openingHeight": {
+      "value": 126.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1264 mm (loading sill 54.2 cm / 542 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 875 mm"
+    },
+    "floorWidth": {
+      "value": 121.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1215 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1675 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen T6.1 Multivan 2.0 4dr mpv 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201025200442/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/t61-multivan-20-4dr-mpv-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

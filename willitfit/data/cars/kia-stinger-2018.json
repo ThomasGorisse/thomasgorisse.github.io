@@ -1,0 +1,83 @@
+{
+  "id": "kia-stinger-2018",
+  "make": "Kia",
+  "model": "Stinger",
+  "generation": "1st generation CK (2018–2023)",
+  "years": "2018–2023",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Stinger",
+    "en-GB": "Kia Stinger",
+    "fr-FR": "Kia Stinger",
+    "de-DE": "Kia Stinger",
+    "it-IT": "Kia Stinger",
+    "es-ES": "Kia Stinger"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum tailgate opening width"
+    },
+    "openingHeight": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum tailgate opening height"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 101–102 cm range)"
+    },
+    "floorWidth": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 130 cm)"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured length from boot edge to front seatback"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 406,
+    "cuFtSeatsUp": 14.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA Stinger (2018) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/stinger/2018/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

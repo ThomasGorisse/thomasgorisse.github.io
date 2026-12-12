@@ -1,0 +1,76 @@
+{
+  "id": "kia-ev4-sedan-2025",
+  "make": "Kia",
+  "model": "EV4 Sedan",
+  "generation": "1st generation Fastback Sedan (2025–)",
+  "years": "2025–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia EV4 Sedan",
+    "en-GB": "Kia EV4 Sedan",
+    "fr-FR": "Kia EV4 Sedan",
+    "de-DE": "Kia EV4 Sedan",
+    "it-IT": "Kia EV4 Sedan",
+    "es-ES": "Kia EV4 Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 451,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA EV4 4 puertas (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/ev4/2025/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

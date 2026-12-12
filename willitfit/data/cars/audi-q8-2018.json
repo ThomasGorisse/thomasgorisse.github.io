@@ -1,0 +1,77 @@
+{
+  "id": "audi-q8-2018",
+  "make": "Audi",
+  "model": "Q8",
+  "generation": "1st generation 4M (2018–)",
+  "years": "2018–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi Q8",
+    "en-GB": "Audi Q8",
+    "fr-FR": "Audi Q8",
+    "de-DE": "Audi Q8",
+    "it-IT": "Audi Q8",
+    "es-ES": "Audi Q8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 439,
+    "cuFtSeatsUp": 15.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi Q8 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/q8/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

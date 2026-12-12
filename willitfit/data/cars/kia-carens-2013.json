@@ -1,0 +1,78 @@
+{
+  "id": "kia-carens-2013",
+  "make": "Kia",
+  "model": "Carens",
+  "generation": "4th generation RP (2013–2019)",
+  "years": "2013–2019",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia Carens",
+    "en-GB": "Kia Carens",
+    "fr-FR": "Kia Carens",
+    "de-DE": "Kia Carens",
+    "it-IT": "Kia Carens",
+    "es-ES": "Kia Carens"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1052 mm"
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 787 mm (loading sill 68.2 cm / 682 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1004 mm"
+    },
+    "floorWidth": {
+      "value": 108.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1084 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1812 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KIA Carens 1.7 CRDi 100kW 5dr MPV 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413132626/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-carens-17-crdi-100kw-5dr-mpv-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

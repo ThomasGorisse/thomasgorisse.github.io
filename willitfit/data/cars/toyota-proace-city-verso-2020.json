@@ -1,0 +1,78 @@
+{
+  "id": "toyota-proace-city-verso-2020",
+  "make": "Toyota",
+  "model": "Proace City Verso",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "mpv",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Proace City Verso",
+    "en-GB": "Toyota Proace City Verso",
+    "fr-FR": "Toyota Proace City Verso",
+    "de-DE": "Toyota Proace City Verso",
+    "it-IT": "Toyota Proace City Verso",
+    "es-ES": "Toyota Proace City Verso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1198 mm"
+    },
+    "openingHeight": {
+      "value": 111.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1116 mm (loading sill 57.6 cm / 576 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 990 mm"
+    },
+    "floorWidth": {
+      "value": 119.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1195 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1755 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Proace City 5dr mpv 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210307153306/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/proace-city-5dr-mpv-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

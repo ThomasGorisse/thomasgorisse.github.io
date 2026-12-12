@@ -1,0 +1,76 @@
+{
+  "id": "mercedes-sprinter-van-2018",
+  "make": "Mercedes-Benz",
+  "model": "Sprinter Van",
+  "generation": "3rd generation VS30 L2H2 Panel Van (2018–)",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Sprinter Cargo Van",
+    "en-GB": "Mercedes-Benz Sprinter Panel Van",
+    "fr-FR": "Mercedes-Benz Sprinter Fourgon",
+    "de-DE": "Mercedes-Benz Sprinter Kastenwagen",
+    "it-IT": "Mercedes-Benz Sprinter Furgone",
+    "es-ES": "Mercedes-Benz Sprinter Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 135.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from width between wheel arches (1350 mm); rear door opening width not separately listed"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 327.2,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H2 load compartment length, converted from 3272 mm"
+    },
+    "floorWidth": {
+      "value": 135.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches (RWD), converted from 1350 mm (max load width 1787 mm)"
+    },
+    "height": {
+      "value": 197.4,
+      "estimated": false,
+      "src": 0,
+      "note": "H2 interior load height, converted from 1974 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Mercedes Van Dimensions (Sprinter VS30 L2H2)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

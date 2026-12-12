@@ -1,0 +1,79 @@
+{
+  "id": "peugeot-bipper-van-2008",
+  "make": "Peugeot",
+  "model": "Bipper Van",
+  "generation": "1st generation Panel Van (2008–2017)",
+  "years": "2008–2017",
+  "body": "van",
+  "markets": [
+    "FR",
+    "IT",
+    "ES",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Bipper Van",
+    "en-GB": "Peugeot Bipper Van",
+    "fr-FR": "Peugeot Bipper Van",
+    "de-DE": "Peugeot Bipper Kastenwagen",
+    "it-IT": "Peugeot Bipper Furgone",
+    "es-ES": "Peugeot Bipper Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1140 mm"
+    },
+    "openingHeight": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening height, converted from 1060 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 152.3,
+      "estimated": false,
+      "src": 0,
+      "note": "load length at floor, converted from 1523 mm (2491 mm with fold-flat passenger seat)"
+    },
+    "floorWidth": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1046 mm (max load width 1473 mm)"
+    },
+    "height": {
+      "value": 117.8,
+      "estimated": false,
+      "src": 0,
+      "note": "load height, converted from 1178 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 2500,
+    "cuFtSeatsUp": 88.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Peugeot Van Dimensions (Bipper L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/peugeot-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

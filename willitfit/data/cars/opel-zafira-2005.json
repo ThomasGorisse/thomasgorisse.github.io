@@ -1,0 +1,78 @@
+{
+  "id": "opel-zafira-2005",
+  "make": "Opel",
+  "model": "Zafira",
+  "generation": "2nd generation Zafira B (2005–2014)",
+  "years": "2005–2014",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Zafira",
+    "en-GB": "Vauxhall Zafira",
+    "fr-FR": "Opel Zafira",
+    "de-DE": "Opel Zafira B",
+    "it-IT": "Opel Zafira",
+    "es-ES": "Opel Zafira"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 980 mm"
+    },
+    "openingHeight": {
+      "value": 90.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 902 mm (loading sill 60.0 cm / 600 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 31.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row, 7-seat) upright, converted from 314 mm"
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1070 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 128.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1288 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Opel Vauxhall Zafira 1.7 CDTi Edition 5dr MPV 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200804222438/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-zafira-17-cdti-edition-5dr-mpv-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "peugeot-expert-l2-van-2016",
+  "make": "Peugeot",
+  "model": "Expert L2 Van",
+  "generation": "3rd generation K0 Long L2H1 Panel Van (2016–)",
+  "years": "2016–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Expert L2 Van",
+    "en-GB": "Peugeot Expert L2 Van",
+    "fr-FR": "Peugeot Expert L2 Van",
+    "de-DE": "Peugeot Expert L2 Kastenwagen",
+    "it-IT": "Peugeot Expert Long Furgone",
+    "es-ES": "Peugeot Expert Long Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 128.2,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1282 mm"
+    },
+    "openingHeight": {
+      "value": 122.0,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening height, converted from 1220 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 286.2,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 Long load length at floor, converted from 2862 mm"
+    },
+    "floorWidth": {
+      "value": 125.8,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1258 mm (max load width 1628 mm)"
+    },
+    "height": {
+      "value": 139.7,
+      "estimated": false,
+      "src": 0,
+      "note": "maximum load height, converted from 1397 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6100,
+    "cuFtSeatsUp": 215.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Peugeot Van Dimensions (Expert L2H1 Long)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/peugeot-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

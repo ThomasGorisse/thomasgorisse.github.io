@@ -1,0 +1,78 @@
+{
+  "id": "toyota-auris-2007",
+  "make": "Toyota",
+  "model": "Auris",
+  "generation": "1st generation E150 (2007–2012)",
+  "years": "2007–2012",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Auris",
+    "en-GB": "Toyota Auris",
+    "fr-FR": "Toyota Auris",
+    "de-DE": "Toyota Auris",
+    "it-IT": "Toyota Auris",
+    "es-ES": "Toyota Auris"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 916 mm"
+    },
+    "openingHeight": {
+      "value": 87.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 873 mm (loading sill 71.5 cm / 715 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 753 mm"
+    },
+    "floorWidth": {
+      "value": 98.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 981 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 149.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1498 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Auris D-4D Life+ (DPF) 1.4 5dr hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201027184830/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-auris-d-4d-life-dpf-14-5dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

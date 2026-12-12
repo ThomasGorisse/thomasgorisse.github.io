@@ -1,0 +1,77 @@
+{
+  "id": "land-rover-range-rover-2013",
+  "make": "Land Rover",
+  "model": "Range Rover",
+  "generation": "4th generation L405 (2013–2021)",
+  "years": "2013–2021",
+  "body": "suv",
+  "markets": [
+    "UK",
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "US"
+  ],
+  "names": {
+    "en-US": "Land Rover Range Rover",
+    "en-GB": "Land Rover Range Rover",
+    "fr-FR": "Land Rover Range Rover",
+    "de-DE": "Land Rover Range Rover",
+    "it-IT": "Land Rover Range Rover",
+    "es-ES": "Land Rover Range Rover"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 85 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 550,
+    "cuFtSeatsUp": 19.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Land Rover Range Rover (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/land-rover/range-rover/2013/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

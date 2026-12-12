@@ -1,0 +1,76 @@
+{
+  "id": "xpeng-g6-2024",
+  "make": "XPENG",
+  "model": "G6",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "UK"
+  ],
+  "names": {
+    "en-US": "XPENG G6",
+    "en-GB": "XPENG G6",
+    "fr-FR": "XPENG G6",
+    "de-DE": "XPENG G6",
+    "it-IT": "XPENG G6",
+    "es-ES": "XPENG G6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 76 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 571,
+    "cuFtSeatsUp": 20.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – XPENG G6 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/xpeng/g6/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

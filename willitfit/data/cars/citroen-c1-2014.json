@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c1-2014",
+  "make": "Citroën",
+  "model": "C1",
+  "generation": "2nd generation (2014–2022)",
+  "years": "2014–2022",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C1",
+    "en-GB": "Citroën C1",
+    "fr-FR": "Citroën C1",
+    "de-DE": "Citroën C1",
+    "it-IT": "Citroën C1",
+    "es-ES": "Citroën C1"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 85.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 857 mm"
+    },
+    "openingHeight": {
+      "value": 81.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 819 mm (loading sill 80.2 cm / 802 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 46.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 465 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 107.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1075 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C1 Airscape PureTech 82 Feel 5dr hatch 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201027211605/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c1-airscape-puretech-82-feel-5dr-hatch-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

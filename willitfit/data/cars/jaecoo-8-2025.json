@@ -1,0 +1,74 @@
+{
+  "id": "jaecoo-8-2025",
+  "make": "Jaecoo",
+  "model": "8",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Jaecoo 8",
+    "en-GB": "Jaecoo 8",
+    "fr-FR": "Jaecoo 8",
+    "de-DE": "Jaecoo 8",
+    "it-IT": "Jaecoo 8",
+    "es-ES": "Jaecoo 8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 98–118 cm range)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 110 cm)"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 82 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 488,
+    "cuFtSeatsUp": 17.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jaecoo 8 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jaecoo/8/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

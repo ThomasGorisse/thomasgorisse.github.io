@@ -1,0 +1,74 @@
+{
+  "id": "nio-el8-2024",
+  "make": "NIO",
+  "model": "EL8",
+  "generation": "2nd generation NT2 (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE"
+  ],
+  "names": {
+    "en-US": "NIO EL8",
+    "en-GB": "NIO EL8",
+    "fr-FR": "NIO EL8",
+    "de-DE": "NIO EL8",
+    "it-IT": "NIO EL8",
+    "es-ES": "NIO EL8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1172 mm"
+    },
+    "openingHeight": {
+      "value": 73.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 732 mm (loading sill 78.8 cm / 788 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 6-seat behind 3rd row upright, converted from 460 mm"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1020 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 132.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row with 3rd row folded down, converted from 1325 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – NIO EL8 Long Range Executive 5dr saloon 2025 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250622000505/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/el8-long-range-executive-5dr-saloon-2025",
+      "read": "2026-12-12"
+    }
+  ]
+}

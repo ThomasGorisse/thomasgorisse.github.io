@@ -1,0 +1,74 @@
+{
+  "id": "porsche-cayenne-coupe-2024",
+  "make": "Porsche",
+  "model": "Cayenne Coupé",
+  "generation": "3rd generation E3 Coupé (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Cayenne Coupé",
+    "en-GB": "Porsche Cayenne Coupé",
+    "fr-FR": "Porsche Cayenne Coupé",
+    "de-DE": "Porsche Cayenne Coupé",
+    "it-IT": "Porsche Cayenne Coupé",
+    "es-ES": "Porsche Cayenne Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 97–101 cm range)"
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 130 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 434,
+    "cuFtSeatsUp": 15.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Porsche Cayenne Coupé (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/porsche/cayenne/2024/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

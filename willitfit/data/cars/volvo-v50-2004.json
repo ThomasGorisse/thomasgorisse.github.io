@@ -1,0 +1,79 @@
+{
+  "id": "volvo-v50-2004",
+  "make": "Volvo",
+  "model": "V50",
+  "generation": "1st generation P1 (2004–2012)",
+  "years": "2004–2012",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo V50",
+    "en-GB": "Volvo V50",
+    "fr-FR": "Volvo V50",
+    "de-DE": "Volvo V50",
+    "it-IT": "Volvo V50",
+    "es-ES": "Volvo V50"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1005 mm"
+    },
+    "openingHeight": {
+      "value": 69.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 694 mm (loading sill 61.2 cm / 612 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 939 mm"
+    },
+    "floorWidth": {
+      "value": 96.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 961 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 171.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1719 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo V50 DRIVe Momentum 1.6D 5dr Estate 2009 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210506193406/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-v50-drive-momentum-16d-5dr-estate-2009",
+      "read": "2026-12-12"
+    }
+  ]
+}

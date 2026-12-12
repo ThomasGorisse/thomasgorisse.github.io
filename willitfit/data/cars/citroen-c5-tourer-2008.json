@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c5-tourer-2008",
+  "make": "Citroën",
+  "model": "C5 Tourer",
+  "generation": "2nd generation X7 Estate (2008–2017)",
+  "years": "2008–2017",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C5 Tourer",
+    "en-GB": "Citroën C5 Tourer",
+    "fr-FR": "Citroën C5 Tourer",
+    "de-DE": "Citroën C5 Tourer",
+    "it-IT": "Citroën C5 Tourer",
+    "es-ES": "Citroën C5 Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1084 mm"
+    },
+    "openingHeight": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 770 mm (loading sill 62.0 cm / 620 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1075 mm"
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1070 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1813 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C5 Tourer 110 HDi FAP 5dr hatch 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020001626/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c5-tourer-110-hdi-fap-5dr-hatch-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

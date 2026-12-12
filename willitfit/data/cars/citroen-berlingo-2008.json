@@ -1,0 +1,78 @@
+{
+  "id": "citroen-berlingo-2008",
+  "make": "Citroën",
+  "model": "Berlingo",
+  "generation": "2nd generation B9 Multispace (2008–2018)",
+  "years": "2008–2018",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Berlingo",
+    "en-GB": "Citroën Berlingo",
+    "fr-FR": "Citroën Berlingo",
+    "de-DE": "Citroën Berlingo",
+    "it-IT": "Citroën Berlingo",
+    "es-ES": "Citroën Berlingo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1197 mm"
+    },
+    "openingHeight": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1006 mm (loading sill 55.5 cm / 555 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 931 mm"
+    },
+    "floorWidth": {
+      "value": 120.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1201 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 135.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1356 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen Berlingo Multispace Exclusive HDi 115 1.6 84kW 5dr estate 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20191114235008/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-berlingo-multispace-exclusive-hdi-115-16",
+      "read": "2026-12-12"
+    }
+  ]
+}

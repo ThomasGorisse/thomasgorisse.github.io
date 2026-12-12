@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-scirocco-2008",
+  "make": "Volkswagen",
+  "model": "Scirocco",
+  "generation": "3rd generation Type 13 (2008–2017)",
+  "years": "2008–2017",
+  "body": "coupe",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Scirocco",
+    "en-GB": "Volkswagen Scirocco",
+    "fr-FR": "Volkswagen Scirocco",
+    "de-DE": "Volkswagen Scirocco",
+    "it-IT": "Volkswagen Scirocco",
+    "es-ES": "Volkswagen Scirocco"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 929 mm"
+    },
+    "openingHeight": {
+      "value": 75.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 751 mm (loading sill 81.8 cm / 818 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 730 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1462 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Scirocco 2.0 TSi 3dr coupe 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211025022343/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-scirocco-20-tsi-3dr-coupe-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

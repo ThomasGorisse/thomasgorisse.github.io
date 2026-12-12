@@ -1,0 +1,75 @@
+{
+  "id": "smart-fortwo-2014",
+  "make": "Smart",
+  "model": "Fortwo",
+  "generation": "3rd generation C453 (2014–2024)",
+  "years": "2014–2024",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Smart Fortwo",
+    "en-GB": "Smart Fortwo",
+    "fr-FR": "Smart Fortwo",
+    "de-DE": "Smart Fortwo",
+    "it-IT": "Smart Fortwo",
+    "es-ES": "Smart Fortwo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 877 mm"
+    },
+    "openingHeight": {
+      "value": 64.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 641 mm (loading sill 78.5 cm / 785 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 45.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 456 mm"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 980 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Smart fortwo coupe 3dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020024740/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fortwo-coupe-3dr-hatch-2018",
+      "read": "2026-12-12"
+    }
+  ]
+}

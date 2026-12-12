@@ -1,0 +1,76 @@
+{
+  "id": "volkswagen-id-5-2022",
+  "make": "Volkswagen",
+  "model": "ID.5",
+  "generation": "1st generation (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID.5",
+    "en-GB": "Volkswagen ID.5",
+    "fr-FR": "Volkswagen ID.5",
+    "de-DE": "Volkswagen ID.5",
+    "it-IT": "Volkswagen ID.5",
+    "es-ES": "Volkswagen ID.5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 549,
+    "cuFtSeatsUp": 19.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen ID.5 (2022) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/id5/2022/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

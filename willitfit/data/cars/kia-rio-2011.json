@@ -1,0 +1,79 @@
+{
+  "id": "kia-rio-2011",
+  "make": "Kia",
+  "model": "Rio",
+  "generation": "3rd generation UB (2011–2017)",
+  "years": "2011–2017",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "ES",
+    "IT",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Rio",
+    "en-GB": "Kia Rio",
+    "fr-FR": "Kia Rio",
+    "de-DE": "Kia Rio",
+    "it-IT": "Kia Rio",
+    "es-ES": "Kia Rio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 902 mm"
+    },
+    "openingHeight": {
+      "value": 71.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 716 mm (loading sill 75.4 cm / 754 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 68.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 685 mm"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1060 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1385 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Kia Rio Spirit 1.2 ISG 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220519151736/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-rio-spirit-12-isg-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

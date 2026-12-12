@@ -1,0 +1,79 @@
+{
+  "id": "volvo-s60-2019",
+  "make": "Volvo",
+  "model": "S60",
+  "generation": "3rd generation SPA (2019–2024)",
+  "years": "2019–2024",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo S60",
+    "en-GB": "Volvo S60",
+    "fr-FR": "Volvo S60",
+    "de-DE": "Volvo S60",
+    "it-IT": "Volvo S60",
+    "es-ES": "Volvo S60"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 981 mm"
+    },
+    "openingHeight": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 510 mm (loading sill 67.5 cm / 675 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1030 mm"
+    },
+    "floorWidth": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 860 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1810 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo S60 4dr saloon 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200813194749/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/s60-4dr-saloon-2019",
+      "read": "2026-12-12"
+    }
+  ]
+}

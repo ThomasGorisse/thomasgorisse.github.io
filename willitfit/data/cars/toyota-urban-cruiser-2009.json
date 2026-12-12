@@ -1,0 +1,78 @@
+{
+  "id": "toyota-urban-cruiser-2009",
+  "make": "Toyota",
+  "model": "Urban Cruiser",
+  "generation": "1st generation XP110 (2009–2014)",
+  "years": "2009–2014",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Urban Cruiser",
+    "en-GB": "Toyota Urban Cruiser",
+    "fr-FR": "Toyota Urban Cruiser",
+    "de-DE": "Toyota Urban Cruiser",
+    "it-IT": "Toyota Urban Cruiser",
+    "es-ES": "Toyota Urban Cruiser"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 975 mm"
+    },
+    "openingHeight": {
+      "value": 84.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 848 mm (loading sill 73.2 cm / 732 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 63.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 630 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 136.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1364 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota Urban Cruiser Town 4x2 1.4 D-4D 5dr 4x4 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201027182618/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-urban-cruiser-town-4x2-14-d-4d-5dr-4x4-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

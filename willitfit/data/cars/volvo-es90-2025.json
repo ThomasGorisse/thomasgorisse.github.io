@@ -1,0 +1,76 @@
+{
+  "id": "volvo-es90-2025",
+  "make": "Volvo",
+  "model": "ES90",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volvo ES90",
+    "en-GB": "Volvo ES90",
+    "fr-FR": "Volvo ES90",
+    "de-DE": "Volvo ES90",
+    "it-IT": "Volvo ES90",
+    "es-ES": "Volvo ES90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 80 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 424,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volvo ES90 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volvo/es90/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

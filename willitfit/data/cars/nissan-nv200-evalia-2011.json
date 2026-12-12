@@ -1,0 +1,78 @@
+{
+  "id": "nissan-nv200-evalia-2011",
+  "make": "Nissan",
+  "model": "NV200 Evalia",
+  "generation": "1st generation M20 / e-NV200 Evalia (2011–2021)",
+  "years": "2011–2021",
+  "body": "mpv",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan NV200 Evalia",
+    "en-GB": "Nissan NV200 Evalia",
+    "fr-FR": "Nissan NV200 Evalia",
+    "de-DE": "Nissan NV200 Evalia",
+    "it-IT": "Nissan NV200 Evalia",
+    "es-ES": "Nissan NV200 Evalia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1251 mm"
+    },
+    "openingHeight": {
+      "value": 122.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1225 mm (loading sill 50.9 cm / 509 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1139 mm"
+    },
+    "floorWidth": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1210 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1564 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan e-NV200 Combi Premium 5dr mpv 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022175425/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-nv200-combi-premium-5dr-mpv-2015",
+      "read": "2026-12-12"
+    }
+  ]
+}

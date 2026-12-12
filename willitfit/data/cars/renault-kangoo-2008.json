@@ -1,0 +1,78 @@
+{
+  "id": "renault-kangoo-2008",
+  "make": "Renault",
+  "model": "Kangoo",
+  "generation": "2nd generation W61 (2008–2021)",
+  "years": "2008–2021",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Kangoo",
+    "en-GB": "Renault Kangoo",
+    "fr-FR": "Renault Kangoo",
+    "de-DE": "Renault Kangoo",
+    "it-IT": "Renault Kangoo",
+    "es-ES": "Renault Kangoo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1176 mm"
+    },
+    "openingHeight": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1016 mm (loading sill 60.3 cm / 603 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 914 mm"
+    },
+    "floorWidth": {
+      "value": 112.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1125 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1756 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Kangoo 1.5 dCi 5dr MPV 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201127090315/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-kangoo-15-dci-5dr-mpv-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

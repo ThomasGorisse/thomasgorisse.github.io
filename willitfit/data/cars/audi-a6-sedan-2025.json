@@ -1,0 +1,77 @@
+{
+  "id": "audi-a6-sedan-2025",
+  "make": "Audi",
+  "model": "A6 Sedan",
+  "generation": "6th generation C9 Saloon (2025–)",
+  "years": "2025–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A6 Sedan",
+    "en-GB": "Audi A6 Saloon",
+    "fr-FR": "Audi A6 Berline",
+    "de-DE": "Audi A6 Limousine",
+    "it-IT": "Audi A6 Berlina",
+    "es-ES": "Audi A6 Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 115–120 cm range)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 66 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 354,
+    "cuFtSeatsUp": 12.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A6 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a6/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

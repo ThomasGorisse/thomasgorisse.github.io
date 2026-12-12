@@ -1,0 +1,78 @@
+{
+  "id": "audi-a3-2003",
+  "make": "Audi",
+  "model": "A3",
+  "generation": "2nd generation 8P (2003–2012)",
+  "years": "2003–2012",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi A3",
+    "en-GB": "Audi A3",
+    "fr-FR": "Audi A3",
+    "de-DE": "Audi A3",
+    "it-IT": "Audi A3",
+    "es-ES": "Audi A3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 871 mm"
+    },
+    "openingHeight": {
+      "value": 82.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 823 mm (loading sill 67.0 cm / 670 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 806 mm"
+    },
+    "floorWidth": {
+      "value": 79.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 792 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 154.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1544 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A3 Attraction 1.6 TDi 99g (DPF) 3dr Hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020031546/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a3-attraction-16-tdi-99g-dpf-3dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

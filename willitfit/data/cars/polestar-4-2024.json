@@ -1,0 +1,77 @@
+{
+  "id": "polestar-4-2024",
+  "make": "Polestar",
+  "model": "4",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Polestar 4",
+    "en-GB": "Polestar 4",
+    "fr-FR": "Polestar 4",
+    "de-DE": "Polestar 4",
+    "it-IT": "Polestar 4",
+    "es-ES": "Polestar 4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 526,
+    "cuFtSeatsUp": 18.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Polestar 4 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/polestar/4/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

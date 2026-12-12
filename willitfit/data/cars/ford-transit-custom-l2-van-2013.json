@@ -1,0 +1,79 @@
+{
+  "id": "ford-transit-custom-l2-van-2013",
+  "make": "Ford",
+  "model": "Transit Custom L2 Van",
+  "generation": "1st generation V362 L2H1 LWB Panel Van (2013–2023)",
+  "years": "2013–2023",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Transit Custom L2 Van",
+    "en-GB": "Ford Transit Custom L2 Van",
+    "fr-FR": "Ford Transit Custom L2 Van",
+    "de-DE": "Ford Transit Custom L2 Van",
+    "it-IT": "Ford Transit Custom L2 Van",
+    "es-ES": "Ford Transit Custom L2 Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 140.4,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1404 mm"
+    },
+    "openingHeight": {
+      "value": 134.7,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening height (H1), converted from 1347 mm (loading sill 58.8 cm / 588 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 292.2,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 loadspace floor length, converted from 2922 mm"
+    },
+    "floorWidth": {
+      "value": 139.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1390 mm (max loadspace width 1775 mm)"
+    },
+    "height": {
+      "value": 140.6,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 loadspace height, converted from 1406 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6200,
+    "cuFtSeatsUp": 219.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Ford Van Dimensions (Transit Custom L2H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/ford-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

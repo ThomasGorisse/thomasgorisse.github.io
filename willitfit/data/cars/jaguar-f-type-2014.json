@@ -1,0 +1,79 @@
+{
+  "id": "jaguar-f-type-2014",
+  "make": "Jaguar",
+  "model": "F-Type Coupé",
+  "generation": "1st generation X152 Coupé (2014–2024)",
+  "years": "2014–2024",
+  "body": "coupe",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Jaguar F-Type Coupé",
+    "en-GB": "Jaguar F-Type Coupé",
+    "fr-FR": "Jaguar F-Type Coupé",
+    "de-DE": "Jaguar F-Type Coupé",
+    "it-IT": "Jaguar F-Type Coupé",
+    "es-ES": "Jaguar F-Type Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 60.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Kofferraum-Check narrowest boot width (60–109 cm)"
+    },
+    "openingHeight": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height at opening (46 cm; loading sill 85 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check boot depth behind seats (83 cm)"
+    },
+    "floorWidth": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check narrowest boot width (60 cm; widens to 109 cm)"
+    },
+    "height": {
+      "value": 33.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height to cargo cover (33 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check.de – Jaguar F-Type Kofferraum Test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-jaguar-f-type/",
+      "read": "2026-12-12"
+    }
+  ]
+}

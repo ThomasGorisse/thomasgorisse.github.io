@@ -1,0 +1,76 @@
+{
+  "id": "volkswagen-tayron-2025",
+  "make": "Volkswagen",
+  "model": "Tayron",
+  "generation": "1st generation European (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Tayron",
+    "en-GB": "Volkswagen Tayron",
+    "fr-FR": "Volkswagen Tayron",
+    "de-DE": "Volkswagen Tayron",
+    "it-IT": "Volkswagen Tayron",
+    "es-ES": "Volkswagen Tayron"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 105–124 cm range)"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 705,
+    "cuFtSeatsUp": 24.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Tayron (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/tayron/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

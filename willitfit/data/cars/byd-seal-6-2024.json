@@ -1,0 +1,75 @@
+{
+  "id": "byd-seal-6-2024",
+  "make": "BYD",
+  "model": "Seal 6",
+  "generation": "1st generation DM-i Sedan (2024–)",
+  "years": "2024–2026",
+  "body": "sedan",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Seal 6",
+    "en-GB": "BYD Seal 6",
+    "fr-FR": "BYD Seal 6",
+    "de-DE": "BYD Seal 6",
+    "it-IT": "BYD Seal 6",
+    "es-ES": "BYD Seal 6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 491,
+    "cuFtSeatsUp": 17.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Seal 6 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/seal-6/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

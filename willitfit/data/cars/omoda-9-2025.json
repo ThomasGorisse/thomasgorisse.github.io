@@ -1,0 +1,74 @@
+{
+  "id": "omoda-9-2025",
+  "make": "Omoda",
+  "model": "9",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Omoda 9",
+    "en-GB": "Omoda 9",
+    "fr-FR": "Omoda 9",
+    "de-DE": "Omoda 9",
+    "it-IT": "Omoda 9",
+    "es-ES": "Omoda 9"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Omoda 9 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/omoda/9/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

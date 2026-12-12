@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-crafter-van-2017",
+  "make": "Volkswagen",
+  "model": "Crafter Van",
+  "generation": "2nd generation SY/SZ MWB High Roof Panel Van (2017–)",
+  "years": "2017–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Crafter Van",
+    "en-GB": "Volkswagen Crafter Van",
+    "fr-FR": "Volkswagen Crafter Van",
+    "de-DE": "VW Crafter Kastenwagen",
+    "it-IT": "Volkswagen Crafter Furgone",
+    "es-ES": "Volkswagen Crafter Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 155.2,
+      "estimated": false,
+      "src": 0,
+      "note": "twin rear door opening width, converted from 1552 mm"
+    },
+    "openingHeight": {
+      "value": 184.0,
+      "estimated": false,
+      "src": 0,
+      "note": "twin rear door opening height (High Roof), converted from 1840 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 345.0,
+      "estimated": false,
+      "src": 0,
+      "note": "MWB (5986 mm) load length at floor, converted from 3450 mm (load volume 10.7 m³ / 10,700 L)"
+    },
+    "floorWidth": {
+      "value": 138.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1380 mm (max internal width 1832 mm)"
+    },
+    "height": {
+      "value": 186.1,
+      "estimated": false,
+      "src": 0,
+      "note": "High Roof internal load height, converted from 1861 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Volkswagen Van Dimensions (Crafter MWB High Roof)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/volkswagen-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

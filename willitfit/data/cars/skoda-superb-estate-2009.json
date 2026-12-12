@@ -1,0 +1,78 @@
+{
+  "id": "skoda-superb-estate-2009",
+  "make": "Škoda",
+  "model": "Superb Combi",
+  "generation": "2nd generation B6 Estate (2009–2015)",
+  "years": "2009–2015",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Superb Estate",
+    "en-GB": "Škoda Superb Estate",
+    "fr-FR": "Škoda Superb Combi",
+    "de-DE": "Škoda Superb Combi",
+    "it-IT": "Škoda Superb Wagon",
+    "es-ES": "Škoda Superb Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1055 mm"
+    },
+    "openingHeight": {
+      "value": 74.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 748 mm (loading sill 60.0 cm / 600 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1130 mm"
+    },
+    "floorWidth": {
+      "value": 101.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1014 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 213.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 2130 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Skoda Superb Elegance 2.0 TDI DSG 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201029190153/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-superb-elegance-20-tdi-dsg-5dr-estate-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "opel-meriva-2010",
+  "make": "Opel",
+  "model": "Meriva",
+  "generation": "2nd generation B (2010–2017)",
+  "years": "2010–2017",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Meriva",
+    "en-GB": "Vauxhall Meriva",
+    "fr-FR": "Opel Meriva",
+    "de-DE": "Opel Meriva",
+    "it-IT": "Opel Meriva",
+    "es-ES": "Opel Meriva"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1035 mm"
+    },
+    "openingHeight": {
+      "value": 79.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 799 mm (loading sill 66.4 cm / 664 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 760 mm"
+    },
+    "floorWidth": {
+      "value": 103.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1037 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1670 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Opel Vauxhall Meriva Edition 1.4 Turbo 88kW 5dr MPV 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413142411/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-meriva-edition-14-turbo-88kw-5dr-mpv-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

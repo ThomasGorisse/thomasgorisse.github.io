@@ -1,0 +1,78 @@
+{
+  "id": "fiat-tipo-station-wagon-2016",
+  "make": "Fiat",
+  "model": "Tipo Station Wagon",
+  "generation": "1st generation Tipo 356 Estate (2016–2024)",
+  "years": "2016–2024",
+  "body": "estate",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Tipo Station Wagon",
+    "en-GB": "Fiat Tipo Station Wagon",
+    "fr-FR": "Fiat Tipo Station Wagon",
+    "de-DE": "Fiat Tipo Kombi",
+    "it-IT": "Fiat Tipo Station Wagon",
+    "es-ES": "Fiat Tipo Station Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 995 mm"
+    },
+    "openingHeight": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 810 mm (loading sill 65.1 cm / 651 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 995 mm"
+    },
+    "floorWidth": {
+      "value": 99.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 999 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1625 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat Tipo Kombi 1.6 5dr estate 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413160430/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tipo-kombi-16-5dr-estate-2019",
+      "read": "2026-12-12"
+    }
+  ]
+}

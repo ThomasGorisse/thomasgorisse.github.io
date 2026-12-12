@@ -1,0 +1,81 @@
+{
+  "id": "skoda-enyaq-coupe-2022",
+  "make": "Škoda",
+  "model": "Enyaq Coupé",
+  "generation": "1st generation NY Coupé (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Enyaq Coupé",
+    "en-GB": "Skoda Enyaq Coupe",
+    "fr-FR": "Škoda Enyaq Coupé",
+    "de-DE": "Škoda Enyaq Coupé",
+    "it-IT": "Škoda Enyaq Coupé",
+    "es-ES": "Škoda Enyaq Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width between wheel arches (100 cm)"
+    },
+    "openingHeight": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot opening height (loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (68 cm at top)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured interior height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 163.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (179 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Škoda Enyaq Coupé (Typ NY)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/kofferraum-test-skoda-enyaq-coupe-typ-ny-facelift-2025-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-golf-2008",
+  "make": "Volkswagen",
+  "model": "Golf",
+  "generation": "6th generation Mk6 (2008–2012)",
+  "years": "2008–2012",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf",
+    "en-GB": "Volkswagen Golf",
+    "fr-FR": "Volkswagen Golf",
+    "de-DE": "Volkswagen Golf",
+    "it-IT": "Volkswagen Golf",
+    "es-ES": "Volkswagen Golf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 981 mm"
+    },
+    "openingHeight": {
+      "value": 85.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 855 mm (loading sill 69.3 cm / 693 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 822 mm"
+    },
+    "floorWidth": {
+      "value": 100.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1008 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 153.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1539 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Golf VI Comfortline DSG 2.0 TDi 5dr hatch 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210514203019/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-golf-vi-comfortline-dsg-20-tdi-5dr-hatch",
+      "read": "2026-12-12"
+    }
+  ]
+}

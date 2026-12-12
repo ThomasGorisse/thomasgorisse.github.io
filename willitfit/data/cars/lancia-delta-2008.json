@@ -1,0 +1,77 @@
+{
+  "id": "lancia-delta-2008",
+  "make": "Lancia",
+  "model": "Delta",
+  "generation": "3rd generation Type 844 (2008–2014)",
+  "years": "2008–2014",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Lancia Delta",
+    "en-GB": "Lancia Delta",
+    "fr-FR": "Lancia Delta",
+    "de-DE": "Lancia Delta",
+    "it-IT": "Lancia Delta",
+    "es-ES": "Lancia Delta"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 912 mm"
+    },
+    "openingHeight": {
+      "value": 82.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 822 mm (loading sill 78.4 cm / 784 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 856 mm"
+    },
+    "floorWidth": {
+      "value": 98.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 987 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1658 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Lancia Delta ORO 1.6 JTD 16V Multijet 5dr hatch 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201203220854/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/lancia-delta-oro-16-jtd-16v-multijet-5dr-hatch-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

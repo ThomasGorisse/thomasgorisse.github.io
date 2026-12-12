@@ -1,0 +1,81 @@
+{
+  "id": "volkswagen-caddy-maxi-2020",
+  "make": "Volkswagen",
+  "model": "Caddy Maxi",
+  "generation": "5th generation SB Long (2020–)",
+  "years": "2020–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy Maxi",
+    "en-GB": "Volkswagen Caddy Maxi",
+    "fr-FR": "Volkswagen Caddy Maxi",
+    "de-DE": "Volkswagen Caddy Maxi",
+    "it-IT": "Volkswagen Caddy Maxi",
+    "es-ES": "Volkswagen Caddy Maxi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured tailgate opening width"
+    },
+    "openingHeight": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured tailgate opening height (loading sill 60 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth behind 2nd row upright (115–135 cm)"
+    },
+    "floorWidth": {
+      "value": 119.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check measured tailgate opening width (119 cm); floor width between arches is at least 119 cm"
+    },
+    "height": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 173.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with 2nd row folded (up to 232 cm with front passenger seat slid forward)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – VW Caddy Maxi (Typ SB, 2020–)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-volkswagen-vw-caddy-maxi-typ-sb-2020-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

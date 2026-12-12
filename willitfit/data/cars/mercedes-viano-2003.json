@@ -1,0 +1,78 @@
+{
+  "id": "mercedes-viano-2003",
+  "make": "Mercedes-Benz",
+  "model": "Viano",
+  "generation": "W639 Long (2003–2014)",
+  "years": "2003–2014",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Viano",
+    "en-GB": "Mercedes-Benz Viano",
+    "fr-FR": "Mercedes-Benz Viano",
+    "de-DE": "Mercedes-Benz Viano",
+    "it-IT": "Mercedes-Benz Viano",
+    "es-ES": "Mercedes-Benz Viano"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1257 mm"
+    },
+    "openingHeight": {
+      "value": 121.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1218 mm (loading sill 54.5 cm / 545 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row, 7/8-seat Long) upright, converted from 645 mm"
+    },
+    "floorWidth": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1196 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down, converted from 810 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz Mercedes Benz Viano lang 2.2 CDI 120kW 4dr MPV 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210228134132/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-viano-lang-22-cdi-120kw-4dr-mpv-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

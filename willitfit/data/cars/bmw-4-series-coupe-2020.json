@@ -1,0 +1,79 @@
+{
+  "id": "bmw-4-series-coupe-2020",
+  "make": "BMW",
+  "model": "4 Series Coupé",
+  "generation": "2nd generation G22 (2020–)",
+  "years": "2020–2026",
+  "body": "coupe",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 4 Series Coupe",
+    "en-GB": "BMW 4 Series Coupe",
+    "fr-FR": "BMW Série 4 Coupé",
+    "de-DE": "BMW 4er Coupé",
+    "it-IT": "BMW Serie 4 Coupé",
+    "es-ES": "BMW Serie 4 Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 945 mm"
+    },
+    "openingHeight": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 500 mm (loading sill 67.5 cm / 675 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 995 mm"
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 965 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1750 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – BMW M440i 2dr coupe 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220524025757/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/m440i-2dr-coupe-2021",
+      "read": "2026-12-12"
+    }
+  ]
+}

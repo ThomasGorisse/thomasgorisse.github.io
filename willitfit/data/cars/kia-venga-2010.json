@@ -1,0 +1,78 @@
+{
+  "id": "kia-venga-2010",
+  "make": "Kia",
+  "model": "Venga",
+  "generation": "1st generation YN (2010–2019)",
+  "years": "2010–2019",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia Venga",
+    "en-GB": "Kia Venga",
+    "fr-FR": "Kia Venga",
+    "de-DE": "Kia Venga",
+    "it-IT": "Kia Venga",
+    "es-ES": "Kia Venga"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 977 mm"
+    },
+    "openingHeight": {
+      "value": 91.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 918 mm (loading sill 70.8 cm / 708 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 723 mm"
+    },
+    "floorWidth": {
+      "value": 107.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1071 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 154.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1540 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Kia Venga 1.4 Edition7 5dr mpv 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211024131957/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/venga-14-edition7-5dr-mpv-2015",
+      "read": "2026-12-12"
+    }
+  ]
+}

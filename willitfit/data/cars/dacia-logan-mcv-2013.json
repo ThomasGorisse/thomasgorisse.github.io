@@ -1,0 +1,78 @@
+{
+  "id": "dacia-logan-mcv-2013",
+  "make": "Dacia",
+  "model": "Logan MCV",
+  "generation": "2nd generation (2013–2020)",
+  "years": "2013–2020",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Dacia Logan MCV",
+    "en-GB": "Dacia Logan MCV",
+    "fr-FR": "Dacia Logan MCV",
+    "de-DE": "Dacia Logan MCV",
+    "it-IT": "Dacia Logan MCV",
+    "es-ES": "Dacia Logan MCV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1003 mm"
+    },
+    "openingHeight": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 800 mm (loading sill 61.8 cm / 618 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1105 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 186.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1865 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Dacia Logan 5dr estate 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705124150/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/logan-5dr-estate-2017",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fiat-punto-2005",
+  "make": "Fiat",
+  "model": "Punto",
+  "generation": "3rd generation Grande Punto / Evo / Punto 199 (2005–2018)",
+  "years": "2005–2018",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Punto",
+    "en-GB": "Fiat Punto",
+    "fr-FR": "Fiat Punto",
+    "de-DE": "Fiat Punto",
+    "it-IT": "Fiat Punto",
+    "es-ES": "Fiat Punto"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1038 mm"
+    },
+    "openingHeight": {
+      "value": 84.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 843 mm (loading sill 75.0 cm / 750 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 71.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 710 mm"
+    },
+    "floorWidth": {
+      "value": 97.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 975 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 127.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1275 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat Punto EVO 1.4 16v Turbo 5dr hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020092046/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-punto-evo-14-16v-turbo-5dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

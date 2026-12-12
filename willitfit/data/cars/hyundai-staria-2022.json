@@ -1,0 +1,72 @@
+{
+  "id": "hyundai-staria-2022",
+  "make": "Hyundai",
+  "model": "Staria",
+  "generation": "1st generation US4 (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Hyundai Staria",
+    "en-GB": "Hyundai Staria",
+    "fr-FR": "Hyundai Staria",
+    "de-DE": "Hyundai Staria",
+    "it-IT": "Hyundai Staria",
+    "es-ES": "Hyundai Staria"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 79–91 cm range)"
+    },
+    "floorWidth": {
+      "value": 123.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 831,
+    "cuFtSeatsUp": 29.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai Staria (2022) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/staria/2022/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

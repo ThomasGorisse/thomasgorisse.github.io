@@ -1,0 +1,78 @@
+{
+  "id": "infiniti-q30-2016",
+  "make": "Infiniti",
+  "model": "Q30",
+  "generation": "1st generation H15 (2016–2019)",
+  "years": "2016–2019",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Infiniti Q30",
+    "en-GB": "Infiniti Q30",
+    "fr-FR": "Infiniti Q30",
+    "de-DE": "Infiniti Q30",
+    "it-IT": "Infiniti Q30",
+    "es-ES": "Infiniti Q30"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 960 mm"
+    },
+    "openingHeight": {
+      "value": 69.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 697 mm (loading sill 73.3 cm / 733 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 834 mm"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1040 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1508 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Infiniti Q30 1.6t 5dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210918140245/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q30-16t-5dr-hatch-2018",
+      "read": "2026-12-12"
+    }
+  ]
+}

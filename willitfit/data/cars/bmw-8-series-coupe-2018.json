@@ -1,0 +1,79 @@
+{
+  "id": "bmw-8-series-coupe-2018",
+  "make": "BMW",
+  "model": "8 Series Coupé",
+  "generation": "2nd generation G15 Coupé (2018–)",
+  "years": "2018–2026",
+  "body": "coupe",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 8 Series Coupé",
+    "en-GB": "BMW 8 Series Coupé",
+    "fr-FR": "BMW Série 8 Coupé",
+    "de-DE": "BMW 8er Coupé",
+    "it-IT": "BMW Serie 8 Coupé",
+    "es-ES": "BMW Serie 8 Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Kofferraum-Check measured boot width (81 cm)"
+    },
+    "openingHeight": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height at opening (44 cm; loading sill 74 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check depth at floor behind rear seats (109 cm; 101 cm at top)"
+    },
+    "floorWidth": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check interior boot width (81 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check depth with rear seats folded (160 cm; 190 cm to pushed-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check.de – BMW M8 Coupé (G15) Kofferraum Test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/bmw-m8-coupe-g15-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

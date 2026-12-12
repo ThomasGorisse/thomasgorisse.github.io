@@ -1,0 +1,78 @@
+{
+  "id": "renault-zoe-2013",
+  "make": "Renault",
+  "model": "Zoe",
+  "generation": "1st generation ZE20/ZE40 (2013–2019)",
+  "years": "2013–2019",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Zoe",
+    "en-GB": "Renault Zoe",
+    "fr-FR": "Renault Zoe",
+    "de-DE": "Renault Zoe",
+    "it-IT": "Renault Zoe",
+    "es-ES": "Renault Zoe"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 911 mm"
+    },
+    "openingHeight": {
+      "value": 95.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 957 mm (loading sill 72.6 cm / 726 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 59.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 596 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 141.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1418 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Zoe Intens 5dr hatch 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220807191306/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-zoe-intens-5dr-hatch-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

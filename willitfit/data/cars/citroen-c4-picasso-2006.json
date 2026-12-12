@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c4-picasso-2006",
+  "make": "Citroën",
+  "model": "C4 Picasso",
+  "generation": "1st generation 5-seat (2006–2013)",
+  "years": "2006–2013",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "ES",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C4 Picasso",
+    "en-GB": "Citroën C4 Picasso",
+    "fr-FR": "Citroën C4 Picasso",
+    "de-DE": "Citroën C4 Picasso",
+    "it-IT": "Citroën C4 Picasso",
+    "es-ES": "Citroën C4 Picasso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1100 mm"
+    },
+    "openingHeight": {
+      "value": 92.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 925 mm (loading sill 60.5 cm / 605 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 980 mm"
+    },
+    "floorWidth": {
+      "value": 115.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1155 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1670 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C4 Picasso 1.8 16V 5dr MPV 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201021153113/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c4-picasso-18-16v-5dr-mpv-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-i30-2007",
+  "make": "Hyundai",
+  "model": "i30",
+  "generation": "1st generation FD Hatchback (2007–2012)",
+  "years": "2007–2012",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai i30",
+    "en-GB": "Hyundai i30",
+    "fr-FR": "Hyundai i30",
+    "de-DE": "Hyundai i30",
+    "it-IT": "Hyundai i30",
+    "es-ES": "Hyundai i30"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 84.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 840 mm"
+    },
+    "openingHeight": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 750 mm (loading sill 68.0 cm / 680 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 783 mm"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1040 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1447 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai i30 1.6 CRDi blue Style 5dr hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201203232438/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-i30-16-crdi-blue-style-5dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

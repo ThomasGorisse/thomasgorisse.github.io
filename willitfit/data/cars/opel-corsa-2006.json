@@ -1,0 +1,78 @@
+{
+  "id": "opel-corsa-2006",
+  "make": "Opel",
+  "model": "Corsa",
+  "generation": "4th generation D (2006–2014)",
+  "years": "2006–2014",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Corsa",
+    "en-GB": "Vauxhall Corsa",
+    "fr-FR": "Opel Corsa",
+    "de-DE": "Opel Corsa",
+    "it-IT": "Opel Corsa",
+    "es-ES": "Opel Corsa"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 76.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 760 mm"
+    },
+    "openingHeight": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 864 mm (loading sill 69.4 cm / 694 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 640 mm"
+    },
+    "floorWidth": {
+      "value": 89.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 898 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 136.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1360 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Opel Vauxhall Corsa 1.2 Twinport ecoFlex 5dr hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201027183514/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-corsa-12-twinport-ecoflex-5dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

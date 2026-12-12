@@ -1,0 +1,78 @@
+{
+  "id": "kia-picanto-2011",
+  "make": "Kia",
+  "model": "Picanto",
+  "generation": "2nd generation TA (2011–2017)",
+  "years": "2011–2017",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia Picanto",
+    "en-GB": "Kia Picanto",
+    "fr-FR": "Kia Picanto",
+    "de-DE": "Kia Picanto",
+    "it-IT": "Kia Picanto",
+    "es-ES": "Kia Picanto"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 976 mm"
+    },
+    "openingHeight": {
+      "value": 84.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 840 mm (loading sill 73.8 cm / 738 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 50.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 506 mm"
+    },
+    "floorWidth": {
+      "value": 99.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 994 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 114.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1149 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Kia Picanto Vision 1.0 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220520133055/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-picanto-vision-10-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

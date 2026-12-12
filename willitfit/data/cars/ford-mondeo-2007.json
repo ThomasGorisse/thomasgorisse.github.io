@@ -1,0 +1,78 @@
+{
+  "id": "ford-mondeo-2007",
+  "make": "Ford",
+  "model": "Mondeo",
+  "generation": "4th generation Mk4 Hatchback (2007–2014)",
+  "years": "2007–2014",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Mondeo",
+    "en-GB": "Ford Mondeo",
+    "fr-FR": "Ford Mondeo",
+    "de-DE": "Ford Mondeo",
+    "it-IT": "Ford Mondeo",
+    "es-ES": "Ford Mondeo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 970 mm"
+    },
+    "openingHeight": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 818 mm (loading sill 71.0 cm / 710 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1151 mm"
+    },
+    "floorWidth": {
+      "value": 89.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 898 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1779 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Mondeo Trend 1.6 5dr hatch 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210511161811/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-mondeo-trend-16-5dr-hatch-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

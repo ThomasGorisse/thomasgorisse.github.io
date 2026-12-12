@@ -1,0 +1,78 @@
+{
+  "id": "renault-koleos-2008",
+  "make": "Renault",
+  "model": "Koleos",
+  "generation": "1st generation HY (2008–2015)",
+  "years": "2008–2015",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Koleos",
+    "en-GB": "Renault Koleos",
+    "fr-FR": "Renault Koleos",
+    "de-DE": "Renault Koleos",
+    "it-IT": "Renault Koleos",
+    "es-ES": "Renault Koleos"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1041 mm"
+    },
+    "openingHeight": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 790 mm (loading sill 77.0 cm / 770 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 926 mm"
+    },
+    "floorWidth": {
+      "value": 107.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1076 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 161.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1614 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Koleos 2.0 dci 5dr 4x4 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201126060235/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-koleos-20-dci-5dr-4x4-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

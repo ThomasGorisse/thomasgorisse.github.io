@@ -1,0 +1,79 @@
+{
+  "id": "fiat-talento-van-2016",
+  "make": "Fiat",
+  "model": "Talento Van",
+  "generation": "2nd generation L1H1 SWB Panel Van (2016–2020)",
+  "years": "2016–2020",
+  "body": "van",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Talento Van",
+    "en-GB": "Fiat Talento Van",
+    "fr-FR": "Fiat Talento Van",
+    "de-DE": "Fiat Talento Kastenwagen",
+    "it-IT": "Fiat Talento Furgone",
+    "es-ES": "Fiat Talento Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "rear twin door opening width, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 132.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 rear twin door opening height, converted from 1320 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 253.7,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 loading length on floor, converted from 2537 mm"
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1268 mm (max interior width 1662 mm)"
+    },
+    "height": {
+      "value": 138.7,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 usable interior height, converted from 1387 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5200,
+    "cuFtSeatsUp": 183.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Fiat Van Dimensions (Talento L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/fiat-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

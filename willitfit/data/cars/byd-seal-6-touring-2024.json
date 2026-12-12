@@ -1,0 +1,75 @@
+{
+  "id": "byd-seal-6-touring-2024",
+  "make": "BYD",
+  "model": "Seal 6 Touring",
+  "generation": "1st generation DM-i Estate (2024–)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Seal 6 Touring",
+    "en-GB": "BYD Seal 6 Touring",
+    "fr-FR": "BYD Seal 6 Touring",
+    "de-DE": "BYD Seal 6 Touring",
+    "it-IT": "BYD Seal 6 Touring",
+    "es-ES": "BYD Seal 6 Touring"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 65 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Seal 6 Touring (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/seal-6/2024/touring/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

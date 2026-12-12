@@ -1,0 +1,78 @@
+{
+  "id": "renault-laguna-estate-2008",
+  "make": "Renault",
+  "model": "Laguna Estate",
+  "generation": "3rd generation Estate / Grandtour (2008–2015)",
+  "years": "2008–2015",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Laguna Estate",
+    "en-GB": "Renault Laguna Sport Tourer",
+    "fr-FR": "Renault Laguna Estate",
+    "de-DE": "Renault Laguna Grandtour",
+    "it-IT": "Renault Laguna SporTour",
+    "es-ES": "Renault Laguna Grand Tour"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1011 mm"
+    },
+    "openingHeight": {
+      "value": 70.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 701 mm (loading sill 56.2 cm / 562 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1123 mm"
+    },
+    "floorWidth": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1006 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1904 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Laguna Grandtour ENERGY dCi 150 Start Stop Bose Edition 5dr estate 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201125013632/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/laguna-grandtour-energy-dci-150-start-stop-bose",
+      "read": "2026-12-12"
+    }
+  ]
+}

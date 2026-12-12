@@ -1,0 +1,78 @@
+{
+  "id": "suzuki-ignis-2017",
+  "make": "Suzuki",
+  "model": "Ignis",
+  "generation": "2nd generation MF (2017–2024)",
+  "years": "2017–2024",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Suzuki Ignis",
+    "en-GB": "Suzuki Ignis",
+    "fr-FR": "Suzuki Ignis",
+    "de-DE": "Suzuki Ignis",
+    "it-IT": "Suzuki Ignis",
+    "es-ES": "Suzuki Ignis"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 943 mm"
+    },
+    "openingHeight": {
+      "value": 94.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 948 mm (loading sill 75.4 cm / 754 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 608 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1243 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Suzuki Ignis 1.2 Dualjet Hybrid 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705111130/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ignis-12-dualjet-hybrid-5dr-saloon-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

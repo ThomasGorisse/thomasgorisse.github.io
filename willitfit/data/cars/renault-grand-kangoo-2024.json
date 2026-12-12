@@ -1,0 +1,77 @@
+{
+  "id": "renault-grand-kangoo-2024",
+  "make": "Renault",
+  "model": "Grand Kangoo",
+  "generation": "3rd generation Long (2024–)",
+  "years": "2024–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Grand Kangoo",
+    "en-GB": "Renault Grand Kangoo",
+    "fr-FR": "Renault Grand Kangoo",
+    "de-DE": "Renault Grand Kangoo",
+    "it-IT": "Renault Grand Kangoo",
+    "es-ES": "Renault Grand Kangoo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1196 mm"
+    },
+    "openingHeight": {
+      "value": 111.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1111 mm (loading sill 58.0 cm / 580 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright, converted from 420 mm"
+    },
+    "floorWidth": {
+      "value": 119.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1195 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 126.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row with 3rd row folded down, converted from 1260 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Grand Kangoo TCe 5dr saloon 2024 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20250713170954/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/grand-kangoo-tce-5dr-saloon-2024",
+      "read": "2026-12-12"
+    }
+  ]
+}

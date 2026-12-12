@@ -1,0 +1,78 @@
+{
+  "id": "skoda-rapid-2012",
+  "make": "Škoda",
+  "model": "Rapid",
+  "generation": "1st generation NH3 Liftback (2012–2019)",
+  "years": "2012–2019",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Rapid",
+    "en-GB": "Škoda Rapid",
+    "fr-FR": "Škoda Rapid",
+    "de-DE": "Škoda Rapid",
+    "it-IT": "Škoda Rapid",
+    "es-ES": "Škoda Rapid"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 908 mm"
+    },
+    "openingHeight": {
+      "value": 84.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 842 mm (loading sill 69.4 cm / 694 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1064 mm"
+    },
+    "floorWidth": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1006 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1768 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Skoda Rapid Elegance 1.2 TSI 77kW 5dr saloon 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220820013109/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-rapid-elegance-12-tsi-77kw-5dr-saloon-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

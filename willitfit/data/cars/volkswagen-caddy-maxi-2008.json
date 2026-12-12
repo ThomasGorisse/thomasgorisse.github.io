@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-caddy-maxi-2008",
+  "make": "Volkswagen",
+  "model": "Caddy Maxi",
+  "generation": "3rd generation 2K Long (2008–2015)",
+  "years": "2008–2015",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy Maxi",
+    "en-GB": "Volkswagen Caddy Maxi",
+    "fr-FR": "Volkswagen Caddy Maxi",
+    "de-DE": "Volkswagen Caddy Maxi",
+    "it-IT": "Volkswagen Caddy Maxi",
+    "es-ES": "Volkswagen Caddy Maxi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1113 mm"
+    },
+    "openingHeight": {
+      "value": 113.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1132 mm (loading sill 58.5 cm / 585 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 61.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright, converted from 618 mm"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1120 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 153.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row with 3rd row folded/removed, converted from 1535 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Caddy Maxi Life 1.9 TDI DSG 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020000240/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-caddy-maxi-life-19-tdi-dsg-5dr-estate",
+      "read": "2026-12-12"
+    }
+  ]
+}

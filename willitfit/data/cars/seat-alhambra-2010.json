@@ -1,0 +1,78 @@
+{
+  "id": "seat-alhambra-2010",
+  "make": "SEAT",
+  "model": "Alhambra",
+  "generation": "2nd generation 7N (2010–2020)",
+  "years": "2010–2020",
+  "body": "mpv",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SEAT Alhambra",
+    "en-GB": "SEAT Alhambra",
+    "fr-FR": "SEAT Alhambra",
+    "de-DE": "SEAT Alhambra",
+    "it-IT": "SEAT Alhambra",
+    "es-ES": "SEAT Alhambra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1092 mm"
+    },
+    "openingHeight": {
+      "value": 112.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1128 mm (loading sill 66.5 cm / 665 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 47.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright, converted from 477 mm"
+    },
+    "floorWidth": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point (between 3rd-row trim), converted from 790 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 126.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row with 3rd row folded down, converted from 1265 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – SEAT Alhambra 2.0 TDI Ecomotive Reference 5dr mpv 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210122193421/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/alhambra-20-tdi-ecomotive-reference-5dr-mpv-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

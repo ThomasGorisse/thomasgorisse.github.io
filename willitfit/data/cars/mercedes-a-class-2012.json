@@ -1,0 +1,78 @@
+{
+  "id": "mercedes-a-class-2012",
+  "make": "Mercedes-Benz",
+  "model": "A-Class",
+  "generation": "3rd generation W176 (2012–2018)",
+  "years": "2012–2018",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz A-Class",
+    "en-GB": "Mercedes-Benz A-Class",
+    "fr-FR": "Mercedes-Benz Classe A",
+    "de-DE": "Mercedes-Benz A-Klasse",
+    "it-IT": "Mercedes-Benz Classe A",
+    "es-ES": "Mercedes-Benz Clase A"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 74.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 744 mm"
+    },
+    "openingHeight": {
+      "value": 70.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 702 mm (loading sill 65.5 cm / 655 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 706 mm"
+    },
+    "floorWidth": {
+      "value": 103.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1039 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 140.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1400 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz Mercedes Benz A180 Blue EFFICIENCY Urban 180 1.6 90kW 5dr hatch 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211203031607/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-a180-blue-efficiency-urban-180-16",
+      "read": "2026-12-12"
+    }
+  ]
+}

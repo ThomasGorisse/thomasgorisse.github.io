@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-transporter-t5-van-2003",
+  "make": "Volkswagen",
+  "model": "Transporter T5 Van",
+  "generation": "5th generation T5 L1H1 SWB Panel Van (2003–2015)",
+  "years": "2003–2015",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Transporter T5 Van",
+    "en-GB": "Volkswagen Transporter T5 Van",
+    "fr-FR": "Volkswagen Transporter T5 Van",
+    "de-DE": "VW Transporter T5 Kastenwagen",
+    "it-IT": "Volkswagen Transporter T5 Furgone",
+    "es-ES": "Volkswagen Transporter T5 Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 147.3,
+      "estimated": false,
+      "src": 0,
+      "note": "rear wing door opening width, converted from 1473 mm"
+    },
+    "openingHeight": {
+      "value": 130.5,
+      "estimated": false,
+      "src": 0,
+      "note": "rear wing door opening height (Low Roof), converted from 1305 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 257.2,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 SWB load length at floor, converted from 2572 mm"
+    },
+    "floorWidth": {
+      "value": 124.4,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1244 mm (max internal width 1700 mm)"
+    },
+    "height": {
+      "value": 141.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Low Roof internal load height, converted from 1410 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5800,
+    "cuFtSeatsUp": 204.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Volkswagen Van Dimensions (Transporter T5 L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/volkswagen-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "mercedes-s-class-2021",
+  "make": "Mercedes-Benz",
+  "model": "S-Class",
+  "generation": "7th generation W223 (2021–)",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz S-Class",
+    "en-GB": "Mercedes-Benz S-Class",
+    "fr-FR": "Mercedes-Benz Classe S",
+    "de-DE": "Mercedes-Benz S-Klasse",
+    "it-IT": "Mercedes-Benz Classe S",
+    "es-ES": "Mercedes-Benz Clase S"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 345,
+    "cuFtSeatsUp": 12.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase S Berlina (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-s/2026/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
