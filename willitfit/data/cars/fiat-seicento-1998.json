@@ -1,0 +1,83 @@
+{
+  "id": "fiat-seicento-1998",
+  "make": "Fiat",
+  "model": "Seicento / 600",
+  "generation": "Type 187 (1998–2010)",
+  "years": "1998–2010",
+  "body": "hatchback",
+  "markets": [
+    "PL",
+    "IT",
+    "DE",
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "FR",
+    "ES",
+    "PT",
+    "UK",
+    "IE"
+  ],
+  "names": {
+    "en-US": "Fiat Seicento",
+    "en-GB": "Fiat Seicento",
+    "fr-FR": "Fiat Seicento",
+    "de-DE": "Fiat Seicento",
+    "it-IT": "Fiat Seicento",
+    "es-ES": "Fiat Seicento"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1012 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 53.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 536 mm"
+    },
+    "floorWidth": {
+      "value": 101.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1012 mm (max width 1065 mm)"
+    },
+    "height": {
+      "value": 44.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 448 mm (to window line)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 170,
+    "cuFtSeatsUp": 6.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Fiat Seicento",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/fiat/seicento/hatchback-3d/",
+      "read": "2026-12-12"
+    }
+  ]
+}

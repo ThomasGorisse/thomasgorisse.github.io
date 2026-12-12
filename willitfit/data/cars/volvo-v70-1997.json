@@ -1,0 +1,89 @@
+{
+  "id": "volvo-v70-1997",
+  "make": "Volvo",
+  "model": "V70",
+  "generation": "1st generation P80 (1997–2000)",
+  "years": "1997–2000",
+  "body": "estate",
+  "markets": [
+    "SE",
+    "NO",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PL",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo V70",
+    "en-GB": "Volvo V70",
+    "fr-FR": "Volvo V70",
+    "de-DE": "Volvo V70",
+    "it-IT": "Volvo V70",
+    "es-ES": "Volvo V70"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1200 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1040 mm"
+    },
+    "floorWidth": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1200 mm"
+    },
+    "height": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 800 mm (loading sill 59.0 cm / 590 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 181.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1810 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 420,
+    "cuFtSeatsUp": 14.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volvo V70 I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volvo/v70/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

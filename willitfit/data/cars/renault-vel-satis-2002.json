@@ -1,0 +1,83 @@
+{
+  "id": "renault-vel-satis-2002",
+  "make": "Renault",
+  "model": "Vel Satis",
+  "generation": "1st generation (2002–2009)",
+  "years": "2002–2009",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Vel Satis",
+    "en-GB": "Renault Vel Satis",
+    "fr-FR": "Renault Vel Satis",
+    "de-DE": "Renault Vel Satis",
+    "it-IT": "Renault Vel Satis",
+    "es-ES": "Renault Vel Satis"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (934 mm) (loading sill 75.9 cm / 759 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 93.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 934 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1705 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Vel Satis",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/vel-satis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

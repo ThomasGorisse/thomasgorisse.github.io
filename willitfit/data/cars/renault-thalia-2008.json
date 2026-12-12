@@ -1,0 +1,77 @@
+{
+  "id": "renault-thalia-2008",
+  "make": "Renault",
+  "model": "Thalia / Symbol",
+  "generation": "2nd generation Sedan (2008–2013)",
+  "years": "2008–2013",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "PT",
+    "AT",
+    "BE",
+    "NL",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Renault Thalia",
+    "en-GB": "Renault Thalia",
+    "fr-FR": "Renault Symbol",
+    "de-DE": "Renault Thalia",
+    "it-IT": "Renault Thalia",
+    "es-ES": "Renault Thalia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (979 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1029 mm"
+    },
+    "floorWidth": {
+      "value": 97.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 979 mm (max width 1104 mm)"
+    },
+    "height": {
+      "value": 52.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 527 mm (loading sill 70.4 cm / 704 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 506,
+    "cuFtSeatsUp": 17.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Thalia II",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/thalia/ii/",
+      "read": "2026-12-12"
+    }
+  ]
+}

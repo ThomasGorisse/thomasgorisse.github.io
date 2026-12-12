@@ -1,0 +1,83 @@
+{
+  "id": "audi-a2-1999",
+  "make": "Audi",
+  "model": "A2",
+  "generation": "1st generation 8Z (1999–2005)",
+  "years": "1999–2005",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi A2",
+    "en-GB": "Audi A2",
+    "fr-FR": "Audi A2",
+    "de-DE": "Audi A2",
+    "it-IT": "Audi A2",
+    "es-ES": "Audi A2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (961 mm) (loading sill 67.3 cm / 673 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 69.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 698 mm"
+    },
+    "floorWidth": {
+      "value": 96.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 961 mm (published boot width)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 350,
+    "cuFtSeatsUp": 12.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Audi A2",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/audi/a2/",
+      "read": "2026-12-12"
+    }
+  ]
+}

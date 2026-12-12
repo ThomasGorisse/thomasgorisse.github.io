@@ -1,0 +1,86 @@
+{
+  "id": "citroen-c6-2005",
+  "make": "Citroën",
+  "model": "C6",
+  "generation": "1st generation (2005–2012)",
+  "years": "2005–2012",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C6",
+    "en-GB": "Citroën C6",
+    "fr-FR": "Citroën C6",
+    "de-DE": "Citroën C6",
+    "it-IT": "Citroën C6",
+    "es-ES": "Citroën C6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1150 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 974 mm"
+    },
+    "floorWidth": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1150 mm (published boot width)"
+    },
+    "height": {
+      "value": 44.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 449 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 421,
+    "cuFtSeatsUp": 14.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Citroën C6",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/citroen/c6/",
+      "read": "2026-12-12"
+    }
+  ]
+}
