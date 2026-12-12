@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm) (loading sill 67.6 cm / 676 mm)"
+      "value": 94.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the 8T Sportback liftback (941 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -77,6 +77,12 @@
       "name": "AutoCentrum.pl – Audi A5 8T Sportback",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/audi/a5/8t/sportback/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Audi A5 Sportback cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a5-2011-8t",
       "read": "2026-12-12"
     }
   ]

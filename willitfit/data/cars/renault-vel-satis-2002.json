@@ -40,16 +40,22 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 93.4,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (934 mm) (loading sill 75.9 cm / 759 mm)"
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "Lower cargo aperture width, dimension Y1 (980 mm converted to cm); replaces the 93.4 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 79,
+      "estimated": false,
+      "src": 2,
+      "note": "Load aperture height in the AA road-test dimensions"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 91,
+      "estimated": false,
+      "src": 2,
+      "note": "AA measured load length with rear seats upright"
     },
     "floorWidth": {
       "value": 93.4,
@@ -77,6 +83,18 @@
       "name": "AutoCentrum.pl – Renault Vel Satis",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/renault/vel-satis/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – Vel Satis technical characteristics and dimension drawing",
+      "kind": "manufacturer",
+      "url": "https://www.planeterenault.com/UserFiles/files/doc/Carac_NewVelSatis_complet_FR300606.pdf#page=1",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "The AA – January 2002 Renault Vel Satis road test",
+      "kind": "comparator",
+      "url": "https://www.theaa.com/staticdocs/pdf/carreports/AA_REPORTS/RENAULT_VEL_SATIS_FIRST_DRIVE_JAN02.PDF#page=1",
       "read": "2026-12-12"
     }
   ]

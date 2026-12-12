@@ -41,12 +41,15 @@
   "cm": {
     "openingWidth": {
       "value": 122.3,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1223 mm)"
+      "estimated": false,
+      "src": 1,
+      "note": "Published cargo opening width for the second-generation P3 XC70 (1223 mm converted to cm); replaces the 122.3 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 72.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the second-generation P3 XC70 (724 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 108.9,
@@ -83,6 +86,12 @@
       "name": "AutoCentrum.pl – Volvo XC70 II Kombi",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volvo/xc70/ii/kombi/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Volvo XC70 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/volvo/xc70-2007",
       "read": "2026-12-12"
     }
   ]

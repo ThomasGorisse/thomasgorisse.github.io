@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 108.1,
-      "estimated": true,
-      "src": 0,
-      "note": "1081 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1081 mm converted to cm); replaces the 108.1 cm estimate"
     },
     "openingHeight": {
       "value": 79.7,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q5-30-tdi-clean-diesel-quattro-s-tronic-5dr",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Audi Q5 3.0 TDI clean diesel quattro S tronic 5dr 4x4 2014 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210803224447/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q5-30-tdi-clean-diesel-quattro-s-tronic-5dr",
+      "read": "2026-12-12"
     }
   ]
 }

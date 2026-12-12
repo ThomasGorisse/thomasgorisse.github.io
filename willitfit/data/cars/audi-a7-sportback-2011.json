@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 98.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the first-generation Sportback (916 mm converted to cm); replaces the 98 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – Audi A7 Sportback (2011) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/a7/2011/sportback/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Audi A7 Sportback cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a7-2010-4g",
       "read": "2026-12-12"
     }
   ]

@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 106,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear opening width on the 2025 sixth-generation Forester test car; replaces the 110 cm estimate"
     },
     "openingHeight": {
       "value": 81.8,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2026 Forester product specifications",
       "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Forester_Specs_-_FINAL.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Kofferraum-Check – Subaru Forester S6 cargo test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-subaru-forester-s6-2025-bis/",
       "read": "2026-12-12"
     }
   ]

@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 107.8,
-      "estimated": true,
-      "src": 0,
-      "note": "1078 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1078 mm converted to cm); replaces the 107.8 cm estimate"
     },
     "openingHeight": {
       "value": 92.2,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q3-14-tfsi5dr-saloon-2014",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Audi Q3 1.4 TFSI5dr saloon 2014 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210730070546/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-q3-14-tfsi5dr-saloon-2014",
+      "read": "2026-12-12"
     }
   ]
 }

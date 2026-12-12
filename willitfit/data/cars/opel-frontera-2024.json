@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 97,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot aperture span in the ADAC annotated rear-view photo (840 mm converted to cm); replaces the 97 cm estimate"
     },
     "openingHeight": {
       "value": 67,

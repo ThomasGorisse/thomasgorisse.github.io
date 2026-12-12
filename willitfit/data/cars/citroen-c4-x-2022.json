@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 87.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot aperture width measured 200 mm above the sill, compared with 885 mm between the hinges (875 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 44.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical entry clearance from the loading sill to the top of the boot opening (445 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 107.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260212221355/https://www.km77.com/coches/citroen/c4-x/2023/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Citroën – ë-C4 X and C4 X launch press kit",
+      "kind": "press-kit",
+      "url": "https://www.media.stellantis.com/em-en/citroen/press/challenging-the-norm-new-citroen-all-electric-e-c4-x-and-c4-x-fuse-fastback-elegance-with-4-door-finesse-and-a-twist-of-suv-attitude",
+      "read": "2026-12-12"
     }
   ]
 }

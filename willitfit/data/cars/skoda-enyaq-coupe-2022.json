@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check narrowest boot width between wheel arches (100 cm)"
+      "value": 97,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the Enyaq Coupé RS iV; replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": 66.0,
@@ -75,6 +75,12 @@
       "name": "Kofferraum-Check – Škoda Enyaq Coupé (Typ NY)",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/kofferraum-test-skoda-enyaq-coupe-typ-ny-facelift-2025-bis/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Škoda Enyaq Coupé cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/skoda-enyaq-coupe-rs",
       "read": "2026-12-12"
     }
   ]

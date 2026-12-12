@@ -33,7 +33,10 @@
       "note": "km77 minimum measured boot opening height (W213 sedan sample)"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 107,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum measured depth with rear seats upright in the E 220 d test car, from a 48–107 cm reported range"
     },
     "floorWidth": {
       "value": 101,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Mercedes-Benz Clase E Berlina (2016) - km77.com",
       "url": "https://www.km77.com/coches/mercedes/clase-e/2016/berlina/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Mercedes-Benz E 220 d Sedan 9G-TRONIC detailed measurements",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-e/2016/berlina/estandar/e-220-d/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

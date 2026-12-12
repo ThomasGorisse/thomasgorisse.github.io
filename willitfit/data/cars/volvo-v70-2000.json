@@ -47,7 +47,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1210 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 77,
+      "estimated": false,
+      "src": 1,
+      "note": "Load aperture height measured on the P2 V70 Cross Country estate test car"
     },
     "floorLengthSeatsUp": {
       "value": 107.7,
@@ -84,6 +87,12 @@
       "name": "AutoCentrum.pl – Volvo V70 II",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volvo/v70/ii/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "The AA – January 2001 Volvo V70 Cross Country road test",
+      "kind": "comparator",
+      "url": "https://www.theaa.com/staticdocs/pdf/carreports/AA_REPORTS/VOLVO_V70_CROSS-COUNTRY_FIRST_DRIVEJAN01.PDF#page=1",
       "read": "2026-12-12"
     }
   ]

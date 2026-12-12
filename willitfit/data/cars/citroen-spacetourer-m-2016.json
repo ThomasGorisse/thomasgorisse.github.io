@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 116.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 115,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 116 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 115,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 40.0,
@@ -80,6 +83,12 @@
       "name": "km77 – Citroën SpaceTourer M (2016) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/citroen/spacetourer/2016/m/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Citroën SpaceTourer M (2016) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/citroen/spacetourer/2016/m/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

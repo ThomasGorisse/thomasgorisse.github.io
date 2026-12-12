@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 107.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Hand-measured lower rear gate opening on a 2013 XV Crosstrek with the rear seatback protector (dimension A) (35 in converted to cm); replaces the 107 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Hand-measured rear gate opening height on the 2013 XV Crosstrek (dimension H) (29 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 76.0,
@@ -81,6 +84,12 @@
       "name": "km77 – Subaru XV (2012) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/subaru/xv/2012/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cars101 – Subaru XV Crosstrek rear gate and cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/crosstrek/crosstrek2013.html",
       "read": "2026-12-12"
     }
   ]

@@ -39,10 +39,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+      "value": 104,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 104 cm estimate"
     },
     "openingHeight": {
       "value": 70.0,
@@ -85,6 +85,12 @@
       "name": "Ausfahrt.TV – 2022 MG5 Luxury Maximal",
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2022-mg5-luxury-maximal/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – MG MG5 EV cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mg-mg5",
       "read": "2026-12-12"
     }
   ]

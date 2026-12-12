@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 100,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 102 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 70,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the NAF test vehicle"
     },
     "floorLengthSeatsUp": {
       "value": 68,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Volkswagen e-Golf ePower 115CV (2014-2016) - km77.com",
       "url": "https://www.km77.com/coches/volkswagen/golf/2013/5-puertas/epower/e-golf-2014/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Volkswagen e-Golf cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/volkswagen-e-golf",
       "read": "2026-12-12"
     }
   ]

@@ -37,13 +37,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.9,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1009 mm)"
+      "value": 104.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot aperture width, dimension Y in the original Logan MCV press kit (1047 mm converted to cm); replaces the 100.9 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 90.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot height in the rear-view drawing, dimension Z2 running from sill to top of opening (906 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 45.0,
@@ -80,6 +83,12 @@
       "name": "AutoCentrum.pl – Dacia Logan I MCV",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/dacia/logan/i/mcv/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Dacia – Logan MCV Paris Motor Show press kit",
+      "kind": "press-kit",
+      "url": "https://www.autokiste.de/psg/files/2006/5683.pdf#page=1",
       "read": "2026-12-12"
     }
   ]

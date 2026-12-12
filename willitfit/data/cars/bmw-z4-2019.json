@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 68,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 96 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – BMW Z4 Roadster (2019) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/z4/2019/roadster/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "BMW Z4 Roadster (2019) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/z4/2019/roadster/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

@@ -41,7 +41,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 40.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot opening height on the second-generation Logan sedan (406 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -75,6 +78,12 @@
       "name": "km77 – Dacia Logan 4 puertas (2013) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/dacia/logan/2013/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Dacia Logan cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/dacia/logan-2012",
       "read": "2026-12-12"
     }
   ]

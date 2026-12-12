@@ -21,16 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.3,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Land Rover loadspace width between arches (1053 mm); tailgate aperture width not separately published"
+      "value": 94.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Narrower published cargo opening width for the L551 Evoque (949 mm converted to cm); replaces the 105.3 cm estimate"
     },
     "openingHeight": {
       "value": 70.2,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Land Rover loadspace height (702 mm); tailgate aperture height not separately published"
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the L551 Evoque (702 mm converted to cm); replaces the 70.2 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 79.8,
@@ -68,6 +68,12 @@
       "kind": "manufacturer",
       "url": "https://www.landrover.com/content/dam/lrdx/pdfs/xi/Land-Rover-Range-Rover-Evoque-TD-Insert-1L5512600000XIEN01P.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Land Rover Range Rover Evoque cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/land-rover/range-rover-evoque-2018-l551",
+      "read": "2026-12-12"
     }
   ]
 }

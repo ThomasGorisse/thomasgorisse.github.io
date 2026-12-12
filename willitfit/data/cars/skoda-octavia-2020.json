@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 110,
+      "estimated": false,
+      "src": 1,
+      "note": "Published boot opening width for the Mk4 hatchback (1100 mm converted to cm); replaces the 102 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 60,
+      "estimated": false,
+      "src": 1,
+      "note": "Published boot opening height for the Mk4 hatchback (600 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251213124612/https://www.km77.com/coches/skoda/octavia/2020/berlina/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Sinclair Škoda – Octavia Mk4 hatch and estate dimensions",
+      "kind": "comparator",
+      "url": "https://www.sinclairgroup.co.uk/news/skoda-octavia-car-review/#dimensions",
+      "read": "2026-12-12"
     }
   ]
 }

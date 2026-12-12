@@ -21,7 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 136.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Dimension O, rear cargo opening width at the floor on the regular E-150 cargo van (53.9 in converted to cm)"
     },
     "openingHeight": {
       "value": 122.7,
@@ -60,6 +63,12 @@
       "name": "Ford – 2002 E-Series brochure, cargo dimensions",
       "kind": "brochure",
       "url": "https://xr793.com/wp-content/uploads/2016/10/2002-Ford-E-Series.pdf#page=13",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2008 E-Series Van/Cutaway body-builder specifications",
+      "kind": "manufacturer",
+      "url": "https://doczz.net/doc/4327279/2008-e-series-van-cutaway",
       "read": "2026-12-12"
     }
   ]

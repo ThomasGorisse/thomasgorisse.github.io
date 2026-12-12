@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 69 cm)"
+      "value": 93,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 99 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 41,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -78,6 +81,12 @@
       "name": "km77 – Audi A5 Coupé (2016) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/a5/2016/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Audi A5 Coupé (2016) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a5/2016/coupe/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

@@ -22,9 +22,9 @@
   "cm": {
     "openingWidth": {
       "value": 144,
-      "estimated": true,
-      "src": 1,
-      "note": "Ford Special Service Vehicle rear opening width at the floor; same-generation civilian body trim equivalence unverified, converted from 56.7 in"
+      "estimated": false,
+      "src": 2,
+      "note": "Rear cargo opening width at the floor of the standard-wheelbase Expedition (56.7 in converted to cm); replaces the 144 cm estimate"
     },
     "openingHeight": {
       "value": 87.9,
@@ -76,6 +76,12 @@
       "name": "Ford – 2017 Expedition and Expedition EL Special Service Vehicle specifications",
       "kind": "brochure",
       "url": "https://policeinterceptor.com/pdf/2017%20Ford%20Police%20brochure.pdf#page=23",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2016 Fleet Preview Guide",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2020/03/2016-Ford-Fleet-Preview-Guide.pdf#page=22",
       "read": "2026-12-12"
     }
   ]

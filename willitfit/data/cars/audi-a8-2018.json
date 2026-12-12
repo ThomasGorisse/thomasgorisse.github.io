@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 90.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 104.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum cargo opening width for the D5 sedan (1049 mm converted to cm); replaces the 90 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – Audi A8 (2018) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/a8/2018/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Audi A8 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a8-2017-d5-4n",
       "read": "2026-12-12"
     }
   ]

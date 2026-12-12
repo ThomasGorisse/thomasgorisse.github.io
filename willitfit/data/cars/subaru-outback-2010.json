@@ -27,7 +27,10 @@
       "note": "Measured width at the base of the rear opening, converted from 39.5 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 77.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Straight vertical cargo opening height just inside the gate lip, shown as F in the second photo (30.5 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 102.2,

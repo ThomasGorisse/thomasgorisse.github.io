@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 100.8,
+      "estimated": false,
+      "src": 2,
+      "note": "Published boot opening width (1008 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": 65,
@@ -79,6 +79,12 @@
       "name": "Ford Nederland – Capri specification and price list",
       "kind": "brochure",
       "url": "https://weupreviewimagesprd.blob.core.windows.net/nl12/siteassets/prijslijst-ford-capri-2025-3-24.pdf#page=24",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford Media Poland – Capri technical specifications",
+      "kind": "press-kit",
+      "url": "https://fordmedia.pl/wp-content/uploads/2024/07/PL_Ford_Capri_factsheet.pdf#page=3",
       "read": "2026-12-12"
     }
   ]

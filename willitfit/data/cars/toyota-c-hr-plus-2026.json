@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 94.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured boot opening width on the electric C-HR+ test car (945 mm converted to cm); replaces the 99 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -80,6 +80,12 @@
       "name": "km77 – Toyota C-HR+ (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/toyota/c-hrplus/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express – Toyota C-HR+ vs Škoda Elroq cargo test",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/369685/skoda-elroq-vs-toyota-c-hr-can-our-car-year-fend-its-japanese-rival",
       "read": "2026-12-12"
     }
   ]

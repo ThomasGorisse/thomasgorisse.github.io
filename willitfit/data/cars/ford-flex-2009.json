@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.6,
-      "estimated": true,
-      "src": 0,
-      "note": "Owner measured about 40 in at the bottom of the hatch (48 in at the widest point), converted from 40 in"
+      "value": 98.8,
+      "estimated": false,
+      "src": 2,
+      "note": "Rear cargo opening width at floor level (38.9 in converted to cm); replaces the 101.6 cm estimate"
     },
     "openingHeight": {
       "value": 80,
@@ -33,7 +33,10 @@
       "note": "Conservative central hatch height measured by an owner, converted from 31.5 in"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 40.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured minimum depth of the cargo well behind the upright third row on a 2009 Flex SEL (16 in converted to cm)"
     },
     "floorWidth": {
       "value": 103.8,
@@ -69,6 +72,12 @@
       "name": "Ford Flex owner measurements – rear cargo area",
       "kind": "comparator",
       "url": "https://www.reddit.com/r/FordFlex/comments/hdu5ko/need_help_with_dimensions/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford Media – 2019 Flex dimensions",
+      "kind": "manufacturer",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2019/flex/2019-flex.pdf#page=2",
       "read": "2026-12-12"
     }
   ]

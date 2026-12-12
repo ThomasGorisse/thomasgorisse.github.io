@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 102,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum cargo opening width for the GJ-based Mazda 6 estate (1020 mm converted to cm); replaces the 104 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -62,6 +62,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260308162457/https://www.km77.com/coches/mazda/mazda6/2015/wagon/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Mazda 6 Tourer cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mazda/6-2018-gj",
+      "read": "2026-12-12"
     }
   ]
 }

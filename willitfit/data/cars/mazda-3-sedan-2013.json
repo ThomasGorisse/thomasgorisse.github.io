@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – Mazda Mazda3 SportSedán (2017) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mazda Mazda3 SportSedán (2017) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

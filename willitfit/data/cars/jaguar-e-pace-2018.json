@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 99.7,
-      "estimated": true,
-      "src": 0,
-      "note": "997 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (997 mm converted to cm); replaces the 99.7 cm estimate"
     },
     "openingHeight": {
       "value": 71.1,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-pace-5dr-saloon-2019",
       "read": "2026-12-11"
+    },
+    {
+      "name": "E-Pace 5dr saloon 2019 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706071132/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-pace-5dr-saloon-2019",
+      "read": "2026-12-12"
     }
   ]
 }

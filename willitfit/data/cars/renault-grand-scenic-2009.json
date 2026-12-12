@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 111,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind the upright third row)"
+      "value": 92.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Upper boot opening width for the seven-seat Grand Scénic, dimension Y and the narrower of the two published spans (925 mm converted to cm); replaces the 111 cm estimate"
     },
     "openingHeight": {
       "value": 84.5,
@@ -75,6 +75,12 @@
       "name": "Renault UK – 2009 Scénic and Grand Scénic brochure, dimensions pp. 48–49",
       "kind": "brochure",
       "url": "https://manualzz.com/doc/54111135/renault-grand-scenic-owner-manual",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – Scénic and Grand Scénic UK brochure",
+      "kind": "brochure",
+      "url": "https://www.renaultownersclub.com/wp-content/uploads/vehicles/Scenic%202009%20Glovebox%20Manual.pdf#page=26",
       "read": "2026-12-12"
     }
   ]

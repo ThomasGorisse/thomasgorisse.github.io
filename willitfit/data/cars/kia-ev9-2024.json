@@ -16,16 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 125.5,
-      "estimated": true,
-      "src": 0,
-      "note": "1255 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 122,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 125.5 cm estimate"
     },
     "openingHeight": {
-      "value": 75.5,
-      "estimated": true,
-      "src": 0,
-      "note": "755 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European EV9 GT-Line (6-Seater) 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 75,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the NAF test vehicle; replaces the 75.5 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 60.0,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ev9-gt-line-6-seater-5dr-saloon-2024",
       "read": "2026-12-11"
+    },
+    {
+      "name": "NAF – Kia EV9 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/kia-ev9",
+      "read": "2026-12-12"
     }
   ]
 }

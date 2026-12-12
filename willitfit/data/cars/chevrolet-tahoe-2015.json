@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 49.30 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 86.1,
+      "estimated": false,
+      "src": 2,
+      "note": "Cargo rear opening height in the column for the 2015 Chevrolet Tahoe LS 4x4 (33.9 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": null,
@@ -70,6 +73,12 @@
       "name": "Chevrolet Canada – 2016 Tahoe and Suburban brochure",
       "kind": "brochure",
       "url": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/ca/2016-tahoe.pdf#page=22",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2015 Competitive Comparison Guide, Chevrolet Tahoe LS specification",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2020/03/2015-Ford-Competitive-Comparison-Guide.pdf#page=16",
       "read": "2026-12-12"
     }
   ]

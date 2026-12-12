@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the ID.7 liftback; replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": 65,

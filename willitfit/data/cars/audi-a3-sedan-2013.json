@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm) (loading sill 68.8 cm / 688 mm)"
+      "value": 94.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the Sedan (942 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -78,6 +78,12 @@
       "name": "AutoCentrum.pl – Audi A3 8V Limousine",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/audi/a3/8v/limousine/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Audi A3 Sedan cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a3-2012-8v",
       "read": "2026-12-12"
     }
   ]

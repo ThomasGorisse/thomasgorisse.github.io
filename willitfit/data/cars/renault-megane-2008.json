@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
+      "value": 94,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot entrance on the five-door hatchback, dimension Y and the narrowest published span (940 mm converted to cm); replaces the 101 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 57.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening height, dimension Z (575 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 86.2,
@@ -83,6 +86,12 @@
       "name": "AutoCentrum.pl – Renault Mégane III Hatchback",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/renault/megane/iii/hatchback/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – 2009 Mégane five-door European brochure",
+      "kind": "brochure",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2019/04/Renault-Megane-2009-EU.pdf#page=18",
       "read": "2026-12-12"
     }
   ]

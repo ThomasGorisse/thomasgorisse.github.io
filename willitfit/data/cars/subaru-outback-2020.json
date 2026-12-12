@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 112,
+      "estimated": false,
+      "src": 2,
+      "note": "Lower rear gate opening width in the U.S. specification (44.1 in converted to cm); replaces the 110 cm estimate"
     },
     "openingHeight": {
       "value": 74.9,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2020 Outback product specifications",
       "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/3._2020_Outback_Specs.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru – 2020 Outback specifications",
+      "kind": "manufacturer",
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/3._2020_Outback_Specs.pdf#page=3",
       "read": "2026-12-12"
     }
   ]

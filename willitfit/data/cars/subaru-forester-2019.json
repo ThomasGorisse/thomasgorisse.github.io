@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 125.7,
+      "estimated": false,
+      "src": 2,
+      "note": "Lower rear gate opening width on the U.S. SK Forester (49.5 in converted to cm); replaces the 110 cm estimate"
     },
     "openingHeight": {
       "value": 81.5,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2020 Forester product specifications",
       "url": "https://www.sube.net/media/wysiwyg/landing_pages/forester/2020_%20Forester_Specifications.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru – 2020 Forester product specifications",
+      "kind": "manufacturer",
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/forester/2020_%20Forester_Specifications.pdf#page=9",
       "read": "2026-12-12"
     }
   ]

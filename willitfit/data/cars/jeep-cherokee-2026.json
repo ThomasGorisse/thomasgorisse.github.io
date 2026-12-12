@@ -21,7 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 114.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Published maximum width at the liftgate opening of the 2026 Cherokee (45.2 in converted to cm)"
     },
     "openingHeight": {
       "value": 69.1,
@@ -57,6 +60,12 @@
       "name": "SteadyHome Mobility – 2026 Jeep Cherokee",
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-cherokee",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Friendship Jeep – 2026 Cherokee cargo access specifications",
+      "kind": "comparator",
+      "url": "https://www.friendshipchryslerjeepdodge.com/2026-jeep-cherokee-near-kingsport-tn/",
       "read": "2026-12-12"
     }
   ]

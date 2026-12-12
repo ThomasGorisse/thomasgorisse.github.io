@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.2,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl width between wheel arches (1012 mm)"
+      "value": 110.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear cargo door aperture width below the beltline, dimension H (1104 mm converted to cm); replaces the 101.2 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 110,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear cargo door aperture height, dimension J (1100 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 135.8,
@@ -76,6 +79,12 @@
       "name": "AutoCentrum.pl – Ford Transit Courier I Van",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/ford/transit-courier/i/van-facelifting/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford France – Transit Courier 2020 brochure, cargo diagram",
+      "kind": "brochure",
+      "url": "https://www.ford.fr/content/dam/guxeu/fr/documents/feature-pdfs/FT-TRANSIT_COURIER.pdf#page=7",
       "read": "2026-12-12"
     }
   ]

@@ -20,7 +20,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 124.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Lower hatch aperture from the cited 2026 TrailSport Elite measurement, listed in the next model year's comparison as the 2026 reference (49 in converted to cm)"
     },
     "openingHeight": {
       "value": 78.7,
@@ -65,6 +68,12 @@
       "name": "r/hondapassport – owner comparison of 2023 and 2026 cargo space",
       "url": "https://www.reddit.com/r/hondapassport/comments/1tlz7bi/cargo_dimension/",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Drive Illustrated – measured 2026 Honda Passport TrailSport Elite cargo reference",
+      "kind": "comparator",
+      "url": "https://driveillustrated.com/passport?b=suv&t=trailsport-blackout&y=2027",
       "read": "2026-12-12"
     }
   ]

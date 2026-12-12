@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109.2,
-      "estimated": true,
-      "src": 1,
-      "note": "Estimated for the US long-wheelbase body from the same model-year US PHEV hatch width; trim and floor setup can affect the usable opening, converted from 43 in"
+      "value": 103,
+      "estimated": false,
+      "src": 2,
+      "note": "European Tucson Hybrid boot opening width (1030 mm converted to cm); replaces the 109.2 cm estimate"
     },
     "openingHeight": {
       "value": 81.5,
@@ -61,6 +61,12 @@
       "name": "Maynard’s Garage – 2022 Hyundai Tucson Plug-In Hybrid review",
       "url": "https://maynardsgarage.com/category/vehiclereviews/carreviews/hyundai/",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Hyundai Poland – Tucson Hybrid dimensions",
+      "kind": "manufacturer",
+      "url": "https://www.hyundai.com/pl/pl/modele/tucson-hybrid/design.html",
       "read": "2026-12-12"
     }
   ]

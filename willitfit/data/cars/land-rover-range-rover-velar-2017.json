@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (105 cm)"
+      "value": 109.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Published loadspace door aperture width (43 in converted to cm); replaces the 105 cm estimate"
     },
     "openingHeight": {
       "value": 78.0,
@@ -87,6 +87,12 @@
       "name": "Ausfahrt.TV – 2020 Range Rover Velar D300 (L560)",
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2020-range-rover-velar-d300-l560/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Land Rover – Range Rover Velar launch technical specifications",
+      "kind": "press-kit",
+      "url": "https://es.scribd.com/document/340647632/Range-Rover-Velar-la-scheda-tecnica",
       "read": "2026-12-12"
     }
   ]

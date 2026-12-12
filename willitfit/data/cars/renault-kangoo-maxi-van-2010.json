@@ -41,12 +41,15 @@
   "cm": {
     "openingWidth": {
       "value": 114.1,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Vanify minimum internal load width (1141 mm; sill height 57.5–60.1 cm)"
+      "estimated": false,
+      "src": 1,
+      "note": "Rear door opening width on the long-wheelbase Kangoo LL21 (1141 mm converted to cm); replaces the 114.1 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 112.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear door opening height on the long-wheelbase Kangoo LL21 (1129 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 211.5,
@@ -82,6 +85,12 @@
       "name": "Vanify – Renault Van Dimensions (Kangoo 2 Maxi L2H1)",
       "kind": "comparator",
       "url": "https://vanify.co.uk/renault-van-dimensions/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Honest John Vans – 2015 Renault Kangoo Maxi Core LL21 dCi 90",
+      "kind": "comparator",
+      "url": "https://vans.honestjohn.co.uk/specs/detail/?v=RENKAN0074",
       "read": "2026-12-12"
     }
   ]

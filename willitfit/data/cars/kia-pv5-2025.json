@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 129.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 130,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the PV5 Passenger test vehicle; replaces the 129 cm estimate"
     },
     "openingHeight": {
       "value": 113,

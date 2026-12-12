@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 117.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1170 mm) (loading sill 57.5 cm / 575 mm)"
+      "value": 118.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the short-wheelbase 2K Caddy MPV (1185 mm converted to cm); replaces the 117 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 113.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the short-wheelbase 2K Caddy MPV (1134 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": null
@@ -76,6 +79,12 @@
       "name": "AutoCentrum.pl – Volkswagen Caddy III Facelifting",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/caddy/iii/caddy-facelifting/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Volkswagen Caddy cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/volkswagen/caddy-2010-2k",
       "read": "2026-12-12"
     }
   ]

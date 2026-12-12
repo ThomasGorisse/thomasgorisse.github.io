@@ -35,10 +35,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 105.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum cargo opening width for the third-generation sedan (1059 mm converted to cm); replaces the 103 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -74,6 +74,12 @@
       "name": "km77 – Dacia Logan 4 puertas (2021) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/dacia/logan/2021/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Dacia Logan cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/dacia/logan-2020",
       "read": "2026-12-12"
     }
   ]

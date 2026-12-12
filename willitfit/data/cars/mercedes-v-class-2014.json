@@ -28,7 +28,10 @@
       "note": "ADAC cargo diagram, p. 4, opening width (Long wheelbase); direct measurement replaces the 119 cm floor-width proxy, converted from 1335 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 119.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Cargo opening height for the W447 V-Class (1195 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -64,6 +67,12 @@
       "name": "ADAC Autotest – Mercedes-Benz V 300 d Long Avantgarde",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6462-mercedes-benz-v-300-d-lang-avantgarde-9g-tronic/mercedes-benz-v-300-d-lang-avantgarde-9g-tronic.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Mercedes-Benz V-Class cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mercedes-benz/v-2019-w447",
       "read": "2026-12-12"
     }
   ]

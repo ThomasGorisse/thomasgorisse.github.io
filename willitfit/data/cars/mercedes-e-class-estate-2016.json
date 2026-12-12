@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the S213 estate (737 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 111.0,
@@ -61,6 +64,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260114042432/https://www.km77.com/coches/mercedes/clase-e/2020/estate/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Mercedes-Benz E-Class Estate cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mercedes-benz/e-2016-w213-s213-c238-a238",
+      "read": "2026-12-12"
     }
   ]
 }

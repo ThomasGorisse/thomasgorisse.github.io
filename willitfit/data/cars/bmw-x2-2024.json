@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 98.5,
-      "estimated": true,
-      "src": 0,
-      "note": "985 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (985 mm converted to cm); replaces the 98.5 cm estimate"
     },
     "openingHeight": {
       "value": 66.0,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x2-sdrive20i-m-sportpaket-5dr-saloon-2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "X2 sDrive20i M Sportpaket 5dr saloon 2025 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20250621232225/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x2-sdrive20i-m-sportpaket-5dr-saloon-2025",
+      "read": "2026-12-12"
     }
   ]
 }

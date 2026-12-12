@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 81.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check narrowest boot width (81 cm); boot opening height measured at 39 cm (loading sill 69 cm)"
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "Horizontal boot aperture span in the ADAC rear-view photograph of the 520d test car (860 mm converted to cm); replaces the 81 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -70,6 +70,12 @@
       "name": "Kofferraum-Check – BMW i5 Limousine (G60)",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/bmw-i5-limousine-kofferraum-test/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – BMW 520d Steptronic (G60 sedan)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1769495895/ADAC-eV/KOR/Text/PDF/bmw-520d-steptronic_bsxsyn.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

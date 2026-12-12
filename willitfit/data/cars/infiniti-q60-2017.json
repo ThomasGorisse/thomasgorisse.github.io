@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 80,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 95,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 80 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 40,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 86,
@@ -78,6 +81,12 @@
       "name": "km77 – Infiniti Q60 Coupé (2017) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/infiniti/q60/2017/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Infiniti Q60 Coupé (2017) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/infiniti/q60/2017/coupe/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

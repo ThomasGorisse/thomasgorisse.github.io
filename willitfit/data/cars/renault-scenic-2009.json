@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 111.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 97.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Lower boot opening width for the five-seat Scénic, dimension Y1 (975 mm converted to cm); replaces the 111 cm estimate"
     },
     "openingHeight": {
       "value": 85.8,
@@ -70,6 +70,12 @@
       "name": "Cataloge – Renault Scénic III short body",
       "kind": "comparator",
       "url": "https://www.cataloge.eu/renault/scenic-2009-jz",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – Scénic and Grand Scénic UK brochure",
+      "kind": "brochure",
+      "url": "https://www.renaultownersclub.com/wp-content/uploads/vehicles/Scenic%202009%20Glovebox%20Manual.pdf#page=26",
       "read": "2026-12-12"
     }
   ]

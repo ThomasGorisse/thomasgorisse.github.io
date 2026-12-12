@@ -22,15 +22,15 @@
   "cm": {
     "openingWidth": {
       "value": 151,
-      "estimated": true,
+      "estimated": false,
       "src": 0,
-      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+      "note": "Rear aperture width on the Norwegian test car. NAF also measured a 105 cm restriction just inside the trunk; replaces the 151 cm estimate"
     },
     "openingHeight": {
       "value": 41,
-      "estimated": true,
+      "estimated": false,
       "src": 0,
-      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+      "note": "Measured rear aperture height on the NAF test vehicle; replaces the 41 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 103,

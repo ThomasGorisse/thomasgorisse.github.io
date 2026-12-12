@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 114.9,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated US aperture proxy using smaller European loadspace width, 1149 mm ÷ 10. Door opening unmeasured; manufacturer width inconsistency and US trim require on-vehicle checks."
+      "value": 89.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper taildoor aperture width, narrower than the 953 mm lower span (898 mm converted to cm); replaces the 114.9 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 90.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Taildoor aperture height (904 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 39.8,
@@ -59,6 +62,12 @@
       "kind": "press-kit",
       "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Defender-TD-Insert-1L6632500000GBEN01P.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Land Rover UK – Defender 130 technical data",
+      "kind": "manufacturer",
+      "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Defender-TD-Insert-1L6632600000GBEN01P.pdf#page=19",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -27,7 +27,10 @@
       "note": "Estimated using the manufacturer wheel-house width as a proxy; opening taper unmeasured, converted from 40.4 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 86.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the X164 GL-Class (869 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 48,
@@ -66,6 +69,12 @@
       "name": "Mercedes-Benz – 2007 GL-Class brochure, interior dimensions",
       "kind": "brochure",
       "url": "https://www.w124performance.com/docs/mb/brochures/2007_brochures/2007_GL-class_v2.0.pdf#page=42",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Mercedes-Benz GL-Class cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mercedes-benz/gl-2006-x164",
       "read": "2026-12-12"
     }
   ]

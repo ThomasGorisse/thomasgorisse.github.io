@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 98,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 90.2,
+      "estimated": false,
+      "src": 2,
+      "note": "Upper span of the tailgate aperture in the A4 Avant drawing, narrower than the 1007 mm lower span (902 mm converted to cm); replaces the 98 cm estimate"
     },
     "openingHeight": {
       "value": 66.8,
@@ -69,6 +69,12 @@
       "name": "Cataloge – Audi A4 B8 Avant",
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/a4-2008-b8-8k",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Audi France – A4 Avant B8 dimension drawing",
+      "kind": "brochure",
+      "url": "https://www.fiches-auto.fr/catalogues-pdf-officiels/529-A4-04_06_2016-A4_A4_Avant_Tarifs_20111027.pdf#page=39",
       "read": "2026-12-12"
     }
   ]

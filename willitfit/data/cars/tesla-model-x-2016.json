@@ -16,16 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.1,
-      "estimated": true,
-      "src": 0,
-      "note": "1051 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 106,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear aperture width on the six-seat Model X Plaid; replaces the 105.1 cm estimate"
     },
     "openingHeight": {
-      "value": 68.9,
-      "estimated": true,
-      "src": 0,
-      "note": "689 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 68,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear aperture height on the six-seat Model X Plaid; replaces the 68.9 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 44.5,
@@ -70,6 +70,12 @@
       "name": "RiDC – 2018 Tesla Model X seven-seat test (Wayback snapshot)",
       "kind": "ridc",
       "url": "https://web.archive.org/web/20220812033208/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-x-5dr-saloon-2018",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Tesla Model X (seven-seat) cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/tesla-model-x",
       "read": "2026-12-12"
     }
   ]

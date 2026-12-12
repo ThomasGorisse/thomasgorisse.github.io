@@ -31,13 +31,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 100,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the G 580 with EQ Technology test vehicle; replaces the 110 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 103,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the G 580 with EQ Technology test vehicle"
     },
     "floorLengthSeatsUp": {
       "value": 75.0,
@@ -71,6 +74,12 @@
       "name": "km77 – Mercedes-Benz Clase G (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/clase-g/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Mercedes-Benz G-Class cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mercedes-benz-g-klasse",
       "read": "2026-12-12"
     }
   ]

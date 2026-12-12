@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (110 cm)"
+      "value": 114,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the original iX3 (510-litre boot); replaces the 110 cm estimate"
     },
     "openingHeight": {
       "value": 79.0,
@@ -86,6 +86,12 @@
       "name": "Ausfahrt.TV – 2022 BMW iX3 M Sport Impressive (G08 LCI)",
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2022-bmw-ix3-m-sport-impressive-g08-lci/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – BMW iX3 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/bmw-ix3",
       "read": "2026-12-12"
     }
   ]

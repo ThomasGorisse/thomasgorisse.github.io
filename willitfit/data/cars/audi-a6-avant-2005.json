@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.1,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1051 mm)"
+      "value": 95.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the C6 Avant estate (957 mm converted to cm); replaces the 105.1 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -84,6 +84,12 @@
       "name": "AutoCentrum.pl – Audi A6 C6 Avant",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/audi/a6/c6/avant/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Audi A6 Avant cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a6-2008-4f",
       "read": "2026-12-12"
     }
   ]

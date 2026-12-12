@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 89.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear boot opening width on the tested Alpine A290 (895 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
       "value": 74,

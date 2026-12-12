@@ -35,13 +35,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 105,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 109 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 73,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the NAF test vehicle"
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -75,6 +78,12 @@
       "name": "km77 – Changan Deepal S05 (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/changan/deepal-s05/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Changan Deepal S05 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/changan-deepal-s05",
       "read": "2026-12-12"
     }
   ]

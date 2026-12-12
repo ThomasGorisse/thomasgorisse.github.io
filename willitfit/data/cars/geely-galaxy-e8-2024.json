@@ -31,13 +31,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 107,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum measured boot opening width; replaces the 103 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 46,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 86.0,
@@ -71,6 +74,12 @@
       "name": "km77 – Geely Galaxy E8 (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/geely/galaxy-e8/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Geely Galaxy E8 (2024) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/geely/galaxy-e8/2024/estandar/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

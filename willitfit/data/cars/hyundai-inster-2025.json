@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.5,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 104,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 96.5 cm estimate"
     },
     "openingHeight": {
       "value": 73,

@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 104 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 47,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 111.0,
@@ -81,6 +84,12 @@
       "name": "km77 – Audi A6 (2018) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/a6/2018/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Audi A6 (2018) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a6/2018/estandar/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

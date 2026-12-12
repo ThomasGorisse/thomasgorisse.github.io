@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1126 mm) (loading sill 56.4 cm / 564 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 82,
+      "estimated": false,
+      "src": 1,
+      "note": "Load aperture height in the AA road-test dimensions"
     },
     "floorLengthSeatsUp": {
       "value": 108.8,
@@ -77,6 +80,12 @@
       "name": "AutoCentrum.pl – Citroën C5 I Kombi",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/citroen/c5/i/kombi/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "The AA – July 2001 Citroën C5 Estate road test",
+      "kind": "comparator",
+      "url": "https://www.theaa.com/staticdocs/pdf/carreports/AA_REPORTS/CITROEN_C5_ESTATE_FIRST_DRIVE_JUL01.PDF#page=1",
       "read": "2026-12-12"
     }
   ]
