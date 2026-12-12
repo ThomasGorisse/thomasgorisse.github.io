@@ -1,0 +1,78 @@
+{
+  "id": "skoda-fabia-combi-2015",
+  "make": "Škoda",
+  "model": "Fabia Combi",
+  "generation": "3rd generation NJ Estate (2015–2022)",
+  "years": "2015–2022",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia Combi",
+    "en-GB": "Skoda Fabia Estate",
+    "fr-FR": "Škoda Fabia Combi",
+    "de-DE": "Škoda Fabia Combi",
+    "it-IT": "Škoda Fabia Wagon",
+    "es-ES": "Škoda Fabia Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 962 mm"
+    },
+    "openingHeight": {
+      "value": 84.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 844 mm (loading sill 61.4 cm / 614 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 945 mm"
+    },
+    "floorWidth": {
+      "value": 95.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 955 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 159.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1590 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Fabia Combi 1.2 TSI Style 5dr estate 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220119203452/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fabia-combi-12-tsi-style-5dr-estate-2015",
+      "read": "2026-12-12"
+    }
+  ]
+}

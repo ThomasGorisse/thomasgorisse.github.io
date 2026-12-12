@@ -1,0 +1,78 @@
+{
+  "id": "skoda-citigo-2011",
+  "make": "Škoda",
+  "model": "Citigo",
+  "generation": "1st generation (2011–2020)",
+  "years": "2011–2020",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Citigo",
+    "en-GB": "Skoda Citigo",
+    "fr-FR": "Škoda Citigo",
+    "de-DE": "Škoda Citigo",
+    "it-IT": "Škoda Citigo",
+    "es-ES": "Škoda Citigo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 867 mm"
+    },
+    "openingHeight": {
+      "value": 91.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 911 mm (loading sill 74.6 cm / 746 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 63.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 639 mm"
+    },
+    "floorWidth": {
+      "value": 82.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 828 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1070 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Skoda Citigo Ambition 1.0 55 kW 5dr hatch 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220516182635/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-citigo-ambition-10-55-kw-5dr-hatch-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

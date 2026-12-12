@@ -1,0 +1,79 @@
+{
+  "id": "audi-a5-sportback-2016",
+  "make": "Audi",
+  "model": "A5 Sportback",
+  "generation": "2nd generation F5 (2016–2024)",
+  "years": "2016–2024",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A5 Sportback",
+    "en-GB": "Audi A5 Sportback",
+    "fr-FR": "Audi A5 Sportback",
+    "de-DE": "Audi A5 Sportback",
+    "it-IT": "Audi A5 Sportback",
+    "es-ES": "Audi A5 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 930 mm"
+    },
+    "openingHeight": {
+      "value": 68.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 681 mm (loading sill 68.0 cm / 680 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1080 mm"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 990 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 183.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1830 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi A5 Sportback 40 5dr hatch 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705110413/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a5-sportback-40-5dr-hatch-2021-1",
+      "read": "2026-12-12"
+    }
+  ]
+}

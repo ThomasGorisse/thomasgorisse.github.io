@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-arteon-2017",
+  "make": "Volkswagen",
+  "model": "Arteon",
+  "generation": "1st generation Fastback (2017–2023)",
+  "years": "2017–2023",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Arteon",
+    "en-GB": "Volkswagen Arteon",
+    "fr-FR": "Volkswagen Arteon",
+    "de-DE": "Volkswagen Arteon",
+    "it-IT": "Volkswagen Arteon",
+    "es-ES": "Volkswagen Arteon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 960 mm"
+    },
+    "openingHeight": {
+      "value": 76.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 765 mm (loading sill 72.2 cm / 722 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 960 mm"
+    },
+    "floorWidth": {
+      "value": 100.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1002 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 201.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 2010 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Arteon 2.0 TSI 5dr hatch 2019 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210821120641/https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/arteon-20-tsi-5dr-hatch-2019",
+      "read": "2026-12-12"
+    }
+  ]
+}

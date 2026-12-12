@@ -1,0 +1,78 @@
+{
+  "id": "seat-mii-2011",
+  "make": "SEAT",
+  "model": "Mii",
+  "generation": "1st generation (2011–2021)",
+  "years": "2011–2021",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SEAT Mii",
+    "en-GB": "SEAT Mii",
+    "fr-FR": "SEAT Mii",
+    "de-DE": "SEAT Mii",
+    "it-IT": "SEAT Mii",
+    "es-ES": "SEAT Mii"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 867 mm"
+    },
+    "openingHeight": {
+      "value": 85.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 852 mm (loading sill 76.9 cm / 769 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 606 mm"
+    },
+    "floorWidth": {
+      "value": 98.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 985 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1105 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Seat Mii Ecomotive Style 1.0 44kW 5dr hatch 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220807191827/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/seat-mii-ecomotive-style-10-44kw-5dr-hatch-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

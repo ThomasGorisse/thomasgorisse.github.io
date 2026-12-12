@@ -1,0 +1,78 @@
+{
+  "id": "skoda-rapid-spaceback-2013",
+  "make": "Škoda",
+  "model": "Rapid Spaceback",
+  "generation": "1st generation NH (2013–2019)",
+  "years": "2013–2019",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Rapid Spaceback",
+    "en-GB": "Skoda Rapid Spaceback",
+    "fr-FR": "Škoda Rapid Spaceback",
+    "de-DE": "Škoda Rapid Spaceback",
+    "it-IT": "Škoda Rapid Spaceback",
+    "es-ES": "Škoda Rapid Spaceback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 970 mm"
+    },
+    "openingHeight": {
+      "value": 81.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 819 mm (loading sill 68.0 cm / 680 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 720 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 154.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1540 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Rapid Spaceback 1.0 5dr hatch 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210616235524/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rapid-spaceback-10-5dr-hatch-2017",
+      "read": "2026-12-12"
+    }
+  ]
+}
