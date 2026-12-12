@@ -1,0 +1,72 @@
+{
+  "id": "ebro-s400-2025",
+  "make": "Ebro",
+  "model": "s400",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "ES"
+  ],
+  "names": {
+    "en-US": "Ebro s400",
+    "en-GB": "Ebro s400",
+    "fr-FR": "Ebro s400",
+    "de-DE": "Ebro s400",
+    "it-IT": "Ebro s400",
+    "es-ES": "Ebro s400"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 310,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ebro s400 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ebro/s400/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

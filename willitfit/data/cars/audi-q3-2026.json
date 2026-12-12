@@ -1,0 +1,76 @@
+{
+  "id": "audi-q3-2026",
+  "make": "Audi",
+  "model": "Q3",
+  "generation": "3rd generation (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi Q3",
+    "en-GB": "Audi Q3",
+    "fr-FR": "Audi Q3",
+    "de-DE": "Audi Q3",
+    "it-IT": "Audi Q3",
+    "es-ES": "Audi Q3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 375,
+    "cuFtSeatsUp": 13.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi Q3 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/q3/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

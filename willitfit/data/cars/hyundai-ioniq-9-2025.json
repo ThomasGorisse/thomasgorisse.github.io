@@ -1,0 +1,74 @@
+{
+  "id": "hyundai-ioniq-9-2025",
+  "make": "Hyundai",
+  "model": "Ioniq 9",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Hyundai Ioniq 9",
+    "en-GB": "Hyundai Ioniq 9",
+    "fr-FR": "Hyundai Ioniq 9",
+    "de-DE": "Hyundai Ioniq 9",
+    "it-IT": "Hyundai Ioniq 9",
+    "es-ES": "Hyundai Ioniq 9"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 55–123 cm range)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 908,
+    "cuFtSeatsUp": 32.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai IONIQ 9 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/ioniq-9/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

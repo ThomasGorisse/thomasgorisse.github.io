@@ -1,0 +1,75 @@
+{
+  "id": "kia-pv5-2025",
+  "make": "Kia",
+  "model": "PV5",
+  "generation": "1st generation Passenger (2025–)",
+  "years": "2025–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia PV5",
+    "en-GB": "Kia PV5",
+    "fr-FR": "Kia PV5",
+    "de-DE": "Kia PV5",
+    "it-IT": "Kia PV5",
+    "es-ES": "Kia PV5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 124.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 129.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 63 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA PV5 (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/pv5/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
