@@ -1,0 +1,76 @@
+{
+  "id": "leapmotor-t03-2024",
+  "make": "Leapmotor",
+  "model": "T03",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Leapmotor T03",
+    "en-GB": "Leapmotor T03",
+    "fr-FR": "Leapmotor T03",
+    "de-DE": "Leapmotor T03",
+    "it-IT": "Leapmotor T03",
+    "es-ES": "Leapmotor T03"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 83.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 81 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 210,
+    "cuFtSeatsUp": 7.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Leapmotor T03 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/leapmotor/t03/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

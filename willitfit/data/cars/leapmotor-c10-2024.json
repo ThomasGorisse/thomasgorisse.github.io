@@ -1,0 +1,75 @@
+{
+  "id": "leapmotor-c10-2024",
+  "make": "Leapmotor",
+  "model": "C10",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Leapmotor C10",
+    "en-GB": "Leapmotor C10",
+    "fr-FR": "Leapmotor C10",
+    "de-DE": "Leapmotor C10",
+    "it-IT": "Leapmotor C10",
+    "es-ES": "Leapmotor C10"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Leapmotor C10 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/leapmotor/c10/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

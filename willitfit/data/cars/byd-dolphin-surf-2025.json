@@ -1,0 +1,76 @@
+{
+  "id": "byd-dolphin-surf-2025",
+  "make": "BYD",
+  "model": "Dolphin Surf",
+  "generation": "1st generation Seagull / Dolphin Surf (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BYD Dolphin Surf",
+    "en-GB": "BYD Dolphin Surf",
+    "fr-FR": "BYD Dolphin Surf",
+    "de-DE": "BYD Dolphin Surf",
+    "it-IT": "BYD Dolphin Surf",
+    "es-ES": "BYD Dolphin Surf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 75.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 54–56 cm range)"
+    },
+    "floorWidth": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 102 cm)"
+    },
+    "height": {
+      "value": 61.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 76 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 308,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Dolphin Surf (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/dolphin-surf/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
