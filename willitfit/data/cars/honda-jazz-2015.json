@@ -1,0 +1,79 @@
+{
+  "id": "honda-jazz-2015",
+  "make": "Honda",
+  "model": "Jazz",
+  "generation": "3rd generation GK (2015–2020)",
+  "years": "2015–2020",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Fit",
+    "en-GB": "Honda Jazz",
+    "fr-FR": "Honda Jazz",
+    "de-DE": "Honda Jazz",
+    "it-IT": "Honda Jazz",
+    "es-ES": "Honda Jazz"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 814 mm"
+    },
+    "openingHeight": {
+      "value": 88.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 886 mm (loading sill 60.2 cm / 602 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 701 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 149.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1495 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda Jazz 5dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210306171934/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jazz-5dr-hatch-2018",
+      "read": "2026-12-12"
+    }
+  ]
+}

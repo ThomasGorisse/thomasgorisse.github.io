@@ -1,0 +1,78 @@
+{
+  "id": "smart-forfour-2014",
+  "make": "Smart",
+  "model": "Forfour",
+  "generation": "2nd generation W453 (2014–2021)",
+  "years": "2014–2021",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Smart Forfour",
+    "en-GB": "Smart Forfour",
+    "fr-FR": "Smart Forfour",
+    "de-DE": "Smart Forfour",
+    "it-IT": "Smart Forfour",
+    "es-ES": "Smart Forfour"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 860 mm"
+    },
+    "openingHeight": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 640 mm (loading sill 22.3 cm / 223 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 58.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 585 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1003 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1245 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Smart forfour 5dr hatch 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201126010431/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/forfour-5dr-hatch-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

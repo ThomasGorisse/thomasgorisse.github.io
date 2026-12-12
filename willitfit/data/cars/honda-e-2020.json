@@ -1,0 +1,82 @@
+{
+  "id": "honda-e-2020",
+  "make": "Honda",
+  "model": "e",
+  "generation": "1st generation (2020–2023)",
+  "years": "2020–2023",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda e",
+    "en-GB": "Honda e",
+    "fr-FR": "Honda e",
+    "de-DE": "Honda e",
+    "it-IT": "Honda e",
+    "es-ES": "Honda e"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum tailgate opening width (maximum 98 cm)"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum tailgate opening height (maximum 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 55–57 cm range)"
+    },
+    "floorWidth": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 109 cm)"
+    },
+    "height": {
+      "value": 34.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 122.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured length from boot edge to front seatback (122–146 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 171,
+    "cuFtSeatsUp": 6.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Honda e (2020) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/honda/e/2020/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

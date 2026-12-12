@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-ix35-2010",
+  "make": "Hyundai",
+  "model": "ix35",
+  "generation": "2nd generation Tucson / ix35 LM (2010–2015)",
+  "years": "2010–2015",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai ix35",
+    "en-GB": "Hyundai ix35",
+    "fr-FR": "Hyundai ix35",
+    "de-DE": "Hyundai ix35",
+    "it-IT": "Hyundai ix35",
+    "es-ES": "Hyundai ix35"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1046 mm"
+    },
+    "openingHeight": {
+      "value": 74.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 745 mm (loading sill 74.0 cm / 740 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 894 mm"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1015 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 164.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1645 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai ix35 1.7 CRDi Trend 2WD 5dr 4x4 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201030010715/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-ix35-17-crdi-trend-2wd-5dr-4x4-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}
