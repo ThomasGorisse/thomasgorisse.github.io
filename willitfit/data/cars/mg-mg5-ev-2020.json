@@ -1,0 +1,91 @@
+{
+  "id": "mg-mg5-ev-2020",
+  "make": "MG",
+  "model": "MG5 EV",
+  "generation": "1st generation Electric Estate (2020–2025)",
+  "years": "2020–2025",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "NO",
+    "SE",
+    "DK",
+    "BE",
+    "AT",
+    "CH",
+    "DE",
+    "FR",
+    "UK",
+    "IT",
+    "ES",
+    "PT",
+    "IE"
+  ],
+  "names": {
+    "en-US": "MG5 EV",
+    "en-GB": "MG5 EV",
+    "fr-FR": "MG5 EV",
+    "de-DE": "MG5 Electric",
+    "it-IT": "MG5 EV",
+    "es-ES": "MG5 EV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (70 bis 77 cm; loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (87 cm)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (104 cm)"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (50 bis 57 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (156 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 479,
+    "cuFtSeatsUp": 16.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 MG5 Luxury Maximal",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-mg5-luxury-maximal/",
+      "read": "2026-12-12"
+    }
+  ]
+}

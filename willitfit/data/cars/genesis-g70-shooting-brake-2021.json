@@ -1,0 +1,82 @@
+{
+  "id": "genesis-g70-shooting-brake-2021",
+  "make": "Genesis",
+  "model": "G70 Shooting Brake",
+  "generation": "1st generation IK Estate (2021–)",
+  "years": "2021–2026",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "CH",
+    "UK",
+    "NL",
+    "AT"
+  ],
+  "names": {
+    "en-US": "Genesis G70 Shooting Brake",
+    "en-GB": "Genesis G70 Shooting Brake",
+    "fr-FR": "Genesis G70 Shooting Brake",
+    "de-DE": "Genesis G70 Shooting Brake",
+    "it-IT": "Genesis G70 Shooting Brake",
+    "es-ES": "Genesis G70 Shooting Brake"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (90 cm)"
+    },
+    "openingHeight": {
+      "value": 63.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (63 cm; loading sill 72 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (98 cm)"
+    },
+    "floorWidth": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (90 cm)"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (38 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 163.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (163 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 465,
+    "cuFtSeatsUp": 16.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Genesis G70 Shooting Brake 2.0T Plus AWD",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-genesis-g70-shooting-brake-2-0t-plus-awd/",
+      "read": "2026-12-12"
+    }
+  ]
+}

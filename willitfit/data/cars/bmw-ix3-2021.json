@@ -1,0 +1,92 @@
+{
+  "id": "bmw-ix3-2021",
+  "make": "BMW",
+  "model": "iX3",
+  "generation": "1st generation G08 Electric (2021–2025)",
+  "years": "2021–2025",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW iX3",
+    "en-GB": "BMW iX3",
+    "fr-FR": "BMW iX3",
+    "de-DE": "BMW iX3",
+    "it-IT": "BMW iX3",
+    "es-ES": "BMW iX3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (110 cm)"
+    },
+    "openingHeight": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (79 cm; loading sill 72 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (95 bis 92 cm); minimum of 92–95 cm range"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (110 cm)"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (49 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (157 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 510,
+    "cuFtSeatsUp": 18.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 BMW iX3 M Sport Impressive (G08 LCI)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-bmw-ix3-m-sport-impressive-g08-lci/",
+      "read": "2026-12-12"
+    }
+  ]
+}

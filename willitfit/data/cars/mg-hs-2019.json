@@ -1,0 +1,92 @@
+{
+  "id": "mg-hs-2019",
+  "make": "MG",
+  "model": "HS",
+  "generation": "1st generation HS / EHS (2019–2024)",
+  "years": "2019–2024",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MG HS",
+    "en-GB": "MG HS",
+    "fr-FR": "MG HS",
+    "de-DE": "MG HS",
+    "it-IT": "MG HS",
+    "es-ES": "MG HS"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm)"
+    },
+    "openingHeight": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (72 cm; loading sill 80 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (88 cm)"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (102 cm)"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (37 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (150 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 448,
+    "cuFtSeatsUp": 15.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 MG EHS Luxury PHEV",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-mg-ehs-luxury-phev/",
+      "read": "2026-12-12"
+    }
+  ]
+}

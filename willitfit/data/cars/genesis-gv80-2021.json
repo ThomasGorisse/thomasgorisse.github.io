@@ -1,0 +1,81 @@
+{
+  "id": "genesis-gv80-2021",
+  "make": "Genesis",
+  "model": "GV80",
+  "generation": "1st generation JX1 (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "CH",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Genesis GV80",
+    "en-GB": "Genesis GV80",
+    "fr-FR": "Genesis GV80",
+    "de-DE": "Genesis GV80",
+    "it-IT": "Genesis GV80",
+    "es-ES": "Genesis GV80"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (106 cm)"
+    },
+    "openingHeight": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (75 cm; loading sill 81 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (108 bis 120 cm); minimum of 108–120 cm range with sliding 2nd row"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (106 cm)"
+    },
+    "height": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (39 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (174 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 735,
+    "cuFtSeatsUp": 26.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Genesis GV80 3.0D Luxus AWD Automatik",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-genesis-gv80-3-0d-luxus-awd-automatik/",
+      "read": "2026-12-12"
+    }
+  ]
+}

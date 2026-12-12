@@ -1,0 +1,93 @@
+{
+  "id": "toyota-prius-2023",
+  "make": "Toyota",
+  "model": "Prius",
+  "generation": "5th generation XW60 (2023–)",
+  "years": "2023–2026",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Prius",
+    "en-GB": "Toyota Prius",
+    "fr-FR": "Toyota Prius",
+    "de-DE": "Toyota Prius",
+    "it-IT": "Toyota Prius",
+    "es-ES": "Toyota Prius"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (94 cm)"
+    },
+    "openingHeight": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (60 cm; loading sill 75 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (84 cm)"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (94 cm)"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (35 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (144 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 284,
+    "cuFtSeatsUp": 10.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2023 Toyota Prius Plug-in-hybrid Executive",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2023-toyota-prius-plug-in-hybrid-executive/",
+      "read": "2026-12-12"
+    }
+  ]
+}

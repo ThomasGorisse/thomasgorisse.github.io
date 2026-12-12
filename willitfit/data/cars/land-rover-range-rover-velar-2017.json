@@ -1,0 +1,93 @@
+{
+  "id": "land-rover-range-rover-velar-2017",
+  "make": "Land Rover",
+  "model": "Range Rover Velar",
+  "generation": "1st generation L560 (2017–)",
+  "years": "2017–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Range Rover Velar",
+    "en-GB": "Range Rover Velar",
+    "fr-FR": "Range Rover Velar",
+    "de-DE": "Range Rover Velar",
+    "it-IT": "Range Rover Velar",
+    "es-ES": "Range Rover Velar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (105 cm)"
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (78 cm; loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (102 bis 101 cm); minimum of 101–102 cm range"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (105 cm)"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (49 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 166.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (166 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 673,
+    "cuFtSeatsUp": 23.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 Range Rover Velar D300 (L560)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-range-rover-velar-d300-l560/",
+      "read": "2026-12-12"
+    }
+  ]
+}
