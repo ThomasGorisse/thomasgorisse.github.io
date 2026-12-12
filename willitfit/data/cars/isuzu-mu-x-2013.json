@@ -1,0 +1,75 @@
+{
+  "id": "isuzu-mu-x-2013",
+  "make": "Isuzu",
+  "model": "MU-X",
+  "generation": "RF first generation, seven seats",
+  "years": "2013–2021",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Isuzu MU-X",
+    "en-AU": "Isuzu MU-X",
+    "en-NZ": "Isuzu MU-X"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the narrower cargo-width measurement in the 2015 seven-seat road test (1100 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 34,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (340 mm)."
+    },
+    "floorWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Narrower measured interior width from the 2015 seven-seat test used for the load floor. Exact span is unspecified (1100 mm)."
+    },
+    "height": {
+      "value": 77,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum internal height in the 2015 seven-seat road test (770 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 195,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (1950 mm)."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length behind the second row, third row folded (1050 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Autohome – tape measurements on the 2015 seven-seat MU-X",
+      "kind": "comparator",
+      "url": "https://www.autohome.com.cn/3576/24223/32/Section.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

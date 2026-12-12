@@ -1,0 +1,70 @@
+{
+  "id": "ldv-mifa-2022",
+  "make": "LDV",
+  "model": "MIFA",
+  "generation": "1st generation petrol seven-seat people mover",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "LDV MIFA",
+    "en-AU": "LDV MIFA"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1275 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 37.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum published cargo length behind the third row. Row adjustment extends it to 810 mm (375 mm)."
+    },
+    "floorWidth": {
+      "value": 114.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1144 mm)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 228,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (2280 mm)."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 138,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length behind the second row, third row folded (1380 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 466.2,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "LDV Australia – MIFA petrol people mover technical specifications",
+      "kind": "brochure",
+      "url": "https://media.adtorqueedge.com/new-cars/ldv-au/ldv-mifa-9/specs.pdf#page=2",
+      "read": "2026-12-12"
+    }
+  ]
+}

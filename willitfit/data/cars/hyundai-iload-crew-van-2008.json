@@ -1,0 +1,64 @@
+{
+  "id": "hyundai-iload-crew-van-2008",
+  "make": "Hyundai",
+  "model": "iLoad Crew Van",
+  "generation": "TQ crew van with second seating row and fixed load area",
+  "years": "2008–2021",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "Hyundai iLoad Crew Van",
+    "en-AU": "Hyundai iLoad Crew Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the width between wheel arches (1272 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 158.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (1585 mm)."
+    },
+    "floorWidth": {
+      "value": 127.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1272 mm)."
+    },
+    "height": {
+      "value": 134,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1340 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 2511,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Hyundai Australia – iLoad van and crew van specifications",
+      "kind": "brochure",
+      "url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/iload/docs/Hyundai_iLoad_Specifications_Sheet.pdf#page=2",
+      "read": "2026-12-12"
+    }
+  ]
+}

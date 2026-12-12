@@ -1,0 +1,68 @@
+{
+  "id": "gmc-envoy-2002",
+  "make": "GMC",
+  "model": "Envoy",
+  "generation": "2nd generation GMT360 short-wheelbase five-seat SUV",
+  "years": "2002–2009",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "GMC Envoy",
+    "en-CA": "GMC Envoy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the width between wheelhouses (46.1 in)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind second row (39.7 in)."
+    },
+    "floorWidth": {
+      "value": 117.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses (46.1 in)."
+    },
+    "height": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (39.6 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind front row (70 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": 43.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "The Car Connection – 2009 GMC Envoy U.S. specifications",
+      "kind": "comparator",
+      "url": "https://www.thecarconnection.com/specifications/gmc_envoy_2009",
+      "read": "2026-12-12"
+    }
+  ]
+}

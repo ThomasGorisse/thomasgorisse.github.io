@@ -1,0 +1,73 @@
+{
+  "id": "toyota-hiace-slwb-2019",
+  "make": "Toyota",
+  "model": "HiAce SLWB Van",
+  "generation": "H300 super-long wheelbase high-roof barn-door van",
+  "years": "2019–2026",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "Toyota HiAce SLWB Van",
+    "en-AU": "Toyota HiAce SLWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 149.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear barn-door aperture on Toyota’s November 2026 SLWB van drawing (1497 mm)."
+    },
+    "openingHeight": {
+      "value": 161.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear barn-door aperture on Toyota’s November 2026 SLWB van drawing (1615 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 318,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (3180 mm)."
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Width between wheel arches on current-shape HiAce (1268 mm)."
+    },
+    "height": {
+      "value": 161.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1615 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 9300,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota Australia – HiAce barn-door van diagrams, November 2026",
+      "kind": "brochure",
+      "url": "https://tddashboard.s3.ap-southeast-2.amazonaws.com/1793854837-toyota-hiace-spec-sheet.pdf#page=1",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "CarsGuide – Toyota HiAce 2019 cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.carsguide.com.au/car-reviews/toyota-hiace-74780",
+      "read": "2026-12-12"
+    }
+  ]
+}

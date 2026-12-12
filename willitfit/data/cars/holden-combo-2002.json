@@ -1,0 +1,82 @@
+{
+  "id": "holden-combo-2002",
+  "make": "Holden",
+  "model": "Combo",
+  "generation": "XC two-seat panel van (Combo C body)",
+  "years": "2002–2013",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Holden Combo",
+    "en-AU": "Holden Combo",
+    "en-NZ": "Holden Combo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1238 mm)."
+    },
+    "openingHeight": {
+      "value": 113.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1139 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 178.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (1787 mm)."
+    },
+    "floorWidth": {
+      "value": 110.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1107 mm)."
+    },
+    "height": {
+      "value": 117.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1175 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 2390,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vauxhall – Combo C panel van technical data, equivalent Holden Combo body",
+      "kind": "brochure",
+      "url": "https://vandimensions.com/media/pages/database/holden/combo-c/a55a2e092e-1788466507/2713-1355831444.pdf#page=30",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "GoAuto – Holden Combo Australian launch",
+      "kind": "comparator",
+      "url": "https://w.goauto.com.au/new-models/holden/combo/first-drive-combo-carries-on/2002-10-01/19343.html",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "CarJam – Holden Combo in the New Zealand fleet",
+      "kind": "comparator",
+      "url": "https://www.carjam.co.nz/nz-fleet/holden/combo/",
+      "read": "2026-12-12"
+    }
+  ]
+}

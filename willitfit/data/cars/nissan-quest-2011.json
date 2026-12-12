@@ -1,0 +1,77 @@
+{
+  "id": "nissan-quest-2011",
+  "make": "Nissan",
+  "model": "Quest",
+  "generation": "4th generation RE52 seven-seat minivan",
+  "years": "2011–2017",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Nissan Quest",
+    "en-CA": "Nissan Quest"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the width between wheelhouses (47.7 in)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 51.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind all three rows (20.2 in)."
+    },
+    "floorWidth": {
+      "value": 121.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses (47.7 in)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 219.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Nissan published maximum cargo length (86.5 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": 25.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "The Car Connection – 2011 Nissan Quest U.S. specifications",
+      "kind": "comparator",
+      "url": "https://www.thecarconnection.com/specifications/nissan_quest_2011",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Nissan USA – 2017 Quest specifications",
+      "kind": "manufacturer",
+      "url": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Nissan Canada – 2011 Quest Canadian debut",
+      "kind": "press-kit",
+      "url": "https://canada.nissannews.com/en-CA/releases/nissan-canada-set-to-debut-2011-quest-and-nissan-ellure-concept-at-the-canadian-international-auto-show",
+      "read": "2026-12-12"
+    }
+  ]
+}

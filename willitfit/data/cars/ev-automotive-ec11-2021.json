@@ -1,0 +1,63 @@
+{
+  "id": "ev-automotive-ec11-2021",
+  "make": "EV Automotive",
+  "model": "EC11 E-Cargo",
+  "generation": "Skywell EC11 medium-wheelbase, mid-roof electric panel van",
+  "years": "2021–2026",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "EV Automotive EC11 E-Cargo",
+    "en-AU": "EV Automotive EC11 E-Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 155.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1555 mm)."
+    },
+    "openingHeight": {
+      "value": 184,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1840 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 337,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (3370 mm)."
+    },
+    "floorWidth": {
+      "value": 134,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1340 mm)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "EV Automotive – EC11 Australian E-Cargo dimension drawings",
+      "kind": "brochure",
+      "url": "https://ev-a.com.au/images/models/ec11/ec11-brochure.pdf#page=10",
+      "read": "2026-12-12"
+    }
+  ]
+}

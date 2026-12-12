@@ -1,0 +1,70 @@
+{
+  "id": "smart-5-2025",
+  "make": "smart",
+  "model": "#5",
+  "generation": "1st generation, five-seat mid-size SUV",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "smart #5",
+    "en-AU": "smart #5",
+    "en-NZ": "smart #5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured hatch opening width (108 cm)."
+    },
+    "openingHeight": {
+      "value": 73,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured hatch opening height (73 cm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 91,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor depth (91 cm)."
+    },
+    "floorWidth": {
+      "value": 104,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor width (104 cm)."
+    },
+    "height": {
+      "value": 42,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured height from the floor to the top of the rear seat back (42 cm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 630,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "NAF – smart #5 boot measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/smart-5?tab=test",
+      "read": "2026-12-12"
+    }
+  ]
+}

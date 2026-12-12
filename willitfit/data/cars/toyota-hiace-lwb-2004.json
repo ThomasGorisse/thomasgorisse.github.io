@@ -1,0 +1,67 @@
+{
+  "id": "toyota-hiace-lwb-2004",
+  "make": "Toyota",
+  "model": "HiAce H200 LWB Van",
+  "generation": "H200 standard-width long-wheelbase cargo van",
+  "years": "2004–2019",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Toyota HiAce H200 LWB Van",
+    "en-AU": "Toyota HiAce H200 LWB Van",
+    "en-NZ": "Toyota HiAce H200 LWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the measured wheel-arch clearance (1120 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 293,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2930 mm)."
+    },
+    "floorWidth": {
+      "value": 112,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1120 mm)."
+    },
+    "height": {
+      "value": 133.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1335 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6000,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota Australia – 2006 HiAce specifications, LWB and SLWB load compartments",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2023/10/2006-Toyota-Hiace-AUS.pdf#page=6",
+      "read": "2026-12-12"
+    }
+  ]
+}

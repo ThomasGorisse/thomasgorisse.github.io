@@ -1,0 +1,73 @@
+{
+  "id": "chevrolet-express-passenger-1996",
+  "make": "Chevrolet",
+  "model": "Express 2500 Passenger Van",
+  "generation": "GMT600/GMT610 passenger van, 135-inch wheelbase",
+  "years": "1996–2026",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Express 2500 Passenger Van",
+    "en-CA": "Chevrolet Express 2500 Passenger Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 135.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Published rear door aperture width for the 2500 LS passenger van (53.42 in)."
+    },
+    "openingHeight": {
+      "value": 119.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Published rear door aperture height for the 2500 LS passenger van (47.2 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 128,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses (50.4 in)."
+    },
+    "height": {
+      "value": 131.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (51.8 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 320.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load length behind the front row, with rear benches removed (126.2 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Chevrolet Express LS Passenger 2500 135-inch wheelbase cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/express/specs/2025/chevrolet_express_chevrolet-express_2025",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Chevrolet Canada – 2025 Express Passenger Van range",
+      "kind": "manufacturer",
+      "url": "https://www.chevrolet.ca/en/commercial/previous-year-express",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ford-transit-courier-crew-van-2024",
+  "make": "Ford",
+  "model": "Transit Courier Double Cab Van",
+  "generation": "V769 second generation, five-seat crew van with movable bulkhead",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Ford Transit Courier Double Cab Van",
+    "en-AU": "Ford Transit Courier Double Cab Van",
+    "en-NZ": "Ford Transit Courier Double Cab Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the wheel-arch clearance. The NZ crew-van brochure does not specify rear aperture width (1220 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (935 mm)."
+    },
+    "floorWidth": {
+      "value": 122,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1220 mm)."
+    },
+    "height": {
+      "value": 121.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1216 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length with the rear seat folded and tumbled (1429 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1300,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford New Zealand – MY2025.75 Transit Courier Double Cab and Tourneo Cargo dimensions",
+      "kind": "brochure",
+      "url": "https://www.ford.co.nz/content/dam/Ford/nz/nameplate/transit-courier/overview/brochure/for4819-transit-custom-tourneo-4pp-web-fa.pdf#page=2",
+      "read": "2026-12-12"
+    }
+  ]
+}

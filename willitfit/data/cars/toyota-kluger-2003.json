@@ -1,0 +1,75 @@
+{
+  "id": "toyota-kluger-2003",
+  "make": "Toyota",
+  "model": "Kluger",
+  "generation": "1st generation XU20 five-seat model (Highlander in North America)",
+  "years": "2003–2007",
+  "body": "suv",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "Toyota Kluger",
+    "en-AU": "Toyota Kluger"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening width on U.S. XU20 Highlander (35.9 in)."
+    },
+    "openingHeight": {
+      "value": 85.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening height on U.S. XU20 Highlander (33.5 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind second row on five-seat U.S. Highlander (41.7 in)."
+    },
+    "floorWidth": {
+      "value": 99.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses on U.S. XU20 Highlander (39.3 in)."
+    },
+    "height": {
+      "value": 92.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height on U.S. XU20 Highlander (36.3 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind front row on U.S. XU20 Highlander (76.1 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "The Car Connection – 2004 Toyota Highlander five-seat FWD U.S. specifications",
+      "kind": "comparator",
+      "url": "https://www.thecarconnection.com/specifications/toyota_highlander_2004",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RedBook – Australian Toyota Kluger 2003–2007 and seating options",
+      "kind": "comparator",
+      "url": "https://www.redbook.com.au/editorial/details/buying-used-toyota-kluger-2003-07-36079/",
+      "read": "2026-12-12"
+    }
+  ]
+}

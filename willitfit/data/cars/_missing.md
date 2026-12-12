@@ -1,5 +1,52 @@
 # Will It Fit catalogue gaps
 
+## Australia, New Zealand and North America additions · 2026-12-12
+
+This pass adds 56 generation and body records to a baseline of 1,065. The new records cover Australia (41), New Zealand (32), the US (9) and Canada (9). A record sold in two markets counts in both. The additions include 35 cargo vans and seven people movers.
+
+The candidate shortlist used [Australian VFACTS results for 2024](https://www.chasingcars.com.au/news/car-industry/top-100-most-popular-cars-in-australia-in-2024-best-selling-vehicles/) and [2025](https://www.chasingcars.com.au/news/car-industry/top-100-most-popular-cars-in-australia-in-2025-best-selling-vehicles/), the [2010–2019 Australian and New Zealand historical sales summary](https://sites.sema.org/ext-assets/international/pdf/Make_Model_AUS_NZ_2019.pdf#page=2), [2025 New Zealand results from the MIA](https://www.goauto.com.au/news/nz-sales/nz-sales-2025-sales-grow-6-9pc-on-2024/2026-01-15/98243.html), and North American annual tables for the [US in 2008](https://www.goodcarbadcar.net/2008-america-auto-sales-rankings-by-mode/) and [Canada in 2015](https://www.goodcarbadcar.net/canada-vehicle-sales-by-model-2015-year-end-december/). This is a partial pass on the sales-ranked models. Cargo vans include separately sold wheelbase, roof and seating variants with different load floors or apertures.
+
+### Measurements still needed in the new records
+
+33 additions have opening width, opening height, upright floor length and floor width. All four figures are direct measurements or published dimensions for 32 of those records. The Jimny XL uses the lower aperture as a proxy for the narrow floor width because the diagram gives the internal span higher up.
+
+| Field | Records awaiting a figure | Reason |
+| --- | ---: | --- |
+| Opening height | 20 | The source gives an internal height, a sill height or no vertical aperture measurement. |
+| Floor length with all rows upright | 4 | The Express Passenger, regular E-Series Wagon and first Transit Connect Wagon publish maximum lengths. The Haval H9 tape reports 195 mm behind row three, below the schema minimum of 300 mm. |
+| Interior height | 7 | Available figures are ambiguous, apply to a different configuration, or exceed the range. The Deliver 9 LWB has a published 2012 mm internal height. |
+| Floor length with rear rows folded | 40 | Most are fixed cargo bays. Where rear seats fold, a separate measurement is needed for the folded configuration. |
+
+16 opening widths use a sourced proxy. The notes state which interior or wheelhouse span was used. This includes the first Everest and MU-X, Haval H9, Tank 300, CX-8, Quest and the H200 HiAce vans. The Isuzu source page aggregates tests from multiple years. The file uses the explicitly identified 2015 seven-seat test with a 340 mm depth behind row three. [Autohome Isuzu MU-X tests](https://www.autohome.com.cn/3576/24223/32/Section.html)
+
+86 source entries cite 67 distinct URLs. The entries comprise 38 brochures, 28 comparators, 14 manufacturer pages or specification sheets and six press kits. Cross-market dimensions identify the source market or tested vehicle when known. The catalogue notes also flag conflicting dimensions for the Renault Master, Deliver 9 and Farizon V7E where applicable.
+
+### Candidates awaiting adequate geometry
+
+| Candidate | Figures found | Needed to add a record |
+| --- | --- | --- |
+| Ford Everest U704 (2022–) | 259 L behind row three and 898 L behind row two in the Ford NZ brochure | Aperture, floor width and a floor length. [Ford NZ dimensions and capacities](https://www.ford.co.nz/content/dam/ecomm/Release-3/nz/brochure/fonzwk0204-everest-brochure-8pp-web-6.pdf#page=11) |
+| Isuzu MU-X RJ (2021–) | The Australian road test describes the load bay and lists cargo volumes | Aperture, floor width and floor length for the RJ body. [CarsGuide MU-X review](https://www.carsguide.com.au/car-reviews/isuzu-mu-x-84822) |
+| Mitsubishi Pajero Sport QE/QF/QG | NZ brochure describes its seating and cargo configurations | Aperture, floor width and floor length for this body. Published dimensions for the preceding Challenger cannot be transferred. [Mitsubishi NZ brochure](https://brendanfoot.co.nz/wp-content/uploads/2024/02/assets_Uploads_2030507_Mitsubishi-Pajero-Sport-Brochure-v2.pdf#page=19) |
+| GWM Haval Jolion (2021–) | 110 cm aperture width, 84 cm boot depth and 70 cm internal height on the corresponding Chinese-market car | Narrow floor width between the intrusions. [CheZhiWang road test](https://m.12365auto.com/scbg/20210502/453049_4.shtml) |
+| GWM Haval H6 third generation | 560 L behind the rear seats on the Australian press kit's 2025 range | A matched set of floor and aperture dimensions for the third-generation vehicle. [GWM Australian press kit](https://static1.squarespace.com/static/51297e5de4b01fa6748bc904/t/687830dc76d70270eb722c44/1752707342531/GWM%2BHaval%2BH6%2BPress%2BKit.pdf) |
+| Kia Carnival YP (2015–2021) | US Sedona specifications give 33.9 cu ft behind row three | A matched floor width, floor length and aperture for the YP. [Kia Sedona specifications](https://www.kiamedia.com/us/en/media/specifications/20424/2015-kia-sedona-specifications) |
+| Ford Territory SZ, Holden Commodore VE/VF Sportwagon | Ford and Holden publish luggage capacities | Verified apertures and usable floor dimensions. [Ford NZ Territory brochure](https://www.forddealers.co.nz/i/files/2011TerritoryLandscape.pdf) and [Holden VF product information](https://xr793.com/wp-content/uploads/2022/07/2015-Holden-VF-Product-Information.pdf) |
+| Toyota Kluger XU40 / Highlander (2007–2013) | Local brochure gives cargo capacity, and the US table leaves the linear fields unspecified | Interior width, floor length and finished aperture. [Toyota AU Kluger brochure](https://xr793.com/wp-content/uploads/2023/10/2007-Toyota-Kluger-AUS.pdf#page=6) and [2008 Highlander specifications](https://www.thecarconnection.com/specifications/toyota_highlander_2008) |
+| Toyota HiAce H300 Crew Van | The comparator estimates the load bay at roughly half the length of the panel van | A measured length behind the fixed crew bench and dimensions for the crew van's liftgate body. [CarsGuide HiAce Crew test](https://www.carsguide.com.au/tradies/toyota-hiace-crew-van-78220) |
+| Hyundai iMax | 842 L in Hyundai's Australian spec sheet | Cargo floor length behind the passenger rows, matched wheelhouse width and rear opening. [Hyundai iMax specifications](https://www.hyundai.com/content/dam/hyundai/au/en/models/imax/docs/Hyundai_iMax_Specifications_Sheet.pdf#page=2) |
+| Zeekr 009 | A tape test gives 520 mm depth and 1300 mm opening width | A narrow floor width in the same seat layout. [Zeekr 009 measurements via Autohome](https://chejiahao.m.autohome.com.cn/info/13021845?from=pc) |
+| Jeep Patriot (2007–2017) | First-year US dimensions give a 45.1 × 27.4 in opening and 38.0 in wheelhouse clearance | A traceable floor length. [2007 Patriot specifications](https://www.thecarconnection.com/specifications/jeep_patriot_2007) |
+| Jeep Liberty KK (2008–2012) | First-year US dimensions give a 44.2 × 35.3 in opening and 41.7 in wheelhouse clearance | A traceable floor length. [2008 Liberty specifications](https://www.thecarconnection.com/specifications/jeep_liberty_2008) |
+| Nissan Pathfinder R52 (2013–2020) | 78.9 in load length behind the front row, and Nissan gives 16.0 cu ft behind row three | A matched aperture and wheelhouse width. [2013 Pathfinder specifications](https://www.thecarconnection.com/specifications/nissan_pathfinder_2013) and [Nissan US 2014 press specifications](https://usa.nissannews.com/en-US/releases/2014-nissan-pathfinder-specifications) |
+| Chevrolet HHR and HHR Panel | GM product information and US specifications provide vehicle dimensions and capacities | The minimum floor width, aperture and payload-floor length for each body. [GM HHR information kit](https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/2006-Chevrolet-HHR.pdf#page=113) and [2010 HHR US specifications](https://www.thecarconnection.com/specifications/chevrolet_hhr_2010) |
+| Renault Master LWB (4th generation) | 3733 mm cargo length in the Australian sheet and 3857 mm in the NZ sheet | Published lengths are both outside the current 350 cm schema maximum. [Renault AU body dimensions](https://cdn.yeecar.com.au/uploads/file/20260121/renault_master_spec.pdf#page=5) and [Renault NZ dimensions](https://www.renault.co.nz/vans/all-new-master) |
+
+### Equivalent generations and pickups
+
+- Existing equivalents include Kluger XU50/XU70 (Highlander), Prado J150/J250 (Land Cruiser), Mitsubishi GA ASX (Outlander Sport), the Captur-based ASX (Captur II), ZST (first-generation MG ZS facelift), Kia KA4 Carnival, Subaru Outback and Forester, Holden ZB Commodore Sportwagon (Insignia Sports Tourer), Chevrolet City Express (Nissan NV200 cargo) and the Mitsubishi Express SN (Trafic III).
+- Ford Ranger — **pickup**. Toyota HiLux — **pickup**. Isuzu D-Max — **pickup**. Mitsubishi Triton — **pickup**. Mazda BT-50 — **pickup**. Nissan Navara — **pickup**. GWM Cannon and Cannon Alpha — **pickup**. LDV T60 and Terron 9 — **pickup**. BYD Shark 6 — **pickup**. Volkswagen Amarok — **pickup**. Kia Tasman — **pickup**. Jeep Gladiator — **pickup**.
+
 ## Measured opening widths and key gaps · 2026-12-12
 
 The catalogue has 1,065 generations. This pass updated 166 existing records and added zero cars in every market.

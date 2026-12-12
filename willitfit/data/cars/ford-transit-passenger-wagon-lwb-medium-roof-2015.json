@@ -1,0 +1,68 @@
+{
+  "id": "ford-transit-passenger-wagon-lwb-medium-roof-2015",
+  "make": "Ford",
+  "model": "Transit Passenger Wagon Long Medium Roof",
+  "generation": "4th generation North American long wheelbase, medium roof, 12 seats",
+  "years": "2015–2026",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Transit Passenger Wagon Long Medium Roof",
+    "en-CA": "Ford Transit Passenger Wagon Long Medium Roof"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 156.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door aperture width for the long medium-roof body (61.7 in)."
+    },
+    "openingHeight": {
+      "value": 164.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door aperture height for the medium-roof body (64.9 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length behind the fourth row in the 12-seat wagon (45.4 in)."
+    },
+    "floorWidth": {
+      "value": 136.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Trimmed wagon width between wheelhouses (53.7 in)."
+    },
+    "height": {
+      "value": 171.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum internal cargo height (67.6 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": 93.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford – 2015 Transit commercial source book, wagon cargo and door dimensions",
+      "kind": "manufacturer",
+      "url": "https://madocumentupload.marketingassociates.com/api/Document/GetFile?v1=4309927&v2=053118025033&v3=60&v4=dcaa36a46d4a02348ac0026224e53b8f79cff924ed5aec34bc128eb8&v5=False",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "volkswagen-caddy-panel-van-2004",
+  "make": "Volkswagen",
+  "model": "Caddy Panel Van",
+  "generation": "3rd generation 2K short-wheelbase panel van",
+  "years": "2004–2015",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy Panel Van",
+    "en-AU": "Volkswagen Caddy Panel Van",
+    "en-NZ": "Volkswagen Caddy Panel Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 118.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1181 mm)."
+    },
+    "openingHeight": {
+      "value": 112.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1129 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 178.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (1781 mm)."
+    },
+    "floorWidth": {
+      "value": 117.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1172 mm)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Volkswagen UK – 2014 Caddy panel van dimensions",
+      "kind": "brochure",
+      "url": "https://caddy2k.com/Caddy2K_2C_Brochure.pdf#page=27",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen Australia – 2014 Caddy Van range",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2023/07/2014-VW-Caddy-Van-AUS.pdf#page=22",
+      "read": "2026-12-12"
+    }
+  ]
+}

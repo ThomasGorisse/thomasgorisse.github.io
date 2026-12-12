@@ -1,0 +1,79 @@
+{
+  "id": "hyundai-staria-load-2021",
+  "make": "Hyundai",
+  "model": "Staria Load",
+  "generation": "US4 two-seat panel van",
+  "years": "2021–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Hyundai Staria Load",
+    "en-AU": "Hyundai Staria Load",
+    "en-NZ": "Hyundai Staria Load"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.5,
+      "estimated": true,
+      "src": 1,
+      "note": "Rear aperture width estimated from the width between wheel arches (1235 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 260.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2607 mm)."
+    },
+    "floorWidth": {
+      "value": 123.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Width between wheel arches (1235 mm)."
+    },
+    "height": {
+      "value": 143.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1436 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 4935,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Hyundai Australia – STARIA Load two-seat specification table",
+      "kind": "brochure",
+      "url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/staria-load/2021/docs/STARIA-Load_2-seat_Spec-Table_Nov_2021.pdf#page=2",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "CarsGuide – Hyundai Staria Load cargo table",
+      "kind": "comparator",
+      "url": "https://www.carsguide.com.au/tradies/hyundai-staria-load-84846",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Hyundai New Zealand – Staria and Staria Load launch",
+      "kind": "press-kit",
+      "url": "https://www.hyundai.co.nz/about/media/pr/hyundai-staria-lands-in-new-zealand",
+      "read": "2026-12-12"
+    }
+  ]
+}

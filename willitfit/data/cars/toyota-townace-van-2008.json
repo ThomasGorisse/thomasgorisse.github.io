@@ -1,0 +1,77 @@
+{
+  "id": "toyota-townace-van-2008",
+  "make": "Toyota",
+  "model": "TownAce Van",
+  "generation": "S400-series five-seat Japanese-market van, used imports in New Zealand",
+  "years": "2008–2026",
+  "body": "van",
+  "markets": [
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Toyota TownAce Van",
+    "en-AU": "Toyota TownAce Van",
+    "en-NZ": "Toyota TownAce Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 130.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1305 mm)."
+    },
+    "openingHeight": {
+      "value": 121.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1215 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 139,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo floor length with five occupants (1390 mm)."
+    },
+    "floorWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1045 mm)."
+    },
+    "height": {
+      "value": 130,
+      "estimated": false,
+      "src": 0,
+      "note": "Published internal height with five occupants (1300 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 176,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo floor length in two-seat mode (1760 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Toyota Japan – TownAce Van brochure, boot and aperture dimension drawings",
+      "kind": "brochure",
+      "url": "https://nhpcorporation.com/wp-content/uploads/townacevan_main_202411.pdf#page=5",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Spotto – Toyota TownAce registrations in New Zealand",
+      "kind": "comparator",
+      "url": "https://spotto.kiwi/cars/toyota-townace",
+      "read": "2026-12-12"
+    }
+  ]
+}

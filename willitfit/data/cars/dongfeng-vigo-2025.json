@@ -1,0 +1,75 @@
+{
+  "id": "dongfeng-vigo-2025",
+  "make": "Dongfeng",
+  "model": "Vigo",
+  "generation": "1st generation small electric SUV",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Dongfeng Vigo",
+    "en-AU": "Dongfeng Vigo",
+    "en-NZ": "Dongfeng Vigo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured hatch opening width (98 cm)."
+    },
+    "openingHeight": {
+      "value": 73,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured hatch opening height (73 cm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 75,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor depth (75 cm)."
+    },
+    "floorWidth": {
+      "value": 99,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor width (99 cm)."
+    },
+    "height": {
+      "value": 46,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured height from floor to top of rear seat back (46 cm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "NAF – Dongfeng Vigo boot measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/dongfeng-vigo?tab=test",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Dongfeng New Zealand – Vigo launch",
+      "kind": "press-kit",
+      "url": "https://dongfeng.co.nz/newsroom/new-dongfeng-vigo-breaks-barriers-to-electric-vehicle-versatility-with-best-value-ev-suv-in-new-zealand/",
+      "read": "2026-12-12"
+    }
+  ]
+}
