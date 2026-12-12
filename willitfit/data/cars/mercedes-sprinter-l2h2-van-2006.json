@@ -47,7 +47,7 @@
       "note": "Vanify rear door opening width, converted from 1391 mm"
     },
     "openingHeight": {
-      "value": 182.0,
+      "value": 182,
       "estimated": false,
       "src": 0,
       "note": "Vanify H2 rear door opening height, converted from 1820 mm"
@@ -59,7 +59,7 @@
       "note": "Vanify panel van load compartment floor length, converted from 3272 mm"
     },
     "floorWidth": {
-      "value": 135.0,
+      "value": 135,
       "estimated": false,
       "src": 0,
       "note": "Vanify load width between wheel arches, converted from 1350 mm"
@@ -75,9 +75,8 @@
     }
   },
   "volume": {
-    "litresSeatsUp": 12000,
-    "cuFtSeatsUp": 423.8,
-    "src": 0
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
   },
   "sources": [
     {

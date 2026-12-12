@@ -41,7 +41,7 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 80.0,
+      "value": 80,
       "estimated": true,
       "src": 0,
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
@@ -50,22 +50,19 @@
       "value": null
     },
     "floorLengthSeatsUp": {
-      "value": 86.0,
+      "value": 86,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth (minimum of 86–90 cm range)"
     },
     "floorWidth": {
-      "value": 80.0,
+      "value": 80,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches (80–127 cm range)"
     },
     "height": {
-      "value": 29.0,
-      "estimated": false,
-      "src": 0,
-      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+      "value": null
     },
     "floorLengthSeatsDown": {
       "value": null
