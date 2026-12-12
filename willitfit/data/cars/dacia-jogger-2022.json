@@ -27,7 +27,10 @@
       "note": "Dacia press kit minimum boot entrance width (max 103.4 cm), converted from 885 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 80,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 800 mm"
     },
     "floorLengthSeatsUp": {
       "value": 110.0,
@@ -62,6 +65,12 @@
       "kind": "press-kit",
       "url": "https://media.renault.ch/__/142677.66ae1df1.dl",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Dacia Jogger TCe 110 Extreme 7-seater",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6215-dacia-jogger-tce-110-extreme-7-sitzer/dacia-jogger-tce-110-extreme-7-sitzer.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "id": "mg-mgs5-ev-2025",
+  "make": "MG",
+  "model": "MGS5 EV",
+  "generation": "1st generation",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MG MGS5 EV",
+    "en-GB": "MG MGS5 EV",
+    "fr-FR": "MG MGS5 EV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (MG MGS5 EV Long Range Luxury), converted from 965 mm"
+    },
+    "openingHeight": {
+      "value": 63,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (MG MGS5 EV Long Range Luxury), converted from 630 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (MG MGS5 EV Long Range Luxury), converted from 875 mm"
+    },
+    "floorWidth": {
+      "value": 91.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (MG MGS5 EV Long Range Luxury), converted from 915 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (MG MGS5 EV Long Range Luxury), converted from 1700 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 405,
+    "cuFtSeatsUp": 14.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – MG MGS5 EV Long Range Luxury",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6540-mg-mgs5-ev-long-range-luxury/mg-mgs5-ev-long-range-luxury.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

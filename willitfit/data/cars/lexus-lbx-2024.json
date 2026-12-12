@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (front-wheel drive); direct measurement replaces the 100 cm floor-width proxy, converted from 840 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 58,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (front-wheel drive), converted from 580 mm"
     },
     "floorLengthSeatsUp": {
       "value": 72.0,
@@ -45,7 +48,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 146,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (front-wheel drive), converted from 1460 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260521193947/https://www.km77.com/coches/lexus/lbx/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Lexus LBX Elegant e-CVT",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6400-lexus-lbx-elegant-e-cvt/lexus-lbx-elegant-e-cvt.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

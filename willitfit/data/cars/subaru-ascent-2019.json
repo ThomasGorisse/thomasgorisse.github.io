@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 45.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 79.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear gate opening height, p. 13, converted from 31.3 in"
     },
     "floorLengthSeatsUp": {
       "value": 51.6,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/subaru/ascent/specs/2025/subaru_ascent_subaru-ascent_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Subaru of America – 2025 Ascent product specifications",
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/ascent/2025_Ascent_Specifications.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

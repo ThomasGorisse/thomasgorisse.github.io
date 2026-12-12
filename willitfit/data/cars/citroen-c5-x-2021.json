@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 80,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, opening width (plug-in hybrid test car); direct measurement replaces the 104 cm floor-width proxy, converted from 800 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 58,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, opening height (plug-in hybrid test car), converted from 580 mm"
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 182,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (plug-in hybrid test car), converted from 1820 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260207101830/https://www.km77.com/coches/citroen/c5-x/2022/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Citroën C5 X Hybrid 225 Shine Pack",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6255-citroen-c5-x-hybrid-225-stopstart-shine-pack-e-eat8/citroen-c5-x-hybrid-225-stopstart-shine-pack-e-eat8.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

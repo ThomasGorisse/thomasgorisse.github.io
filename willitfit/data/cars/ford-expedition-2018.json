@@ -1,0 +1,68 @@
+{
+  "id": "ford-expedition-2018",
+  "make": "Ford",
+  "model": "Expedition",
+  "generation": "4th generation (standard wheelbase)",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Expedition",
+    "en-GB": "Ford Expedition",
+    "fr-FR": "Ford Expedition"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 130.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Lower rear opening width, p. 26, converted from 51.4 in"
+    },
+    "openingHeight": {
+      "value": 83.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening height, p. 26, converted from 32.7 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 56.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum floor length behind upright third row, p. 26, converted from 22.2 in"
+    },
+    "floorWidth": {
+      "value": 130.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses, p. 26, converted from 51.3 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 231.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length to first row, rear rows folded, p. 26, converted from 91.2 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ford – 2018 Expedition Product Information Book",
+      "url": "https://pictures.dealer.com/kellehermotorfordfd/76db3eed0a0e0ca3664f2f8fc19d725c.pdf",
+      "kind": "brochure",
+      "read": "2026-12-12"
+    }
+  ]
+}

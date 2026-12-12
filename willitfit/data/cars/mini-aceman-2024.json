@@ -1,0 +1,66 @@
+{
+  "id": "mini-aceman-2024",
+  "make": "MINI",
+  "model": "Aceman",
+  "generation": "J05 (Aceman SE Favoured)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MINI Aceman",
+    "en-GB": "MINI Aceman",
+    "fr-FR": "MINI Aceman"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 59,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 95,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 39,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - MINI Aceman SE Favoured (2024) - km77.com",
+      "url": "https://www.km77.com/coches/mini/mini-aceman/2025/estandar/estandar/aceman-se-favoured/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

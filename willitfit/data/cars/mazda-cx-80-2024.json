@@ -1,0 +1,70 @@
+{
+  "id": "mazda-cx-80-2024",
+  "make": "Mazda",
+  "model": "CX-80",
+  "generation": "1st generation (six-seat PHEV)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mazda CX-80",
+    "en-GB": "Mazda CX-80",
+    "fr-FR": "Mazda CX-80"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 1050 mm"
+    },
+    "openingHeight": {
+      "value": 70.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 705 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 47.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 475 mm"
+    },
+    "floorWidth": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 1050 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 202,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 2020 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 155,
+    "cuFtSeatsUp": 5.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6470-mazda-cx-80-25-e-skyactiv-phev-takumi-plus-awd-automatik/mazda-cx-80-25-e-skyactiv-phev-takumi-plus-awd-automatik.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

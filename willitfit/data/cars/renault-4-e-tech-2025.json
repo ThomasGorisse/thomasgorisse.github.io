@@ -1,0 +1,69 @@
+{
+  "id": "renault-4-e-tech-2025",
+  "make": "Renault",
+  "model": "4 E-Tech",
+  "generation": "1st electric generation",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault 4 E-Tech",
+    "en-GB": "Renault 4 E-Tech",
+    "fr-FR": "Renault 4 E-Tech"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening width (Renault 4 E-Tech Electric 150 Iconic), converted from 860 mm"
+    },
+    "openingHeight": {
+      "value": 63,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening height (Renault 4 E-Tech Electric 150 Iconic), converted from 630 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Renault 4 E-Tech Electric 150 Iconic), converted from 800 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Renault 4 E-Tech Electric 150 Iconic), converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Renault 4 E-Tech Electric 150 Iconic), converted from 1505 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Renault 4 E-Tech Electric 150 Iconic",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6541-renault-r4-e-tech-electric-150-comfort-range-52-kwh-iconic/renault-r4-e-tech-electric-150-comfort-range-52-kwh-iconic.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

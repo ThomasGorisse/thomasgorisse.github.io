@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (Hybrid 140 test car); direct measurement replaces the 100 cm floor-width proxy, converted from 840 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 65,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (Hybrid 140 test car), converted from 650 mm"
     },
     "floorLengthSeatsUp": {
       "value": 82.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 162,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Hybrid 140 test car), converted from 1620 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260207135601/https://www.km77.com/coches/dacia/duster/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Dacia Duster Hybrid 140 Extreme",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6428-dacia-duster-hybrid-140-extreme/dacia-duster-hybrid-140-extreme.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

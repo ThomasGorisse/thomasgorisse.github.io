@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (Extended Range Trophy test car); direct measurement replaces the 96 cm floor-width proxy, converted from 850 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 62,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (Extended Range Trophy test car), converted from 620 mm"
     },
     "floorLengthSeatsUp": {
       "value": 64.0,
@@ -45,7 +48,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 151.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Extended Range Trophy test car), converted from 1515 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260118235231/https://www.km77.com/coches/mg/mg4/2023/estandar/mediciones-propias/detalle",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – MG4 Electric Extended Range Trophy",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6448-mg-mg4-electric-extended-range-trophy/mg-mg4-electric-extended-range-trophy.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

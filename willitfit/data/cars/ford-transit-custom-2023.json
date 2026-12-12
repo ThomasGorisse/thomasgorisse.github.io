@@ -1,0 +1,67 @@
+{
+  "id": "ford-transit-custom-2023",
+  "make": "Ford",
+  "model": "Transit Custom",
+  "generation": "2nd generation, L1H1 panel van",
+  "years": "2023–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Transit Custom",
+    "en-GB": "Ford Transit Custom",
+    "fr-FR": "Ford Transit Custom"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 140,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van, rear door aperture width (p. 15), converted from 1400 mm"
+    },
+    "openingHeight": {
+      "value": 131.6,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van, rear door aperture height (p. 15), converted from 1316 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 260.2,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van, load-floor length behind upright seats (p. 15), to bulkhead with load-through closed, converted from 2602 mm"
+    },
+    "floorWidth": {
+      "value": 139.2,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van, load-floor width between wheel arches (p. 15), converted from 1392 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5200,
+    "cuFtSeatsUp": 183.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford – Transit Custom dimensions",
+      "kind": "brochure",
+      "url": "https://globalvans.co.uk/avm/images/vans/FOTG/Ford%20Transit%20Custom%20Brochure%202025.pdf#page=15",
+      "read": "2026-12-12"
+    }
+  ]
+}

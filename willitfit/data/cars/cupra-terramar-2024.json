@@ -1,0 +1,70 @@
+{
+  "id": "cupra-terramar-2024",
+  "make": "Cupra",
+  "model": "Terramar",
+  "generation": "1st generation (VZ 4Drive test car)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Cupra Terramar",
+    "en-GB": "Cupra Terramar",
+    "fr-FR": "Cupra Terramar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 72,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening height on CUPRA Terramar VZ 2.0 TSI 4Drive"
+    },
+    "floorLengthSeatsUp": {
+      "value": 88,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats upright floor length on CUPRA Terramar VZ 2.0 TSI 4Drive"
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior floor width on CUPRA Terramar VZ 2.0 TSI 4Drive"
+    },
+    "height": {
+      "value": 43,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to luggage cover on CUPRA Terramar VZ 2.0 TSI 4Drive"
+    },
+    "floorLengthSeatsDown": {
+      "value": 154,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats folded floor length on CUPRA Terramar VZ 2.0 TSI 4Drive"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 540,
+    "cuFtSeatsUp": 19.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – CUPRA Terramar VZ 2.0 TSI 4Drive",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-cupra-terramar-typ-kp-2024-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

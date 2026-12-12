@@ -1,0 +1,66 @@
+{
+  "id": "suzuki-baleno-2016",
+  "make": "Suzuki",
+  "model": "Baleno",
+  "generation": "WB hatchback (European version)",
+  "years": "2016–2019",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Suzuki Baleno",
+    "en-GB": "Suzuki Baleno",
+    "fr-FR": "Suzuki Baleno"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 62,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 56,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Suzuki Baleno 5 puertas (2016) - km77.com",
+      "url": "https://www.km77.com/coches/suzuki/baleno/2016/5-puertas/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

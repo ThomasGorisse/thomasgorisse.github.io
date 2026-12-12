@@ -1,0 +1,66 @@
+{
+  "id": "renault-twingo-2007",
+  "make": "Renault",
+  "model": "Twingo",
+  "generation": "2nd generation (2012 facelift test car)",
+  "years": "2007–2014",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Twingo",
+    "en-GB": "Renault Twingo",
+    "fr-FR": "Renault Twingo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (rear-seat slider in the position reported by km77)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 36,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (rear-seat slider in the position reported by km77)"
+    },
+    "floorWidth": {
+      "value": 96,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (rear-seat slider in the position reported by km77)"
+    },
+    "height": {
+      "value": 56,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (rear-seat slider in the position reported by km77)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Renault Twingo 2012 - km77.com",
+      "url": "https://www.km77.com/coches/renault/twingo/2012/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

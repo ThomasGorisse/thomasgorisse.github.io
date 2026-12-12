@@ -1,0 +1,78 @@
+{
+  "id": "mitsubishi-outlander-2013",
+  "make": "Mitsubishi",
+  "model": "Outlander",
+  "generation": "3rd generation (European non-PHEV sample)",
+  "years": "2013–2021",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Outlander",
+    "en-GB": "Mitsubishi Outlander",
+    "fr-FR": "Mitsubishi Outlander"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.8,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 117 cm floor-width proxy, converted from 938 mm"
+    },
+    "openingHeight": {
+      "value": 80.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 816 mm less 8 mm sill step, converted from 808 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 95,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind row two)"
+    },
+    "floorWidth": {
+      "value": 117,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind row two)"
+    },
+    "height": {
+      "value": 42,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (behind row two)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.3,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with both the middle and rearmost rows folded, converted from 1743 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Mitsubishi Outlander Motion (2013) - km77.com",
+      "url": "https://www.km77.com/coches/mitsubishi/outlander/2013/estandar/motion/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Mitsubishi Outlander ClearTec Instyle 4WD 2.2 DI-D 110 5dr 4x4 2012",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705110157/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-outlander-cleartec-instyle-4wd-22-di-d",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "volkswagen-e-golf-2014",
+  "make": "Volkswagen",
+  "model": "e-Golf",
+  "generation": "Mk7 battery-electric hatchback",
+  "years": "2014–2020",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen e-Golf",
+    "en-GB": "Volkswagen e-Golf",
+    "fr-FR": "Volkswagen e-Golf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 68,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 43,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Volkswagen e-Golf ePower 115CV (2014-2016) - km77.com",
+      "url": "https://www.km77.com/coches/volkswagen/golf/2013/5-puertas/epower/e-golf-2014/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

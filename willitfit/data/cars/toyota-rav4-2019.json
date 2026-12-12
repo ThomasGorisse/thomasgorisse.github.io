@@ -22,7 +22,10 @@
       "note": "Estimated using minimum cargo width 39.4 in × 2.54 as aperture-width proxy. Opening unmeasured; verify hatch taper and trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 78.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate practical liftgate clearance reported by owners for the 2019–2025 RAV4; cargo-floor setting unspecified, converted from 31 in"
     },
     "floorLengthSeatsUp": {
       "value": 101.6,
@@ -57,6 +60,12 @@
       "kind": "brochure",
       "url": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "AutoReviewNest – Toyota RAV4 cargo opening measurements by generation",
+      "kind": "comparator",
+      "url": "https://autoreviewnest.com/rav4-door-opening-dimensions-for-easy-loading/",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (European e:HEV body); direct measurement replaces the 101 cm floor-width proxy, converted from 840 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 66,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (European e:HEV body), converted from 660 mm"
     },
     "floorLengthSeatsUp": {
       "value": 72.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 166,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (European e:HEV body), converted from 1660 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260119084912/https://www.km77.com/coches/honda/hr-v/2022/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Honda HR-V 1.5 i-MMD e:HEV Advance",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6570_honda-hr-v-15-i-mmd-ehev-advance-e-cvt/honda-hr-v-15-i-mmd-ehev-advance-e-cvt.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

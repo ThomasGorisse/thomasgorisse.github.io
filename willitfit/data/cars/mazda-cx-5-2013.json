@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.9,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 41.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 112.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear tailgate opening width, p. 10; direct measurement replaces the 104.9 cm floor-width proxy, converted from 1128 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 82.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear tailgate opening height, p. 10, converted from 827 mm"
     },
     "floorLengthSeatsUp": {
       "value": 98.3,
@@ -57,6 +60,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/mazda/cx-5/specs/2015/mazda_cx-5_mazda-cx-5_2015",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda North America – 2016.5 CX-5 specification deck",
+      "url": "https://manuals.plus/m/3fa2d244bd2db29866a1d97b071b1607bd1b3360cfcf4a26865aa7768a971867",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

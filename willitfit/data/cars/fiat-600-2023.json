@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 81,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (battery-electric test car); direct measurement replaces the 102 cm floor-width proxy, converted from 810 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 59,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (battery-electric test car), converted from 590 mm"
     },
     "floorLengthSeatsUp": {
       "value": 70.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 142,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (battery-electric test car), converted from 1420 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260420132158/https://www.km77.com/coches/fiat/600/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Fiat 600e La Prima",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6422-fiat-600e-la-prima/fiat-600e-la-prima.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

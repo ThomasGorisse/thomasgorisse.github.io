@@ -1,0 +1,62 @@
+{
+  "id": "honda-passport-2019",
+  "make": "Honda",
+  "model": "Passport",
+  "generation": "3rd generation (two-row US body)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Passport",
+    "en-GB": "Honda Passport",
+    "fr-FR": "Honda Passport"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture width using the lower end of the 44–46 in between-wheel-wells range, converted from 44 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 111.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Lower end of the approximate 44–46 in between-wheel-wells range for this generation, converted from 44 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 195.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Lower end of the approximate 77–80 in folded floor length for the 2022–2025 refresh, converted from 77 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Auto Roamer – Honda Passport cargo and sleeping dimensions",
+      "url": "https://www.autoroamer.com/posts/honda-passport-camping-guide.html",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

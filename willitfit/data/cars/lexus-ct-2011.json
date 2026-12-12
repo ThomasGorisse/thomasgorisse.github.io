@@ -1,0 +1,78 @@
+{
+  "id": "lexus-ct-2011",
+  "make": "Lexus",
+  "model": "CT 200h",
+  "generation": "1st generation ZWA10",
+  "years": "2011–2020",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Lexus CT 200h",
+    "en-GB": "Lexus CT 200h",
+    "fr-FR": "Lexus CT 200h"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 97 cm floor-width proxy, converted from 940 mm"
+    },
+    "openingHeight": {
+      "value": 59.1,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 604 mm less 13 mm sill step, converted from 591 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 97,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 30,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 155.1,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1551 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Lexus CT (2011) - km77.com",
+      "url": "https://www.km77.com/coches/lexus/ct/2011/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Lexus CT Executive CT 200h Automatik 5dr hatch 2011",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220119191938/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/lexus-ct-executive-ct-200h-automatik-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 70,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured cargo opening height, Volvo V90"
     },
     "floorLengthSeatsUp": {
       "value": 117.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 173,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured floor length with rear seats folded, Volvo V90"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260422151509/https://www.km77.com/coches/volvo/v90/2016/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Volvo V90",
+      "url": "https://kofferraum-check.de/kofferraum-check/volvo-v90-kofferraum-test/",
+      "kind": "comparator",
+      "read": "2026-12-12"
     }
   ]
 }

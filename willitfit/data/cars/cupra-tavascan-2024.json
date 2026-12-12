@@ -1,0 +1,70 @@
+{
+  "id": "cupra-tavascan-2024",
+  "make": "Cupra",
+  "model": "Tavascan",
+  "generation": "1st generation (Endurance test car)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Cupra Tavascan",
+    "en-GB": "Cupra Tavascan",
+    "fr-FR": "Cupra Tavascan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (Cupra Tavascan Endurance), converted from 895 mm"
+    },
+    "openingHeight": {
+      "value": 59,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (Cupra Tavascan Endurance), converted from 590 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Cupra Tavascan Endurance), converted from 935 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Cupra Tavascan Endurance), converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 171,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Cupra Tavascan Endurance), converted from 1710 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Cupra Tavascan Endurance",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6574-cupra-tavascan-endurance/cupra-tavascan-endurance.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

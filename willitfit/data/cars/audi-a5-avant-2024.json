@@ -1,0 +1,70 @@
+{
+  "id": "audi-a5-avant-2024",
+  "make": "Audi",
+  "model": "A5 Avant",
+  "generation": "1st A5 Avant (B10, successor to A4 Avant)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi A5 Avant",
+    "en-GB": "Audi A5 Avant",
+    "fr-FR": "Audi A5 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 84,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (Audi A5 Avant 2.0 TDI MHEV plus), converted from 840 mm"
+    },
+    "openingHeight": {
+      "value": 56,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (Audi A5 Avant 2.0 TDI MHEV plus), converted from 560 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Audi A5 Avant 2.0 TDI MHEV plus), converted from 1085 mm"
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Audi A5 Avant 2.0 TDI MHEV plus), converted from 965 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 186,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Audi A5 Avant 2.0 TDI MHEV plus), converted from 1860 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 465,
+    "cuFtSeatsUp": 16.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Audi A5 Avant 2.0 TDI MHEV plus",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6534-audi-a5-avant-20-tdi-mhev-plus-s-tronic/audi-a5-avant-20-tdi-mhev-plus-s-tronic.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

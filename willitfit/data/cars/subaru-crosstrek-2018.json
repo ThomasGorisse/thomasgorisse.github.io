@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 42.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 65.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear gate opening height, p. 8, converted from 25.8 in"
     },
     "floorLengthSeatsUp": {
       "value": 82.0,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/subaru/crosstrek/specs/2020/subaru_crosstrek_subaru-crosstrek_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Subaru of America – 2019 Crosstrek product specifications",
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/crosstrek/2019_CrosstrekSpec.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 118.3,
+      "estimated": false,
+      "src": 1,
+      "note": "W206 widest point of rear opening, five-seat short-wheelbase window van, p. 36; direct measurement replaces the 112 cm floor-width proxy, converted from 1183 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 113.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear-lid body opening H202, five-seat short-wheelbase window van, p. 36, converted from 1134 mm"
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -46,7 +49,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 187.6,
+      "estimated": false,
+      "src": 1,
+      "note": "L212-1 length to row one with row two folded/tumbled, short-wheelbase window van, p. 35, converted from 1876 mm"
     }
   },
   "volume": {
@@ -60,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260305082540/https://www.km77.com/coches/volkswagen/caddy/2015/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Volkswagen Commercial Vehicles – Caddy converter guidelines, window van",
+      "kind": "manufacturer",
+      "url": "https://storage.customized-solution.com/csp-public/content/Technische-Informationen/Caddy/Caddy_2015-2020/Body-builder-guidelines-Caddy-EN-28-2019.pdf#page=36",
+      "read": "2026-12-12"
     }
   ]
 }

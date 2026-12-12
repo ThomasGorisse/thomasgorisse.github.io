@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 78,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured cargo opening height, Mazda CX-60 e-Skyactiv D 254 AWD"
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 162,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured floor length with rear seats folded, Mazda CX-60 e-Skyactiv D 254 AWD"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260615201551/https://www.km77.com/coches/mazda/cx-60/2022/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Mazda CX-60 e-Skyactiv D 254 AWD",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-mazda-cx-60-2022-bis/",
+      "kind": "comparator",
+      "read": "2026-12-12"
     }
   ]
 }

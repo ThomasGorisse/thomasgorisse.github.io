@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 95.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 6, opening width; direct measurement replaces the 95 cm floor-width proxy, converted from 880 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 64.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 6, opening height, converted from 645 mm"
     },
     "floorLengthSeatsUp": {
       "value": 103.0,
@@ -46,7 +49,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 193.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, floor length with rear seats folded, converted from 1935 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260519060436/https://www.km77.com/coches/tesla/model-y/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Tesla Model Y (Juniper)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1785837167/ADAC-eV/KOR/Text/PDF/tesla-model-y__1__fdxufm.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

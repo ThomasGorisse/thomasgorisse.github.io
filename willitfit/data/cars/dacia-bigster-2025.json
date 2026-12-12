@@ -1,0 +1,70 @@
+{
+  "id": "dacia-bigster-2025",
+  "make": "Dacia",
+  "model": "Bigster",
+  "generation": "1st generation (Hybrid 155 test car)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Dacia Bigster",
+    "en-GB": "Dacia Bigster",
+    "fr-FR": "Dacia Bigster"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 73,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening height on Dacia Bigster Hybrid 155"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats upright floor length on Dacia Bigster Hybrid 155"
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior floor width on Dacia Bigster Hybrid 155"
+    },
+    "height": {
+      "value": 43,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to luggage cover on Dacia Bigster Hybrid 155"
+    },
+    "floorLengthSeatsDown": {
+      "value": 164,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats folded floor length on Dacia Bigster Hybrid 155"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 546,
+    "cuFtSeatsUp": 19.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Dacia Bigster Hybrid 155",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-dacia-bigster-2025-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

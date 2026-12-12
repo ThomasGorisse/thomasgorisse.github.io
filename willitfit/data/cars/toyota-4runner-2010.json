@@ -1,0 +1,63 @@
+{
+  "id": "toyota-4runner-2010",
+  "make": "Toyota",
+  "model": "4Runner",
+  "generation": "5th generation N280 (five-seat layout)",
+  "years": "2010–2024",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota 4Runner",
+    "en-GB": "Toyota 4Runner",
+    "fr-FR": "Toyota 4Runner"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Opening width estimated from the measured-reference width between the wheel arches, converted from 43.5 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Approximate floor length behind row two in the five-seat layout, converted from 41 in"
+    },
+    "floorWidth": {
+      "value": 110.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Approximate width between wheel arches in the five-seat layout, converted from 43.5 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1337,
+    "cuFtSeatsUp": 47.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Algorithm Overland – Toyota 4Runner cargo measurements by generation",
+      "url": "https://www.algorithmoverland.com/gear/toyota-4runner",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bmw-2-series-gran-tourer-2015",
+  "make": "BMW",
+  "model": "2 Series Gran Tourer",
+  "generation": "1st generation F46",
+  "years": "2015–2022",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW 2 Series Gran Tourer",
+    "en-GB": "BMW 2 Series Gran Tourer",
+    "fr-FR": "BMW 2 Series Gran Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row two, third row stowed)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 92,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind row two, third row stowed)"
+    },
+    "floorWidth": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind row two, third row stowed)"
+    },
+    "height": {
+      "value": 40,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (behind row two, third row stowed)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - BMW Serie 2 Gran Tourer Gran Tourer (2015) - km77.com",
+      "url": "https://www.km77.com/coches/bmw/serie-2-gran-tourer/2015/gran-tourer/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

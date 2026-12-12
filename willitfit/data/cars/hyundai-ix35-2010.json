@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-ix35-2010",
+  "make": "Hyundai",
+  "model": "ix35",
+  "generation": "LM (European Tucson predecessor)",
+  "years": "2010–2015",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai ix35",
+    "en-GB": "Hyundai ix35",
+    "fr-FR": "Hyundai ix35"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 101 cm floor-width proxy, converted from 980 mm"
+    },
+    "openingHeight": {
+      "value": 74.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC height from boot floor to top of opening, with a flush sill, converted from 745 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 87,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 43,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 164.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1645 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Hyundai ix35 Tecno (2010) - km77.com",
+      "url": "https://www.km77.com/coches/hyundai/ix35/2010/estandar/tecno/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Hyundai ix35 Style 4 WD 2.0 CRDi 5dr 4x4 2010",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706034455/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-ix35-style-4-wd-20-crdi-5dr-4x4-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

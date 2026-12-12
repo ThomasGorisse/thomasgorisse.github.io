@@ -1,0 +1,67 @@
+{
+  "id": "citroen-jumpy-2016",
+  "make": "Citroën",
+  "model": "Jumpy / Dispatch",
+  "generation": "3rd generation, M panel van",
+  "years": "2016–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Jumpy / Dispatch",
+    "en-GB": "Citroën Dispatch",
+    "fr-FR": "Citroën Jumpy / Dispatch"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 128.2,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, M panel van, rear door aperture width (p. 15), converted from 1282 mm"
+    },
+    "openingHeight": {
+      "value": 122,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, M panel van, rear door aperture height (p. 15), converted from 1220 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 251.2,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, M panel van, load-floor length behind upright seats (p. 15), without Moduwork; rear lock can subtract about 50 mm, converted from 2512 mm"
+    },
+    "floorWidth": {
+      "value": 125.8,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, M panel van, load-floor width between wheel arches (p. 15), converted from 1258 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5300,
+    "cuFtSeatsUp": 187.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Citroën – Jumpy / Dispatch dimensions",
+      "kind": "brochure",
+      "url": "https://d1amhj1m505d5v.cloudfront.net/wp-content/uploads/sites/21/2022/10/citroen-dispatch-prices-specifications-brochure-september-2022.pdf#page=15",
+      "read": "2026-12-12"
+    }
+  ]
+}

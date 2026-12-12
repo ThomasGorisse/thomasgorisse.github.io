@@ -16,7 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 91.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum liftgate opening width, measured at top of opening, p. 6, converted from 917.2 mm"
     },
     "openingHeight": {
       "value": 72.4,
@@ -53,6 +56,12 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/jeep-cherokee-kl",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Jeep – 2014 Cherokee specifications",
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2014_JP_Cherokee_SP.pdf",
+      "kind": "press-kit",
+      "read": "2026-12-12"
     }
   ]
 }

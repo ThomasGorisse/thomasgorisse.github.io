@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot opening width (Y), p. 11; direct measurement replaces the 108 cm floor-width proxy, converted from 859 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 89.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot entrance height (Z), p. 11, converted from 894 mm"
     },
     "floorLengthSeatsUp": {
       "value": 32.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251217121453/https://www.km77.com/coches/dacia/lodgy/2012/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Dacia Switzerland – Lodgy and Lodgy Stepway dimensions",
+      "url": "https://cdn.group.renault.com/dac/ch/dacia-new-cars/brochures/Dacia_Lodgy_BR_f.pdf",
+      "kind": "brochure",
+      "read": "2026-12-12"
     }
   ]
 }

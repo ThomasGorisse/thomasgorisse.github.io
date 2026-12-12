@@ -1,0 +1,65 @@
+{
+  "id": "vauxhall-vivaro-2014",
+  "make": "Vauxhall",
+  "model": "Vivaro",
+  "generation": "2nd generation B, L1H1 panel van",
+  "years": "2014–2019",
+  "body": "van",
+  "markets": [
+    "UK"
+  ],
+  "names": {
+    "en-US": "Vauxhall Vivaro",
+    "en-GB": "Vauxhall Vivaro",
+    "fr-FR": "Vauxhall Vivaro"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation B, L1H1 panel van, rear door aperture width (p. 63), converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 132,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation B, L1H1 panel van, rear door aperture height (p. 63), converted from 1320 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 253.7,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation B, L1H1 panel van, load-floor length behind upright seats (p. 63), converted from 2537 mm"
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation B, L1H1 panel van, load-floor width between wheel arches (p. 63), converted from 1268 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vauxhall – Vivaro dimensions",
+      "kind": "brochure",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/e-brochures/range/commerical/19my/brochures/22nd_February_2019.pdf#page=63",
+      "read": "2026-12-12"
+    }
+  ]
+}

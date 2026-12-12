@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 90.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 105 cm floor-width proxy, converted from 905 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 62.6,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 831 mm less 205 mm sill step, converted from 626 mm"
     },
     "floorLengthSeatsUp": {
       "value": 50.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 121.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1215 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251020062559/https://www.km77.com/coches/hyundai/i10/2014/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Hyundai i10 1.0 Style 5dr hatch 2014",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220517183331/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-i10-10-style-5dr-hatch-2014",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum rear opening width at floor; direct measurement replaces the 96 cm floor-width proxy, converted from 916 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 53.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening height, converted from 532 mm"
     },
     "floorLengthSeatsUp": {
       "value": 82.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 150.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Floor length to front seatback on the standard cargo floor, converted from 1508 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251021134421/https://www.km77.com/coches/volvo/v40/2016/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Volvo Cars – 2017 V40 technical specifications",
+      "url": "https://volvoclub.org.uk/pdf/v40/v40_2017_techspecs.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

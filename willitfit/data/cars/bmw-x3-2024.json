@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 105.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 110 cm floor-width proxy, converted from 1055 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 62,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 620 mm"
     },
     "floorLengthSeatsUp": {
       "value": 90.5,
@@ -46,7 +49,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 175,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded, converted from 1750 mm"
     }
   },
   "volume": {
@@ -60,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260118142942/https://www.km77.com/coches/bmw/x3/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – BMW X3 20d M Sport xDrive",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6538-bmw-x3-20d-m-sportpaket-xdrive-steptronic/bmw-x3-20d-m-sportpaket-xdrive-steptronic.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -28,7 +28,10 @@
       "note": "29.2 in × 2.54; rear tailgate opening height."
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 52.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo length behind upright third row, p. 6; Canadian inline-six model with matching North American cargo layout, converted from 527 mm"
     },
     "floorWidth": {
       "value": 111.0,
@@ -60,6 +63,12 @@
       "kind": "press-kit",
       "url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/223263/download/2024%20CX-90%20Spec%20Deck.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda Canada – 2025 CX-90 MHEV specifications",
+      "url": "https://www.mazda.ca/globalassets/mazda-canada/en/pdf/brochures/vehicles/cx-90-mhev/2025-mazda-cx-90-mhev-specs-en.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

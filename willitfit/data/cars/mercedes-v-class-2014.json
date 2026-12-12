@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 119.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 133.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (Long wheelbase); direct measurement replaces the 119 cm floor-width proxy, converted from 1335 mm"
     },
     "openingHeight": {
       "value": null
@@ -59,6 +59,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260219095723/https://www.km77.com/coches/mercedes/clase-v/2014/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Mercedes-Benz V 300 d Long Avantgarde",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6462-mercedes-benz-v-300-d-lang-avantgarde-9g-tronic/mercedes-benz-v-300-d-lang-avantgarde-9g-tronic.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

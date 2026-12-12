@@ -1,0 +1,78 @@
+{
+  "id": "citroen-ds4-2011",
+  "make": "Citroën",
+  "model": "DS4",
+  "generation": "1st generation, subsequently badged DS 4",
+  "years": "2011–2018",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën DS4",
+    "en-GB": "Citroën DS4",
+    "fr-FR": "Citroën DS4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.2,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 104 cm floor-width proxy, converted from 972 mm"
+    },
+    "openingHeight": {
+      "value": 55.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 793 mm less 234 mm sill step, converted from 559 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 82,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 104,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 52,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 148,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1480 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Citroën DS4 5 puertas Sport (2011) - km77.com",
+      "url": "https://www.km77.com/coches/citroen/ds4/2011/5-puertas/sport/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Citroen DS4 HDI 165 5dr hatch 2011",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706043145/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-ds4-hdi-165-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

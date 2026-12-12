@@ -22,7 +22,10 @@
       "note": "Estimated aperture proxy using the published wheelhouse floor width (48.8 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
     },
     "openingHeight": {
-      "value": null
+      "value": 93.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear cargo opening height published with the review of the 2021 Armada Platinum 4WD, converted from 36.7 in"
     },
     "floorLengthSeatsUp": {
       "value": 51.6,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/nissan/armada/specs/2020/nissan_armada_nissan-armada_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Two Guys and a Ride – 2021 Nissan Armada Platinum 4WD walk-around",
+      "kind": "comparator",
+      "url": "https://www.youtube.com/watch?v=de4-syqqnkQ",
+      "read": "2026-12-12"
     }
   ]
 }

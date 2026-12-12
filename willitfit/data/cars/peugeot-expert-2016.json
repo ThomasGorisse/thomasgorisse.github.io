@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-expert-2016",
+  "make": "Peugeot",
+  "model": "Expert",
+  "generation": "3rd generation, Standard panel van",
+  "years": "2016–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Expert",
+    "en-GB": "Peugeot Expert",
+    "fr-FR": "Peugeot Expert"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 128.2,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, Standard panel van, rear door aperture width (p. 22), converted from 1282 mm"
+    },
+    "openingHeight": {
+      "value": 122,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, Standard panel van, rear door aperture height (p. 22), converted from 1220 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 251.2,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, Standard panel van, load-floor length behind upright seats (p. 22), load-through closed, converted from 2512 mm"
+    },
+    "floorWidth": {
+      "value": 125.8,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, Standard panel van, load-floor width between wheel arches (p. 22), converted from 1258 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5300,
+    "cuFtSeatsUp": 187.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Peugeot – Expert dimensions",
+      "kind": "brochure",
+      "url": "https://globalvans.co.uk/avm/images/vans/PEEX/Peugeot%20Expert%20Brochure%202025.pdf#page=22",
+      "read": "2026-12-12"
+    }
+  ]
+}

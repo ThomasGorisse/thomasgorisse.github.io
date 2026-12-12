@@ -1,0 +1,66 @@
+{
+  "id": "bmw-2-series-active-tourer-2014",
+  "make": "BMW",
+  "model": "2 Series Active Tourer",
+  "generation": "1st generation F45",
+  "years": "2014–2021",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW 2 Series Active Tourer",
+    "en-GB": "BMW 2 Series Active Tourer",
+    "fr-FR": "BMW 2 Series Active Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (smaller of the reported 74 and 87 cm depths)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 74,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (smaller of the reported 74 and 87 cm depths)"
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (smaller of the reported 74 and 87 cm depths)"
+    },
+    "height": {
+      "value": 46,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (smaller of the reported 74 and 87 cm depths)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - BMW Serie 2 Active Tourer Active Tourer (2014) - km77.com",
+      "url": "https://www.km77.com/coches/bmw/serie-2-active-tourer/2014/active-tourer/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}
