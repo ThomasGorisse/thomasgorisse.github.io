@@ -1,0 +1,75 @@
+{
+  "id": "renault-talisman-sedan-2016",
+  "make": "Renault",
+  "model": "Talisman",
+  "generation": "1st generation Sedan (2016–2022)",
+  "years": "2016–2022",
+  "body": "sedan",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Renault Talisman",
+    "en-GB": "Renault Talisman",
+    "fr-FR": "Renault Talisman",
+    "de-DE": "Renault Talisman",
+    "it-IT": "Renault Talisman",
+    "es-ES": "Renault Talisman"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 52.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 76 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 515,
+    "cuFtSeatsUp": 18.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Talisman Berlina (2016) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/renault/talisman/2016/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

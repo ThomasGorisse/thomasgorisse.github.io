@@ -1,0 +1,74 @@
+{
+  "id": "dfsk-600-2024",
+  "make": "DFSK",
+  "model": "600",
+  "generation": "1st generation 7-seat (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE"
+  ],
+  "names": {
+    "en-US": "DFSK 600",
+    "en-GB": "DFSK 600",
+    "fr-FR": "DFSK 600",
+    "de-DE": "DFSK 600",
+    "it-IT": "DFSK 600",
+    "es-ES": "DFSK 600"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (107 cm behind 2nd row with 3rd row folded)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 130 cm)"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 82 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 465,
+    "cuFtSeatsUp": 16.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – DFSK 600 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/dfsk/600/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "seat-toledo-2012",
+  "make": "SEAT",
+  "model": "Toledo",
+  "generation": "4th generation KG (2012–2019)",
+  "years": "2012–2019",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SEAT Toledo",
+    "en-GB": "SEAT Toledo",
+    "fr-FR": "SEAT Toledo",
+    "de-DE": "SEAT Toledo",
+    "it-IT": "SEAT Toledo",
+    "es-ES": "SEAT Toledo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 58.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 550,
+    "cuFtSeatsUp": 19.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SEAT Toledo 5 puertas (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

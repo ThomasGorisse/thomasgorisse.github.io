@@ -1,0 +1,75 @@
+{
+  "id": "citroen-c-elysee-2013",
+  "make": "Citroën",
+  "model": "C-Elysée",
+  "generation": "2nd generation (2013–2020)",
+  "years": "2013–2020",
+  "body": "sedan",
+  "markets": [
+    "ES",
+    "IT",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Citroën C-Elysée",
+    "en-GB": "Citroën C-Elysée",
+    "fr-FR": "Citroën C-Elysée",
+    "de-DE": "Citroën C-Elysée",
+    "it-IT": "Citroën C-Elysée",
+    "es-ES": "Citroën C-Elysée"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 506,
+    "cuFtSeatsUp": 17.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Citroën C-Elysée (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/citroen/c-elysee/2013/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

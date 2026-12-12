@@ -1,0 +1,77 @@
+{
+  "id": "mercedes-g-class-2018",
+  "make": "Mercedes-Benz",
+  "model": "G-Class",
+  "generation": "2nd generation W463A / W465 (2018–)",
+  "years": "2018–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz G-Class",
+    "en-GB": "Mercedes-Benz G-Class",
+    "fr-FR": "Mercedes-Benz Classe G",
+    "de-DE": "Mercedes-Benz G-Klasse",
+    "it-IT": "Mercedes-Benz Classe G",
+    "es-ES": "Mercedes-Benz Clase G"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 454,
+    "cuFtSeatsUp": 16.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase G (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-g/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
