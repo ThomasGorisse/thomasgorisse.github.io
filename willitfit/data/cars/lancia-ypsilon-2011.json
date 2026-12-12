@@ -1,0 +1,77 @@
+{
+  "id": "lancia-ypsilon-2011",
+  "make": "Lancia",
+  "model": "Ypsilon",
+  "generation": "3rd generation Type 846 (2011–2024)",
+  "years": "2011–2024",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Lancia Ypsilon",
+    "en-GB": "Chrysler Ypsilon",
+    "fr-FR": "Lancia Ypsilon",
+    "de-DE": "Lancia Ypsilon",
+    "it-IT": "Lancia Ypsilon",
+    "es-ES": "Lancia Ypsilon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 88.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 885 mm"
+    },
+    "openingHeight": {
+      "value": 82.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 828 mm (loading sill 71.4 cm / 714 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 59.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 594 mm"
+    },
+    "floorWidth": {
+      "value": 94.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 943 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 118.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1184 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Lancia Ypsilon 1.2 8v Start Stop S by MomoDesign 5dr hatch 2015 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200813204131/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ypsilon-12-8v-start-stop-s-momodesign-5dr-hatch",
+      "read": "2026-12-12"
+    }
+  ]
+}

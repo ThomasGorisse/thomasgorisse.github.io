@@ -1,0 +1,78 @@
+{
+  "id": "fiat-500l-2012",
+  "make": "Fiat",
+  "model": "500L",
+  "generation": "1st generation (2012–2022)",
+  "years": "2012–2022",
+  "body": "mpv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat 500L",
+    "en-GB": "Fiat 500L",
+    "fr-FR": "Fiat 500L",
+    "de-DE": "Fiat 500L",
+    "it-IT": "Fiat 500L",
+    "es-ES": "Fiat 500L"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 956 mm"
+    },
+    "openingHeight": {
+      "value": 85.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 858 mm (loading sill 65.8 cm / 658 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 700 mm"
+    },
+    "floorWidth": {
+      "value": 97.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 974 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 121.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1211 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat 500L Easy 1.4 16V 70kW 5dr MPV 2012 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201024024832/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-500l-easy-14-16v-70kw-5dr-mpv-2012",
+      "read": "2026-12-12"
+    }
+  ]
+}

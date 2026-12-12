@@ -1,0 +1,75 @@
+{
+  "id": "fiat-doblo-2010",
+  "make": "Fiat",
+  "model": "Doblò",
+  "generation": "2nd generation Type 263 (2010–2022)",
+  "years": "2010–2022",
+  "body": "mpv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Doblò",
+    "en-GB": "Fiat Doblo",
+    "fr-FR": "Fiat Doblò",
+    "de-DE": "Fiat Doblò",
+    "it-IT": "Fiat Doblò",
+    "es-ES": "Fiat Doblò"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1231 mm"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1004 mm"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1120 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1382 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat Doblo Multijet 1.6 JTD 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201020091356/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-doblo-multijet-16-jtd-5dr-estate-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}
