@@ -1,0 +1,82 @@
+{
+  "id": "ford-transit-courier-van-2014",
+  "make": "Ford",
+  "model": "Transit Courier Van",
+  "generation": "1st generation Panel Van (2014–2023)",
+  "years": "2014–2023",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Transit Courier Van",
+    "en-GB": "Ford Transit Courier Van",
+    "fr-FR": "Ford Transit Courier Fourgon",
+    "de-DE": "Ford Transit Courier Kastenwagen",
+    "it-IT": "Ford Transit Courier Van",
+    "es-ES": "Ford Transit Courier Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.2,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl width between wheel arches (1012 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 135.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo floor length, converted from 1358 mm"
+    },
+    "floorWidth": {
+      "value": 101.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1012 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Ford Transit Courier I Van",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/ford/transit-courier/i/van-facelifting/",
+      "read": "2026-12-12"
+    }
+  ]
+}

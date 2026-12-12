@@ -1,0 +1,85 @@
+{
+  "id": "peugeot-partner-van-1996",
+  "make": "Peugeot",
+  "model": "Partner Van",
+  "generation": "1st generation M49/M59 Panel Van (1996–2008)",
+  "years": "1996–2008",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Partner Van",
+    "en-GB": "Peugeot Partner Van",
+    "fr-FR": "Peugeot Partner Fourgon",
+    "de-DE": "Peugeot Partner Kastenwagen",
+    "it-IT": "Peugeot Partner Van",
+    "es-ES": "Peugeot Partner Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl cargo width (1160 mm; loading sill 57.0 cm / 570 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 134.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo floor length, converted from 1340 mm"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo width, converted from 1160 mm"
+    },
+    "height": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo height, converted from 1130 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Peugeot Partner I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/peugeot/partner/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

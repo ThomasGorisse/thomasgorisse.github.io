@@ -1,0 +1,82 @@
+{
+  "id": "maxus-euniq-5-2022",
+  "make": "Maxus",
+  "model": "Euniq 5",
+  "generation": "1st generation Electric 7-seat MPV (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "PL",
+    "DE",
+    "AT",
+    "CH",
+    "ES",
+    "PT",
+    "IE"
+  ],
+  "names": {
+    "en-US": "Maxus Euniq 5",
+    "en-GB": "Maxus Euniq 5",
+    "fr-FR": "Maxus Euniq 5",
+    "de-DE": "Maxus Euniq 5",
+    "it-IT": "Maxus Euniq 5",
+    "es-ES": "Maxus Euniq 5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (120 cm; 34 cm behind 3rd row)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Maxus Euniq 5 (2022) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/maxus/euniq-5/2022/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

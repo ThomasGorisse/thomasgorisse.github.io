@@ -1,0 +1,88 @@
+{
+  "id": "citroen-nemo-van-2008",
+  "make": "Citroën",
+  "model": "Nemo Van",
+  "generation": "1st generation Panel Van (2008–2017)",
+  "years": "2008–2017",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Nemo Van",
+    "en-GB": "Citroën Nemo Van",
+    "fr-FR": "Citroën Nemo Fourgon",
+    "de-DE": "Citroën Nemo Kastenwagen",
+    "it-IT": "Citroën Nemo Van",
+    "es-ES": "Citroën Nemo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening width, converted from 1056 mm"
+    },
+    "openingHeight": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening height, converted from 1046 mm (loading sill 53.0 cm / 530 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 152.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo floor length, converted from 1523 mm"
+    },
+    "floorWidth": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl narrowest cargo width between wheel arches, converted from 1046 mm"
+    },
+    "height": {
+      "value": 118.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo height, converted from 1181 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Citroën Nemo Van",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/citroen/nemo/van/",
+      "read": "2026-12-12"
+    }
+  ]
+}

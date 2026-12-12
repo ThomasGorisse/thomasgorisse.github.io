@@ -1,0 +1,86 @@
+{
+  "id": "renault-espace-1997",
+  "make": "Renault",
+  "model": "Espace",
+  "generation": "3rd generation JE (1997–2002)",
+  "years": "1997–2002",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Espace",
+    "en-GB": "Renault Espace",
+    "fr-FR": "Renault Espace",
+    "de-DE": "Renault Espace",
+    "it-IT": "Renault Espace",
+    "es-ES": "Renault Espace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl width between wheel arches (1121 mm; loading sill 53.3 cm / 533 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length behind 2nd row, converted from 1170 mm (275 L in 7-seat layout)"
+    },
+    "floorWidth": {
+      "value": 112.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1121 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 199.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1990 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 275,
+    "cuFtSeatsUp": 9.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Espace III",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/espace/iii/van/",
+      "read": "2026-12-12"
+    }
+  ]
+}

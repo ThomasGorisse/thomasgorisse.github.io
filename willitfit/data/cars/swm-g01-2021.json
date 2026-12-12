@@ -1,0 +1,80 @@
+{
+  "id": "swm-g01-2021",
+  "make": "SWM",
+  "model": "G01",
+  "generation": "1st generation (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "IT",
+    "ES",
+    "PT",
+    "DE",
+    "AT",
+    "CH",
+    "PL",
+    "BE",
+    "NL"
+  ],
+  "names": {
+    "en-US": "SWM G01",
+    "en-GB": "SWM G01",
+    "fr-FR": "SWM G01",
+    "de-DE": "SWM G01",
+    "it-IT": "SWM G01",
+    "es-ES": "SWM G01"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 81 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 570,
+    "cuFtSeatsUp": 20.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SWM G01 (2021) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/swm/g01/2021/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "ford-transit-connect-van-2002",
+  "make": "Ford",
+  "model": "Transit Connect Van",
+  "generation": "1st generation SWB Panel Van (2002–2013)",
+  "years": "2002–2013",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect Van",
+    "en-GB": "Ford Transit Connect Van",
+    "fr-FR": "Ford Transit Connect Fourgon",
+    "de-DE": "Ford Transit Connect Kastenwagen",
+    "it-IT": "Ford Transit Connect Van",
+    "es-ES": "Ford Transit Connect Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening width, converted from 1293 mm"
+    },
+    "openingHeight": {
+      "value": 114.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening height, converted from 1145 mm (loading sill 59.8 cm / 598 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 173.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo floor length, converted from 1739 mm"
+    },
+    "floorWidth": {
+      "value": 149.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo width, converted from 1490 mm"
+    },
+    "height": {
+      "value": 119.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo height, converted from 1193 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Ford Transit Connect I Van SWB",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/ford/transit-connect/i/van-swb/",
+      "read": "2026-12-12"
+    }
+  ]
+}

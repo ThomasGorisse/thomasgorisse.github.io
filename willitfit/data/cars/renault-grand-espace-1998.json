@@ -1,0 +1,86 @@
+{
+  "id": "renault-grand-espace-1998",
+  "make": "Renault",
+  "model": "Grand Espace",
+  "generation": "3rd generation JE Long Wheelbase (1998–2002)",
+  "years": "1998–2002",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Grand Espace",
+    "en-GB": "Renault Grand Espace",
+    "fr-FR": "Renault Grand Espace",
+    "de-DE": "Renault Grand Espace",
+    "it-IT": "Renault Grand Espace",
+    "es-ES": "Renault Grand Espace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl width between wheel arches (1121 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 144.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length behind 2nd row, converted from 1440 mm"
+    },
+    "floorWidth": {
+      "value": 112.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1121 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 226.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2260 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Grand Espace III",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/espace/iii/grand-espace/",
+      "read": "2026-12-12"
+    }
+  ]
+}
