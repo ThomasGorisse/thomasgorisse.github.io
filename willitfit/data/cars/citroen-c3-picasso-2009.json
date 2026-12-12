@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c3-picasso-2009",
+  "make": "Citroën",
+  "model": "C3 Picasso",
+  "generation": "1st generation (2009–2017)",
+  "years": "2009–2017",
+  "body": "mpv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C3 Picasso",
+    "en-GB": "Citroën C3 Picasso",
+    "fr-FR": "Citroën C3 Picasso",
+    "de-DE": "Citroën C3 Picasso",
+    "it-IT": "Citroën C3 Picasso",
+    "es-ES": "Citroën C3 Picasso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1003 mm"
+    },
+    "openingHeight": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 820 mm (loading sill 66.0 cm / 660 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 849 mm"
+    },
+    "floorWidth": {
+      "value": 90.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 903 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1448 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C3 Picasso VTi 120 Exclusive 5dr mpv 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201021154202/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c3-picasso-vti-120-exclusive-5dr-mpv-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

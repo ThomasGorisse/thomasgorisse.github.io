@@ -1,0 +1,79 @@
+{
+  "id": "mercedes-glc-coupe-2016",
+  "make": "Mercedes-Benz",
+  "model": "GLC Coupé",
+  "generation": "1st generation C253 (2016–2023)",
+  "years": "2016–2023",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GLC Coupé",
+    "en-GB": "Mercedes-Benz GLC Coupé",
+    "fr-FR": "Mercedes-Benz GLC Coupé",
+    "de-DE": "Mercedes-Benz GLC Coupé",
+    "it-IT": "Mercedes-Benz GLC Coupé",
+    "es-ES": "Mercedes-Benz GLC Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 940 mm"
+    },
+    "openingHeight": {
+      "value": 64.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 647 mm (loading sill 83.3 cm / 833 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 989 mm"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1100 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1798 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz GLC Coupe 350 e 5dr saloon 2017 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220815041206/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-coupe-350-e-5dr-saloon-2017",
+      "read": "2026-12-12"
+    }
+  ]
+}

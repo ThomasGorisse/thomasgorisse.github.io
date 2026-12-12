@@ -1,0 +1,79 @@
+{
+  "id": "volvo-s90-2016",
+  "make": "Volvo",
+  "model": "S90",
+  "generation": "1st generation SPA (2016–)",
+  "years": "2016–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo S90",
+    "en-GB": "Volvo S90",
+    "fr-FR": "Volvo S90",
+    "de-DE": "Volvo S90",
+    "it-IT": "Volvo S90",
+    "es-ES": "Volvo S90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1006 mm"
+    },
+    "openingHeight": {
+      "value": 48.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 482 mm (loading sill 68.7 cm / 687 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1138 mm"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 980 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 192.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1920 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo S90 D4 4dr saloon 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200804115710/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/s90-d4-4dr-saloon-2016",
+      "read": "2026-12-12"
+    }
+  ]
+}
