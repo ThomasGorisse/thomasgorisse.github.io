@@ -1,0 +1,76 @@
+{
+  "id": "genesis-g70-2021",
+  "make": "Genesis",
+  "model": "G70",
+  "generation": "1st generation IK Sedan (2021–)",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Genesis G70",
+    "en-GB": "Genesis G70",
+    "fr-FR": "Genesis G70",
+    "de-DE": "Genesis G70",
+    "it-IT": "Genesis G70",
+    "es-ES": "Genesis G70"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check boot width (97 cm)"
+    },
+    "openingHeight": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured maximum height at boot opening (38–54 cm; loading sill 71 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Genesis G70 Limousine",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/genesis-g70-limousine-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

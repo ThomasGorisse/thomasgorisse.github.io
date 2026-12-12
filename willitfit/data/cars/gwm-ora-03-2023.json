@@ -1,0 +1,80 @@
+{
+  "id": "gwm-ora-03-2023",
+  "make": "GWM",
+  "model": "ORA 03",
+  "generation": "1st generation ORA Funky Cat / 03 (2023–)",
+  "years": "2023–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "UK",
+    "IT",
+    "ES"
+  ],
+  "names": {
+    "en-US": "GWM ORA 03",
+    "en-GB": "GWM ORA 03",
+    "fr-FR": "GWM ORA 03",
+    "de-DE": "GWM ORA 03 (Funky Cat)",
+    "it-IT": "GWM ORA 03",
+    "es-ES": "GWM ORA 03"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check boot width (103 cm)"
+    },
+    "openingHeight": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 83 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (48 cm at top)"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (173 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – ORA Funky Cat / GWM ORA 03",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/ora-funky-cat-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

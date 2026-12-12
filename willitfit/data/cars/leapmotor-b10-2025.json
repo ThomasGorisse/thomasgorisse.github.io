@@ -1,0 +1,81 @@
+{
+  "id": "leapmotor-b10-2025",
+  "make": "Leapmotor",
+  "model": "B10",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Leapmotor B10",
+    "en-GB": "Leapmotor B10",
+    "fr-FR": "Leapmotor B10",
+    "de-DE": "Leapmotor B10",
+    "it-IT": "Leapmotor B10",
+    "es-ES": "Leapmotor B10"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check boot width between wheel arches (94 cm)"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (61 cm at top)"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width between wheel arches"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (184 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Leapmotor B10",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/kofferraum-test-leapmotor-b10-bev-2025-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

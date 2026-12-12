@@ -1,0 +1,82 @@
+{
+  "id": "bmw-6-series-gt-2017",
+  "make": "BMW",
+  "model": "6 Series Gran Turismo",
+  "generation": "1st generation G32 (2017–2023)",
+  "years": "2017–2023",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 6 Series Gran Turismo",
+    "en-GB": "BMW 6 Series Gran Turismo",
+    "fr-FR": "BMW Série 6 Gran Turismo",
+    "de-DE": "BMW 6er Gran Turismo",
+    "it-IT": "BMW Serie 6 Gran Turismo",
+    "es-ES": "BMW Serie 6 Gran Turismo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check boot width (106 cm)"
+    },
+    "openingHeight": {
+      "value": 69.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 65 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (89–103 cm at top)"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 176.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (220 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – BMW 6er Gran Turismo (G32)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/bmw-6er-gran-turismo-g32-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

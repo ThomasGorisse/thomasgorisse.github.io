@@ -1,0 +1,81 @@
+{
+  "id": "smart-3-2023",
+  "make": "Smart",
+  "model": "#3",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Smart #3",
+    "en-GB": "Smart #3",
+    "fr-FR": "Smart #3",
+    "de-DE": "Smart #3",
+    "it-IT": "Smart #3",
+    "es-ES": "Smart #3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width (99 cm)"
+    },
+    "openingHeight": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 76 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (53 cm at top)"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width"
+    },
+    "height": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 143.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (182 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – smart #3",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/smart-3-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

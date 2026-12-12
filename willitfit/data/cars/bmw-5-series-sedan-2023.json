@@ -1,0 +1,76 @@
+{
+  "id": "bmw-5-series-sedan-2023",
+  "make": "BMW",
+  "model": "5 Series Sedan",
+  "generation": "8th generation G60 / i5 (2023–)",
+  "years": "2023–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 5 Series Sedan",
+    "en-GB": "BMW 5 Series Saloon",
+    "fr-FR": "BMW Série 5 Berline",
+    "de-DE": "BMW 5er Limousine",
+    "it-IT": "BMW Serie 5 Berlina",
+    "es-ES": "BMW Serie 5 Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width (81 cm); boot opening height measured at 39 cm (loading sill 69 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (96 cm at top)"
+    },
+    "floorWidth": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width (matches km77 80 cm measurement)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 173.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (214 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – BMW i5 Limousine (G60)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/bmw-i5-limousine-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

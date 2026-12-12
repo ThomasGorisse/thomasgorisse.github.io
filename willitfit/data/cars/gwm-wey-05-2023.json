@@ -1,0 +1,79 @@
+{
+  "id": "gwm-wey-05-2023",
+  "make": "GWM",
+  "model": "Wey 05",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "ES",
+    "IT"
+  ],
+  "names": {
+    "en-US": "GWM Wey 05",
+    "en-GB": "GWM Wey 05",
+    "fr-FR": "GWM Wey 05",
+    "de-DE": "GWM Wey 05",
+    "it-IT": "GWM Wey 05",
+    "es-ES": "GWM Wey 05"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check boot width (102 cm)"
+    },
+    "openingHeight": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 77 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (83 cm at top)"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (202 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – GWM Wey 05",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-check-gwm-wey-05/",
+      "read": "2026-12-12"
+    }
+  ]
+}
