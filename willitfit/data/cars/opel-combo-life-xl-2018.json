@@ -1,0 +1,79 @@
+{
+  "id": "opel-combo-life-xl-2018",
+  "make": "Opel",
+  "model": "Combo Life XL",
+  "generation": "5th generation E Long Wheelbase (2018–)",
+  "years": "2018–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Combo Life XL",
+    "en-GB": "Vauxhall Combo Life XL",
+    "fr-FR": "Opel Combo Life XL",
+    "de-DE": "Opel Combo Life XL",
+    "it-IT": "Opel Combo Life XL",
+    "es-ES": "Opel Combo Life XL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Opel technical brochure tailgate opening width, converted from 1241 mm"
+    },
+    "openingHeight": {
+      "value": 112.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Opel technical brochure tailgate opening height, converted from 1125 mm (loading sill 59.1–59.6 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 135.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Opel technical brochure floor length to 2nd-row seatbacks, converted from 1350 mm"
+    },
+    "floorWidth": {
+      "value": 119.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Opel technical brochure interior load width, converted from 1195 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 223.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Opel technical brochure floor length with 2nd row folded, converted from 2230 mm (3050 mm with front passenger seat folded)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 850,
+    "cuFtSeatsUp": 30.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Opel – Combo Life / Combo Electric XL Technical Specifications Brochure (p. 15)",
+      "kind": "brochure",
+      "url": "https://www.ahg-cars.ch/sites/default/files/2024-11/Combo%20Life_CHf.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}
