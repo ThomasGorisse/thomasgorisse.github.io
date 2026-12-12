@@ -1,0 +1,84 @@
+{
+  "id": "mercedes-c-class-coupe-2011",
+  "make": "Mercedes-Benz",
+  "model": "C-Class Coupé",
+  "generation": "3rd generation C204 Coupé (2011–2015)",
+  "years": "2011–2015",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz C-Class Coupé",
+    "en-GB": "Mercedes-Benz C-Class Coupé",
+    "fr-FR": "Mercedes-Benz Classe C Coupé",
+    "de-DE": "Mercedes-Benz C-Klasse Coupé",
+    "it-IT": "Mercedes-Benz Classe C Coupé",
+    "es-ES": "Mercedes-Benz Clase C Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 47 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase C Coupé (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-c/2011/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "audi-a8-2018",
+  "make": "Audi",
+  "model": "A8",
+  "generation": "4th generation D5 (2018–)",
+  "years": "2018–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A8",
+    "en-GB": "Audi A8",
+    "fr-FR": "Audi A8",
+    "de-DE": "Audi A8",
+    "it-IT": "Audi A8",
+    "es-ES": "Audi A8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 505,
+    "cuFtSeatsUp": 17.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A8 (2018) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a8/2018/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

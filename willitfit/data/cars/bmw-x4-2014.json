@@ -1,0 +1,87 @@
+{
+  "id": "bmw-x4-2014",
+  "make": "BMW",
+  "model": "X4",
+  "generation": "1st generation F26 (2014–2018)",
+  "years": "2014–2018",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X4",
+    "en-GB": "BMW X4",
+    "fr-FR": "BMW X4",
+    "de-DE": "BMW X4",
+    "it-IT": "BMW X4",
+    "es-ES": "BMW X4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 80 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW X4 (2014) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/x4/2014/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

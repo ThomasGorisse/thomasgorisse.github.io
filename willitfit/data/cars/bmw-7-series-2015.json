@@ -1,0 +1,87 @@
+{
+  "id": "bmw-7-series-2015",
+  "make": "BMW",
+  "model": "7 Series",
+  "generation": "6th generation G11/G12 (2015–2022)",
+  "years": "2015–2022",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 7 Series",
+    "en-GB": "BMW 7 Series",
+    "fr-FR": "BMW Série 7",
+    "de-DE": "BMW 7er",
+    "it-IT": "BMW Serie 7",
+    "es-ES": "BMW Serie 7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 515,
+    "cuFtSeatsUp": 18.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Serie 7 Batalla normal (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-7/2015/batalla-normal/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "jaguar-xj-2010",
+  "make": "Jaguar",
+  "model": "XJ",
+  "generation": "4th generation X351 (2010–2019)",
+  "years": "2010–2019",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Jaguar XJ",
+    "en-GB": "Jaguar XJ",
+    "fr-FR": "Jaguar XJ",
+    "de-DE": "Jaguar XJ",
+    "it-IT": "Jaguar XJ",
+    "es-ES": "Jaguar XJ"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 34.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 520,
+    "cuFtSeatsUp": 18.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jaguar XJ (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jaguar/xj/2015/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

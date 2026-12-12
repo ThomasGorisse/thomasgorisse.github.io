@@ -1,0 +1,86 @@
+{
+  "id": "mercedes-cls-2018",
+  "make": "Mercedes-Benz",
+  "model": "CLS",
+  "generation": "3rd generation C257 (2018–2023)",
+  "years": "2018–2023",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz CLS",
+    "en-GB": "Mercedes-Benz CLS",
+    "fr-FR": "Mercedes-Benz CLS",
+    "de-DE": "Mercedes-Benz CLS",
+    "it-IT": "Mercedes-Benz CLS",
+    "es-ES": "Mercedes-Benz CLS"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 109–119 cm range)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (100–124 cm range)"
+    },
+    "height": {
+      "value": 32.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz CLS Coupé (2018) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/cls/2018/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
