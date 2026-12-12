@@ -1,0 +1,70 @@
+{
+  "id": "nissan-nv-passenger-2012",
+  "make": "Nissan",
+  "model": "NV Passenger",
+  "generation": "1st generation F80, four-row passenger van",
+  "years": "2012–2021",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Nissan NV Passenger",
+    "en-CA": "Nissan NV Passenger",
+    "fr-CA": "Nissan NV Passenger"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 156.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Published maximum rear door opening width, converted from 61.7 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 48,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo floor length behind the upright fourth row, converted from 18.9 in"
+    },
+    "floorWidth": {
+      "value": 132.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum width between rear wheel housings, converted from 52.1 in"
+    },
+    "height": {
+      "value": 130.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum interior cargo height, converted from 51.3 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 306.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum floor length behind the front seats with rear benches removed, converted from 120.7 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 818,
+    "cuFtSeatsUp": 28.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Nissan – 2015 NV Passenger press kit",
+      "kind": "press-kit",
+      "url": "https://usa.nissannews.com/en-US/releases/us-2015-nissan-nv-passenger-press-kit?selectedTabId=photos",
+      "read": "2026-12-12"
+    }
+  ]
+}

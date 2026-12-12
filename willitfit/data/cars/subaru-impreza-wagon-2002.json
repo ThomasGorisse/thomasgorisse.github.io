@@ -1,0 +1,72 @@
+{
+  "id": "subaru-impreza-wagon-2002",
+  "make": "Subaru",
+  "model": "Impreza Wagon",
+  "generation": "2nd generation GG wagon",
+  "years": "2002–2007",
+  "body": "estate",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Subaru Impreza Wagon",
+    "en-CA": "Subaru Impreza Wagon",
+    "fr-CA": "Subaru Impreza Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 73.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured width at the base of the rear opening, converted from 29 in"
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 32 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 36 in"
+    },
+    "floorWidth": {
+      "value": 94,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 37 in"
+    },
+    "height": {
+      "value": 58.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor-to-ceiling height; the lower reported point used if height varies, converted from 23 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length to the top of the folded rear seatbacks, converted from 59.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Cars101 – 2007 Subaru Impreza cargo-area measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/impreza/impreza2007.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

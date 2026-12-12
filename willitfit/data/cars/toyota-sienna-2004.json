@@ -1,0 +1,70 @@
+{
+  "id": "toyota-sienna-2004",
+  "make": "Toyota",
+  "model": "Sienna",
+  "generation": "2nd generation, three-row body",
+  "years": "2004–2010",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota Sienna",
+    "en-CA": "Toyota Sienna",
+    "fr-CA": "Toyota Sienna"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable opening width from Toyota’s flat 4 × 8 ft plywood loading example, converted from 48 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable floor width from Toyota’s flat 4 × 8 ft plywood loading example, converted from 48 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 243.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable floor length from Toyota’s flat 4 × 8 ft plywood loading example with the third row stowed and second row removed, converted from 96 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1235,
+    "cuFtSeatsUp": 43.6,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "Toyota USA – 2010 Sienna cargo configurations",
+      "kind": "manufacturer",
+      "url": "https://pressroom.toyota.com/sienna-a-reputation-for-family-comfort-utility/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Toyota USA – 2006 Sienna brochure and cargo volume",
+      "kind": "brochure",
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/toyota/2006-sienna.pdf#page=13",
+      "read": "2026-12-12"
+    }
+  ]
+}

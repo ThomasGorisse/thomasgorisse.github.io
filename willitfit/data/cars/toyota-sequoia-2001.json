@@ -1,0 +1,63 @@
+{
+  "id": "toyota-sequoia-2001",
+  "make": "Toyota",
+  "model": "Sequoia",
+  "generation": "1st generation XK30/XK40, three-row body",
+  "years": "2001–2007",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota Sequoia",
+    "en-CA": "Toyota Sequoia",
+    "fr-CA": "Toyota Sequoia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 132.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured rear hatch opening width, converted from 52 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 132.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured width between wheel wells, converted from 52 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 188,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured length with row three removed and row two flipped forward, converted from 74 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Toyota Sequoia owner measurements – first-generation cargo with rear seating reconfigured",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/toyotasequoia/comments/vsgec0/advice_would_be_appreciated_on_camping/",
+      "read": "2026-12-12"
+    }
+  ]
+}

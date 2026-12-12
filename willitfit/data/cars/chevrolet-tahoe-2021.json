@@ -1,0 +1,82 @@
+{
+  "id": "chevrolet-tahoe-2021",
+  "make": "Chevrolet",
+  "model": "Tahoe",
+  "generation": "5th generation T1XX, three-row body",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Tahoe",
+    "en-CA": "Chevrolet Tahoe",
+    "fr-CA": "Chevrolet Tahoe"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate of the liftgate opening width, converted from 46 in"
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate of the liftgate opening height, converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 43.2,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate floor depth behind the upright third row as reported by the comparator, converted from 17 in"
+    },
+    "floorWidth": {
+      "value": 125.5,
+      "estimated": false,
+      "src": 0,
+      "note": "2024 LS floor width between wheel housings, converted from 49.4 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 241.3,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate of depth with both rear rows folded, converted from 95 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 127,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate floor depth behind row two with row three folded as reported by the comparator, converted from 50 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 722,
+    "cuFtSeatsUp": 25.5,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2024 Chevrolet tahoe specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/tahoe/specs/2024/chevrolet_tahoe_chevrolet-tahoe_2024",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – fifth-generation Chevrolet Tahoe",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/chevrolet-tahoe",
+      "read": "2026-12-12"
+    }
+  ]
+}

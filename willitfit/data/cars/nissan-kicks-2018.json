@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 38.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 66,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate for the P15 liftgate opening, checked against 2024 US data, converted from 26 in"
     },
     "floorLengthSeatsUp": {
       "value": 89.9,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/nissan/kicks/specs/2020/nissan_kicks_nissan-kicks_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ItemFits – first-generation Nissan Kicks",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/nissan-kicks",
+      "read": "2026-12-12"
     }
   ]
 }

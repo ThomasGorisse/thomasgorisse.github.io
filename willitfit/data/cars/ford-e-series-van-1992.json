@@ -1,0 +1,66 @@
+{
+  "id": "ford-e-series-van-1992",
+  "make": "Ford",
+  "model": "E-Series Cargo Van",
+  "generation": "4th generation Econoline, regular-wheelbase cargo van",
+  "years": "1992–2014",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford E-Series Cargo Van",
+    "en-CA": "Ford E-Series Cargo Van",
+    "fr-CA": "Ford E-Series Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 122.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Published height of the rear door opening, converted from 48.3 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 305.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Published standard-wheelbase cargo length behind the front seats, converted from 120.4 in"
+    },
+    "floorWidth": {
+      "value": 134.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo-van width between the wheel wells, converted from 52.8 in"
+    },
+    "height": {
+      "value": 133.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Published interior cargo height, converted from 52.5 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ford – 2002 E-Series brochure, cargo dimensions",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2016/10/2002-Ford-E-Series.pdf#page=13",
+      "read": "2026-12-12"
+    }
+  ]
+}

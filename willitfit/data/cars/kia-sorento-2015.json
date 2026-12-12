@@ -49,6 +49,12 @@
     },
     "floorLengthSeatsDown": {
       "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 108,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length behind the second row with the third row folded"
     }
   },
   "volume": {

@@ -1,0 +1,76 @@
+{
+  "id": "chevrolet-equinox-2018",
+  "make": "Chevrolet",
+  "model": "Equinox",
+  "generation": "3rd generation D2XX",
+  "years": "2018–2024",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Equinox",
+    "en-CA": "Chevrolet Equinox",
+    "fr-CA": "Chevrolet Equinox"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.1,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate for the liftgate opening width, converted from 45.7 in"
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate for the liftgate opening height, converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured closed cargo depth from the inside face of the sill, converted from 39.3 in"
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate of floor width from an owner measurement; exact measurement location unverified, converted from 41 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.1,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate based on an owner measurement with the rear seats folded, converted from 65 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 847,
+    "cuFtSeatsUp": 29.9,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "SteadyHome Mobility – 2018–2024 Chevrolet Equinox",
+      "kind": "comparator",
+      "url": "https://www.steadyhomemobility.com/scooter-fit/chevrolet-equinox",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – third-generation Chevrolet Equinox",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/chevrolet-equinox",
+      "read": "2026-12-12"
+    }
+  ]
+}

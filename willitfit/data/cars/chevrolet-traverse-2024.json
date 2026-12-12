@@ -16,7 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 121.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate liftgate opening width for the current generation; comparator measurement basis undisclosed, converted from 48 in"
     },
     "openingHeight": {
       "value": 86.9,
@@ -41,6 +44,12 @@
       "estimated": false,
       "src": 0,
       "note": "57.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 146.8,
+      "estimated": false,
+      "src": 0,
+      "note": "57.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
     }
   },
   "volume": {
@@ -53,6 +62,12 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/chevrolet-traverse",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ItemFits – third-generation Chevrolet Traverse cargo dimensions",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/chevrolet-traverse/cargo",
+      "read": "2026-12-12"
     }
   ]
 }

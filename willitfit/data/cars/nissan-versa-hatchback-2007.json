@@ -1,0 +1,72 @@
+{
+  "id": "nissan-versa-hatchback-2007",
+  "make": "Nissan",
+  "model": "Versa Hatchback",
+  "generation": "1st generation C11, North American hatchback",
+  "years": "2007–2012",
+  "body": "hatchback",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Nissan Versa Hatchback",
+    "en-CA": "Nissan Versa Hatchback",
+    "fr-CA": "Nissan Versa Hatchback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 62.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening width; lower value used where the aperture tapers, converted from 24.5 in"
+    },
+    "openingHeight": {
+      "value": 76.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening height; lower value used where the aperture tapers, converted from 30 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 29 in"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 39.5 in"
+    },
+    "height": {
+      "value": 72.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum reported internal cargo height, converted from 28.5 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor depth with the rear seats folded, converted from 49 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2011 Nissan Versa Hatchback cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2013/01/26/2011-nissan-versa-hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

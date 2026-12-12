@@ -56,6 +56,12 @@
       "estimated": false,
       "src": 1,
       "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 199 and 173 cm positions"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (102–105 cm)"
     }
   },
   "volume": {

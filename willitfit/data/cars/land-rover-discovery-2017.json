@@ -55,6 +55,12 @@
       "estimated": false,
       "src": 1,
       "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 208 and 184 cm positions"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 110.1,
+      "estimated": false,
+      "src": 2,
+      "note": "Published loadspace length behind row two with row three folded, converted from 1101 mm"
     }
   },
   "volume": {
@@ -73,6 +79,12 @@
       "kind": "comparator",
       "name": "Mediciones hechas por km77 - Land Rover Discovery (2017) - km77.com",
       "url": "https://www.km77.com/coches/land-rover/discovery/2017/estandar/mediciones-propias/detalle",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Land Rover Discovery 20MY technical specifications",
+      "kind": "press-kit",
+      "url": "https://cdn.uc.assets.prezly.com/484ba7aa-66d6-4126-b910-14f76e7dca3d/-/inline/no/LANDROVER_DISCOVERY_TECHNICAL_INFORMATION_20MY.pdf#page=1",
       "read": "2026-12-12"
     }
   ]

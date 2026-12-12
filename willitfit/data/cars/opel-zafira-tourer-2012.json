@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 105,
+      "estimated": false,
+      "src": 2,
+      "note": "Published lower tailgate aperture width, converted from 1050 mm. Confirms the previous floor-width proxy."
     },
     "openingHeight": {
-      "value": null
+      "value": 84,
+      "estimated": false,
+      "src": 2,
+      "note": "Published tailgate aperture height, converted from 840 mm"
     },
     "floorLengthSeatsUp": {
       "value": 86.0,
@@ -53,6 +56,12 @@
       "estimated": false,
       "src": 1,
       "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1800 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 109.3,
+      "estimated": false,
+      "src": 2,
+      "note": "Published maximum load floor length behind row two in the seven-seat Zafira Tourer with row three folded, converted from 1093 mm"
     }
   },
   "volume": {
@@ -71,6 +80,12 @@
       "name": "ADAC Autotest – Opel Zafira Tourer 1.6 CNG ecoFlex Edition",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT4809_Opel_Zafira_Tourer_1_6_CNG_ecoFlex_Edition_Erdgasbetrieb/Opel_Zafira_Tourer_1_6_CNG_ecoFlex_Edition_Erdgasbetrieb.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Vauxhall Zafira Tourer Price and Specification Guide, July 2015",
+      "kind": "brochure",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/historical-brochures/discounted-models/zafira-tourer/Zafira_Tourer_Spec_PG_10_July_2015.pdf#page=17",
       "read": "2026-12-12"
     }
   ]

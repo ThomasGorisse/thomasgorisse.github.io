@@ -1,0 +1,82 @@
+{
+  "id": "honda-odyssey-2011",
+  "make": "Honda",
+  "model": "Odyssey",
+  "generation": "4th generation (North America)",
+  "years": "2011–2017",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Honda Odyssey",
+    "en-CA": "Honda Odyssey",
+    "fr-CA": "Honda Odyssey"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner measurement at the hatch with the third row stowed, converted from 40 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Conservative usable floor width inferred from Honda’s 4 × 8 ft plywood example, converted from 48 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 238.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Lower end of measured 94–96 in range with row three stowed and row two removed, converted from 94 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 137.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner measurement with third row stowed and second row upright and moved forward, converted from 54 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1087,
+    "cuFtSeatsUp": 38.4,
+    "src": 2
+  },
+  "sources": [
+    {
+      "name": "r/HondaOdyssey – owner cargo measurements on a 2011 Odyssey",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/HondaOdyssey/comments/1xmdsny/measurement_request/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Honda – 2011 Odyssey press kit and cargo configuration",
+      "kind": "press-kit",
+      "url": "https://hondanews.com/en-US/releases/release-39ea457927744650b4ae2f39934ae503-2011-honda-odyssey-overview",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Car and Driver – 2016 Honda Odyssey EX-L specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/honda/odyssey/specs/2016/honda_odyssey_honda-odyssey_2016",
+      "read": "2026-12-12"
+    }
+  ]
+}

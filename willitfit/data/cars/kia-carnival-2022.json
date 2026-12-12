@@ -1,0 +1,73 @@
+{
+  "id": "kia-carnival-2022",
+  "make": "Kia",
+  "model": "Carnival",
+  "generation": "4th generation KA4, North American minivan",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Kia Carnival",
+    "en-CA": "Kia Carnival",
+    "fr-CA": "Kia Carnival"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Comparator estimate of the KA4 liftgate opening width; measurement method undisclosed, converted from 49 in"
+    },
+    "openingHeight": {
+      "value": 91.4,
+      "estimated": true,
+      "src": 0,
+      "note": "Comparator estimate of the KA4 liftgate opening height; measurement method undisclosed, converted from 36 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66,
+      "estimated": true,
+      "src": 0,
+      "note": "Comparator geometry for the 40.2 cu ft layout, matching the manufacturer volume behind row three, converted from 26 in"
+    },
+    "floorWidth": {
+      "value": 124.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Comparator estimate of usable cargo width; wheel-house measurement location undisclosed, converted from 49 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1138,
+    "cuFtSeatsUp": 40.2,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "ItemFits – Kia Carnival minivan",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/kia-carnival",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Kia America – 2025 Carnival specifications",
+      "kind": "manufacturer",
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2025/specifications",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -58,6 +58,12 @@
       "estimated": false,
       "src": 0,
       "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1006 mm (27.6 cm / 276 mm behind upright 3rd row on 7-seat model)"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1006 mm (27.6 cm / 276 mm behind upright 3rd row on 7-seat model)"
     }
   },
   "volume": {

@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 67,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture height in the annotated test photo, converted from 670 mm"
     },
     "floorLengthSeatsUp": {
       "value": 103.0,
@@ -71,6 +74,12 @@
       "name": "km77 – Audi Q8 (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/q8/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Audi Q8 55 TFSI e quattro",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6504-audi-q8-55-tfsi-e-quattro-tiptronic/audi-q8-55-tfsi-e-quattro-tiptronic.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

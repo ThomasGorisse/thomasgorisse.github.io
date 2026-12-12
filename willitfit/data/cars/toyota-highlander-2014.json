@@ -1,0 +1,78 @@
+{
+  "id": "toyota-highlander-2014",
+  "make": "Toyota",
+  "model": "Highlander",
+  "generation": "3rd generation XU50, three-row body",
+  "years": "2014–2019",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota Highlander",
+    "en-CA": "Toyota Highlander",
+    "fr-CA": "Toyota Highlander"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.4,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator-reported width near the base of the 2017–2019 hatch opening, converted from 47 in"
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator-reported opening height measured at the center on a 2019 Highlander, converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 46.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Toyota cargo deck length behind the upright third row, converted from 465 mm"
+    },
+    "floorWidth": {
+      "value": 115.6,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator-reported narrowest floor width, sampled on the facelifted body, converted from 45.5 in"
+    },
+    "height": {
+      "value": 82.6,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator-reported maximum cargo height from facelift measurements, converted from 32.5 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 196.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Lower reported floor length with the rear rows folded; front seat position affects clearance, converted from 77.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Toyota – 2014 Highlander launch press kit",
+      "kind": "press-kit",
+      "url": "https://newsroom.toyota.eu/2014-highlander/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Vehicle Codex – 2017–2019 Highlander cargo measurements",
+      "kind": "comparator",
+      "url": "https://vehiclecodex.com/how-big-is-the-trunk-of-a-toyota-highlander/",
+      "read": "2026-12-12"
+    }
+  ]
+}

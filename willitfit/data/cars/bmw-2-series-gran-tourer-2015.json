@@ -49,6 +49,12 @@
     },
     "floorLengthSeatsDown": {
       "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 92,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind row two, third row stowed)"
     }
   },
   "volume": {

@@ -46,6 +46,12 @@
       "estimated": false,
       "src": 0,
       "note": "79.90 in × 2.54; floor behind first row, rear rows folded."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 109.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Load-floor length to the second row, with the third row folded, converted from 1097 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/chevrolet/tahoe/specs/2020/chevrolet_tahoe_chevrolet-tahoe_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Chevrolet Canada – 2016 Tahoe and Suburban brochure",
+      "kind": "brochure",
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/ca/2016-tahoe.pdf#page=22",
+      "read": "2026-12-12"
     }
   ]
 }

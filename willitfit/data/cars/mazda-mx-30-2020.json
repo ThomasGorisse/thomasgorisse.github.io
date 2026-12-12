@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 71,
+      "estimated": false,
+      "src": 2,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 65.0,
@@ -70,6 +73,12 @@
       "name": "ADAC Autotest – Mazda MX-30 e-Skyactiv",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/v1614584304/ADAC-eV/KOR/Text/PDF/ADAC_Autotest_Mazda_MX_30_e_SKYACTIV_zusuaj.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Mazda MX-30",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mazda-mx-30?tab=test",
       "read": "2026-12-12"
     }
   ]

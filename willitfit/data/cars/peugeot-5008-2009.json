@@ -55,6 +55,12 @@
       "estimated": false,
       "src": 1,
       "note": "RiDC floor length with both the middle and rearmost rows folded, converted from 1830 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 96,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (26 cm behind 3rd row upright)"
     }
   },
   "volume": {

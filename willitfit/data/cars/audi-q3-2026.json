@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 59,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 5, converted from 590 mm"
     },
     "floorLengthSeatsUp": {
       "value": 85.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Audi Q3 (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/audi/q3/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Audi Q3 2.0 TFSI quattro",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6603-audi-q3-20-tfsi-quattro-s-tronic/audi-q3-20-tfsi-quattro-s-tronic.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

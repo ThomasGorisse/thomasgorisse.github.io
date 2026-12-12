@@ -1,0 +1,72 @@
+{
+  "id": "subaru-impreza-hatchback-2008",
+  "make": "Subaru",
+  "model": "Impreza Hatchback",
+  "generation": "3rd generation GH hatchback",
+  "years": "2008–2011",
+  "body": "hatchback",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Subaru Impreza Hatchback",
+    "en-CA": "Subaru Impreza Hatchback",
+    "fr-CA": "Subaru Impreza Hatchback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured width at the base of the rear opening, converted from 36.5 in"
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 31.5 in"
+    },
+    "floorWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 42 in"
+    },
+    "height": {
+      "value": 67.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor-to-ceiling height; the lower reported point used if height varies, converted from 26.5 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length to the top of the folded rear seatbacks, converted from 56 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Cars101 – 2011 Subaru Impreza cargo-area measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/impreza/impreza2011.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

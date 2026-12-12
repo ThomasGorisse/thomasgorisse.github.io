@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind the upright third row)"
     },
     "openingHeight": {
-      "value": null
+      "value": 84.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Renault dimension Z, boot opening height for the seven-seat Grand Scénic, converted from 845 mm"
     },
     "floorLengthSeatsUp": {
       "value": 40,
@@ -49,6 +52,12 @@
     },
     "floorLengthSeatsDown": {
       "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 127.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Renault dimension Z1, maximum load floor length behind the upright second row in the seven-seat model, converted from 1273 mm"
     }
   },
   "volume": {
@@ -60,6 +69,12 @@
       "name": "Mediciones hechas por km77 - Renault Grand Scénic (2009) - km77.com",
       "url": "https://www.km77.com/coches/renault/grand-scenic/2009/estandar/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault UK – 2009 Scénic and Grand Scénic brochure, dimensions pp. 48–49",
+      "kind": "brochure",
+      "url": "https://manualzz.com/doc/54111135/renault-grand-scenic-owner-manual",
       "read": "2026-12-12"
     }
   ]

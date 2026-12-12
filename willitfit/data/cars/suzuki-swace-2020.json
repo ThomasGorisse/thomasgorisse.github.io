@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 85,
+      "estimated": false,
+      "src": 1,
+      "note": "Published boot opening height for this generation and body, converted from 850 mm"
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Suzuki Swace (2023) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/suzuki/swace/2023/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Suzuki Swace estate",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/suzuki/swace-2020",
       "read": "2026-12-12"
     }
   ]

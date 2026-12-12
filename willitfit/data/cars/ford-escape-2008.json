@@ -1,0 +1,70 @@
+{
+  "id": "ford-escape-2008",
+  "make": "Ford",
+  "model": "Escape",
+  "generation": "2nd generation North American body",
+  "years": "2008–2012",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Escape",
+    "en-CA": "Ford Escape",
+    "fr-CA": "Ford Escape"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening width, converted from 43.2 in"
+    },
+    "openingHeight": {
+      "value": 84.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening height, converted from 33.3 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo floor length behind row two, converted from 34.7 in"
+    },
+    "floorWidth": {
+      "value": 103.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Width at the wheel housings, converted from 40.7 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo length behind the front row, converted from 66.7 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 827,
+    "cuFtSeatsUp": 29.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2009 Ford escape specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/ford/escape/specs/2009/ford_escape_ford-escape_2009",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 64.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 4, converted from 645 mm"
     },
     "floorLengthSeatsUp": {
       "value": 66.0,
@@ -70,6 +73,12 @@
       "name": "km77 – BYD Atto 2 (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/byd/atto-2/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – BYD Atto 2 Boost",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6544-byd-atto-2-boost/byd-atto-2-boost.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

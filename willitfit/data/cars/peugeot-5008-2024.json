@@ -52,6 +52,12 @@
       "estimated": false,
       "src": 1,
       "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (battery-electric test car), converted from 1885 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (102–114 cm with sliding 2nd row)"
     }
   },
   "volume": {

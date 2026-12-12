@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 74,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured boot opening height, Cupra Raval, converted from 740 mm"
     },
     "floorLengthSeatsUp": {
       "value": 64.0,
@@ -69,6 +72,12 @@
       "name": "km77 – CUPRA Raval (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/cupra/raval/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express group test – Cupra Raval vs Renault 5",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370536/cupra-raval-vs-renault-5-classy-electric-superminis-go-head-head",
       "read": "2026-12-12"
     }
   ]

@@ -1,0 +1,82 @@
+{
+  "id": "chevrolet-traverse-2018",
+  "make": "Chevrolet",
+  "model": "Traverse",
+  "generation": "2nd generation",
+  "years": "2018–2023",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Traverse",
+    "en-CA": "Chevrolet Traverse",
+    "fr-CA": "Chevrolet Traverse"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator liftgate opening estimate across 2018–2025 model years, converted from 48 in"
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator liftgate opening estimate across 2018–2025 model years, converted from 32 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo floor length behind the upright third row, converted from 24.75 in"
+    },
+    "floorWidth": {
+      "value": 123.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo width between the wheel housings, converted from 48.49 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 228,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo floor length behind the first row, converted from 89.75 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 144.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo floor length behind the second row, with the third row folded, converted from 56.77 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 651,
+    "cuFtSeatsUp": 23,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2022 Chevrolet Traverse LS specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/traverse/specs/2022/chevrolet_traverse_chevrolet-traverse_2022",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – Chevrolet Traverse cargo dimensions and aperture estimates",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/chevrolet-traverse/cargo",
+      "read": "2026-12-12"
+    }
+  ]
+}

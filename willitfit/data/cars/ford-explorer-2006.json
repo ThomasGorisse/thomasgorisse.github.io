@@ -1,0 +1,73 @@
+{
+  "id": "ford-explorer-2006",
+  "make": "Ford",
+  "model": "Explorer",
+  "generation": "4th generation U251, five-passenger configuration",
+  "years": "2006–2010",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Explorer",
+    "en-CA": "Ford Explorer",
+    "fr-CA": "Ford Explorer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening width at the floor, converted from 48.3 in"
+    },
+    "openingHeight": {
+      "value": 85.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening height, five-passenger configuration, converted from 33.7 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98,
+      "estimated": true,
+      "src": 1,
+      "note": "Cargo length behind row two in the five-seat XLT; Ford specifies the measuring plane at the beltline, converted from 38.6 in"
+    },
+    "floorWidth": {
+      "value": 114,
+      "estimated": false,
+      "src": 0,
+      "note": "Five-seat floor width between wheel housings, converted from 44.9 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1277,
+    "cuFtSeatsUp": 45.1,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "Ford – 2010 Explorer dealer sourcebook, dimensions",
+      "kind": "manufacturer",
+      "url": "https://manualzz.com/doc/11960355/ford-explorer-suv-user-manual",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Car and Driver – 2010 Ford explorer specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/ford/explorer/specs/2010/ford_explorer_ford-explorer_2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

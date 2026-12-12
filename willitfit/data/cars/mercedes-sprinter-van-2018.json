@@ -37,7 +37,10 @@
       "note": "estimated from width between wheel arches (1350 mm); rear door opening width not separately listed"
     },
     "openingHeight": {
-      "value": null
+      "value": 184.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear cargo door clearance for the standard-wheelbase high-roof Sprinter Cargo, p. 19"
     },
     "floorLengthSeatsUp": {
       "value": 327.2,
@@ -70,6 +73,12 @@
       "name": "Vanify – Mercedes Van Dimensions (Sprinter VS30 L2H2)",
       "kind": "comparator",
       "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz – 2019 Sprinter Cargo brochure",
+      "kind": "brochure",
+      "url": "https://s3.amazonaws.com/di-mbca-enrollment/required-pages/vans/MB_Sprinter_Brochure_2019.pdf#page=19",
       "read": "2026-12-12"
     }
   ]

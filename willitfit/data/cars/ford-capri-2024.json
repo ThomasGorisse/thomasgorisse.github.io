@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 65,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height, all trims listed on p. 24, converted from 650 mm"
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Ford Capri (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ford/capri/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford Nederland – Capri specification and price list",
+      "kind": "brochure",
+      "url": "https://weupreviewimagesprd.blob.core.windows.net/nl12/siteassets/prijslijst-ford-capri-2025-3-24.pdf#page=24",
       "read": "2026-12-12"
     }
   ]

@@ -1,0 +1,69 @@
+{
+  "id": "chevrolet-express-van-1996",
+  "make": "Chevrolet",
+  "model": "Express Cargo Van",
+  "generation": "GMT600/GMT610, 135-inch wheelbase cargo van",
+  "years": "1996–2026",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Express Cargo Van",
+    "en-CA": "Chevrolet Express Cargo Van",
+    "fr-CA": "Chevrolet Express Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 144.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo opening width on the 135-inch wheelbase, converted from 57 in"
+    },
+    "openingHeight": {
+      "value": 125.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo opening height on the 135-inch wheelbase, converted from 49.4 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 324.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Load floor length behind the front seats, regular-wheelbase cargo van, converted from 127.8 in"
+    },
+    "floorWidth": {
+      "value": 128.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo width between wheel housings from the factory table, converted from 50.5 in"
+    },
+    "height": {
+      "value": 131.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Factory cargo interior height, converted from 51.9 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Chevrolet – Express Cargo and Passenger Van Complete Specifications",
+      "kind": "manufacturer",
+      "url": "https://directechs.blob.core.windows.net/directwirebrochures/brochure1272_0.pdf#page=12",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ram-promaster-city-wagon-2015",
+  "make": "Ram",
+  "model": "ProMaster City Wagon",
+  "generation": "1st generation, North American body",
+  "years": "2015–2022",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ram ProMaster City Wagon",
+    "en-CA": "Ram ProMaster City Wagon",
+    "fr-CA": "Ram ProMaster City Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo door aperture width, converted from 48 in"
+    },
+    "openingHeight": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo door aperture height, converted from 49 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length to the rearmost upright seatbacks, converted from 1157 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor width at the wheel housings, converted from 48.4 in"
+    },
+    "height": {
+      "value": 119.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo height at the roof, converted from 47.2 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor length with row two folded, converted from 1746 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ram – ProMaster City manufacturer specifications, cargo dimensions and openings",
+      "kind": "manufacturer",
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2015_RAM_ProMaster_City_SPr11kpuq086rn9bhj66bq6ecvq6.pdf#page=5",
+      "read": "2026-12-12"
+    }
+  ]
+}

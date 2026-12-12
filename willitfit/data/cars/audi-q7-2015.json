@@ -56,6 +56,12 @@
       "estimated": false,
       "src": 1,
       "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (five-seat test car), converted from 2025 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 120,
+      "estimated": false,
+      "src": 2,
+      "note": "Minimum boot depth for the seven-seat test car with row three folded"
     }
   },
   "volume": {
@@ -74,6 +80,12 @@
       "name": "ADAC Autotest – Audi Q7 50 TDI quattro",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6476-audi-q7-50-tdi-quattro-tiptronic-5-sitzer/audi-q7-50-tdi-quattro-tiptronic-5-sitzer.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Audi Q7 3.0 TDI quattro 7 plazas measurements",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/q7/2015/estandar/estandar/q7-30-tdi-272-cv-quattro-tiptronic-8-vel-7-plazas/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

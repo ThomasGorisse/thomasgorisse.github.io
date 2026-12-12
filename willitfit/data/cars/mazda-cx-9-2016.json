@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 40.2 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 75.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Manufacturer rear tailgate opening height, converted from 29.6 in"
     },
     "floorLengthSeatsUp": {
       "value": 54.6,
@@ -47,6 +50,12 @@
       "estimated": false,
       "src": 0,
       "note": "84.9 in × 2.54; floor behind first row, rear rows folded."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 128.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Manufacturer load-floor length behind the second row with the third row folded, converted from 50.5 in"
     }
   },
   "volume": {
@@ -60,6 +69,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/mazda/cx-9/specs/2020/mazda_cx-9_mazda-cx-9_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda USA – 2017 CX-9 cargo-area specifications",
+      "kind": "manufacturer",
+      "url": "https://news.mazdausa.com/download/2017-Mazda-CX-9-Press-Kit_FINAL.pdf#page=29",
+      "read": "2026-12-12"
     }
   ]
 }

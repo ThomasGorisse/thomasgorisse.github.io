@@ -1,0 +1,72 @@
+{
+  "id": "kia-sedona-2006",
+  "make": "Kia",
+  "model": "Sedona",
+  "generation": "2nd generation VQ long wheelbase, North American minivan",
+  "years": "2006–2014",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Kia Sedona",
+    "en-CA": "Kia Sedona",
+    "fr-CA": "Kia Sedona"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Narrowest measured opening width at the top; opening widens to 49.5 in, converted from 40 in"
+    },
+    "openingHeight": {
+      "value": 102.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 40.5 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 121.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 47.75 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor depth with row three stowed and row two folded forward, converted from 66 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 137.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor depth with the third row stowed and row two upright, converted from 54 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2006 Kia Sedona cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/05/02/2006-kia-sedona/",
+      "read": "2026-12-12"
+    }
+  ]
+}

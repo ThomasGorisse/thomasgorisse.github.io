@@ -1,0 +1,70 @@
+{
+  "id": "chrysler-town-country-2008",
+  "make": "Chrysler",
+  "model": "Town & Country",
+  "generation": "5th generation, Stow ’n Go",
+  "years": "2008–2016",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chrysler Town & Country",
+    "en-CA": "Chrysler Town & Country",
+    "fr-CA": "Chrysler Town & Country"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Conservative lower opening width estimate from the manual’s 4 × 8 ft flat loading example, converted from 48 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 123.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Published wheelhouse width, converted from 1239 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 243.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Conservative minimum from a 4 × 8 ft sheet fitting flat with both rear rows stowed and front seats slightly forward, converted from 96 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 934,
+    "cuFtSeatsUp": 33,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Chrysler – 2014 Town & Country specifications",
+      "kind": "press-kit",
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2014_CH_TownCountry_SP.pdf#page=3",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Chrysler – 2014 Town & Country owner manual, Rear Cargo Area",
+      "kind": "manufacturer",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2014/Town_Country/286.pdf#page=293",
+      "read": "2026-12-12"
+    }
+  ]
+}

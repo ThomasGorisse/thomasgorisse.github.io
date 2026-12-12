@@ -44,6 +44,12 @@
       "estimated": false,
       "src": 0,
       "note": "46.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 118.9,
+      "estimated": false,
+      "src": 0,
+      "note": "46.8 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
     }
   },
   "volume": {

@@ -1,0 +1,72 @@
+{
+  "id": "chevrolet-equinox-2005",
+  "make": "Chevrolet",
+  "model": "Equinox",
+  "generation": "1st generation, two-row body",
+  "years": "2005–2009",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Equinox",
+    "en-CA": "Chevrolet Equinox",
+    "fr-CA": "Chevrolet Equinox"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening width; lower value used where the aperture tapers, converted from 36.5 in"
+    },
+    "openingHeight": {
+      "value": 80.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening height; lower value used where the aperture tapers, converted from 31.75 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 34 in"
+    },
+    "floorWidth": {
+      "value": 95.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 37.5 in"
+    },
+    "height": {
+      "value": 80.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum reported internal cargo height, converted from 31.75 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 138.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor depth with the rear seats folded, converted from 54.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2009 Chevrolet Equinox LT cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/08/01/2009-chevrolet-equinox-lt/",
+      "read": "2026-12-12"
+    }
+  ]
+}

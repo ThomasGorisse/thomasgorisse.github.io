@@ -22,7 +22,10 @@
       "note": "Estimated aperture proxy using the published wheelhouse floor width (38.1 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
     },
     "openingHeight": {
-      "value": null
+      "value": 76,
+      "estimated": true,
+      "src": 1,
+      "note": "NAF measured hatch opening in Norway; estimated transfer to the pre-update US Solterra. Trim and floor-height equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 97.3,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/subaru/solterra/specs/2025/subaru_solterra_subaru-solterra_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "NAF boot measurements – Subaru Solterra",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/subaru-solterra?tab=test",
+      "read": "2026-12-12"
     }
   ]
 }

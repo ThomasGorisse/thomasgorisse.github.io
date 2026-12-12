@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 77,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 91,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Audi Q6 e-tron (2024) - km77.com",
       "url": "https://www.km77.com/coches/audi/q6/2024/estandar/e-tron/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Audi Q6 e-tron",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/audi-q6-e-tron?tab=test",
       "read": "2026-12-12"
     }
   ]

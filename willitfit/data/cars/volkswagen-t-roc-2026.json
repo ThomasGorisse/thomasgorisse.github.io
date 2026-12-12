@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 55,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 5, converted from 550 mm"
     },
     "floorLengthSeatsUp": {
       "value": 76.0,
@@ -69,6 +72,12 @@
       "name": "km77 – Volkswagen T-Roc (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/t-roc/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – VW T-Roc 1.5 eTSI Life DSG",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6632-vw-t-roc-15-etsi-life-dsg/vw-t-roc-15-etsi-life-dsg.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

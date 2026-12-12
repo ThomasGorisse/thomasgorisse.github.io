@@ -1,0 +1,79 @@
+{
+  "id": "chrysler-pacifica-2017",
+  "make": "Chrysler",
+  "model": "Pacifica",
+  "generation": "RU minivan, gasoline with Stow ’n Go",
+  "years": "2017–2026",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chrysler Pacifica",
+    "en-CA": "Chrysler Pacifica",
+    "fr-CA": "Chrysler Pacifica"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 121.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner measured height at the peak of the rear aperture, with clearance tapering to 43 in at the corners, converted from 48 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 66,
+      "estimated": true,
+      "src": 2,
+      "note": "Comparator geometry for the 32.3 cu ft layout, corresponding to the volume behind row three; measurement method undisclosed, converted from 26 in"
+    },
+    "floorWidth": {
+      "value": 124,
+      "estimated": false,
+      "src": 0,
+      "note": "2025 gasoline Pacifica floor width between the wheel housings, converted from 48.8 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 233.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner measured floor depth with both rear rows folded, converted from 92 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 915,
+    "cuFtSeatsUp": 32.3,
+    "src": 2
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2025 Chrysler pacifica specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chrysler/pacifica/specs/2025/chrysler_pacifica_chrysler-pacifica_2025",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Chrysler Pacifica owner measurements – cargo with rear seats stowed",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/ChryslerPacifica/comments/zt3tz9",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – Chrysler Pacifica minivan",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/chrysler-pacifica",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "subaru-legacy-sedan-2005",
+  "make": "Subaru",
+  "model": "Legacy Sedan",
+  "generation": "4th generation BL sedan",
+  "years": "2005–2009",
+  "body": "sedan",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Subaru Legacy Sedan",
+    "en-CA": "Subaru Legacy Sedan",
+    "fr-CA": "Subaru Legacy Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured trunk aperture width, converted from 41 in"
+    },
+    "openingHeight": {
+      "value": 40.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 16 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 40 in"
+    },
+    "floorWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 42 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length to the top of the folded rear seatbacks, converted from 67 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Cars101 – 2007 Subaru Legacy cargo-area measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/legacy/legacy2007.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "lexus-gx-460-2010",
+  "make": "Lexus",
+  "model": "GX 460",
+  "generation": "2nd generation J150, three-row SUV",
+  "years": "2010–2023",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Lexus GX 460",
+    "en-CA": "Lexus GX 460",
+    "fr-CA": "Lexus GX 460"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured width at the floor of the rear aperture, converted from 45 in"
+    },
+    "openingHeight": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured height of the rear aperture on the second-generation model, converted from 34 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 108,
+      "estimated": true,
+      "src": 1,
+      "note": "Reference width between wheel wells; measurement method undisclosed, converted from 42.5 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 198.1,
+      "estimated": true,
+      "src": 2,
+      "note": "Lower end of the reported 78–79 in from the closed rear door to the front passenger seat with rear seats folded and front seat slid forward, converted from 78 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "ClubLexus – GX 460 cargo floor measurements",
+      "kind": "comparator",
+      "url": "https://www.clublexus.com/forums/gx-2nd-gen-2010-2023/722693-cargo-space-actual-number-3.html",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Algorithm Overland – Lexus GX cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.algorithmoverland.com/gear/lexus-gx",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Lexus GX owner measurements – GX 460 camping floor length",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/GXOR/comments/10p7i36/460470_length_for_bed_in_back/",
+      "read": "2026-12-12"
+    }
+  ]
+}
