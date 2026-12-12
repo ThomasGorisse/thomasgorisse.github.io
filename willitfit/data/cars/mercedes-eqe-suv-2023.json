@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 72,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 93.0,
@@ -71,6 +74,12 @@
       "name": "km77 – Mercedes-Benz EQE SUV (2023) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/eqe/2023/suv/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Mercedes-Benz EQE SUV",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mercedes-benz-eqe-suv?tab=test",
       "read": "2026-12-12"
     }
   ]

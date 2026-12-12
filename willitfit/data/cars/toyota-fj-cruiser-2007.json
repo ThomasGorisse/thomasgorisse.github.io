@@ -1,0 +1,72 @@
+{
+  "id": "toyota-fj-cruiser-2007",
+  "make": "Toyota",
+  "model": "FJ Cruiser",
+  "generation": "1st generation XJ10, North American two-row SUV",
+  "years": "2007–2014",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota FJ Cruiser",
+    "en-CA": "Toyota FJ Cruiser",
+    "fr-CA": "Toyota FJ Cruiser"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 87.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Rear aperture height from the Japanese-body diagram, estimated transfer to North American trim, converted from 878 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Approximate depth behind the upright second row in the US cargo reference, converted from 30 in"
+    },
+    "floorWidth": {
+      "value": 108.5,
+      "estimated": true,
+      "src": 1,
+      "note": "Narrow marked transverse cargo span from the Japanese-body cargo diagram, estimated transfer to North American trim, converted from 1085 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.5,
+      "estimated": true,
+      "src": 1,
+      "note": "Depth with the rear seats double-folded from the Japanese-body cargo diagram, estimated transfer to North American trim, converted from 1505 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Algorithm Overland – Toyota FJ Cruiser cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.algorithmoverland.com/gear/toyota-fj-cruiser",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Toyota – FJ Cruiser Japanese brochure cargo diagram, p. 7",
+      "kind": "brochure",
+      "url": "https://kyoto-toyota.jp/file/special/05201/9359/lc_catalog/%E7%95%AA%E5%A4%96%E7%B7%A82010%E5%B9%B411%E6%9C%88FJ%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B6%E3%83%BC.pdf#page=4",
+      "read": "2026-12-12"
+    }
+  ]
+}

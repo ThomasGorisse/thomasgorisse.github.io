@@ -22,7 +22,10 @@
       "note": "Estimated aperture proxy using the published wheelhouse floor width (46.1 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
     },
     "openingHeight": {
-      "value": null
+      "value": 80.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Manufacturer rear tailgate opening height, converted from 806 mm"
     },
     "floorLengthSeatsUp": {
       "value": 48.3,
@@ -44,6 +47,12 @@
     },
     "floorLengthSeatsDown": {
       "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 124.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Manufacturer load-floor length behind the second row with the third row folded, converted from 1243 mm"
     }
   },
   "volume": {
@@ -57,6 +66,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/mazda/cx-9/specs/2015/mazda_cx-9_mazda-cx-9_2015",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda USA – 2015 CX-9 cargo-area specifications",
+      "kind": "manufacturer",
+      "url": "https://news.mazdausa.com/download/2015-Mazda-CX-9-Specifications.pdf#page=11",
+      "read": "2026-12-12"
     }
   ]
 }

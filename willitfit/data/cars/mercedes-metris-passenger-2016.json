@@ -1,0 +1,73 @@
+{
+  "id": "mercedes-metris-passenger-2016",
+  "make": "Mercedes-Benz",
+  "model": "Metris Passenger Van",
+  "generation": "W447 North American 126-inch wheelbase three-row passenger van",
+  "years": "2016–2023",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Metris Passenger Van",
+    "en-CA": "Mercedes-Benz Metris Passenger Van",
+    "fr-CA": "Mercedes-Benz Metris Passenger Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear double-door opening width from North American cargo van with same doors; passenger trim clearance unverified, converted from 54.8 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 69.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Published length behind the upright third row, converted from 27.5 in"
+    },
+    "floorWidth": {
+      "value": 120.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Passenger model floor width between wheel housings, converted from 47.4 in"
+    },
+    "height": {
+      "value": 132.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum interior cargo height for the passenger model, converted from 52.2 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1076,
+    "cuFtSeatsUp": 38,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "Mercedes-Benz – 2020 Metris brochure, cargo and passenger dimensions",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2020/01/2020-Mercedes-Benz-Metris-Vans.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz Vans – 2016 Metris dealer order guide",
+      "kind": "manufacturer",
+      "url": "https://tfltruck.com/wp-content/uploads/2015/06/MY16-DOG_Metris.pdf#page=17",
+      "read": "2026-12-12"
+    }
+  ]
+}

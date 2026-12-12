@@ -30,13 +30,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.6,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from width between wheel arches (1046 mm); rear door opening width not separately listed"
+      "value": 105.6,
+      "estimated": false,
+      "note": "Measured minimum width of the twin rear doors replaces the wheel-arch-width proxy, converted from 1056 mm",
+      "src": 1
     },
     "openingHeight": {
-      "value": null
+      "value": 104,
+      "estimated": false,
+      "src": 1,
+      "note": "Conservative rear twin-door height; manufacturer range 1040–1060 mm, converted from 1040 mm"
     },
     "floorLengthSeatsUp": {
       "value": 152.3,
@@ -69,6 +72,12 @@
       "name": "Vanify – Fiat Van Dimensions (Fiorino Cargo)",
       "kind": "comparator",
       "url": "https://vanify.co.uk/fiat-van-dimensions/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Fiat Professional – Fiorino cargo van brochure",
+      "kind": "brochure",
+      "url": "https://globalvans.co.uk/avm/images/vans/FI005386/Fiat-Professional-Fiorino-Brochure.pdf#page=11",
       "read": "2026-12-12"
     }
   ]

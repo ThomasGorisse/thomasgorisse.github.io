@@ -36,7 +36,10 @@
       "note": "estimated from width between wheel arches (1248 mm); rear door aperture width not separately listed in table"
     },
     "openingHeight": {
-      "value": null
+      "value": 105.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear double-door opening height for the Citan Panel Van, converted from 1059 mm"
     },
     "floorLengthSeatsUp": {
       "value": 180.6,
@@ -69,6 +72,12 @@
       "name": "Vanify – Mercedes Van Dimensions (Citan W420 L1H1)",
       "kind": "comparator",
       "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz – Citan Panel Van dimensions brochure",
+      "kind": "comparator",
+      "url": "https://www.ciceley.com/wp-content/uploads/2024/01/citan-panel-van-1-compressed.pdf#page=20",
       "read": "2026-12-12"
     }
   ]

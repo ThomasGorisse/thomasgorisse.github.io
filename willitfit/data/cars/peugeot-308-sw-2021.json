@@ -27,7 +27,10 @@
       "note": "estimated from Peugeot width between wheel housings (1029 mm); tailgate aperture width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 60,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 5, converted from 600 mm"
     },
     "floorLengthSeatsUp": {
       "value": 102.6,
@@ -59,6 +62,12 @@
       "kind": "brochure",
       "url": "https://www.jpmg.ie/site/uploads/New%20Cars/Peugeot/308/2022/308-spec-sheet.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Peugeot 308 SW plug-in hybrid",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6645-peugeot-308-sw-16-plug-in-hybrid-195-gt-exclusive-e-dsc7/peugeot-308-sw-16-plug-in-hybrid-195-gt-exclusive-e-dsc7.pdf#page=5",
+      "read": "2026-12-12"
     }
   ]
 }

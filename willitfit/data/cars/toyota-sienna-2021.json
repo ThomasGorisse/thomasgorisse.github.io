@@ -22,10 +22,16 @@
       "note": "Estimated using floor width 49″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 91.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner measurement of liftgate opening height; clearance decreases near the corners, converted from 36 in"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 50.8,
+      "estimated": true,
+      "src": 2,
+      "note": "Estimated from comparator geometry for the 33.5 cu ft configuration, matching the manufacturer volume behind row three; measurement method undisclosed, converted from 20 in"
     },
     "floorWidth": {
       "value": 124.5,
@@ -37,6 +43,12 @@
       "value": null
     },
     "floorLengthSeatsDown": {
+      "value": 119.4,
+      "estimated": false,
+      "src": 0,
+      "note": "47 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    },
+    "floorLengthSeatsUp5": {
       "value": 119.4,
       "estimated": false,
       "src": 0,
@@ -53,6 +65,18 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/toyota-sienna",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Toyota Sienna owner measurements – fourth-generation cargo area",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/ToyotaSienna/comments/vz005g/dimensions_of_the_sienna_cargo_area_with_third/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – fourth-generation Toyota Sienna",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/toyota-sienna",
+      "read": "2026-12-12"
     }
   ]
 }

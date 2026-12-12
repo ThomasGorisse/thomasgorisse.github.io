@@ -1,0 +1,70 @@
+{
+  "id": "toyota-sienna-2011",
+  "make": "Toyota",
+  "model": "Sienna",
+  "generation": "3rd generation, three-row body",
+  "years": "2011–2020",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota Sienna",
+    "en-CA": "Toyota Sienna",
+    "fr-CA": "Toyota Sienna"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable opening width from Toyota’s 4 × 8 ft plywood loading example, converted from 48 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 121.9,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable floor width from Toyota’s 4 × 8 ft plywood loading example, converted from 48 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 243.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated usable floor length from Toyota’s 4 × 8 ft plywood loading example with the third row stowed and second row removed, converted from 96 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1107,
+    "cuFtSeatsUp": 39.1,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "Toyota USA – Sienna press information and plywood loading example",
+      "kind": "press-kit",
+      "url": "https://pressroom.toyota.com/?generate_pdf=54278#page=3",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Toyota – 2017 Sienna product information, NHTSA filing",
+      "kind": "press-kit",
+      "url": "https://downloads.regulations.gov/NHTSA-2018-0067-12574/attachment_1.pdf#page=3",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 73,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 43,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Hyundai Inster Tecno 115 CV 49 kWh (2024) - km77.com",
       "url": "https://www.km77.com/coches/hyundai/inster/2025/estandar/estandar/inster-tecno-115-cv-49-kwh/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Hyundai Inster",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/hyundai-inster?tab=test",
       "read": "2026-12-12"
     }
   ]

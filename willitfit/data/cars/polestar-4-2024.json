@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 55,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -71,6 +74,12 @@
       "name": "km77 – Polestar 4 (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/polestar/4/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Polestar 4",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/polestar-4?tab=test",
       "read": "2026-12-12"
     }
   ]

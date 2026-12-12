@@ -34,19 +34,19 @@
       "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
-      "value": 102.0,
+      "value": 102,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (102–105 cm)"
     },
     "floorWidth": {
-      "value": 101.0,
+      "value": 101,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches (max 139 cm)"
     },
     "height": {
-      "value": 43.0,
+      "value": 43,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot height to tonneau cover"

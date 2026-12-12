@@ -52,6 +52,12 @@
       "estimated": false,
       "src": 0,
       "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus), converted from 2020 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 107,
+      "estimated": false,
+      "src": 1,
+      "note": "Longer of the two published cargo depths (107 cm and 38 cm) for the Mazda CX-80, with the third row folded"
     }
   },
   "volume": {
@@ -64,6 +70,12 @@
       "name": "ADAC Autotest – Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6470-mazda-cx-80-25-e-skyactiv-phev-takumi-plus-awd-automatik/mazda-cx-80-25-e-skyactiv-phev-takumi-plus-awd-automatik.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Mazda CX-80 measurements in seven-seat comparison",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/sorento/2024/estandar/estandar/mediciones-propias",
       "read": "2026-12-12"
     }
   ]

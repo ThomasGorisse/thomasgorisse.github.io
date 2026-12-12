@@ -26,7 +26,10 @@
       "note": "Opening width estimated from the measured-reference width between the wheel arches, converted from 43.5 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 83.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator estimate for the N280 liftgate opening, converted from 33 in"
     },
     "floorLengthSeatsUp": {
       "value": 104.1,
@@ -57,6 +60,12 @@
       "name": "Algorithm Overland – Toyota 4Runner cargo measurements by generation",
       "url": "https://www.algorithmoverland.com/gear/toyota-4runner",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – fifth-generation Toyota 4Runner",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/toyota-4runner",
       "read": "2026-12-12"
     }
   ]

@@ -1,0 +1,78 @@
+{
+  "id": "lucid-gravity-2025",
+  "make": "Lucid",
+  "model": "Gravity",
+  "generation": "1st generation, three-row North American body",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Lucid Gravity",
+    "en-CA": "Lucid Gravity",
+    "fr-CA": "Lucid Gravity"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112,
+      "estimated": true,
+      "src": 1,
+      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+    },
+    "openingHeight": {
+      "value": 83.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner measured the rear opening height at the center, converted from 33 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured at the pinch point near the folded third row, converted from 41 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 213.4,
+      "estimated": true,
+      "src": 0,
+      "note": "Approximate usable load length for a box behind the front row, from owner measurements, converted from 84 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 121,
+      "estimated": true,
+      "src": 1,
+      "note": "NAF measured with the third row folded; estimated transfer from the Norwegian test car"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Lucid Gravity owner measurements – rear cargo geometry",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/Gravity/comments/1hzchs9/lucid_gravity_measurements_of_useable_space/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Lucid Gravity",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/lucid-gravity?tab=test",
+      "read": "2026-12-12"
+    }
+  ]
+}

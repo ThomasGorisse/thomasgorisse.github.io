@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 48,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 4, converted from 480 mm"
     },
     "floorLengthSeatsUp": {
       "value": 65,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Renault Clio (2026) - km77.com",
       "url": "https://www.km77.com/coches/renault/clio/2026/estandar/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Renault Clio E-Tech 160",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6610-renault-clio-full-hybrid-e-tech-160-esprit-alpine-multi-mode-automatik/renault-clio-full-hybrid-e-tech-160-esprit-alpine-multi-mode-automatik.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

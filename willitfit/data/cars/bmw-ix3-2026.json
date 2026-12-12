@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 78,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured hatch opening on the 2026 Norwegian iX3 test car"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -71,6 +74,12 @@
       "name": "km77 – BMW iX3 (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/ix3/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – BMW iX3 Neue Klasse",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/bmw-ix3?tab=test",
       "read": "2026-12-12"
     }
   ]

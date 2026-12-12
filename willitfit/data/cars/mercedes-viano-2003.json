@@ -61,6 +61,12 @@
       "estimated": false,
       "src": 0,
       "note": "RiDC 3rd row folded down, converted from 810 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 81,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down, converted from 810 mm"
     }
   },
   "volume": {

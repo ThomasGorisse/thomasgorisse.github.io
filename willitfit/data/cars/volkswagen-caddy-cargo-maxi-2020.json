@@ -36,7 +36,10 @@
       "note": "VW Commercial Vehicles press datasheet width of rear opening, converted from 1234 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 112.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture with standard wing doors; optional tailgate is 1130 mm, converted from 1122 mm"
     },
     "floorLengthSeatsUp": {
       "value": 215.0,
@@ -70,6 +73,12 @@
       "name": "Volkswagen Commercial Vehicles – New Caddy Press Drive Datasheet (October 2020)",
       "kind": "press-kit",
       "url": "https://cdn.uc.assets.prezly.com/4a57e91b-6e4e-4312-9415-d90b14923bdb/-/inline/no/new-caddy-datasheet-for-press-drive-munich-october-2020-en.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen Commercial Vehicles – Caddy Cargo and Cargo Maxi dimensions",
+      "kind": "brochure",
+      "url": "https://www.vw.co.za/idhub/content/dam/onehub_pkw/importers/za/brochures/pv/VWMY23BrochureUpdateCaddyCargo.pdf#page=9",
       "read": "2026-12-12"
     }
   ]

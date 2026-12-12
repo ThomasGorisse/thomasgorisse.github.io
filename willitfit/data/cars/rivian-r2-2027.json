@@ -1,0 +1,65 @@
+{
+  "id": "rivian-r2-2027",
+  "make": "Rivian",
+  "model": "R2",
+  "generation": "1st generation, 2027 model year launched in 2026",
+  "years": "2027–2027",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Rivian R2"
+  },
+  "trunkWord": {
+    "en-US": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 73.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured central liftgate clearance as documented by the comparator, converted from 29 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured floor length behind the upright second row on a production vehicle, converted from 36 in"
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured production vehicle width between wheel wells, converted from 41 in"
+    },
+    "height": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Owner-measured floor-to-headliner height, converted from 31 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Secondhand owner report of length with the second row folded, converted from 75 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 813,
+    "cuFtSeatsUp": 28.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Sundryard – Rivian R2 production-vehicle cargo measurements",
+      "kind": "comparator",
+      "url": "https://sundryard.com/rivian-r2-measurement-dataset",
+      "read": "2026-12-12"
+    }
+  ]
+}

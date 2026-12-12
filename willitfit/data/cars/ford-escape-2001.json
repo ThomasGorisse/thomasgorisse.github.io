@@ -1,0 +1,69 @@
+{
+  "id": "ford-escape-2001",
+  "make": "Ford",
+  "model": "Escape",
+  "generation": "1st generation North American body",
+  "years": "2001–2007",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Escape",
+    "en-CA": "Ford Escape",
+    "fr-CA": "Ford Escape"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening width; lower value used where the aperture tapers, converted from 37.75 in"
+    },
+    "openingHeight": {
+      "value": 86.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening height; lower value used where the aperture tapers, converted from 34 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 32.75 in"
+    },
+    "floorWidth": {
+      "value": 102.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 40.5 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor depth with the rear seats folded, converted from 57.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2006 Ford Escape cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/07/30/2006-ford-escape/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 65,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 102.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Volkswagen ID.7 (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/id7/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Volkswagen ID.7 fastback",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/volkswagen-id-7?tab=test",
       "read": "2026-12-12"
     }
   ]

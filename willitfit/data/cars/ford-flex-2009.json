@@ -1,0 +1,75 @@
+{
+  "id": "ford-flex-2009",
+  "make": "Ford",
+  "model": "Flex",
+  "generation": "1st generation D4, three-row wagon",
+  "years": "2009–2019",
+  "body": "estate",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Flex",
+    "en-CA": "Ford Flex",
+    "fr-CA": "Ford Flex"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Owner measured about 40 in at the bottom of the hatch (48 in at the widest point), converted from 40 in"
+    },
+    "openingHeight": {
+      "value": 80,
+      "estimated": true,
+      "src": 1,
+      "note": "Conservative central hatch height measured by an owner, converted from 31.5 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 103.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate owner-measured width between wheel wells, converted from 40.875 in"
+    },
+    "height": {
+      "value": 83.2,
+      "estimated": true,
+      "src": 1,
+      "note": "Approximate floor-to-ceiling height at the lowest point, converted from 32.75 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 210.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Owner-measured approximate length from the rear of the center console to the liftgate, converted from 83 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ford Flex Forum – 2009 Flex hatch measurements",
+      "kind": "comparator",
+      "url": "https://www.fordflex.net/forums/viewtopic.php?t=1790",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford Flex owner measurements – rear cargo area",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/FordFlex/comments/hdu5ko/need_help_with_dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

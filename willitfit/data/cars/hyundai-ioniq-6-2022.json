@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 46,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 107.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260418224328/https://www.km77.com/coches/hyundai/ioniq-6/2023/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "NAF boot measurements – Hyundai Ioniq 6",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/hyundai-ioniq-6?tab=test",
+      "read": "2026-12-12"
     }
   ]
 }

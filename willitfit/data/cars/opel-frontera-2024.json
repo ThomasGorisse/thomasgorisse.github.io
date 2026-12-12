@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 67,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical clearance through the rear aperture in the annotated photo on p. 4, converted from 670 mm"
     },
     "floorLengthSeatsUp": {
       "value": 85,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Opel Frontera (2025) - km77.com",
       "url": "https://www.km77.com/coches/opel/frontera/2025/estandar/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Opel Frontera Hybrid Edition",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6519-opel-frontera-12-di-turbo-hybrid-48v-edition-edct/opel-frontera-12-di-turbo-hybrid-48v-edition-edct.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

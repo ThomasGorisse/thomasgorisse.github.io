@@ -1,0 +1,72 @@
+{
+  "id": "subaru-crosstrek-2013",
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "generation": "1st generation GP (XV Crosstrek at launch), gasoline",
+  "years": "2013–2017",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Subaru Crosstrek",
+    "en-CA": "Subaru Crosstrek",
+    "fr-CA": "Subaru Crosstrek"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 88.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured width at the base of the rear opening, converted from 35 in"
+    },
+    "openingHeight": {
+      "value": 73.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 29 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 31 in"
+    },
+    "floorWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 42 in"
+    },
+    "height": {
+      "value": 73.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor-to-ceiling height; the lower reported point used if height varies, converted from 29 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 139.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length to the top of the folded rear seatbacks, converted from 55 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Cars101 – 2017 Subaru Crosstrek cargo-area measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/crosstrek/crosstrek2017.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

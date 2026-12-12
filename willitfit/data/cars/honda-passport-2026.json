@@ -29,7 +29,10 @@
       "note": "liftgate opening height (owner measurement, low end of the reported 31–32 in range), converted from 31 in"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 92.7,
+      "estimated": true,
+      "src": 0,
+      "note": "Approximate closed-hatch depth with rear seats upright, as measured by a TrailSport Elite owner, converted from 36.5 in"
     },
     "floorWidth": {
       "value": 111.8,

@@ -1,0 +1,72 @@
+{
+  "id": "saturn-outlook-2007",
+  "make": "Saturn",
+  "model": "Outlook",
+  "generation": "1st generation, three-row crossover",
+  "years": "2007–2010",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Saturn Outlook",
+    "en-CA": "Saturn Outlook",
+    "fr-CA": "Saturn Outlook"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated rear opening width using the measured wheel-house clearance as a proxy; opening taper unmeasured, converted from 48.25 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 48.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor depth behind the upright third row, converted from 19 in"
+    },
+    "floorWidth": {
+      "value": 122.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 48.25 in"
+    },
+    "height": {
+      "value": 83.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum measured interior clearance near the hatch, converted from 33 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 123.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor depth with the third row folded and row two upright, converted from 48.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2008 Saturn Outlook XR cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/05/28/2008-saturn-outlook-xr/",
+      "read": "2026-12-12"
+    }
+  ]
+}

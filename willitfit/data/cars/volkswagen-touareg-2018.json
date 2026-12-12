@@ -21,7 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 136.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Comparator-listed boot opening width; height at which width is taken is unspecified, converted from 1364 mm"
     },
     "openingHeight": {
       "value": 79,
@@ -63,6 +66,12 @@
       "name": "Ausfahrt.TV Kofferraum-Check – Volkswagen Touareg III",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/vw-touareg-iii-kofferraum-test/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Volkswagen Touareg CR",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/volkswagen/touareg-2018-cr",
       "read": "2026-12-12"
     }
   ]

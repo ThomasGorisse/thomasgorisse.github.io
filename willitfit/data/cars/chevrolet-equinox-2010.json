@@ -1,0 +1,73 @@
+{
+  "id": "chevrolet-equinox-2010",
+  "make": "Chevrolet",
+  "model": "Equinox",
+  "generation": "2nd generation",
+  "years": "2010–2017",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Chevrolet Equinox",
+    "en-CA": "Chevrolet Equinox",
+    "fr-CA": "Chevrolet Equinox"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 73.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear door opening height, converted from 28.8 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 86,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured with the sliding rear bench upright and in its rearmost position"
+    },
+    "floorWidth": {
+      "value": 94,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured between the rear wheel housings"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 175,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured behind the front seats with both rear seatbacks folded. The seatbacks do not lie flat."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 889,
+    "cuFtSeatsUp": 31.4,
+    "src": 1
+  },
+  "sources": [
+    {
+      "name": "AutoTrader Canada – 2015 Chevrolet Equinox LTZ AWD cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.autotrader.ca/editorial/expert-reviews/chevrolet/equinox/test-drive-2015-chevrolet-equinox-ltz-awd/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Car and Driver – 2010 Chevrolet Equinox LS specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/chevrolet/equinox/specs/2010/chevrolet_equinox_chevrolet-equinox_2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

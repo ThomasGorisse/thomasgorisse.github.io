@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row three, the shorter of the 53 and 120 cm figures)"
     },
     "openingHeight": {
-      "value": null
+      "value": 77,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 53,
@@ -49,6 +52,12 @@
     },
     "floorLengthSeatsDown": {
       "value": null
+    },
+    "floorLengthSeatsUp5": {
+      "value": 124,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured cargo floor length behind row two with row three folded"
     }
   },
   "volume": {
@@ -60,6 +69,12 @@
       "name": "Mediciones hechas por km77 - Volvo EX90 Core Single Motor 279 CV 7 plazas (2023-2025) - km77.com",
       "url": "https://www.km77.com/coches/volvo/ex90/2023/estandar/estandar/ex90-core-single-motor-7-plazas/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Volvo EX90",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/volvo-ex90?tab=test",
       "read": "2026-12-12"
     }
   ]

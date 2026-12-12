@@ -50,6 +50,12 @@
       "estimated": false,
       "src": 0,
       "note": "86.2 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2020 Nissan Armada  SV 4x2  Features and Specs. Both rear rows folded."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 124.5,
+      "estimated": true,
+      "src": 2,
+      "note": "Approximate floor depth behind the upright second row with the third row folded, converted from 49 in"
     }
   },
   "volume": {
@@ -68,6 +74,12 @@
       "name": "Two Guys and a Ride – 2021 Nissan Armada Platinum 4WD walk-around",
       "kind": "comparator",
       "url": "https://www.youtube.com/watch?v=de4-syqqnkQ",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Algorithm Overland – Nissan Armada Y62 cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.algorithmoverland.com/gear/nissan-armada",
       "read": "2026-12-12"
     }
   ]

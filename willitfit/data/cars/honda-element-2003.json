@@ -1,0 +1,72 @@
+{
+  "id": "honda-element-2003",
+  "make": "Honda",
+  "model": "Element",
+  "generation": "1st generation YH, North American body",
+  "years": "2003–2011",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Honda Element",
+    "en-CA": "Honda Element",
+    "fr-CA": "Honda Element"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening width at the marked position, converted from 40 in"
+    },
+    "openingHeight": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening height at the marked position, converted from 40 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 99.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Conservative clear floor span taken from the narrowest marked span in the cargo diagram, converted from 39 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Published cargo length behind the front row with the rear seating area cleared, converted from 66.7 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Honda Element Parts – measured interior and rear-opening diagrams",
+      "kind": "comparator",
+      "url": "https://hondaelementparts.com/honda-element-interior-dimensions-cargo-area-space/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Car and Driver – 2010 Honda element specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/honda/element/specs/2010/honda_element_honda-element_2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

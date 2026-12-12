@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 80,
+      "estimated": false,
+      "src": 1,
+      "note": "Published boot opening height for this generation and body, converted from 800 mm"
     },
     "floorLengthSeatsUp": {
       "value": 37.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251214083428/https://www.km77.com/coches/renault/espace/2015/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Renault Espace V",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/renault/espace-2015",
+      "read": "2026-12-12"
     }
   ]
 }

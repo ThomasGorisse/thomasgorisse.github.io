@@ -51,6 +51,12 @@
       "estimated": false,
       "src": 0,
       "note": "Floor length to first row, rear rows folded, p. 26, converted from 91.2 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 134.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Manufacturer load-floor length to row two with row three folded, converted from 53 in"
     }
   },
   "volume": {

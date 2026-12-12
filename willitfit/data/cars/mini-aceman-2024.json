@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 49,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture height in the annotated test photo, converted from 490 mm"
     },
     "floorLengthSeatsUp": {
       "value": 59,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - MINI Aceman SE Favoured (2024) - km77.com",
       "url": "https://www.km77.com/coches/mini/mini-aceman/2025/estandar/estandar/aceman-se-favoured/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – MINI Aceman SE Favoured Trim",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6508-mini-aceman-se-favoured-trim/mini-aceman-se-favoured-trim.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

@@ -50,6 +50,12 @@
       "estimated": false,
       "src": 0,
       "note": "102.2 in × 2.54; floor length behind first row, both rear rows folded; MY2026 4x2."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 163.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Manufacturer load-floor length to row two with row three folded, converted from 64.3 in"
     }
   },
   "volume": {

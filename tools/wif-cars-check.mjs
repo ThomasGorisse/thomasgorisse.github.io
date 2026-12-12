@@ -10,8 +10,11 @@ const kinds = new Set('manufacturer press-kit brochure comparator open-data ridc
 const fields = {
   openingWidth: [40, 200], openingHeight: [40, 200],
   floorLengthSeatsUp: [30, 350], floorLengthSeatsDown: [30, 350],
+  // Three-row cars: floor length behind the second row with the third row folded (optional).
+  floorLengthSeatsUp5: [30, 350],
   floorWidth: [40, 200], height: [30, 200],
 };
+const optional = new Set(['floorLengthSeatsUp5']);
 let errors = 0;
 const fail = (file, message) => { console.error(`${file}: ${message}`); errors++; };
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -57,6 +60,7 @@ try {
     if (object(car.cm)) {
       for (const [key, [min, max]] of Object.entries(fields)) {
         const entry = car.cm[key];
+        if (entry === undefined && optional.has(key)) continue;
         if (!object(entry)) { fail(file, `cm.${key} must be an object`); continue; }
         check(entry.value === null || finite(entry.value), `cm.${key}.value must be a finite number or null`);
         if (finite(entry.value)) {

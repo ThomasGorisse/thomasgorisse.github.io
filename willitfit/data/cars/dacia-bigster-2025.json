@@ -21,7 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening width at the bottom, p. 14 (881 mm at top, 990 mm at mid-height), converted from 980 mm"
     },
     "openingHeight": {
       "value": 73,
@@ -64,6 +67,12 @@
       "name": "Ausfahrt.TV Kofferraum-Check – Dacia Bigster Hybrid 155",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-dacia-bigster-2025-bis/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Dacia Germany – Bigster price list and technical data",
+      "kind": "brochure",
+      "url": "https://www.konjunkturmotor.de/lima/5.0/dacia/pdfs/80-preisliste-02-2025.pdf#page=14",
       "read": "2026-12-12"
     }
   ]

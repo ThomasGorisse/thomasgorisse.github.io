@@ -22,7 +22,10 @@
       "note": "Estimated aperture proxy using the published wheelhouse floor width (51.1 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
     },
     "openingHeight": {
-      "value": null
+      "value": 76.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner measured at hatch center with the load-floor insert raised, converted from 30.25 in"
     },
     "floorLengthSeatsUp": {
       "value": 53.3,
@@ -47,6 +50,12 @@
       "estimated": false,
       "src": 0,
       "note": "84.7 in × 2.54; Cargo Space/Area Length Behind First Row (inches); sampled 2025 Rivian R1S  Adventure Dual-Motor Large Pack  Features and Specs. Both rear rows folded."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured usable floor length in the five-passenger configuration, with row three stowed, converted from 41 in"
     }
   },
   "volume": {
@@ -60,6 +69,18 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/rivian/r1s/specs/2025/rivian_r1s_rivian-r1s_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cars & Bids – 2022 Rivian R1S Launch Edition seller measurements",
+      "kind": "comparator",
+      "url": "https://carsandbids.com/auctions/rbjPZD7D/2022-rivian-r1s-launch-edition",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "The Drive – measured 2022 Rivian R1S cargo dimensions",
+      "kind": "comparator",
+      "url": "https://www.thedrive.com/news/we-measured-the-2022-rivian-r1ss-cargo-storage-to-determine-its-usable-space",
+      "read": "2026-12-12"
     }
   ]
 }

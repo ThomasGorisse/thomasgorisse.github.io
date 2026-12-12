@@ -1,0 +1,69 @@
+{
+  "id": "ford-transit-connect-van-2010",
+  "make": "Ford",
+  "model": "Transit Connect Cargo Van",
+  "generation": "1st generation, North American two-seat high-roof van",
+  "years": "2010–2013",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect Cargo Van",
+    "en-CA": "Ford Transit Connect Cargo Van",
+    "fr-CA": "Ford Transit Connect Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 128.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening width; lower value used where the aperture tapers, converted from 50.5 in"
+    },
+    "openingHeight": {
+      "value": 129.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured rear opening height; lower value used where the aperture tapers, converted from 51 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 180.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor depth behind the front seats, converted from 71 in"
+    },
+    "floorWidth": {
+      "value": 120.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor width between the wheel housings, converted from 47.5 in"
+    },
+    "height": {
+      "value": 132.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum reported internal cargo height, converted from 52 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Four Paw Drive – 2012 Ford Transit Connect XLT cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/12/13/2012-ford-transit-connect-xlt/",
+      "read": "2026-12-12"
+    }
+  ]
+}

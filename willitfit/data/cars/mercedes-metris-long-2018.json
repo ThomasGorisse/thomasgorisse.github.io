@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-metris-long-2018",
+  "make": "Mercedes-Benz",
+  "model": "Metris Cargo Van Long",
+  "generation": "W447 North American 135-inch wheelbase cargo van",
+  "years": "2018–2023",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Metris Cargo Van Long",
+    "en-CA": "Mercedes-Benz Metris Cargo Van Long",
+    "fr-CA": "Mercedes-Benz Metris Cargo Van Long"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear double-door opening width, converted from 54.8 in"
+    },
+    "openingHeight": {
+      "value": 126,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear double-door opening height, converted from 49.6 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 290.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Load floor behind the front seats, without partition, converted from 114.5 in"
+    },
+    "floorWidth": {
+      "value": 127,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel housings, converted from 50 in"
+    },
+    "height": {
+      "value": 139.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum interior cargo height, converted from 55 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5635,
+    "cuFtSeatsUp": 199,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Mercedes-Benz – 2020 Metris brochure, cargo and passenger dimensions",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2020/01/2020-Mercedes-Benz-Metris-Vans.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

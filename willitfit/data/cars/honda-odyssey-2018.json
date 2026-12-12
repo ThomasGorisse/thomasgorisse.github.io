@@ -16,16 +16,22 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 124.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated using floor width 48.8″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+      "value": 123.4,
+      "estimated": false,
+      "note": "Honda tailgate opening width replaces the earlier floor-width proxy, converted from 48.6 in",
+      "src": 1
     },
     "openingHeight": {
-      "value": null
+      "value": 97,
+      "estimated": false,
+      "src": 1,
+      "note": "Honda tailgate opening height, converted from 38.2 in"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 59.7,
+      "estimated": true,
+      "src": 2,
+      "note": "Comparator-reported floor depth behind the upright third row; measurement method undisclosed, converted from 23.5 in"
     },
     "floorWidth": {
       "value": 124.0,
@@ -37,6 +43,12 @@
       "value": null
     },
     "floorLengthSeatsDown": {
+      "value": 123.2,
+      "estimated": false,
+      "src": 0,
+      "note": "48.5 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026; FWD. All-rear-seats-down length unmeasured."
+    },
+    "floorLengthSeatsUp5": {
       "value": 123.2,
       "estimated": false,
       "src": 0,
@@ -53,6 +65,18 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/honda-odyssey",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Honda – 2018 Odyssey body and exterior press kit",
+      "kind": "press-kit",
+      "url": "https://hondanews.com/en-US/releases/2018-honda-odyssey-press-kit-body-and-exterior",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ItemFits – 5th-generation Honda Odyssey",
+      "kind": "comparator",
+      "url": "https://itemfits.com/fit/vehicle/honda-odyssey",
+      "read": "2026-12-12"
     }
   ]
 }
