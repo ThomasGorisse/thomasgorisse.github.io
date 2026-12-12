@@ -1,0 +1,87 @@
+{
+  "id": "jeep-compass-2007",
+  "make": "Jeep",
+  "model": "Compass",
+  "generation": "1st generation MK49 (2007–2016)",
+  "years": "2007–2016",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Jeep Compass",
+    "en-GB": "Jeep Compass",
+    "fr-FR": "Jeep Compass",
+    "de-DE": "Jeep Compass",
+    "it-IT": "Jeep Compass",
+    "es-ES": "Jeep Compass"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 77.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 32.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 328,
+    "cuFtSeatsUp": 11.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jeep Compass (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jeep/compass/2011/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

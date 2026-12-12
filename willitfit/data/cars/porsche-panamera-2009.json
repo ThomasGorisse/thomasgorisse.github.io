@@ -1,0 +1,87 @@
+{
+  "id": "porsche-panamera-2009",
+  "make": "Porsche",
+  "model": "Panamera",
+  "generation": "1st generation 970 (2009–2016)",
+  "years": "2009–2016",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Panamera",
+    "en-GB": "Porsche Panamera",
+    "fr-FR": "Porsche Panamera",
+    "de-DE": "Porsche Panamera",
+    "it-IT": "Porsche Panamera",
+    "es-ES": "Porsche Panamera"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 445,
+    "cuFtSeatsUp": 15.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Porsche Panamera (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/porsche/panamera/2013/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

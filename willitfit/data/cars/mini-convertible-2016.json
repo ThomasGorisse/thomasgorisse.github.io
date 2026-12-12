@@ -1,0 +1,87 @@
+{
+  "id": "mini-convertible-2016",
+  "make": "MINI",
+  "model": "Convertible",
+  "generation": "3rd generation F57 Cabrio (2016–2024)",
+  "years": "2016–2024",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "MINI Convertible",
+    "en-GB": "MINI Convertible",
+    "fr-FR": "MINI Cabriolet",
+    "de-DE": "MINI Cabrio",
+    "it-IT": "MINI Cabrio",
+    "es-ES": "MINI Cabrio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 215,
+    "cuFtSeatsUp": 7.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MINI MINI Cabrio (2016) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mini/mini/2016/cabrio/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

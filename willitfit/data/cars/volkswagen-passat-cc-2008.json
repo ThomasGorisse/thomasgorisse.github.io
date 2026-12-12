@@ -1,0 +1,90 @@
+{
+  "id": "volkswagen-passat-cc-2008",
+  "make": "Volkswagen",
+  "model": "Passat CC / CC",
+  "generation": "1st generation 357/358 (2008–2016)",
+  "years": "2008–2016",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen CC",
+    "en-GB": "Volkswagen CC",
+    "fr-FR": "Volkswagen CC",
+    "de-DE": "Volkswagen Passat CC",
+    "it-IT": "Volkswagen CC",
+    "es-ES": "Volkswagen CC"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.6,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (996 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 118.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1184 mm"
+    },
+    "floorWidth": {
+      "value": 99.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 996 mm (max width 1200 mm)"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 450 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 194.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1949 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 532,
+    "cuFtSeatsUp": 18.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Passat CC",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/passat-cc/",
+      "read": "2026-12-12"
+    }
+  ]
+}

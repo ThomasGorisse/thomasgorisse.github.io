@@ -1,0 +1,77 @@
+{
+  "id": "geely-galaxy-e8-2024",
+  "make": "Geely",
+  "model": "Galaxy E8",
+  "generation": "1st generation EV Sedan (2024–)",
+  "years": "2024–2026",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "NO",
+    "SE",
+    "NL",
+    "DE",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Geely Galaxy E8",
+    "en-GB": "Geely Galaxy E8",
+    "fr-FR": "Geely Galaxy E8",
+    "de-DE": "Geely Galaxy E8",
+    "it-IT": "Geely Galaxy E8",
+    "es-ES": "Geely Galaxy E8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 68 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 597,
+    "cuFtSeatsUp": 21.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Geely Galaxy E8 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/geely/galaxy-e8/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

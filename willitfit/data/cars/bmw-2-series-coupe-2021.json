@@ -1,0 +1,90 @@
+{
+  "id": "bmw-2-series-coupe-2021",
+  "make": "BMW",
+  "model": "2 Series Coupé",
+  "generation": "2nd generation G42 (2021–)",
+  "years": "2021–2026",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 2 Series Coupé",
+    "en-GB": "BMW 2 Series Coupé",
+    "fr-FR": "BMW Série 2 Coupé",
+    "de-DE": "BMW 2er Coupé",
+    "it-IT": "BMW Serie 2 Coupé",
+    "es-ES": "BMW Serie 2 Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (97 cm)"
+    },
+    "openingHeight": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (46 bis 50 cm; loading sill 65 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (89 cm)"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (97 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 153.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (153 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 390,
+    "cuFtSeatsUp": 13.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 BMW M240i Coupé xDrive Steptronic (G42)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-bmw-m240i-coupe-xdrive-steptronic-g42/",
+      "read": "2026-12-12"
+    }
+  ]
+}

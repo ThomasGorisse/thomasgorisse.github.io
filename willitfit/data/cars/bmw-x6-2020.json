@@ -1,0 +1,93 @@
+{
+  "id": "bmw-x6-2020",
+  "make": "BMW",
+  "model": "X6",
+  "generation": "3rd generation G06 (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X6",
+    "en-GB": "BMW X6",
+    "fr-FR": "BMW X6",
+    "de-DE": "BMW X6",
+    "it-IT": "BMW X6",
+    "es-ES": "BMW X6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (110 cm)"
+    },
+    "openingHeight": {
+      "value": 69.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (69 cm; loading sill 88 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (104 cm)"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (110 cm)"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (41 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (170 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 580,
+    "cuFtSeatsUp": 20.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 BMW X6 M50i (G06)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-bmw-x6-m50i-g06/",
+      "read": "2026-12-12"
+    }
+  ]
+}

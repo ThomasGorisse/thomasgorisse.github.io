@@ -1,0 +1,85 @@
+{
+  "id": "subaru-e-outback-2026",
+  "make": "Subaru",
+  "model": "E-Outback",
+  "generation": "1st generation Electric Estate/SUV (2026–)",
+  "years": "2026–2026",
+  "body": "estate",
+  "markets": [
+    "NO",
+    "SE",
+    "CH",
+    "AT",
+    "NL",
+    "BE",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PL",
+    "DK",
+    "IE"
+  ],
+  "names": {
+    "en-US": "Subaru E-Outback",
+    "en-GB": "Subaru E-Outback",
+    "fr-FR": "Subaru E-Outback",
+    "de-DE": "Subaru E-Outback",
+    "it-IT": "Subaru E-Outback",
+    "es-ES": "Subaru E-Outback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 633,
+    "cuFtSeatsUp": 22.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Subaru E-Outback (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/subaru/e-outback/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

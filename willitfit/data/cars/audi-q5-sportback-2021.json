@@ -1,0 +1,93 @@
+{
+  "id": "audi-q5-sportback-2021",
+  "make": "Audi",
+  "model": "Q5 Sportback",
+  "generation": "2nd generation FY Sportback (2021–2025)",
+  "years": "2021–2025",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi Q5 Sportback",
+    "en-GB": "Audi Q5 Sportback",
+    "fr-FR": "Audi Q5 Sportback",
+    "de-DE": "Audi Q5 Sportback",
+    "it-IT": "Audi Q5 Sportback",
+    "es-ES": "Audi Q5 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+    },
+    "openingHeight": {
+      "value": 76.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (76 cm; loading sill 74 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (94 bis 104 cm); minimum of 94–104 cm range with sliding rear bench"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (104 cm)"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (47 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (160 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 Audi SQ5 Sportback TDI quattro tiptronic MHEV",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-audi-sq5-sportback-tdi-quattro-tiptronic-mhev/",
+      "read": "2026-12-12"
+    }
+  ]
+}

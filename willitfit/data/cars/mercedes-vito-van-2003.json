@@ -1,0 +1,89 @@
+{
+  "id": "mercedes-vito-van-2003",
+  "make": "Mercedes-Benz",
+  "model": "Vito Van",
+  "generation": "2nd generation W639 L1H1 SWB Panel Van (2003–2014)",
+  "years": "2003–2014",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Vito Van",
+    "en-GB": "Mercedes-Benz Vito Van",
+    "fr-FR": "Mercedes-Benz Vito Fourgon",
+    "de-DE": "Mercedes-Benz Vito Kastenwagen",
+    "it-IT": "Mercedes-Benz Vito Van",
+    "es-ES": "Mercedes-Benz Vito Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify rear door opening width, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 126.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify rear door opening height, converted from 1261 mm (rear loading sill 55.8 cm / 558 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 256.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify panel van load compartment floor length, converted from 2568 mm"
+    },
+    "floorWidth": {
+      "value": 127.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load width between wheel arches, converted from 1270 mm"
+    },
+    "height": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify interior load height, converted from 1391 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5500,
+    "cuFtSeatsUp": 194.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Mercedes Van Dimensions (Vito W639 L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

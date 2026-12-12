@@ -1,0 +1,82 @@
+{
+  "id": "volkswagen-caddy-2004",
+  "make": "Volkswagen",
+  "model": "Caddy",
+  "generation": "3rd generation 2K SWB (2004–2015)",
+  "years": "2004–2015",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy",
+    "en-GB": "Volkswagen Caddy",
+    "fr-FR": "Volkswagen Caddy",
+    "de-DE": "Volkswagen Caddy",
+    "it-IT": "Volkswagen Caddy",
+    "es-ES": "Volkswagen Caddy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1170 mm) (loading sill 57.5 cm / 575 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 117.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1170 mm (max width 1250 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 135.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1353 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Caddy III Facelifting",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/caddy/iii/caddy-facelifting/",
+      "read": "2026-12-12"
+    }
+  ]
+}

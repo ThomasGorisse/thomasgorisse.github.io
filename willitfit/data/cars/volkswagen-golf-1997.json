@@ -1,0 +1,90 @@
+{
+  "id": "volkswagen-golf-1997",
+  "make": "Volkswagen",
+  "model": "Golf",
+  "generation": "4th generation Mk4 Hatchback (1997–2006)",
+  "years": "1997–2006",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf",
+    "en-GB": "Volkswagen Golf",
+    "fr-FR": "Volkswagen Golf",
+    "de-DE": "Volkswagen Golf",
+    "it-IT": "Volkswagen Golf",
+    "es-ES": "Volkswagen Golf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 853 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm (max width 1033 mm)"
+    },
+    "height": {
+      "value": 51.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 517 mm (914 mm to roof)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 142.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1427 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 330,
+    "cuFtSeatsUp": 11.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Golf IV Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/golf/iv/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

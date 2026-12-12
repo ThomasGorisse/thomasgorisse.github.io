@@ -1,0 +1,89 @@
+{
+  "id": "volkswagen-polo-sedan-1995",
+  "make": "Volkswagen",
+  "model": "Polo Classic",
+  "generation": "3rd generation 6K Sedan (1995–2001)",
+  "years": "1995–2001",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Polo Classic",
+    "en-GB": "Volkswagen Polo Classic",
+    "fr-FR": "Volkswagen Polo Classic",
+    "de-DE": "Volkswagen Polo Classic",
+    "it-IT": "Volkswagen Polo Classic",
+    "es-ES": "Volkswagen Polo Classic"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (899 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 963 mm"
+    },
+    "floorWidth": {
+      "value": 89.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 899 mm (max width 980 mm)"
+    },
+    "height": {
+      "value": 57.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 573 mm (loading sill 37.2 cm / 372 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 165.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1656 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 455,
+    "cuFtSeatsUp": 16.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Polo III Sedan",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/polo/iii/sedan/",
+      "read": "2026-12-12"
+    }
+  ]
+}

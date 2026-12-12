@@ -1,0 +1,86 @@
+{
+  "id": "saab-9-3-1998",
+  "make": "Saab",
+  "model": "9-3",
+  "generation": "1st generation YS3D Hatchback (1998–2003)",
+  "years": "1998–2003",
+  "body": "hatchback",
+  "markets": [
+    "SE",
+    "NO",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PL",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Saab 9-3",
+    "en-GB": "Saab 9-3",
+    "fr-FR": "Saab 9-3",
+    "de-DE": "Saab 9-3",
+    "it-IT": "Saab 9-3",
+    "es-ES": "Saab 9-3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.8,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (938 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 940 mm"
+    },
+    "floorWidth": {
+      "value": 93.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 938 mm (max width 1293 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1705 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 494,
+    "cuFtSeatsUp": 17.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Saab 9-3 I Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/saab/9-3/i/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

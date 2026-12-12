@@ -1,0 +1,90 @@
+{
+  "id": "porsche-taycan-2020",
+  "make": "Porsche",
+  "model": "Taycan",
+  "generation": "1st generation J1 Sedan (2020–)",
+  "years": "2020–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Taycan",
+    "en-GB": "Porsche Taycan",
+    "fr-FR": "Porsche Taycan",
+    "de-DE": "Porsche Taycan",
+    "it-IT": "Porsche Taycan",
+    "es-ES": "Porsche Taycan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (89 cm) (loading sill 69 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (105 cm)"
+    },
+    "floorWidth": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (89 cm)"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior trunk height (35 cm; loading sill 69 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (177 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 407,
+    "cuFtSeatsUp": 14.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 Porsche Taycan Performancebatterie Plus",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-porsche-taycan-performancebatterie-plus/",
+      "read": "2026-12-12"
+    }
+  ]
+}

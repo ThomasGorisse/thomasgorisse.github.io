@@ -1,0 +1,90 @@
+{
+  "id": "land-rover-range-rover-sport-2005",
+  "make": "Land Rover",
+  "model": "Range Rover Sport",
+  "generation": "1st generation L320 (2005–2013)",
+  "years": "2005–2013",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Range Rover Sport",
+    "en-GB": "Range Rover Sport",
+    "fr-FR": "Range Rover Sport",
+    "de-DE": "Range Rover Sport",
+    "it-IT": "Range Rover Sport",
+    "es-ES": "Range Rover Sport"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1221 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 991 mm"
+    },
+    "floorWidth": {
+      "value": 122.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1221 mm (published boot width)"
+    },
+    "height": {
+      "value": 94.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 943 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 175.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1754 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 958,
+    "cuFtSeatsUp": 33.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Land Rover Range Rover Sport I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/land-rover/range-rover-sport/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

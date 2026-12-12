@@ -1,0 +1,90 @@
+{
+  "id": "volvo-v70-2000",
+  "make": "Volvo",
+  "model": "V70",
+  "generation": "2nd generation P2 (2000–2007)",
+  "years": "2000–2007",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo V70",
+    "en-GB": "Volvo V70",
+    "fr-FR": "Volvo V70",
+    "de-DE": "Volvo V70",
+    "it-IT": "Volvo V70",
+    "es-ES": "Volvo V70"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1210 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1077 mm (1077–1085 mm range)"
+    },
+    "floorWidth": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1210 mm"
+    },
+    "height": {
+      "value": 80.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 807 mm (loading sill 67.3 cm / 673 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 184.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1848 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 485,
+    "cuFtSeatsUp": 17.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volvo V70 II",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volvo/v70/ii/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "skoda-superb-2001",
+  "make": "Škoda",
+  "model": "Superb",
+  "generation": "1st generation 3U Sedan (2001–2008)",
+  "years": "2001–2008",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Superb",
+    "en-GB": "Škoda Superb",
+    "fr-FR": "Škoda Superb",
+    "de-DE": "Škoda Superb",
+    "it-IT": "Škoda Superb",
+    "es-ES": "Škoda Superb"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1035 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm (max width 1283 mm)"
+    },
+    "height": {
+      "value": 50.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 504 mm (loading sill 65.1 cm / 651 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 462,
+    "cuFtSeatsUp": 16.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Superb I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/superb/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

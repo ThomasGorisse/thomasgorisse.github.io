@@ -1,0 +1,85 @@
+{
+  "id": "ford-tourneo-custom-lwb-2013",
+  "make": "Ford",
+  "model": "Tourneo Custom LWB",
+  "generation": "1st generation V362 Long Wheelbase (2013–2023)",
+  "years": "2013–2023",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Tourneo Custom LWB",
+    "en-GB": "Ford Tourneo Custom LWB",
+    "fr-FR": "Ford Tourneo Custom Long",
+    "de-DE": "Ford Tourneo Custom Lang",
+    "it-IT": "Ford Tourneo Custom LWB",
+    "es-ES": "Ford Tourneo Custom Batalla Larga"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 58 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind rear seats (99 cm; 275 cm with seats removed/folded)"
+    },
+    "floorWidth": {
+      "value": 122.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 275.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured maximum boot floor depth with rear seats folded (275 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Tourneo Custom Batalla Larga (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ford/tourneo-custom/2013/batalla-larga/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

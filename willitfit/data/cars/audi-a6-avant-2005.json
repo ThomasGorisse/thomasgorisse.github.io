@@ -1,0 +1,90 @@
+{
+  "id": "audi-a6-avant-2005",
+  "make": "Audi",
+  "model": "A6 Avant",
+  "generation": "3rd generation C6 Estate (2005–2011)",
+  "years": "2005–2011",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A6 Avant",
+    "en-GB": "Audi A6 Avant",
+    "fr-FR": "Audi A6 Avant",
+    "de-DE": "Audi A6 Avant",
+    "it-IT": "Audi A6 Avant",
+    "es-ES": "Audi A6 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1051 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 114.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1147 mm"
+    },
+    "floorWidth": {
+      "value": 105.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1051 mm"
+    },
+    "height": {
+      "value": 77.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 771 mm (loading sill 63.3 cm / 633 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 194.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1941 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 565,
+    "cuFtSeatsUp": 20.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Audi A6 C6 Avant",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/audi/a6/c6/avant/",
+      "read": "2026-12-12"
+    }
+  ]
+}

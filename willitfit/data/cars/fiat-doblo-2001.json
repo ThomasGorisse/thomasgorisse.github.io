@@ -1,0 +1,85 @@
+{
+  "id": "fiat-doblo-2001",
+  "make": "Fiat",
+  "model": "Doblò",
+  "generation": "1st generation Type 223 MPV (2001–2010)",
+  "years": "2001–2010",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Doblò",
+    "en-GB": "Fiat Doblò",
+    "fr-FR": "Fiat Doblò",
+    "de-DE": "Fiat Doblò",
+    "it-IT": "Fiat Doblò",
+    "es-ES": "Fiat Doblò"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.8,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1208 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 990 mm"
+    },
+    "floorWidth": {
+      "value": 120.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1208 mm (max width 1426 mm)"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 560 mm (to window line)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Fiat Doblò I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/fiat/doblo/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "audi-a7-sportback-2018",
+  "make": "Audi",
+  "model": "A7 Sportback",
+  "generation": "2nd generation C8 (2018–)",
+  "years": "2018–2026",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A7 Sportback",
+    "en-GB": "Audi A7 Sportback",
+    "fr-FR": "Audi A7 Sportback",
+    "de-DE": "Audi A7 Sportback",
+    "it-IT": "Audi A7 Sportback",
+    "es-ES": "Audi A7 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+    },
+    "openingHeight": {
+      "value": 71.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (71 cm; loading sill 68 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (115 cm)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (104 cm)"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (44 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (180 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 535,
+    "cuFtSeatsUp": 18.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 Audi A7 Sportback 45 TFSI quattro S-tronic",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-audi-a7-sportback-45-tfsi-quattro-s-tronic/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "lexus-rx-l-2018",
+  "make": "Lexus",
+  "model": "RX L",
+  "generation": "4th generation AL20 7-Seat LWB (2018–2022)",
+  "years": "2018–2022",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus RX L",
+    "en-GB": "Lexus RX L",
+    "fr-FR": "Lexus RX L",
+    "de-DE": "Lexus RX L",
+    "it-IT": "Lexus RX L",
+    "es-ES": "Lexus RX L"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (minimum of 100–107 cm range)"
+    },
+    "floorWidth": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (114–132 cm range)"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 81 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 432,
+    "cuFtSeatsUp": 15.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Lexus RX L (2018) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/lexus/rx/2018/l/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

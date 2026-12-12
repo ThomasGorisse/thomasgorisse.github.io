@@ -1,0 +1,86 @@
+{
+  "id": "opel-vectra-estate-2003",
+  "make": "Opel",
+  "model": "Vectra Estate",
+  "generation": "3rd generation Vectra C Caravan (2003–2008)",
+  "years": "2003–2008",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Vectra Caravan",
+    "en-GB": "Vauxhall Vectra Estate",
+    "fr-FR": "Opel Vectra Break",
+    "de-DE": "Opel Vectra Caravan",
+    "it-IT": "Opel Vectra Station Wagon",
+    "es-ES": "Opel Vectra Station Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1080 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 117.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1170 mm"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1080 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 201.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2010 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 530,
+    "cuFtSeatsUp": 18.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Opel Vectra C Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/opel/vectra/c/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

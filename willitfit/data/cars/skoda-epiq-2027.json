@@ -1,0 +1,86 @@
+{
+  "id": "skoda-epiq-2027",
+  "make": "Škoda",
+  "model": "Epiq",
+  "generation": "1st generation (2026–)",
+  "years": "2026–2027",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Epiq",
+    "en-GB": "Škoda Epiq",
+    "fr-FR": "Škoda Epiq",
+    "de-DE": "Škoda Epiq",
+    "it-IT": "Škoda Epiq",
+    "es-ES": "Škoda Epiq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 475,
+    "cuFtSeatsUp": 16.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Skoda Epiq (2027) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/skoda/epiq/2027/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

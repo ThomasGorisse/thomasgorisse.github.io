@@ -1,0 +1,87 @@
+{
+  "id": "volkswagen-phaeton-2002",
+  "make": "Volkswagen",
+  "model": "Phaeton",
+  "generation": "1st generation 3D (2002–2016)",
+  "years": "2002–2016",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Phaeton",
+    "en-GB": "Volkswagen Phaeton",
+    "fr-FR": "Volkswagen Phaeton",
+    "de-DE": "Volkswagen Phaeton",
+    "it-IT": "Volkswagen Phaeton",
+    "es-ES": "Volkswagen Phaeton"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (965 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1158 mm"
+    },
+    "floorWidth": {
+      "value": 96.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 965 mm (max width 1312 mm)"
+    },
+    "height": {
+      "value": 47.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 471 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 500,
+    "cuFtSeatsUp": 17.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Phaeton",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/phaeton/",
+      "read": "2026-12-12"
+    }
+  ]
+}

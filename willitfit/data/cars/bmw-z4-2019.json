@@ -1,0 +1,87 @@
+{
+  "id": "bmw-z4-2019",
+  "make": "BMW",
+  "model": "Z4",
+  "generation": "3rd generation G29 Roadster (2019–)",
+  "years": "2019–2026",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW Z4",
+    "en-GB": "BMW Z4",
+    "fr-FR": "BMW Z4",
+    "de-DE": "BMW Z4",
+    "it-IT": "BMW Z4",
+    "es-ES": "BMW Z4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 76.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth (minimum of 76–81 cm range)"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (96–123 cm range)"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 281,
+    "cuFtSeatsUp": 9.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Z4 Roadster (2019) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/z4/2019/roadster/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

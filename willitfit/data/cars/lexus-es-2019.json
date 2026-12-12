@@ -1,0 +1,87 @@
+{
+  "id": "lexus-es-2019",
+  "make": "Lexus",
+  "model": "ES",
+  "generation": "7th generation XZ10 (2019–)",
+  "years": "2019–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus ES",
+    "en-GB": "Lexus ES",
+    "fr-FR": "Lexus ES",
+    "de-DE": "Lexus ES",
+    "it-IT": "Lexus ES",
+    "es-ES": "Lexus ES"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (106 cm)"
+    },
+    "openingHeight": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (48 cm; loading sill 71 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (93 cm)"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (106 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 454,
+    "cuFtSeatsUp": 16.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 Lexus ES 300h Luxury Line",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-lexus-es-300h-luxury-line/",
+      "read": "2026-12-12"
+    }
+  ]
+}

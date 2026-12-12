@@ -1,0 +1,86 @@
+{
+  "id": "mercedes-vaneo-2002",
+  "make": "Mercedes-Benz",
+  "model": "Vaneo",
+  "generation": "1st generation W414 MPV (2002–2005)",
+  "years": "2002–2005",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Vaneo",
+    "en-GB": "Mercedes-Benz Vaneo",
+    "fr-FR": "Mercedes-Benz Vaneo",
+    "de-DE": "Mercedes-Benz Vaneo",
+    "it-IT": "Mercedes-Benz Vaneo",
+    "es-ES": "Mercedes-Benz Vaneo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1164 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 815 mm (1005 mm at floor level; 150 L volume in 7-seat layout)"
+    },
+    "floorWidth": {
+      "value": 116.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1164 mm"
+    },
+    "height": {
+      "value": 124.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 1240 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 150,
+    "cuFtSeatsUp": 5.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Mercedes-Benz Vaneo",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/mercedes/vaneo/",
+      "read": "2026-12-12"
+    }
+  ]
+}

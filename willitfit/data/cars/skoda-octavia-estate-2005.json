@@ -1,0 +1,83 @@
+{
+  "id": "skoda-octavia-estate-2005",
+  "make": "Škoda",
+  "model": "Octavia Estate",
+  "generation": "2nd generation 1Z Combi (2005–2013)",
+  "years": "2005–2013",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Octavia Estate",
+    "en-GB": "Škoda Octavia Estate",
+    "fr-FR": "Škoda Octavia Combi",
+    "de-DE": "Škoda Octavia Combi",
+    "it-IT": "Škoda Octavia Wagon",
+    "es-ES": "Škoda Octavia Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1064 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1010 mm (max width 1187 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 580,
+    "cuFtSeatsUp": 20.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Octavia II Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/octavia/ii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

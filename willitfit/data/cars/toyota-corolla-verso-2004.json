@@ -1,0 +1,89 @@
+{
+  "id": "toyota-corolla-verso-2004",
+  "make": "Toyota",
+  "model": "Corolla Verso",
+  "generation": "2nd generation AR10 MPV (2004–2009)",
+  "years": "2004–2009",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Corolla Verso",
+    "en-GB": "Toyota Corolla Verso",
+    "fr-FR": "Toyota Corolla Verso",
+    "de-DE": "Toyota Corolla Verso",
+    "it-IT": "Toyota Corolla Verso",
+    "es-ES": "Toyota Corolla Verso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 135.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1355 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 880 mm (5-seat configuration behind 2nd row; 330 mm behind 3rd row)"
+    },
+    "floorWidth": {
+      "value": 135.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1355 mm (published boot width)"
+    },
+    "height": {
+      "value": 85.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 855 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1575 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 415,
+    "cuFtSeatsUp": 14.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Toyota Corolla Verso AR10",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/toyota/corolla-verso/ar10/",
+      "read": "2026-12-12"
+    }
+  ]
+}

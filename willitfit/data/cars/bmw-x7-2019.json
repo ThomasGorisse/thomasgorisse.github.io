@@ -1,0 +1,93 @@
+{
+  "id": "bmw-x7-2019",
+  "make": "BMW",
+  "model": "X7",
+  "generation": "1st generation G07 (2019–)",
+  "years": "2019–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW X7",
+    "en-GB": "BMW X7",
+    "fr-FR": "BMW X7",
+    "de-DE": "BMW X7",
+    "it-IT": "BMW X7",
+    "es-ES": "BMW X7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (101 cm)"
+    },
+    "openingHeight": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (83 cm; loading sill 85 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 122.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (122 cm); 5-seat configuration behind 2nd row"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (101 cm)"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (40 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (178 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 750,
+    "cuFtSeatsUp": 26.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 BMW X7 xDrive40i Luxury",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-bmw-x7-xdrive40i-luxury/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "audi-a4-avant-2004",
+  "make": "Audi",
+  "model": "A4 Avant",
+  "generation": "3rd generation B7 Estate (2004–2008)",
+  "years": "2004–2008",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A4 Avant",
+    "en-GB": "Audi A4 Avant",
+    "fr-FR": "Audi A4 Avant",
+    "de-DE": "Audi A4 Avant",
+    "it-IT": "Audi A4 Avant",
+    "es-ES": "Audi A4 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1025 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm"
+    },
+    "height": {
+      "value": 70.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 705 mm (loading sill 64.3 cm / 643 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 442,
+    "cuFtSeatsUp": 15.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Audi A4 B7 Avant",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/audi/a4/b7/avant/",
+      "read": "2026-12-12"
+    }
+  ]
+}

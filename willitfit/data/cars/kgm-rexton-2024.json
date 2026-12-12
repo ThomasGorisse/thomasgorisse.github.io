@@ -1,0 +1,86 @@
+{
+  "id": "kgm-rexton-2024",
+  "make": "KGM",
+  "model": "Rexton",
+  "generation": "2nd generation Y400 Facelift (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "KGM Rexton",
+    "en-GB": "KGM Rexton",
+    "fr-FR": "KGM Rexton",
+    "de-DE": "KGM Rexton",
+    "it-IT": "KGM Rexton",
+    "es-ES": "KGM Rexton"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 641,
+    "cuFtSeatsUp": 22.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KGM Rexton (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kgm/rexton/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "bmw-3-series-touring-2005",
+  "make": "BMW",
+  "model": "3 Series Touring",
+  "generation": "5th generation E91 Estate (2005–2012)",
+  "years": "2005–2012",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 3 Series Touring",
+    "en-GB": "BMW 3 Series Touring",
+    "fr-FR": "BMW Série 3 Touring",
+    "de-DE": "BMW 3er Touring",
+    "it-IT": "BMW Serie 3 Touring",
+    "es-ES": "BMW Serie 3 Touring"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (930 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 920 mm"
+    },
+    "floorWidth": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 930 mm (930 mm boot width, 950 mm between wheel arches)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – BMW Seria 3 E91 Touring",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/bmw/seria-3/e90-91-92-93/touring-e91/",
+      "read": "2026-12-12"
+    }
+  ]
+}

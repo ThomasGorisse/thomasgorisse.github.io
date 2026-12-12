@@ -1,0 +1,86 @@
+{
+  "id": "peugeot-307-2001",
+  "make": "Peugeot",
+  "model": "307",
+  "generation": "1st generation Hatchback (2001–2008)",
+  "years": "2001–2008",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 307",
+    "en-GB": "Peugeot 307",
+    "fr-FR": "Peugeot 307",
+    "de-DE": "Peugeot 307",
+    "it-IT": "Peugeot 307",
+    "es-ES": "Peugeot 307"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.6,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1036 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 752 mm"
+    },
+    "floorWidth": {
+      "value": 103.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1036 mm (published boot width)"
+    },
+    "height": {
+      "value": 82.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 827 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 340,
+    "cuFtSeatsUp": 12.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Peugeot 307 Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/peugeot/307/i/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

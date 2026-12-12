@@ -1,0 +1,73 @@
+{
+  "id": "ebro-s900-2026",
+  "make": "Ebro",
+  "model": "s900",
+  "generation": "1st generation 7-seat SUV (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "PT"
+  ],
+  "names": {
+    "en-US": "Ebro s900",
+    "en-GB": "Ebro s900",
+    "fr-FR": "Ebro s900",
+    "de-DE": "Ebro s900",
+    "it-IT": "Ebro s900",
+    "es-ES": "Ebro s900"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 33.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row upright (33 cm)"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 448,
+    "cuFtSeatsUp": 15.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ebro s900 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ebro/s900/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

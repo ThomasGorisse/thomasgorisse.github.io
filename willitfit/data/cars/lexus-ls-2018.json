@@ -1,0 +1,87 @@
+{
+  "id": "lexus-ls-2018",
+  "make": "Lexus",
+  "model": "LS",
+  "generation": "5th generation XF50 (2018–)",
+  "years": "2018–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus LS",
+    "en-GB": "Lexus LS",
+    "fr-FR": "Lexus LS",
+    "de-DE": "Lexus LS",
+    "it-IT": "Lexus LS",
+    "es-ES": "Lexus LS"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 78.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (78 cm)"
+    },
+    "openingHeight": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (46 cm; loading sill 72 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (111 cm)"
+    },
+    "floorWidth": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (78 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 480,
+    "cuFtSeatsUp": 17.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 Lexus LS 500 F-Sport AWD Automatik (USF50)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-lexus-ls-500-f-sport-awd-automatik-usf50/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "renault-laguna-estate-2001",
+  "make": "Renault",
+  "model": "Laguna Estate",
+  "generation": "2nd generation Grandtour (2001–2007)",
+  "years": "2001–2007",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Laguna Estate",
+    "en-GB": "Renault Laguna Estate",
+    "fr-FR": "Renault Laguna Estate",
+    "de-DE": "Renault Laguna Grandtour",
+    "it-IT": "Renault Laguna SporTour",
+    "es-ES": "Renault Laguna Grand Tour"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1005 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1076 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1005 mm"
+    },
+    "height": {
+      "value": 44.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 447 mm (loading sill 54.4 cm / 544 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1693 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 475,
+    "cuFtSeatsUp": 16.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Laguna II Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/laguna/ii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

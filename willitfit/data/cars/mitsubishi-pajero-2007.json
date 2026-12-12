@@ -1,0 +1,86 @@
+{
+  "id": "mitsubishi-pajero-2007",
+  "make": "Mitsubishi",
+  "model": "Pajero / Montero",
+  "generation": "4th generation V80/V90 5-Door (2007–2019)",
+  "years": "2007–2019",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Pajero",
+    "en-GB": "Mitsubishi Shogun",
+    "fr-FR": "Mitsubishi Pajero",
+    "de-DE": "Mitsubishi Pajero",
+    "it-IT": "Mitsubishi Pajero",
+    "es-ES": "Mitsubishi Montero"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 663,
+    "cuFtSeatsUp": 23.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mitsubishi Montero 5 puertas (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mitsubishi/montero/2015/5-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

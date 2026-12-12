@@ -1,0 +1,92 @@
+{
+  "id": "kia-soul-2019",
+  "make": "Kia",
+  "model": "e-Soul / Soul",
+  "generation": "3rd generation SK3 (2019–2024)",
+  "years": "2019–2024",
+  "body": "suv",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "DE",
+    "FR",
+    "UK",
+    "IT",
+    "ES",
+    "PT",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Kia Soul",
+    "en-GB": "Kia Soul EV",
+    "fr-FR": "Kia e-Soul",
+    "de-DE": "Kia e-Soul",
+    "it-IT": "Kia e-Soul",
+    "es-ES": "Kia e-Soul"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (105 cm)"
+    },
+    "openingHeight": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (78 cm; loading sill 80 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (65 cm)"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (105 cm)"
+    },
+    "height": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (39 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 127.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (127 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 315,
+    "cuFtSeatsUp": 11.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 Kia e-Soul 64kWh",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-kia-e-soul-64kwh/",
+      "read": "2026-12-12"
+    }
+  ]
+}

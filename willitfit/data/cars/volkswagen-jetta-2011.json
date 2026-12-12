@@ -1,0 +1,87 @@
+{
+  "id": "volkswagen-jetta-2011",
+  "make": "Volkswagen",
+  "model": "Jetta",
+  "generation": "6th generation A6 Sedan (2011–2018)",
+  "years": "2011–2018",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Jetta",
+    "en-GB": "Volkswagen Jetta",
+    "fr-FR": "Volkswagen Jetta",
+    "de-DE": "Volkswagen Jetta",
+    "it-IT": "Volkswagen Jetta",
+    "es-ES": "Volkswagen Jetta"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 68 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 510,
+    "cuFtSeatsUp": 18.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Jetta 4 puertas (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/jetta/2015/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

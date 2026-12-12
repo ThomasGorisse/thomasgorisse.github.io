@@ -1,0 +1,79 @@
+{
+  "id": "nio-el7-2023",
+  "make": "NIO",
+  "model": "EL7",
+  "generation": "1st generation NT2 (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "DE"
+  ],
+  "names": {
+    "en-US": "NIO EL7",
+    "en-GB": "NIO EL7",
+    "fr-FR": "NIO EL7",
+    "de-DE": "NIO EL7",
+    "it-IT": "NIO EL7",
+    "es-ES": "NIO EL7"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (106 cm)"
+    },
+    "openingHeight": {
+      "value": 74.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (74 bis 98 cm; loading sill 78 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (94 cm)"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (106 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (156 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 658,
+    "cuFtSeatsUp": 23.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2023 Nio EL7 100 kWh",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2023-nio-el7-100-kwh/",
+      "read": "2026-12-12"
+    }
+  ]
+}

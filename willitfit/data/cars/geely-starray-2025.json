@@ -1,0 +1,80 @@
+{
+  "id": "geely-starray-2025",
+  "make": "Geely",
+  "model": "Starray",
+  "generation": "1st generation (2025–)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "PL",
+    "ES",
+    "IT",
+    "PT",
+    "NL",
+    "BE",
+    "DE",
+    "SE",
+    "NO"
+  ],
+  "names": {
+    "en-US": "Geely Starray",
+    "en-GB": "Geely Starray",
+    "fr-FR": "Geely Starray",
+    "de-DE": "Geely Starray",
+    "it-IT": "Geely Starray",
+    "es-ES": "Geely Starray"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 90–93 cm range)"
+    },
+    "floorWidth": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (95–126 cm range)"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 528,
+    "cuFtSeatsUp": 18.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Geely Starray (2025) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/geely/starray/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

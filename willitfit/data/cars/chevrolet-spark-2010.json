@@ -1,0 +1,87 @@
+{
+  "id": "chevrolet-spark-2010",
+  "make": "Chevrolet",
+  "model": "Spark",
+  "generation": "3rd generation M300 (2010–2015)",
+  "years": "2010–2015",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Spark",
+    "en-GB": "Chevrolet Spark",
+    "fr-FR": "Chevrolet Spark",
+    "de-DE": "Chevrolet Spark",
+    "it-IT": "Chevrolet Spark",
+    "es-ES": "Chevrolet Spark"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 170,
+    "cuFtSeatsUp": 6.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Chevrolet Spark 5 puertas (2013) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/chevrolet/spark/2013/5-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

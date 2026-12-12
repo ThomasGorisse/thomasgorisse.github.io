@@ -1,0 +1,87 @@
+{
+  "id": "ford-mustang-2015",
+  "make": "Ford",
+  "model": "Mustang Fastback",
+  "generation": "6th generation S550 Coupé (2015–2023)",
+  "years": "2015–2023",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Mustang",
+    "en-GB": "Ford Mustang",
+    "fr-FR": "Ford Mustang",
+    "de-DE": "Ford Mustang",
+    "it-IT": "Ford Mustang",
+    "es-ES": "Ford Mustang"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (98–132 cm range)"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 408,
+    "cuFtSeatsUp": 14.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Mustang Fastback (2018) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ford/mustang/2018/fastback/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

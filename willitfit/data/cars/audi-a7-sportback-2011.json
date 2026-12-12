@@ -1,0 +1,87 @@
+{
+  "id": "audi-a7-sportback-2011",
+  "make": "Audi",
+  "model": "A7 Sportback",
+  "generation": "1st generation 4G (2011–2018)",
+  "years": "2011–2018",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A7 Sportback",
+    "en-GB": "Audi A7 Sportback",
+    "fr-FR": "Audi A7 Sportback",
+    "de-DE": "Audi A7 Sportback",
+    "it-IT": "Audi A7 Sportback",
+    "es-ES": "Audi A7 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 32.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 64 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 535,
+    "cuFtSeatsUp": 18.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A7 Sportback (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a7/2011/sportback/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

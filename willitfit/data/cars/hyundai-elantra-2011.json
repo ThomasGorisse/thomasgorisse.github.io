@@ -1,0 +1,81 @@
+{
+  "id": "hyundai-elantra-2011",
+  "make": "Hyundai",
+  "model": "Elantra",
+  "generation": "5th generation MD Sedan (2011–2015)",
+  "years": "2011–2015",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "ES",
+    "PT",
+    "IE",
+    "NL",
+    "BE",
+    "DE",
+    "AT",
+    "CH",
+    "US"
+  ],
+  "names": {
+    "en-US": "Hyundai Elantra",
+    "en-GB": "Hyundai Elantra",
+    "fr-FR": "Hyundai Elantra",
+    "de-DE": "Hyundai Elantra",
+    "it-IT": "Hyundai Elantra",
+    "es-ES": "Hyundai Elantra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 485,
+    "cuFtSeatsUp": 17.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai Elantra 4 puertas (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/elantra/2011/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

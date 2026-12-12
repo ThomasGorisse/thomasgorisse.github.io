@@ -1,0 +1,83 @@
+{
+  "id": "skoda-fabia-2007",
+  "make": "Škoda",
+  "model": "Fabia",
+  "generation": "2nd generation 5J Hatchback (2007–2014)",
+  "years": "2007–2014",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia",
+    "en-GB": "Škoda Fabia",
+    "fr-FR": "Škoda Fabia",
+    "de-DE": "Škoda Fabia",
+    "it-IT": "Škoda Fabia",
+    "es-ES": "Škoda Fabia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.8,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (958 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 703 mm"
+    },
+    "floorWidth": {
+      "value": 95.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 958 mm (max width 1224 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 300,
+    "cuFtSeatsUp": 10.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Fabia II Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/fabia/ii/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

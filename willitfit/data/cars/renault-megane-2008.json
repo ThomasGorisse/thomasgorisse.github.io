@@ -1,0 +1,89 @@
+{
+  "id": "renault-megane-2008",
+  "make": "Renault",
+  "model": "Mégane",
+  "generation": "3rd generation Hatchback (2008–2016)",
+  "years": "2008–2016",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Mégane",
+    "en-GB": "Renault Mégane",
+    "fr-FR": "Renault Mégane",
+    "de-DE": "Renault Mégane",
+    "it-IT": "Renault Mégane",
+    "es-ES": "Renault Mégane"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 862 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1010 mm (1010 mm boot width, 1152 mm between wheel arches)"
+    },
+    "height": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 510 mm (loading sill 74.9 cm / 749 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 155.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1550 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 372,
+    "cuFtSeatsUp": 13.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Mégane III Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/megane/iii/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

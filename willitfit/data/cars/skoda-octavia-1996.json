@@ -1,0 +1,86 @@
+{
+  "id": "skoda-octavia-1996",
+  "make": "Škoda",
+  "model": "Octavia",
+  "generation": "1st generation 1U Liftback / Tour (1996–2010)",
+  "years": "1996–2010",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Octavia",
+    "en-GB": "Škoda Octavia",
+    "fr-FR": "Škoda Octavia",
+    "de-DE": "Škoda Octavia",
+    "it-IT": "Škoda Octavia",
+    "es-ES": "Škoda Octavia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1020 mm) (loading sill 72.0 cm / 720 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 900 mm"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1020 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 166.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1660 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 528,
+    "cuFtSeatsUp": 18.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Octavia I Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/octavia/i/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

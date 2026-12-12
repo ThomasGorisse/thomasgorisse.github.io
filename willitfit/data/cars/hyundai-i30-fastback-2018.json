@@ -1,0 +1,92 @@
+{
+  "id": "hyundai-i30-fastback-2018",
+  "make": "Hyundai",
+  "model": "i30 Fastback",
+  "generation": "3rd generation PD Fastback (2018–2024)",
+  "years": "2018–2024",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai i30 Fastback",
+    "en-GB": "Hyundai i30 Fastback",
+    "fr-FR": "Hyundai i30 Fastback",
+    "de-DE": "Hyundai i30 Fastback",
+    "it-IT": "Hyundai i30 Fastback",
+    "es-ES": "Hyundai i30 Fastback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm)"
+    },
+    "openingHeight": {
+      "value": 65.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (65 cm; loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (93 cm)"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (102 cm)"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (41 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 156.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (156 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 Hyundai i30 Fastback N 2.0 T-GDI Performance (PD)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-hyundai-i30-fastback-n-2-0-t-gdi-performance-pd/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "volvo-xc70-2007",
+  "make": "Volvo",
+  "model": "XC70",
+  "generation": "3rd generation P3 (2007–2016)",
+  "years": "2007–2016",
+  "body": "estate",
+  "markets": [
+    "SE",
+    "NO",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PL",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo XC70",
+    "en-GB": "Volvo XC70",
+    "fr-FR": "Volvo XC70",
+    "de-DE": "Volvo XC70",
+    "it-IT": "Volvo XC70",
+    "es-ES": "Volvo XC70"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1223 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1089 mm"
+    },
+    "floorWidth": {
+      "value": 122.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1223 mm (max width 1580 mm)"
+    },
+    "height": {
+      "value": 72.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 724 mm (801 mm at highest point) (loading sill 69.7 cm / 697 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1878 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 575,
+    "cuFtSeatsUp": 20.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volvo XC70 II Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volvo/xc70/ii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

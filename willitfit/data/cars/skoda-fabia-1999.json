@@ -1,0 +1,83 @@
+{
+  "id": "skoda-fabia-1999",
+  "make": "Škoda",
+  "model": "Fabia",
+  "generation": "1st generation 6Y Hatchback (1999–2007)",
+  "years": "1999–2007",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia",
+    "en-GB": "Škoda Fabia",
+    "fr-FR": "Škoda Fabia",
+    "de-DE": "Škoda Fabia",
+    "it-IT": "Škoda Fabia",
+    "es-ES": "Škoda Fabia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (974 mm) (loading sill 61.1 cm / 611 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 680 mm"
+    },
+    "floorWidth": {
+      "value": 97.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 974 mm (max width 1216 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 260,
+    "cuFtSeatsUp": 9.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Fabia I Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/fabia/i/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

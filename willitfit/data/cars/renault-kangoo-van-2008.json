@@ -1,0 +1,88 @@
+{
+  "id": "renault-kangoo-van-2008",
+  "make": "Renault",
+  "model": "Kangoo Van",
+  "generation": "2nd generation W61 L1H1 SWB Panel Van (2008–2021)",
+  "years": "2008–2021",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Kangoo Van",
+    "en-GB": "Renault Kangoo Van",
+    "fr-FR": "Renault Kangoo Express",
+    "de-DE": "Renault Kangoo Rapid",
+    "it-IT": "Renault Kangoo Van",
+    "es-ES": "Renault Kangoo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Vanify minimum internal load width (1141 mm; sill height 58.8–60.9 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 173.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify panel van load compartment floor length, converted from 1731 mm"
+    },
+    "floorWidth": {
+      "value": 121.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load width between wheel arches, converted from 1218 mm"
+    },
+    "height": {
+      "value": 112.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify interior load height, converted from 1129 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 250.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load length with folding passenger seat, converted from 2502 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Renault Van Dimensions (Kangoo 2 L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/renault-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

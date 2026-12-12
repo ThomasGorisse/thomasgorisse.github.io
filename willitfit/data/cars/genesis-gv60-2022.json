@@ -1,0 +1,83 @@
+{
+  "id": "genesis-gv60-2022",
+  "make": "Genesis",
+  "model": "GV60",
+  "generation": "1st generation JW EV (2022–)",
+  "years": "2022–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "CH",
+    "UK",
+    "NL",
+    "AT",
+    "US"
+  ],
+  "names": {
+    "en-US": "Genesis GV60",
+    "en-GB": "Genesis GV60",
+    "fr-FR": "Genesis GV60",
+    "de-DE": "Genesis GV60",
+    "it-IT": "Genesis GV60",
+    "es-ES": "Genesis GV60"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+    },
+    "openingHeight": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (68 cm; loading sill 76 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (91 bis 90 cm); minimum of 90–91 cm range"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (104 cm)"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (37 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 154.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (154 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 432,
+    "cuFtSeatsUp": 15.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Genesis GV60 Sport Plus AWD",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-genesis-gv60-sport-plus-awd/",
+      "read": "2026-12-12"
+    }
+  ]
+}

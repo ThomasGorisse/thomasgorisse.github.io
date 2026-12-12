@@ -1,0 +1,87 @@
+{
+  "id": "bmw-2-series-cabrio-2015",
+  "make": "BMW",
+  "model": "2 Series Convertible",
+  "generation": "1st generation F23 Cabrio (2015–2021)",
+  "years": "2015–2021",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 2 Series Convertible",
+    "en-GB": "BMW 2 Series Convertible",
+    "fr-FR": "BMW Série 2 Cabriolet",
+    "de-DE": "BMW 2er Cabrio",
+    "it-IT": "BMW Serie 2 Cabrio",
+    "es-ES": "BMW Serie 2 Cabrio"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height with roof closed (43 cm; 27 cm with roof folded; loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 335,
+    "cuFtSeatsUp": 11.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Serie 2 Cabrio (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-2/2015/cabrio/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

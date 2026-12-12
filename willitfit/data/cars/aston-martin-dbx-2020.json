@@ -1,0 +1,87 @@
+{
+  "id": "aston-martin-dbx-2020",
+  "make": "Aston Martin",
+  "model": "DBX",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Aston Martin DBX",
+    "en-GB": "Aston Martin DBX",
+    "fr-FR": "Aston Martin DBX",
+    "de-DE": "Aston Martin DBX",
+    "it-IT": "Aston Martin DBX",
+    "es-ES": "Aston Martin DBX"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 81 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 491,
+    "cuFtSeatsUp": 17.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Aston Martin DBX (2020) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/aston-martin/dbx/2020/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

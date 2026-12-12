@@ -1,0 +1,86 @@
+{
+  "id": "jaguar-xe-2015",
+  "make": "Jaguar",
+  "model": "XE",
+  "generation": "1st generation X760 Sedan (2015–2024)",
+  "years": "2015–2024",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Jaguar XE",
+    "en-GB": "Jaguar XE",
+    "fr-FR": "Jaguar XE",
+    "de-DE": "Jaguar XE",
+    "it-IT": "Jaguar XE",
+    "es-ES": "Jaguar XE"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 85.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 55.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 52 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Jaguar XE Berlina (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jaguar/xe/2015/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

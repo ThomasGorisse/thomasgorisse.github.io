@@ -1,0 +1,78 @@
+{
+  "id": "dfsk-f5-2020",
+  "make": "DFSK",
+  "model": "F5",
+  "generation": "1st generation Coupé SUV (2020–2025)",
+  "years": "2020–2025",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "PT",
+    "PL",
+    "BE",
+    "NL"
+  ],
+  "names": {
+    "en-US": "DFSK F5",
+    "en-GB": "DFSK F5",
+    "fr-FR": "DFSK F5",
+    "de-DE": "DFSK F5",
+    "it-IT": "DFSK F5",
+    "es-ES": "DFSK F5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 96–108 cm range)"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 85 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 379,
+    "cuFtSeatsUp": 13.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – DFSK F5 (2020) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/dfsk/f5/2020/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

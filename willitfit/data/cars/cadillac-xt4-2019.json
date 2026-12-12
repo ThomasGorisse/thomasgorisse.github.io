@@ -1,0 +1,83 @@
+{
+  "id": "cadillac-xt4-2019",
+  "make": "Cadillac",
+  "model": "XT4",
+  "generation": "1st generation (2019–)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "CH",
+    "AT",
+    "NL",
+    "SE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Cadillac XT4",
+    "en-GB": "Cadillac XT4",
+    "fr-FR": "Cadillac XT4",
+    "de-DE": "Cadillac XT4",
+    "it-IT": "Cadillac XT4",
+    "es-ES": "Cadillac XT4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (99 cm)"
+    },
+    "openingHeight": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (68 cm; loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (88 cm)"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (99 cm)"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (40 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 143.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (143 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 637,
+    "cuFtSeatsUp": 22.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 Cadillac XT4 350T Sport AWD AT9",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-cadillac-xt4-350t-sport-awd-at9/",
+      "read": "2026-12-12"
+    }
+  ]
+}

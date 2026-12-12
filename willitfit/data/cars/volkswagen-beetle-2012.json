@@ -1,0 +1,87 @@
+{
+  "id": "volkswagen-beetle-2012",
+  "make": "Volkswagen",
+  "model": "Beetle",
+  "generation": "2nd generation A5 (2012–2019)",
+  "years": "2012–2019",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Beetle",
+    "en-GB": "Volkswagen Beetle",
+    "fr-FR": "Volkswagen Coccinelle",
+    "de-DE": "Volkswagen Beetle",
+    "it-IT": "Volkswagen Maggiolino",
+    "es-ES": "Volkswagen Beetle"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 310,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Beetle Coupé (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/beetle/2012/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

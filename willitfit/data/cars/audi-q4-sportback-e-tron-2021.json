@@ -1,0 +1,93 @@
+{
+  "id": "audi-q4-sportback-e-tron-2021",
+  "make": "Audi",
+  "model": "Q4 Sportback e-tron",
+  "generation": "1st generation FZ Sportback (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi Q4 Sportback e-tron",
+    "en-GB": "Audi Q4 Sportback e-tron",
+    "fr-FR": "Audi Q4 Sportback e-tron",
+    "de-DE": "Audi Q4 Sportback e-tron",
+    "it-IT": "Audi Q4 Sportback e-tron",
+    "es-ES": "Audi Q4 Sportback e-tron"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (100 cm)"
+    },
+    "openingHeight": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (67 cm; loading sill 68 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (90 cm)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (100 cm)"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (44 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (150 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 535,
+    "cuFtSeatsUp": 18.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2023 Audi Q4 Sportback 40 e-tron S-Line",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2023-audi-q4-sportback-40-e-tron-s-line/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "renault-fluence-2010",
+  "make": "Renault",
+  "model": "Fluence",
+  "generation": "1st generation L38 Sedan (2010–2016)",
+  "years": "2010–2016",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "PT",
+    "IE",
+    "ES",
+    "IT",
+    "FR",
+    "BE",
+    "NL",
+    "AT",
+    "CH",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Renault Fluence",
+    "en-GB": "Renault Fluence",
+    "fr-FR": "Renault Fluence",
+    "de-DE": "Renault Fluence",
+    "it-IT": "Renault Fluence",
+    "es-ES": "Renault Fluence"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 76 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 530,
+    "cuFtSeatsUp": 18.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Fluence (2010) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/renault/fluence/2010/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

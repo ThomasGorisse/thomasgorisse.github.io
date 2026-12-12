@@ -1,0 +1,87 @@
+{
+  "id": "mercedes-a-class-sedan-2019",
+  "make": "Mercedes-Benz",
+  "model": "A-Class Sedan",
+  "generation": "4th generation V177 Saloon (2019–)",
+  "years": "2019–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz A-Class Sedan",
+    "en-GB": "Mercedes-Benz A-Class Saloon",
+    "fr-FR": "Mercedes-Benz Classe A Berline",
+    "de-DE": "Mercedes-Benz A-Klasse Limousine",
+    "it-IT": "Mercedes-Benz Classe A Berlina",
+    "es-ES": "Mercedes-Benz Clase A Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 90–95 cm range)"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (94–146 cm range)"
+    },
+    "height": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 68 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 420,
+    "cuFtSeatsUp": 14.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz Clase A Sedán (2019) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-a/2019/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

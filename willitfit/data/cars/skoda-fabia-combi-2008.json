@@ -1,0 +1,86 @@
+{
+  "id": "skoda-fabia-combi-2008",
+  "make": "Škoda",
+  "model": "Fabia Combi",
+  "generation": "2nd generation 5J Estate (2008–2014)",
+  "years": "2008–2014",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Fabia Combi",
+    "en-GB": "Škoda Fabia Estate",
+    "fr-FR": "Škoda Fabia Combi",
+    "de-DE": "Škoda Fabia Combi",
+    "it-IT": "Škoda Fabia Wagon",
+    "es-ES": "Škoda Fabia Combi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95.8,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (958 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 959 mm"
+    },
+    "floorWidth": {
+      "value": 95.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 958 mm (max width 1364 mm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 151.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1510 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 480,
+    "cuFtSeatsUp": 17.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Škoda Fabia II Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/skoda/fabia/ii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

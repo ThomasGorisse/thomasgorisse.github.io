@@ -1,0 +1,85 @@
+{
+  "id": "mazda-cx-6e-2026",
+  "make": "Mazda",
+  "model": "CX-6e",
+  "generation": "1st generation Electric SUV (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mazda CX-6e",
+    "en-GB": "Mazda CX-6e",
+    "fr-FR": "Mazda CX-6e",
+    "de-DE": "Mazda CX-6e",
+    "it-IT": "Mazda CX-6e",
+    "es-ES": "Mazda CX-6e"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 48.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda CX-6e (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mazda/cx-6e/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

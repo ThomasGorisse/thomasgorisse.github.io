@@ -1,0 +1,86 @@
+{
+  "id": "ssangyong-korando-2011",
+  "make": "KGM",
+  "model": "Korando",
+  "generation": "3rd generation C200 SsangYong (2011–2019)",
+  "years": "2011–2019",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SsangYong Korando",
+    "en-GB": "SsangYong Korando",
+    "fr-FR": "SsangYong Korando",
+    "de-DE": "SsangYong Korando",
+    "it-IT": "SsangYong Korando",
+    "es-ES": "SsangYong Korando"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 486,
+    "cuFtSeatsUp": 17.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – SsangYong Korando (2014) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ssangyong/korando/2014/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

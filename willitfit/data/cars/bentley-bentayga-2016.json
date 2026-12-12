@@ -1,0 +1,93 @@
+{
+  "id": "bentley-bentayga-2016",
+  "make": "Bentley",
+  "model": "Bentayga",
+  "generation": "1st generation (2016–)",
+  "years": "2016–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Bentley Bentayga",
+    "en-GB": "Bentley Bentayga",
+    "fr-FR": "Bentley Bentayga",
+    "de-DE": "Bentley Bentayga",
+    "it-IT": "Bentley Bentayga",
+    "es-ES": "Bentley Bentayga"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (108 cm)"
+    },
+    "openingHeight": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (73 cm; loading sill 80 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (120 cm)"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (108 cm)"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (45 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 183.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (183 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 484,
+    "cuFtSeatsUp": 17.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Bentley Bentayga S",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-bentley-bentayga-s/",
+      "read": "2026-12-12"
+    }
+  ]
+}

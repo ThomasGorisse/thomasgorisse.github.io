@@ -1,0 +1,89 @@
+{
+  "id": "ford-transit-connect-lwb-van-2002",
+  "make": "Ford",
+  "model": "Transit Connect LWB Van",
+  "generation": "1st generation LWB High Roof Van (2002–2013)",
+  "years": "2002–2013",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect LWB Van",
+    "en-GB": "Ford Transit Connect LWB Van",
+    "fr-FR": "Ford Transit Connect Long Fourgon",
+    "de-DE": "Ford Transit Connect Lang Kastenwagen",
+    "it-IT": "Ford Transit Connect LWB Van",
+    "es-ES": "Ford Transit Connect LWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening width, converted from 1293 mm"
+    },
+    "openingHeight": {
+      "value": 131.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl rear door opening height, converted from 1316 mm (loading sill 60.1 cm / 601 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 198.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo floor length, converted from 1986 mm"
+    },
+    "floorWidth": {
+      "value": 149.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo width, converted from 1490 mm"
+    },
+    "height": {
+      "value": 136.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl cargo height, converted from 1364 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Ford Transit Connect I Van LWB",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/ford/transit-connect/i/van-lwb/",
+      "read": "2026-12-12"
+    }
+  ]
+}

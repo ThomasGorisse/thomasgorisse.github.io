@@ -1,0 +1,86 @@
+{
+  "id": "opel-insignia-2008",
+  "make": "Opel",
+  "model": "Insignia",
+  "generation": "1st generation A 5-Door Hatchback (2008–2017)",
+  "years": "2008–2017",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Insignia",
+    "en-GB": "Vauxhall Insignia",
+    "fr-FR": "Opel Insignia",
+    "de-DE": "Opel Insignia",
+    "it-IT": "Opel Insignia",
+    "es-ES": "Opel Insignia"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 106.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 530,
+    "cuFtSeatsUp": 18.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Opel Insignia 5 puertas (2014) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/opel/insignia/2014/5-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

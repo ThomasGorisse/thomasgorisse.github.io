@@ -1,0 +1,79 @@
+{
+  "id": "gwm-ora-07-2024",
+  "make": "GWM",
+  "model": "ORA 07",
+  "generation": "1st generation EV Fastback Sedan (2024–)",
+  "years": "2024–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "SE",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "UK",
+    "IE"
+  ],
+  "names": {
+    "en-US": "GWM ORA 07",
+    "en-GB": "GWM ORA 07",
+    "fr-FR": "GWM ORA 07",
+    "de-DE": "GWM ORA 07",
+    "it-IT": "GWM ORA 07",
+    "es-ES": "GWM ORA 07"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (87 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (98 cm)"
+    },
+    "floorWidth": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (87 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 163.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (163 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 333,
+    "cuFtSeatsUp": 11.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2024 GWM Ora 07 PRO (150 kW RWD)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2024-gwm-ora-07-pro-150-kw-rwd/",
+      "read": "2026-12-12"
+    }
+  ]
+}

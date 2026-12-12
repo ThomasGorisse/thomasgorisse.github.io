@@ -1,0 +1,90 @@
+{
+  "id": "nissan-townstar-combi-2022",
+  "make": "Nissan",
+  "model": "Townstar Combi",
+  "generation": "1st generation Passenger MPV (2022–)",
+  "years": "2022–2026",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "DE",
+    "FR",
+    "IT",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Nissan Townstar",
+    "en-GB": "Nissan Townstar",
+    "fr-FR": "Nissan Townstar Combi",
+    "de-DE": "Nissan Townstar Kombi",
+    "it-IT": "Nissan Townstar",
+    "es-ES": "Nissan Townstar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (108 cm)"
+    },
+    "openingHeight": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (113 cm; loading sill 60 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (100 cm)"
+    },
+    "floorWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (108 cm)"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (54 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 179.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (179 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 775,
+    "cuFtSeatsUp": 27.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Nissan Townstar DIG-T 130 N-Connecta",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-nissan-townstar-dig-t-130-n-connecta/",
+      "read": "2026-12-12"
+    }
+  ]
+}

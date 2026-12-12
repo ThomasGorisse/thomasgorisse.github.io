@@ -1,0 +1,87 @@
+{
+  "id": "porsche-911-2019",
+  "make": "Porsche",
+  "model": "911",
+  "generation": "8th generation 992 Coupé (2019–)",
+  "years": "2019–2026",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche 911",
+    "en-GB": "Porsche 911",
+    "fr-FR": "Porsche 911",
+    "de-DE": "Porsche 911",
+    "it-IT": "Porsche 911",
+    "es-ES": "Porsche 911"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 69.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured front luggage compartment depth (minimum of 39–44 cm range)"
+    },
+    "floorWidth": {
+      "value": 69.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured front luggage compartment minimum width (69–82 cm range)"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 54 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 132,
+    "cuFtSeatsUp": 4.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Porsche 911 Coupé (2019) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/porsche/911/2019/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

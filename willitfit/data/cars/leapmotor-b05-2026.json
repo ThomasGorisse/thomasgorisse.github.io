@@ -1,0 +1,86 @@
+{
+  "id": "leapmotor-b05-2026",
+  "make": "Leapmotor",
+  "model": "B05",
+  "generation": "1st generation EV Hatchback (2026–)",
+  "years": "2026–2026",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Leapmotor B05",
+    "en-GB": "Leapmotor B05",
+    "fr-FR": "Leapmotor B05",
+    "de-DE": "Leapmotor B05",
+    "it-IT": "Leapmotor B05",
+    "es-ES": "Leapmotor B05"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 345,
+    "cuFtSeatsUp": 12.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Leapmotor B05 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/leapmotor/b05/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

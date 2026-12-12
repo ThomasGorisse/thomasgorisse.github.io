@@ -1,0 +1,87 @@
+{
+  "id": "mazda-3-sedan-2013",
+  "make": "Mazda",
+  "model": "3 Sedan",
+  "generation": "3rd generation BM/BN Saloon (2013–2019)",
+  "years": "2013–2019",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda3 Sedan",
+    "en-GB": "Mazda3 Saloon",
+    "fr-FR": "Mazda3 Berline",
+    "de-DE": "Mazda3 Fastback",
+    "it-IT": "Mazda3 Sedan",
+    "es-ES": "Mazda3 SportSedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 94–100 cm range)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (100–130 cm range)"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 419,
+    "cuFtSeatsUp": 14.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mazda Mazda3 SportSedán (2017) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

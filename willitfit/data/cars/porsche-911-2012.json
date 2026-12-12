@@ -1,0 +1,84 @@
+{
+  "id": "porsche-911-2012",
+  "make": "Porsche",
+  "model": "911",
+  "generation": "7th generation 991 Coupé (2012–2019)",
+  "years": "2012–2019",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche 911",
+    "en-GB": "Porsche 911",
+    "fr-FR": "Porsche 911",
+    "de-DE": "Porsche 911",
+    "it-IT": "Porsche 911",
+    "es-ES": "Porsche 911"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 70.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 42 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured front luggage compartment depth (45 cm)"
+    },
+    "floorWidth": {
+      "value": 70.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 145,
+    "cuFtSeatsUp": 5.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Porsche 911 Coupé (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/porsche/911/2012/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

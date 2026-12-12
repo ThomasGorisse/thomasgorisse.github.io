@@ -1,0 +1,92 @@
+{
+  "id": "citroen-berlingo-xl-2018",
+  "make": "Citroën",
+  "model": "Berlingo XL",
+  "generation": "3rd generation K9 Long Wheelbase (2018–)",
+  "years": "2018–2026",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Berlingo XL",
+    "en-GB": "Citroën Berlingo XL",
+    "fr-FR": "Citroën Berlingo XL",
+    "de-DE": "Citroën Berlingo XL",
+    "it-IT": "Citroën Berlingo XL",
+    "es-ES": "Citroën Berlingo XL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (120 cm)"
+    },
+    "openingHeight": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (121 cm; loading sill 56 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 119.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (20 bis 119 cm); 5-seat configuration (20 cm behind 3rd row)"
+    },
+    "floorWidth": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (120 cm)"
+    },
+    "height": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to parcel shelf (59 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 203.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (203 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1050,
+    "cuFtSeatsUp": 37.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 Citroën ë-Berlingo Kombi XL Feel Pack",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-citroen-e-berlingo-kombi-xl-feel-pack/",
+      "read": "2026-12-12"
+    }
+  ]
+}

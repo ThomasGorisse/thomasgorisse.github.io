@@ -1,0 +1,90 @@
+{
+  "id": "volvo-xc90-2002",
+  "make": "Volvo",
+  "model": "XC90",
+  "generation": "1st generation P2 (2002–2014)",
+  "years": "2002–2014",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volvo XC90",
+    "en-GB": "Volvo XC90",
+    "fr-FR": "Volvo XC90",
+    "de-DE": "Volvo XC90",
+    "it-IT": "Volvo XC90",
+    "es-ES": "Volvo XC90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.7,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1127 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 125.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1252 mm (5-seat configuration behind 2nd row; 571 mm behind 3rd row)"
+    },
+    "floorWidth": {
+      "value": 112.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1127 mm (published boot width)"
+    },
+    "height": {
+      "value": 81.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 818 mm (loading sill 79.0 cm / 790 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 201.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2018 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 630,
+    "cuFtSeatsUp": 22.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volvo XC90 I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volvo/xc90/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}

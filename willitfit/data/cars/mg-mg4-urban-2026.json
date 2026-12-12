@@ -1,0 +1,86 @@
+{
+  "id": "mg-mg4-urban-2026",
+  "make": "MG",
+  "model": "MG4 Urban",
+  "generation": "1st generation FWD EV (2026–)",
+  "years": "2026–2026",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MG MG4 Urban",
+    "en-GB": "MG MG4 Urban",
+    "fr-FR": "MG MG4 Urban",
+    "de-DE": "MG MG4 Urban",
+    "it-IT": "MG MG4 Urban",
+    "es-ES": "MG MG4 Urban"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 61.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 480,
+    "cuFtSeatsUp": 17.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MG MG4 Urban (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mg/mg4-urban/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

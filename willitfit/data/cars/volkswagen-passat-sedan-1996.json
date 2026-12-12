@@ -1,0 +1,90 @@
+{
+  "id": "volkswagen-passat-sedan-1996",
+  "make": "Volkswagen",
+  "model": "Passat Sedan",
+  "generation": "5th generation B5 / B5.5 Saloon (1996–2005)",
+  "years": "1996–2005",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Sedan",
+    "en-GB": "Volkswagen Passat Saloon",
+    "fr-FR": "Volkswagen Passat Berline",
+    "de-DE": "Volkswagen Passat Limousine",
+    "it-IT": "Volkswagen Passat Berlina",
+    "es-ES": "Volkswagen Passat Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1003 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1035 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1003 mm (max width 1306 mm)"
+    },
+    "height": {
+      "value": 50.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 504 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1932 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 475,
+    "cuFtSeatsUp": 16.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Passat B5 Sedan",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/passat/b5/sedan/",
+      "read": "2026-12-12"
+    }
+  ]
+}

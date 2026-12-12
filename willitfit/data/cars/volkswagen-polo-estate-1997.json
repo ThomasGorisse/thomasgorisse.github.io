@@ -1,0 +1,89 @@
+{
+  "id": "volkswagen-polo-estate-1997",
+  "make": "Volkswagen",
+  "model": "Polo Estate",
+  "generation": "3rd generation 6K Variant (1997–2001)",
+  "years": "1997–2001",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Polo Estate",
+    "en-GB": "Volkswagen Polo Estate",
+    "fr-FR": "Volkswagen Polo Break",
+    "de-DE": "Volkswagen Polo Variant",
+    "it-IT": "Volkswagen Polo Variant",
+    "es-ES": "Volkswagen Polo Variant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1089 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 944 mm (floor level; 688 mm at parcel shelf)"
+    },
+    "floorWidth": {
+      "value": 108.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1089 mm (max width 1321 mm)"
+    },
+    "height": {
+      "value": 47.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 477 mm (916 mm to roof) (loading sill 68.5 cm / 685 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1509 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 390,
+    "cuFtSeatsUp": 13.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Polo III Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/polo/iii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}
