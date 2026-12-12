@@ -1,0 +1,86 @@
+{
+  "id": "renault-scenic-1996",
+  "make": "Renault",
+  "model": "Scénic",
+  "generation": "1st generation (1996–2003)",
+  "years": "1996–2003",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Scénic",
+    "en-GB": "Renault Scénic",
+    "fr-FR": "Renault Scénic",
+    "de-DE": "Renault Scénic",
+    "it-IT": "Renault Scénic",
+    "es-ES": "Renault Scénic"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (934 mm) (loading sill 52.2 cm / 522 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 794 mm"
+    },
+    "floorWidth": {
+      "value": 93.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 934 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 172.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1720 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 410,
+    "cuFtSeatsUp": 14.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Scénic I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/scenic/i/minivan/",
+      "read": "2026-12-12"
+    }
+  ]
+}

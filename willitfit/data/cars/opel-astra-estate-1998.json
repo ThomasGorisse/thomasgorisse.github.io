@@ -1,0 +1,89 @@
+{
+  "id": "opel-astra-estate-1998",
+  "make": "Opel",
+  "model": "Astra Estate",
+  "generation": "2nd generation Astra G Caravan / Classic (1998–2009)",
+  "years": "1998–2009",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Astra Caravan",
+    "en-GB": "Vauxhall Astra Estate",
+    "fr-FR": "Opel Astra Break",
+    "de-DE": "Opel Astra Caravan",
+    "it-IT": "Opel Astra Station Wagon",
+    "es-ES": "Opel Astra Station Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1100 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 960 mm"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1100 mm"
+    },
+    "height": {
+      "value": 88.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 886 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 166.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1668 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 480,
+    "cuFtSeatsUp": 17.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Opel Astra G Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/opel/astra/g/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

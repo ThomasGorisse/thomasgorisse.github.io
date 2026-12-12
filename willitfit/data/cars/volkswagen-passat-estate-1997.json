@@ -1,0 +1,90 @@
+{
+  "id": "volkswagen-passat-estate-1997",
+  "make": "Volkswagen",
+  "model": "Passat Estate",
+  "generation": "5th generation B5 / B5.5 Variant (1997–2005)",
+  "years": "1997–2005",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Wagon",
+    "en-GB": "Volkswagen Passat Estate",
+    "fr-FR": "Volkswagen Passat SW",
+    "de-DE": "Volkswagen Passat Variant",
+    "it-IT": "Volkswagen Passat Variant",
+    "es-ES": "Volkswagen Passat Variant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1003 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1124 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1003 mm (max width 1209 mm)"
+    },
+    "height": {
+      "value": 45.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 458 mm (900 mm to roof)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1745 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Passat B5 Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/passat/b5/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

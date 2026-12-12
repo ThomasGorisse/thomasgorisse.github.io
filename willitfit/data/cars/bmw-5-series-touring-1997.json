@@ -1,0 +1,84 @@
+{
+  "id": "bmw-5-series-touring-1997",
+  "make": "BMW",
+  "model": "5 Series Touring",
+  "generation": "4th generation E39 Estate (1997–2004)",
+  "years": "1997–2004",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 5 Series Touring",
+    "en-GB": "BMW 5 Series Touring",
+    "fr-FR": "BMW Série 5 Touring",
+    "de-DE": "BMW 5er Touring",
+    "it-IT": "BMW Serie 5 Touring",
+    "es-ES": "BMW Serie 5 Touring"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1090 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1100 mm"
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1090 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 410,
+    "cuFtSeatsUp": 14.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – BMW Seria 5 E39 Touring",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/bmw/seria-5/e39/touring/",
+      "read": "2026-12-12"
+    }
+  ]
+}

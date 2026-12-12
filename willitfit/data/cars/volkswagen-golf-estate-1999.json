@@ -1,0 +1,90 @@
+{
+  "id": "volkswagen-golf-estate-1999",
+  "make": "Volkswagen",
+  "model": "Golf Estate",
+  "generation": "4th generation Mk4 Variant (1999–2006)",
+  "years": "1999–2006",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Jetta Wagon",
+    "en-GB": "Volkswagen Golf Estate",
+    "fr-FR": "Volkswagen Golf SW",
+    "de-DE": "Volkswagen Golf Variant",
+    "it-IT": "Volkswagen Golf Variant",
+    "es-ES": "Volkswagen Golf Variant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1009 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm (published boot width)"
+    },
+    "height": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 660 mm (942 mm to roof)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 164.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1642 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Golf IV Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/golf/iv/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}
