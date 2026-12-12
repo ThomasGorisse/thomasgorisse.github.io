@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-308-sw-2008",
+  "make": "Peugeot",
+  "model": "308 SW",
+  "generation": "1st generation T7 Estate (2008–2014)",
+  "years": "2008–2014",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "ES",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 308 SW",
+    "en-GB": "Peugeot 308 SW",
+    "fr-FR": "Peugeot 308 SW",
+    "de-DE": "Peugeot 308 SW",
+    "it-IT": "Peugeot 308 SW",
+    "es-ES": "Peugeot 308 SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1116 mm"
+    },
+    "openingHeight": {
+      "value": 88.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 889 mm (loading sill 55.6 cm / 556 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 973 mm"
+    },
+    "floorWidth": {
+      "value": 102.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1024 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 158.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1588 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 308 SW Access e-HDI 110 Start Stop 5dr estate 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220117224957/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-308-sw-access-e-hdi-110-start-stop-5dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

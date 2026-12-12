@@ -1,0 +1,76 @@
+{
+  "id": "volkswagen-caddy-cargo-maxi-2020",
+  "make": "Volkswagen",
+  "model": "Caddy Cargo Maxi",
+  "generation": "5th generation SB Long Van (2020–)",
+  "years": "2020–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Caddy Cargo Maxi",
+    "en-GB": "Volkswagen Caddy Cargo Maxi",
+    "fr-FR": "Volkswagen Caddy Cargo Maxi",
+    "de-DE": "Volkswagen Caddy Cargo Maxi",
+    "it-IT": "Volkswagen Caddy Cargo Maxi",
+    "es-ES": "Volkswagen Caddy Cargo Maxi"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.4,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Commercial Vehicles press datasheet width of rear opening, converted from 1234 mm"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 215.0,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Commercial Vehicles press datasheet Caddy Maxi cargo space length up to partition, converted from 2150 mm"
+    },
+    "floorWidth": {
+      "value": 123.0,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Commercial Vehicles press datasheet width between wheel housings, converted from 1230 mm (overall cargo width 1613 mm)"
+    },
+    "height": {
+      "value": 127.4,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Commercial Vehicles press datasheet Caddy Maxi cargo space height, converted from 1274 mm (loading sill 56.2–58.6 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3700,
+    "cuFtSeatsUp": 130.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Volkswagen Commercial Vehicles – New Caddy Press Drive Datasheet (October 2020)",
+      "kind": "press-kit",
+      "url": "https://cdn.uc.assets.prezly.com/4a57e91b-6e4e-4312-9415-d90b14923bdb/-/inline/no/new-caddy-datasheet-for-press-drive-munich-october-2020-en.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "genesis-g80-2021",
+  "make": "Genesis",
+  "model": "G80",
+  "generation": "3rd generation RG3 (2021–)",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Genesis G80",
+    "en-GB": "Genesis G80",
+    "fr-FR": "Genesis G80",
+    "de-DE": "Genesis G80",
+    "it-IT": "Genesis G80",
+    "es-ES": "Genesis G80"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1085 mm"
+    },
+    "openingHeight": {
+      "value": 49.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 490 mm (loading sill 74.5 cm / 745 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1085 mm"
+    },
+    "floorWidth": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 880 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Genesis G80 2.5T Luxus AWD Automatik 4dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705122814/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/g80-25t-luxus-awd-automatik-4dr-saloon-2021",
+      "read": "2026-12-12"
+    }
+  ]
+}

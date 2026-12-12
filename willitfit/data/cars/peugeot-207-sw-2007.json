@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-207-sw-2007",
+  "make": "Peugeot",
+  "model": "207 SW",
+  "generation": "1st generation Estate (2007–2013)",
+  "years": "2007–2013",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "ES",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 207 SW",
+    "en-GB": "Peugeot 207 SW",
+    "fr-FR": "Peugeot 207 SW",
+    "de-DE": "Peugeot 207 SW",
+    "it-IT": "Peugeot 207 SW",
+    "es-ES": "Peugeot 207 SW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 106.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1065 mm"
+    },
+    "openingHeight": {
+      "value": 79.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 796 mm (loading sill 58.3 cm / 583 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 826 mm"
+    },
+    "floorWidth": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1006 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 152.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1522 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 207 SW 110 Outdoor 1.6 HDi 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201029042847/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-207-sw-110-outdoor-16-hdi-5dr-estate-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

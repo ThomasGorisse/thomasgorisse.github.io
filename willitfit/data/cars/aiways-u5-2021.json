@@ -1,0 +1,77 @@
+{
+  "id": "aiways-u5-2021",
+  "make": "Aiways",
+  "model": "U5",
+  "generation": "1st generation (2021–2024)",
+  "years": "2021–2024",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "FR",
+    "IT",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Aiways U5",
+    "en-GB": "Aiways U5",
+    "fr-FR": "Aiways U5",
+    "de-DE": "Aiways U5",
+    "it-IT": "Aiways U5",
+    "es-ES": "Aiways U5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1010 mm"
+    },
+    "openingHeight": {
+      "value": 75.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 757 mm (loading sill 76.2 cm / 762 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1040 mm"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1020 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 185.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1855 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Aiways U5 Premium 5dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220706231205/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/u5-premium-5dr-saloon-2021-1",
+      "read": "2026-12-12"
+    }
+  ]
+}

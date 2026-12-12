@@ -1,0 +1,78 @@
+{
+  "id": "hyundai-i20-2008",
+  "make": "Hyundai",
+  "model": "i20",
+  "generation": "1st generation PB (2008–2014)",
+  "years": "2008–2014",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai i20",
+    "en-GB": "Hyundai i20",
+    "fr-FR": "Hyundai i20",
+    "de-DE": "Hyundai i20",
+    "it-IT": "Hyundai i20",
+    "es-ES": "Hyundai i20"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 894 mm"
+    },
+    "openingHeight": {
+      "value": 84.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 841 mm (loading sill 70.9 cm / 709 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 894 mm"
+    },
+    "floorWidth": {
+      "value": 110.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1106 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1246 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Hyundai i20 Trend 1.2 63kW 5dr hatch 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20211025010742/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-i20-trend-12-63kw-5dr-hatch-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ford-mondeo-estate-2007",
+  "make": "Ford",
+  "model": "Mondeo Estate",
+  "generation": "4th generation Mk4 Turnier (2007–2014)",
+  "years": "2007–2014",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Mondeo Estate",
+    "en-GB": "Ford Mondeo Estate",
+    "fr-FR": "Ford Mondeo SW",
+    "de-DE": "Ford Mondeo Turnier",
+    "it-IT": "Ford Mondeo Wagon",
+    "es-ES": "Ford Mondeo Sportbreak"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 120.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1202 mm"
+    },
+    "openingHeight": {
+      "value": 76.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 763 mm (loading sill 59.5 cm / 595 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1136 mm"
+    },
+    "floorWidth": {
+      "value": 102.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1025 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1800 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Mondeo Turnier Titanium 2.0 TDCi 5dr estate 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200930153500/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-mondeo-turnier-titanium-20-tdci-5dr-estate",
+      "read": "2026-12-12"
+    }
+  ]
+}
