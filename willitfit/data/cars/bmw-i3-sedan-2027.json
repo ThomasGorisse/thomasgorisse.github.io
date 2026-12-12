@@ -1,0 +1,87 @@
+{
+  "id": "bmw-i3-sedan-2027",
+  "make": "BMW",
+  "model": "i3",
+  "generation": "2nd generation NA0 Neue Klasse Sedan (2027–)",
+  "years": "2027–2027",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW i3",
+    "en-GB": "BMW i3",
+    "fr-FR": "BMW i3",
+    "de-DE": "BMW i3",
+    "it-IT": "BMW i3",
+    "es-ES": "BMW i3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 88.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 88.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 420,
+    "cuFtSeatsUp": 14.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW i3 (2027) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/i3/2027/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

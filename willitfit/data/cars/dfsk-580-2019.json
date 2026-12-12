@@ -1,0 +1,74 @@
+{
+  "id": "dfsk-580-2019",
+  "make": "DFSK",
+  "model": "580",
+  "generation": "1st generation 7-seat (2019–2024)",
+  "years": "2019–2024",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "PT",
+    "PL",
+    "BE",
+    "NL"
+  ],
+  "names": {
+    "en-US": "DFSK 580",
+    "en-GB": "DFSK 580",
+    "fr-FR": "DFSK 580",
+    "de-DE": "DFSK 580",
+    "it-IT": "DFSK 580",
+    "es-ES": "DFSK 580"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 76 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row (minimum of 109–114 cm range)"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (101–130 cm range)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – DFSK 580 (2019) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/dfsk/580/2019/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

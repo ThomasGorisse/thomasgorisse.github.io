@@ -1,0 +1,88 @@
+{
+  "id": "renault-kangoo-maxi-van-2010",
+  "make": "Renault",
+  "model": "Kangoo Maxi Van",
+  "generation": "2nd generation W61 L2H1 LWB Panel Van (2010–2021)",
+  "years": "2010–2021",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Kangoo Maxi Van",
+    "en-GB": "Renault Kangoo Maxi Van",
+    "fr-FR": "Renault Kangoo Express Maxi",
+    "de-DE": "Renault Kangoo Rapid Maxi",
+    "it-IT": "Renault Kangoo Maxi Van",
+    "es-ES": "Renault Kangoo Maxi Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.1,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Vanify minimum internal load width (1141 mm; sill height 57.5–60.1 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 211.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify panel van load compartment floor length, converted from 2115 mm"
+    },
+    "floorWidth": {
+      "value": 121.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load width between wheel arches, converted from 1218 mm"
+    },
+    "height": {
+      "value": 112.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify interior load height, converted from 1129 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 288.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load length with folding passenger seat, converted from 2886 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Renault Van Dimensions (Kangoo 2 Maxi L2H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/renault-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

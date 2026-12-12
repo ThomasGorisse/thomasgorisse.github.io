@@ -1,0 +1,90 @@
+{
+  "id": "mercedes-sprinter-van-2006",
+  "make": "Mercedes-Benz",
+  "model": "Sprinter Van",
+  "generation": "2nd generation W906 L1H1 SWB Panel Van (2006–2018)",
+  "years": "2006–2018",
+  "body": "van",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Sprinter Van",
+    "en-GB": "Mercedes-Benz Sprinter Van",
+    "fr-FR": "Mercedes-Benz Sprinter Fourgon",
+    "de-DE": "Mercedes-Benz Sprinter Kastenwagen",
+    "it-IT": "Mercedes-Benz Sprinter Van",
+    "es-ES": "Mercedes-Benz Sprinter Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify rear door opening width, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 172.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify H1 rear door opening height, converted from 1720 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 260.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify panel van load compartment floor length, converted from 2607 mm"
+    },
+    "floorWidth": {
+      "value": 135.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify load width between wheel arches, converted from 1350 mm"
+    },
+    "height": {
+      "value": 171.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Vanify interior load height, converted from 1719 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 7800,
+    "cuFtSeatsUp": 275.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Mercedes Van Dimensions (Sprinter W906 L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

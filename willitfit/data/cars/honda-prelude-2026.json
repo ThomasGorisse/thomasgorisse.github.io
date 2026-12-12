@@ -1,0 +1,86 @@
+{
+  "id": "honda-prelude-2026",
+  "make": "Honda",
+  "model": "Prelude",
+  "generation": "6th generation e:HEV Coupé (2026–)",
+  "years": "2026–2026",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Prelude",
+    "en-GB": "Honda Prelude",
+    "fr-FR": "Honda Prelude",
+    "de-DE": "Honda Prelude",
+    "it-IT": "Honda Prelude",
+    "es-ES": "Honda Prelude"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 39.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Honda Prelude (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/honda/prelude/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

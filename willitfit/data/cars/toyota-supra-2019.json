@@ -1,0 +1,87 @@
+{
+  "id": "toyota-supra-2019",
+  "make": "Toyota",
+  "model": "GR Supra",
+  "generation": "5th generation J29/DB (2019–2025)",
+  "years": "2019–2025",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota GR Supra",
+    "en-GB": "Toyota GR Supra",
+    "fr-FR": "Toyota GR Supra",
+    "de-DE": "Toyota GR Supra",
+    "it-IT": "Toyota GR Supra",
+    "es-ES": "Toyota GR Supra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 85.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 75.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 83 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 290,
+    "cuFtSeatsUp": 10.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Supra (2019) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/toyota/supra/2019/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
