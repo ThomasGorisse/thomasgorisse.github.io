@@ -49,7 +49,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 180,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1800 mm"
     }
   },
   "volume": {
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260207223306/https://www.km77.com/coches/opel/zafira/2017/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Opel Zafira Tourer 1.6 CNG ecoFlex Edition",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT4809_Opel_Zafira_Tourer_1_6_CNG_ecoFlex_Edition_Erdgasbetrieb/Opel_Zafira_Tourer_1_6_CNG_ecoFlex_Edition_Erdgasbetrieb.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

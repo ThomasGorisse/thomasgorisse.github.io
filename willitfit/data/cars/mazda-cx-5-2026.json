@@ -1,0 +1,66 @@
+{
+  "id": "mazda-cx-5-2026",
+  "make": "Mazda",
+  "model": "CX-5",
+  "generation": "3rd generation (North American 2.5 L sample)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Mazda CX-5",
+    "en-GB": "Mazda CX-5",
+    "fr-FR": "Mazda CX-5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Liftgate opening width, p. 16, converted from 1088 mm"
+    },
+    "openingHeight": {
+      "value": 77.9,
+      "estimated": false,
+      "src": 0,
+      "note": "liftgate opening height (North American 2.5 L sample, p. 16), converted from 779 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99.4,
+      "estimated": false,
+      "src": 0,
+      "note": "cargo floor length with rear seats upright (North American 2.5 L sample, p. 16), converted from 994 mm"
+    },
+    "floorWidth": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "floor width between wheel housings (North American 2.5 L sample, p. 16), converted from 1050 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mazda Canada – 2026 CX-5 product specifications",
+      "url": "https://filecache.mediaroom.com/mr5mr_mazdaca/224597/download/2026%20Mazda%20CX-5%20Specifications%20and%20Features.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
+    }
+  ]
+}

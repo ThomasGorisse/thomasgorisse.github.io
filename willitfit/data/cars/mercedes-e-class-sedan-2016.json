@@ -1,0 +1,66 @@
+{
+  "id": "mercedes-e-class-sedan-2016",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Sedan",
+  "generation": "W213 sedan",
+  "years": "2016–2023",
+  "body": "sedan",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Sedan",
+    "en-GB": "Mercedes-Benz E-Class Saloon",
+    "fr-FR": "Mercedes-Benz Classe E Berline"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 77,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width (W213 sedan sample)"
+    },
+    "openingHeight": {
+      "value": 50,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height (W213 sedan sample)"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (W213 sedan sample)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 182,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position (W213 sedan sample)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Mercedes-Benz Clase E Berlina (2016) - km77.com",
+      "url": "https://www.km77.com/coches/mercedes/clase-e/2016/berlina/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

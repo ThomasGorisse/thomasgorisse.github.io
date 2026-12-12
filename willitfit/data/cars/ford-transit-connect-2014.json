@@ -1,0 +1,66 @@
+{
+  "id": "ford-transit-connect-2014",
+  "make": "Ford",
+  "model": "Transit Connect Cargo Van",
+  "generation": "2nd generation (US short-wheelbase panel van)",
+  "years": "2014–2023",
+  "body": "van",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect Cargo Van",
+    "en-GB": "Ford Transit Connect Cargo Van",
+    "fr-FR": "Ford Transit Connect Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening width of SWB cargo van, p. 3, converted from 49.2 in"
+    },
+    "openingHeight": {
+      "value": 120.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear door opening height of SWB cargo van, p. 3, converted from 47.3 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 182.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo floor length behind the front seats in SWB cargo van, p. 3, converted from 71.8 in"
+    },
+    "floorWidth": {
+      "value": 123.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Width at the wheelhouses in SWB cargo van, p. 3, converted from 48.7 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 2968,
+    "cuFtSeatsUp": 104.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford Media – 2020 Transit Connect technical specifications",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/transit-connect-van/2020_Ford_Transit_Connect_Tech_Specs.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
+    }
+  ]
+}

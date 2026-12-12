@@ -1,0 +1,69 @@
+{
+  "id": "volkswagen-touareg-2018",
+  "make": "Volkswagen",
+  "model": "Touareg",
+  "generation": "3rd generation CR",
+  "years": "2018–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Touareg",
+    "en-GB": "Volkswagen Touareg",
+    "fr-FR": "Volkswagen Touareg"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 79,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening height on Volkswagen Touareg III"
+    },
+    "floorLengthSeatsUp": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats upright floor length on Volkswagen Touareg III"
+    },
+    "floorWidth": {
+      "value": 108,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior floor width on Volkswagen Touareg III"
+    },
+    "height": {
+      "value": 44,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to luggage cover on Volkswagen Touareg III"
+    },
+    "floorLengthSeatsDown": {
+      "value": 164,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats folded floor length on Volkswagen Touareg III"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Volkswagen Touareg III",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/vw-touareg-iii-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

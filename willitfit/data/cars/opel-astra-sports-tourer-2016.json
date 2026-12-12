@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 105 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 84,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
       "value": 101.0,
@@ -46,7 +49,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 169,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 196 and 169 cm positions"
     }
   },
   "volume": {
@@ -60,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260206184837/https://www.km77.com/coches/opel/astra/2016/sports-tourer/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - Opel Astra Sports Tourer (2016) - km77.com",
+      "url": "https://www.km77.com/coches/opel/astra/2016/sports-tourer/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

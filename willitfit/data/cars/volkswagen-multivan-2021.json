@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 120.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 131.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Largest body opening width W206 for both lengths, p. 29; direct measurement replaces the 120 cm floor-width proxy, converted from 1312 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 116.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Body opening height H202 for both lengths, p. 29, converted from 1169 mm"
     },
     "floorLengthSeatsUp": {
       "value": 51.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260217060225/https://www.km77.com/coches/volkswagen/t7/2022/multivan/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Volkswagen Commercial Vehicles – Multivan converter guidelines, July 2025",
+      "url": "https://www.volkswagenprestavby.cz/media/33996/body-builder-guidelines-t7-multivan-en-26-2025.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

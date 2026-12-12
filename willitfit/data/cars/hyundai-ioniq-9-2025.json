@@ -1,0 +1,63 @@
+{
+  "id": "hyundai-ioniq-9-2025",
+  "make": "Hyundai",
+  "model": "Ioniq 9",
+  "generation": "1st generation (three-row electric SUV)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai Ioniq 9",
+    "en-GB": "Hyundai Ioniq 9",
+    "fr-FR": "Hyundai Ioniq 9"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind the upright third row)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 55,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind the upright third row)"
+    },
+    "floorWidth": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind the upright third row)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Hyundai IONIQ 9 2025 - km77.com",
+      "url": "https://www.km77.com/coches/hyundai/ioniq-9/2025/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

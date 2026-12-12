@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (plug-in hybrid test car); direct measurement replaces the 96 cm floor-width proxy, converted from 860 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 53,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (plug-in hybrid test car), converted from 530 mm"
     },
     "floorLengthSeatsUp": {
       "value": 63.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 162.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (plug-in hybrid test car), converted from 1625 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251206183500/https://www.km77.com/coches/toyota/c-hr/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Toyota C-HR 2.0 Plug-in Hybrid Lounge",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6510-toyota-c-hr-20-plug-in-hybrid-lounge/toyota-c-hr-20-plug-in-hybrid-lounge.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "id": "nissan-interstar-2024",
+  "make": "Nissan",
+  "model": "Interstar",
+  "generation": "2nd generation, L2H2 panel van",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Interstar",
+    "en-GB": "Nissan Interstar",
+    "fr-FR": "Nissan Interstar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 152.1,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L2H2 panel van, rear door aperture width (p. 27), 1200 mm above floor (1537 mm at 100 mm), converted from 1521 mm"
+    },
+    "openingHeight": {
+      "value": 175.5,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L2H2 panel van, rear door aperture height (p. 27), converted from 1755 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 322.5,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L2H2 panel van, load-floor length behind upright seats (p. 27), converted from 3225 mm"
+    },
+    "floorWidth": {
+      "value": 138,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L2H2 panel van, load-floor width between wheel arches (p. 27), converted from 1380 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Nissan – Interstar dimensions",
+      "kind": "brochure",
+      "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/gb/brochures/Vehicles/INTERSTAR_BROCHURE.pdf#page=27",
+      "read": "2026-12-12"
+    }
+  ]
+}

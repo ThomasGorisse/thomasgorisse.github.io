@@ -1,0 +1,68 @@
+{
+  "id": "subaru-impreza-2024",
+  "make": "Subaru",
+  "model": "Impreza",
+  "generation": "6th generation (US hatchback)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Impreza",
+    "en-GB": "Subaru Impreza",
+    "fr-FR": "Subaru Impreza"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.4,
+      "estimated": false,
+      "src": 0,
+      "note": "minimum or lower liftgate opening width (US specification, p. 9), converted from 40.7 in"
+    },
+    "openingHeight": {
+      "value": 65,
+      "estimated": false,
+      "src": 0,
+      "note": "liftgate opening height (US specification, p. 9), converted from 25.6 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "cargo floor length with rear seats upright (US specification, p. 9), converted from 32.1 in"
+    },
+    "floorWidth": {
+      "value": 109,
+      "estimated": false,
+      "src": 0,
+      "note": "floor width between wheel housings (US specification, p. 9), converted from 42.9 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.3,
+      "estimated": false,
+      "src": 0,
+      "note": "cargo floor length with rear seats folded (US specification, p. 9), converted from 63.9 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Subaru of America – 2024 Impreza product specifications",
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/impreza/2024_Impreza_Specifications.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
+    }
+  ]
+}

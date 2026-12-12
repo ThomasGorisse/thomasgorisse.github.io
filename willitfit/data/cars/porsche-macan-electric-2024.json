@@ -1,0 +1,71 @@
+{
+  "id": "porsche-macan-electric-2024",
+  "make": "Porsche",
+  "model": "Macan Electric",
+  "generation": "2nd generation (electric XAB)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Porsche Macan Electric",
+    "en-GB": "Porsche Macan Electric",
+    "fr-FR": "Porsche Macan Electric"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 95,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening width (Porsche Macan Electric), converted from 950 mm"
+    },
+    "openingHeight": {
+      "value": 59,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening height (Porsche Macan Electric), converted from 590 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Porsche Macan Electric), converted from 900 mm"
+    },
+    "floorWidth": {
+      "value": 105,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Porsche Macan Electric), converted from 1050 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 164,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Porsche Macan Electric), converted from 1640 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 390,
+    "cuFtSeatsUp": 13.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Porsche Macan Electric",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6520-porsche-macan/porsche-macan.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "renault-trafic-van-2014",
+  "make": "Renault",
+  "model": "Trafic Van",
+  "generation": "3rd generation, L1H1 panel van",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Trafic Van",
+    "en-GB": "Renault Trafic Van",
+    "fr-FR": "Renault Trafic Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 panel van, rear door aperture width (p. 20), 70 mm above load floor, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 132,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 panel van, rear door aperture height (p. 20), converted from 1320 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 253.7,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 panel van, load-floor length behind upright seats (p. 20), load-through closed, converted from 2537 mm"
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 panel van, load-floor width between wheel arches (p. 20), converted from 1268 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5800,
+    "cuFtSeatsUp": 204.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Renault – Trafic Van dimensions",
+      "kind": "brochure",
+      "url": "https://cdn.group.renault.com/ren/ie/transversal-assets/brochures/vans-ebrochures/TRAFIC-eBrochure.pdf.asset.pdf/11bcc78e5a.pdf#page=20",
+      "read": "2026-12-12"
+    }
+  ]
+}

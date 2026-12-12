@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-traveller-2016",
+  "make": "Peugeot",
+  "model": "Traveller",
+  "generation": "1st generation Standard (8-seat brochure sample)",
+  "years": "2016–2026",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Traveller",
+    "en-GB": "Peugeot Traveller",
+    "fr-FR": "Peugeot Traveller"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum rear opening width, Standard, p. 19, converted from 1212 mm"
+    },
+    "openingHeight": {
+      "value": 117.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum rear opening height, Standard, p. 19, converted from 1177 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 62.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Standard eight-seat configuration, behind upright third row, p. 20, converted from 627 mm"
+    },
+    "floorWidth": {
+      "value": 122.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum load width between wheel arches, Standard, p. 19, converted from 1228 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 603,
+    "cuFtSeatsUp": 21.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Peugeot UK – Traveller range brochure, October 2019",
+      "url": "https://www.guyperry.co.uk/wp-content/uploads/2019/12/0110-PEUGEOT-Traveller-Range-October-2019-Version-20.pdf",
+      "kind": "brochure",
+      "read": "2026-12-12"
+    }
+  ]
+}

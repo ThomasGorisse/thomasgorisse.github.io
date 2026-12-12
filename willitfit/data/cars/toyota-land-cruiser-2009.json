@@ -1,0 +1,69 @@
+{
+  "id": "toyota-land-cruiser-2009",
+  "make": "Toyota",
+  "model": "Land Cruiser",
+  "generation": "J150 (European Land Cruiser 150)",
+  "years": "2009–2024",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Land Cruiser",
+    "en-GB": "Toyota Land Cruiser",
+    "fr-FR": "Toyota Land Cruiser"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 88,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening height on Toyota Land Cruiser J150 (cargo behind second row)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats upright floor length on Toyota Land Cruiser J150 (cargo behind second row)"
+    },
+    "floorWidth": {
+      "value": 110,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior floor width on Toyota Land Cruiser J150 (cargo behind second row)"
+    },
+    "height": {
+      "value": 44,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to luggage cover on Toyota Land Cruiser J150 (cargo behind second row)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 165,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats folded floor length on Toyota Land Cruiser J150 (cargo behind second row)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Toyota Land Cruiser J150 (cargo behind second row)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/toyota-landcruiser-j15-2009-2024-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

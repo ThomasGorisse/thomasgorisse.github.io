@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured cargo opening height, Toyota Corolla Cross 1.8 Hybrid FWD"
     },
     "floorLengthSeatsUp": {
       "value": 67.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 149,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured floor length with rear seats folded, Toyota Corolla Cross 1.8 Hybrid FWD"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251206180549/https://www.km77.com/coches/toyota/corolla-cross/2023/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Toyota Corolla Cross 1.8 Hybrid FWD",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-toyota-corolla-cross-2022/",
+      "kind": "comparator",
+      "read": "2026-12-12"
     }
   ]
 }

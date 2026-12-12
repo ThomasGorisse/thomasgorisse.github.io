@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, opening width (plug-in hybrid test car); direct measurement replaces the 101 cm floor-width proxy, converted from 880 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 48.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, opening height (plug-in hybrid test car), converted from 485 mm"
     },
     "floorLengthSeatsUp": {
       "value": 109.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 199,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (plug-in hybrid test car), converted from 1990 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251208104359/https://www.km77.com/coches/volkswagen/arteon/2021/shooting-brake/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Volkswagen Arteon Shooting Brake eHybrid R-Line",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6106_VW_Arteon_Shooting_Brake_1_4_eHybrid_OPF_R_Line_DSG/VW_Arteon_Shooting_Brake_1_4_eHybrid_OPF_R_Line_DSG.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

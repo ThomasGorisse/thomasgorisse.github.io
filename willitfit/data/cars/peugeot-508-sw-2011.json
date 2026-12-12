@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 109.2,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 110 cm floor-width proxy, converted from 1092 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 70.4,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 744 mm less 40 mm sill step, converted from 704 mm"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 183.9,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1839 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20230329005300/https://www.km77.com/coches/peugeot/508/2015/sw/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Peugeot 508 SW Access 1.6 e-Hdi FAP 110 5dr estate 2011",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220520110811/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-508-sw-access-16-e-hdi-fap-110-5dr-estate",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "id": "renault-grand-scenic-2009",
+  "make": "Renault",
+  "model": "Grand Scénic",
+  "generation": "3rd generation, seven-seater",
+  "years": "2009–2016",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Grand Scénic",
+    "en-GB": "Renault Grand Scénic",
+    "fr-FR": "Renault Grand Scénic"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind the upright third row)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 40,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind the upright third row)"
+    },
+    "floorWidth": {
+      "value": 111,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind the upright third row)"
+    },
+    "height": {
+      "value": 51,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (behind the upright third row)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Renault Grand Scénic (2009) - km77.com",
+      "url": "https://www.km77.com/coches/renault/grand-scenic/2009/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 101 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 82,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
       "value": 102.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 173,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 199 and 173 cm positions"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260411231205/https://www.km77.com/coches/volkswagen/tiguan/2018/allspace/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - Volkswagen Tiguan Allspace (2018) - km77.com",
+      "url": "https://www.km77.com/coches/volkswagen/tiguan/2018/allspace/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

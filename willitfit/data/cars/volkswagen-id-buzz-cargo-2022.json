@@ -1,0 +1,66 @@
+{
+  "id": "volkswagen-id-buzz-cargo-2022",
+  "make": "Volkswagen",
+  "model": "ID. Buzz Cargo",
+  "generation": "1st generation panel van, tailgate version",
+  "years": "2022–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID. Buzz Cargo",
+    "en-GB": "Volkswagen ID. Buzz Cargo",
+    "fr-FR": "Volkswagen ID. Buzz Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 131.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Largest rear opening width W206, p. 31, converted from 1311 mm"
+    },
+    "openingHeight": {
+      "value": 112.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear-lid body opening height H202, p. 31, converted from 1122 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 220.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum cargo floor length to the front seats, tailgate version L301-2, p. 31, converted from 2208 mm"
+    },
+    "floorWidth": {
+      "value": 123,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum loading width between wheel housings W201, p. 31, converted from 1230 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Volkswagen Commercial Vehicles – ID. Buzz converter guidelines, September 2024",
+      "url": "https://www.mycarusermanual.com/vw/id.buzz/van/2022-2025/technical-data-for-planning--2-1-1-vehicle-dimensions",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
+    }
+  ]
+}

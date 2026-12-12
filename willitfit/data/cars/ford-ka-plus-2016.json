@@ -1,0 +1,72 @@
+{
+  "id": "ford-ka-plus-2016",
+  "make": "Ford",
+  "model": "Ka+",
+  "generation": "3rd generation European five-door Ka",
+  "years": "2016–2020",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Ka+",
+    "en-GB": "Ford Ka+",
+    "fr-FR": "Ford Ka+"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width"
+    },
+    "openingHeight": {
+      "value": 68,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height"
+    },
+    "floorLengthSeatsUp": {
+      "value": 48,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 98,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 60,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 119,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Ford KA+ 5 puertas (2016) - km77.com",
+      "url": "https://www.km77.com/coches/ford/ka2/2016/5-puertas/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

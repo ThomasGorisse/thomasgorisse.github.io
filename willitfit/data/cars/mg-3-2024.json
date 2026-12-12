@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 81,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 103 cm floor-width proxy, converted from 810 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 51,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 510 mm"
     },
     "floorLengthSeatsUp": {
       "value": 64.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 138,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1380 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260215171113/https://www.km77.com/coches/mg/mg3/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – MG MG3 Hybrid+ Luxury",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6442-mg-mg3-15-hybridplus-luxury-automatik/mg-mg3-15-hybridplus-luxury-automatik.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

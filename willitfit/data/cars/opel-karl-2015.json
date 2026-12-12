@@ -1,0 +1,72 @@
+{
+  "id": "opel-karl-2015",
+  "make": "Opel",
+  "model": "Karl / Viva",
+  "generation": "1st generation (Vauxhall Viva in UK)",
+  "years": "2015–2019",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Karl / Viva",
+    "en-GB": "Vauxhall Viva",
+    "fr-FR": "Opel Karl / Viva"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width"
+    },
+    "openingHeight": {
+      "value": 61,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 95,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 52,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 117,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Opel KARL (2015) - km77.com",
+      "url": "https://www.km77.com/coches/opel/karl/2015/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

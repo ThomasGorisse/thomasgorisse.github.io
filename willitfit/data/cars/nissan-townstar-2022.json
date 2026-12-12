@@ -1,0 +1,67 @@
+{
+  "id": "nissan-townstar-2022",
+  "make": "Nissan",
+  "model": "Townstar Van",
+  "generation": "1st generation, L1 panel van",
+  "years": "2022–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Townstar Van",
+    "en-GB": "Nissan Townstar Van",
+    "fr-FR": "Nissan Townstar Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, L1 panel van, rear door aperture width, 700 mm above floor (1256 mm at 100 mm), converted from 1196 mm"
+    },
+    "openingHeight": {
+      "value": 111.5,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, L1 panel van, rear door aperture height, converted from 1115 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 181,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, L1 panel van, load-floor length behind upright seats, converted from 1810 mm"
+    },
+    "floorWidth": {
+      "value": 124.8,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, L1 panel van, load-floor width between wheel arches, converted from 1248 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3300,
+    "cuFtSeatsUp": 116.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Nissan – Townstar Van dimensions",
+      "kind": "manufacturer",
+      "url": "https://www.nissan.co.uk/vehicles/new-vehicles/tonwstar-van/dimensions.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

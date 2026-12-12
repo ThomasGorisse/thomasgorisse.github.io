@@ -1,0 +1,70 @@
+{
+  "id": "mercedes-e-class-estate-2023",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Estate",
+  "generation": "S214 (E 220 d test car)",
+  "years": "2023–2026",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Estate",
+    "en-GB": "Mercedes-Benz E-Class Estate",
+    "fr-FR": "Mercedes-Benz E-Class Estate"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (Mercedes-Benz E 220 d T-Modell 4MATIC), converted from 920 mm"
+    },
+    "openingHeight": {
+      "value": 64.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (Mercedes-Benz E 220 d T-Modell 4MATIC), converted from 645 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 116,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length behind upright rear seats (Mercedes-Benz E 220 d T-Modell 4MATIC), converted from 1160 mm"
+    },
+    "floorWidth": {
+      "value": 109.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor width (Mercedes-Benz E 220 d T-Modell 4MATIC), converted from 1095 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 199.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (Mercedes-Benz E 220 d T-Modell 4MATIC), converted from 1995 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 505,
+    "cuFtSeatsUp": 17.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Mercedes-Benz E 220 d T-Modell 4MATIC",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6421-mercedes-benz-e-220-d-t-modell-amg-line-premium-4matic-9g-tronic/mercedes-benz-e-220-d-t-modell-amg-line-premium-4matic-9g-tronic.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

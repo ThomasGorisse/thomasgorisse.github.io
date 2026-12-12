@@ -1,0 +1,70 @@
+{
+  "id": "byd-dolphin-surf-2025",
+  "make": "BYD",
+  "model": "Dolphin Surf",
+  "generation": "1st generation (Boost test car)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BYD Dolphin Surf",
+    "en-GB": "BYD Dolphin Surf",
+    "fr-FR": "BYD Dolphin Surf"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 82,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (BYD Dolphin Surf Boost), converted from 820 mm"
+    },
+    "openingHeight": {
+      "value": 61,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (BYD Dolphin Surf Boost), converted from 610 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (BYD Dolphin Surf Boost), converted from 550 mm"
+    },
+    "floorWidth": {
+      "value": 75,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (BYD Dolphin Surf Boost), converted from 750 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 127,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (BYD Dolphin Surf Boost), converted from 1270 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 220,
+    "cuFtSeatsUp": 7.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – BYD Dolphin Surf Boost",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1763736815/ADAC-eV/KOR/Text/PDF/byd-dolphin-surf-boost__1__gabiju.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

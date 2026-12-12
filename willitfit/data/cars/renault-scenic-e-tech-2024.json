@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 94,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening width; direct measurement replaces the 96 cm floor-width proxy, converted from 940 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 58,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening height, converted from 580 mm"
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251208112202/https://www.km77.com/coches/renault/scenic/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Renault Scénic E-Tech Electric 220 Long Range Iconic",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6440-renault-scenic-e-tech-electric-220-long-range-iconic/renault-scenic-e-tech-electric-220-long-range-iconic.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

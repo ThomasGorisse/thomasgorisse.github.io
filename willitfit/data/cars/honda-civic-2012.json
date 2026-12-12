@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 95.8,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 104 cm floor-width proxy, converted from 958 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 58.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 824 mm less 235 mm sill step, converted from 589 mm"
     },
     "floorLengthSeatsUp": {
       "value": 74.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 165.8,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1658 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260209152307/https://www.km77.com/coches/honda/civic/2015/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Honda Civic Lifestyle 1.6 i-DTEC 88kW 5dr hatch 2013",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220817165034/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/honda-civic-lifestyle-16-i-dtec-88kw-5dr-hatch-2013",
+      "read": "2026-12-12"
     }
   ]
 }

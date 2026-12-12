@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated US aperture proxy from European minimum internal trunk width, 109 cm. Hatch opening unmeasured; trim and taper may reduce clearance."
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 109 cm floor-width proxy"
     },
     "openingHeight": {
       "value": null
@@ -37,10 +37,16 @@
       "note": "109 cm; km77 European X4 minimum trunk width. Estimated US transfer; US trim/drivetrain equivalence unverified."
     },
     "height": {
-      "value": null
+      "value": 44,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height to the parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 191,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded"
     }
   },
   "volume": {
@@ -53,6 +59,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/x4/2018/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - BMW X4 2018 - km77.com",
+      "url": "https://www.km77.com/coches/bmw/x4/2018/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

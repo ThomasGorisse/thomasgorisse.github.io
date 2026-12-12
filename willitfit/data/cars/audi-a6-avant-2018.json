@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 89,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 104 cm floor-width proxy, converted from 890 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 61,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 610 mm"
     },
     "floorLengthSeatsUp": {
       "value": 110.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 196,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1960 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260219091844/https://www.km77.com/coches/audi/a6/2018/avant/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Audi A6 Avant 40 TDI advanced quattro",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6454-audi-a6-avant-40-tdi-advanced-quattro-s-tronic/audi-a6-avant-40-tdi-advanced-quattro-s-tronic.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

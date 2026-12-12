@@ -1,0 +1,67 @@
+{
+  "id": "toyota-proace-city-2020",
+  "make": "Toyota",
+  "model": "Proace City",
+  "generation": "1st generation, Short panel van",
+  "years": "2020–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Proace City",
+    "en-GB": "Toyota Proace City",
+    "fr-FR": "Toyota Proace City"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.7,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, Short panel van, rear door aperture width, upper opening (1241 mm lower), converted from 1087 mm"
+    },
+    "openingHeight": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, Short panel van, rear door aperture height, converted from 1196 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 181.7,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, Short panel van, load-floor length behind upright seats, without Smart Cargo load-through, converted from 1817 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "1st generation, Short panel van, load-floor width between wheel arches, converted from 1229 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3300,
+    "cuFtSeatsUp": 116.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Toyota – Proace City dimensions",
+      "kind": "press-kit",
+      "url": "https://media.toyota.co.uk/the-toyota-proace-city-a-new-compact-van-to-strengthen-toyotas-lcv-line-up/",
+      "read": "2026-12-12"
+    }
+  ]
+}

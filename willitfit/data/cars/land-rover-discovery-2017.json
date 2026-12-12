@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 122.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 122 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
       "value": 105.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 184,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 208 and 184 cm positions"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260216141058/https://www.km77.com/coches/land-rover/discovery/2017/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - Land Rover Discovery (2017) - km77.com",
+      "url": "https://www.km77.com/coches/land-rover/discovery/2017/estandar/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

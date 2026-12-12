@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.1,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated aperture proxy using the published wheelhouse floor width (39.4 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
+      "value": 96.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear tailgate opening width, p. 10; direct measurement replaces the 100.1 cm floor-width proxy, converted from 969 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 78.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear tailgate opening height, p. 10, converted from 781 mm"
     },
     "floorLengthSeatsUp": {
       "value": 78.5,
@@ -57,6 +60,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/mazda/cx-3/specs/2021/mazda_cx-3_mazda-cx-3_2021",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda North America – 2018 CX-3 specification deck",
+      "url": "https://news.mazdausa.com/download/2018-Mazda-CX-3-Spec-Deck.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

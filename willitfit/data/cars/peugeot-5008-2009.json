@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 107.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 107,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 107 cm floor-width proxy, converted from 1070 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 85.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC height from boot floor to top of opening, with a flush sill, converted from 856 mm"
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 183,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with both the middle and rearmost rows folded, converted from 1830 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20211019044650/https://www.km77.com/coches/peugeot/5008/2014/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Peugeot 5008 Premium 2.0 Hdi FAP 150 5dr MPV 2010",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210916221621/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-5008-premium-20-hdi-fap-150-5dr-mpv-2010",
+      "read": "2026-12-12"
     }
   ]
 }

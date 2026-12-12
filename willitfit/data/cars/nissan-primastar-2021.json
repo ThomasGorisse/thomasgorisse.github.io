@@ -1,0 +1,67 @@
+{
+  "id": "nissan-primastar-2021",
+  "make": "Nissan",
+  "model": "Primastar",
+  "generation": "2nd generation, L1H1 panel van (also sold as NV300 before renaming)",
+  "years": "2016–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Primastar",
+    "en-GB": "Nissan Primastar",
+    "fr-FR": "Nissan Primastar"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van (also sold as NV300 before renaming), rear door aperture width (p. 28), 70 mm above load floor, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 132,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van (also sold as NV300 before renaming), rear door aperture height (p. 28), converted from 1320 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 253.7,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van (also sold as NV300 before renaming), load-floor length behind upright seats (p. 28), bulkhead trapdoor closed, converted from 2537 mm"
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 0,
+      "note": "2nd generation, L1H1 panel van (also sold as NV300 before renaming), load-floor width between wheel arches (p. 28), converted from 1268 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5800,
+    "cuFtSeatsUp": 204.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Nissan – Primastar dimensions",
+      "kind": "brochure",
+      "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/gb/brochures/Vehicles/Nissan_Primastar_UK.pdf#page=28",
+      "read": "2026-12-12"
+    }
+  ]
+}

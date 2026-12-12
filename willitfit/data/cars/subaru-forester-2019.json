@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 43.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 81.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear gate opening height, p. 9, converted from 32.1 in"
     },
     "floorLengthSeatsUp": {
       "value": 90.7,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/subaru/forester/specs/2020/subaru_forester_subaru-forester_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Subaru of America – 2020 Forester product specifications",
+      "url": "https://www.sube.net/media/wysiwyg/landing_pages/forester/2020_%20Forester_Specifications.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

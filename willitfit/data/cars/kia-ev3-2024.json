@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 93,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 104 cm floor-width proxy, converted from 930 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 59,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 590 mm"
     },
     "floorLengthSeatsUp": {
       "value": 95.0,
@@ -45,7 +48,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 161,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded, converted from 1610 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251210044828/https://www.km77.com/coches/kia/ev3/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Kia EV3 58.3 kWh Earth",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6480-kia-ev3-583-kwh-earth/kia-ev3-583-kwh-earth.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

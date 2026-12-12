@@ -1,0 +1,69 @@
+{
+  "id": "bmw-5-series-touring-2024",
+  "make": "BMW",
+  "model": "5 Series Touring",
+  "generation": "G61 (520d test car)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BMW 5 Series Touring",
+    "en-GB": "BMW 5 Series Touring",
+    "fr-FR": "BMW 5 Series Touring"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 71.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (BMW 520d Touring Steptronic), converted from 715 mm"
+    },
+    "openingHeight": {
+      "value": 60,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (BMW 520d Touring Steptronic), converted from 600 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length behind upright rear seats (BMW 520d Touring Steptronic), converted from 1085 mm"
+    },
+    "floorWidth": {
+      "value": 107,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor width (BMW 520d Touring Steptronic), converted from 1070 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 190,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (BMW 520d Touring Steptronic), converted from 1900 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – BMW 520d Touring Steptronic",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6423-bmw-520d-touring-steptronic/bmw-520d-touring-steptronic.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

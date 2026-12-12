@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 97.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 90,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 97 cm floor-width proxy, converted from 900 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 49,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 490 mm"
     },
     "floorLengthSeatsUp": {
       "value": 77.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 147,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1470 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251217062929/https://www.km77.com/coches/renault/megane/2022/berlina/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Renault Mégane E-Tech EV60 Techno",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1656309192/ADAC-eV/KOR/Text/PDF/renault-megane-e-tech-electric-ev60-220hp-optimum-charge-techno_m4ruly.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

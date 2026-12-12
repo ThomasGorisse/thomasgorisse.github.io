@@ -1,8 +1,70 @@
-# US collection — incomplete candidates and remaining work
+# Will It Fit catalogue gaps
+
+## France, United Kingdom and United States pass · 2026-12-12
+
+Of the 153 existing records with missing key figures, 87 now have all four. 66 still have at least one key null. The catalogue gained 85 generation/body files, including 17 vans and 7 MPVs, and now has 498 entries. Of the additions, 47 have all four key figures. The additions cover France (71), the UK (72), the US (13) and Canada (2), with some entries counted in multiple markets.
+
+Candidate selection used annual registration or sales lists across 2016–2025, including published van rankings. Previous generations and separate bodies were checked against catalogue entries. Some recent lower-ranked models were included where cargo measurements were available. Rankings publish sales by model, so previous generations and body variants do not always have their own rank. [PFA registrations and light commercial vehicles](https://pfa-auto.fr/wp-content/uploads/2026/01/Dossier-de-presse-PFA.pdf), [French historical registrations](https://www.fiches-auto.fr/articles-auto/chiffres-de-l-auto/s-651-voitures-les-plus-vendues-en-france.php), [SMMT UK registrations](https://www.smmt.co.uk/uk-new-car-market-breaches-two-million-as-almost-one-in-four-buyers-go-electric/), [SMMT UK van registrations](https://www.smmt.co.uk/van-market-shrinks-in-2025-despite-ev-growth/), [US 2025 model sales](https://top100sales.com/lists/us-best-selling-vehicles-2025/), [US 2016 model sales](https://www.goodcarbadcar.net/usa-2016-vehicle-sales-by-model-manufacturer-brand/).
+
+### Key figures still missing in existing entries
+
+The public material reviewed for these entries either omitted aperture measurements, gave measurements for a different trim, market or body, or described a different seat or floor configuration. Some RiDC snapshots were unavailable for replay. A car can appear under more than one field.
+
+| Missing figure | Cars | Catalogue IDs |
+| --- | ---: | --- |
+| Opening width | 4 | `chevrolet-traverse-2024`, `jeep-grand-cherokee-2011`, `jeep-grand-cherokee-l-2021`, `kia-sorento-2021` |
+| Opening height | 62 | `audi-a6-avant-2011`, `bmw-i3-2013`, `bmw-ix1-2022`, `bmw-x4-2019`, `buick-enclave-2008`, `byd-seal-2023`, `chevrolet-suburban-2007`, `chevrolet-suburban-2015`, `chevrolet-tahoe-2007`, `chevrolet-tahoe-2015`, `citroen-c3-aircross-2024`, `citroen-c4-picasso-2013`, `citroen-c4-x-2022`, `fiat-500e-2020`, `ford-focus-estate-2011`, `honda-odyssey-2018`, `honda-zr-v-2023`, `hyundai-elantra-2017`, `hyundai-i30-2012`, `hyundai-ioniq-6-2022`, `jaguar-f-pace-2017`, `kia-rio-2017`, `kia-sorento-2015`, `land-rover-defender-130-2023`, `land-rover-range-rover-sport-2023`, `lincoln-corsair-2020`, `mazda-3-2013`, `mazda-6-tourer-2013`, `mazda-cx-9-2007`, `mazda-cx-9-2016`, `mazda-mx-30-2020`, `mercedes-b-class-2011`, `mercedes-e-class-estate-2016`, `mercedes-eqa-2021`, `mercedes-eqb-2021`, `mercedes-v-class-2014`, `mg-zs-2024`, `mini-cooper-2024`, `nissan-kicks-2018`, `nissan-murano-2015`, `nissan-murano-2025`, `nissan-pathfinder-2022`, `opel-astra-2009`, `opel-zafira-tourer-2012`, `peugeot-308-sw-2021`, `peugeot-408-2022`, `renault-espace-2015`, `renault-kadjar-2015`, `renault-scenic-2009`, `renault-talisman-estate-2016`, `rivian-r1s-2022`, `seat-ibiza-2008`, `seat-leon-2020`, `seat-leon-estate-2013`, `seat-tarraco-2018`, `skoda-octavia-2020`, `skoda-superb-2015`, `subaru-solterra-2023`, `suzuki-s-cross-2013`, `toyota-auris-2012`, `toyota-corolla-sedan-2020`, `toyota-sienna-2021` |
+| Floor length with seats upright | 5 | `chevrolet-tahoe-2015`, `chevrolet-traverse-2024`, `honda-odyssey-2018`, `kia-sorento-2021`, `toyota-sienna-2021` |
+
+Two published values fall below the catalogue's validation limits. ADAC gives a 350 mm opening for the BYD Seal, and Chevrolet gives 282 mm behind the upright third row in the 2015 Tahoe. The limits are 40 cm for openings and 30 cm for floor lengths. For the other three-row vehicles with missing upright length, sources with a folded third row describe a different configuration.
+
+### Optional dimensions still missing in the original 153
+
+A roof-height measurement does not establish shelf clearance. A cargo length behind row two in a three-row vehicle does not establish the length with all rear rows folded.
+
+| Missing figure | Cars | Catalogue IDs |
+| --- | ---: | --- |
+| Height below parcel shelf | 25 | `bmw-x3-2024`, `buick-enclave-2008`, `chevrolet-traverse-2024`, `dacia-jogger-2022`, `honda-odyssey-2018`, `hyundai-santa-fe-2018`, `hyundai-tucson-2022`, `jaguar-i-pace-2019`, `jeep-cherokee-2014`, `jeep-grand-cherokee-2011`, `jeep-grand-cherokee-l-2021`, `kia-ev3-2024`, `kia-sorento-2021`, `lexus-lbx-2024`, `mazda-cx-3-2016`, `mercedes-e-class-estate-2016`, `mercedes-v-class-2014`, `mg-mg4-2022`, `opel-astra-sports-tourer-2016`, `peugeot-308-sw-2021`, `peugeot-5008-2024`, `subaru-outback-2026`, `tesla-model-y-2025`, `toyota-sienna-2021`, `volkswagen-caddy-2015` |
+| Floor length with seats folded | 49 | `audi-a6-avant-2011`, `bmw-i3-2013`, `bmw-ix1-2022`, `citroen-c3-aircross-2024`, `citroen-c4-picasso-2013`, `citroen-c4-x-2022`, `dacia-lodgy-2012`, `fiat-500e-2020`, `ford-focus-estate-2011`, `honda-zr-v-2023`, `hyundai-elantra-2017`, `hyundai-i30-2012`, `hyundai-ioniq-6-2022`, `hyundai-tucson-2022`, `jeep-cherokee-2014`, `jeep-grand-cherokee-2011`, `kia-rio-2017`, `kia-sorento-2015`, `mazda-3-2013`, `mazda-6-tourer-2013`, `mazda-cx-5-2013`, `mazda-cx-5-2017`, `mazda-cx-9-2007`, `mercedes-b-class-2011`, `mercedes-e-class-estate-2016`, `mercedes-eqa-2021`, `mercedes-eqb-2021`, `mercedes-v-class-2014`, `mg-zs-2024`, `mini-cooper-2024`, `opel-astra-2009`, `peugeot-308-sw-2021`, `peugeot-408-2022`, `renault-espace-2015`, `renault-scenic-2009`, `renault-scenic-e-tech-2024`, `renault-talisman-estate-2016`, `seat-ibiza-2008`, `seat-leon-2020`, `seat-leon-estate-2013`, `seat-tarraco-2018`, `skoda-octavia-2020`, `skoda-superb-2015`, `suzuki-s-cross-2013`, `toyota-auris-2012`, `toyota-corolla-sedan-2020`, `toyota-rav4-2019`, `volkswagen-id-buzz-2022`, `volkswagen-multivan-2021` |
+
+### Key figures still missing in new entries
+
+These entries meet the required minimum with a floor length, narrow floor width and at least one opening dimension. Some commercial vans, sedans and three-row vehicles have measurements for only the configuration or aperture dimension recorded in the JSON.
+
+| Missing figure | Cars | Catalogue IDs |
+| --- | ---: | --- |
+| Opening width | 6 | `cupra-terramar-2024`, `dacia-bigster-2025`, `honda-passport-2026`, `toyota-4runner-2025`, `toyota-land-cruiser-2009`, `volkswagen-touareg-2018` |
+| Opening height | 30 | `alpine-a290-2025`, `audi-a4-avant-2008`, `audi-q5-2025`, `audi-q6-e-tron-2024`, `bmw-2-series-active-tourer-2014`, `bmw-2-series-gran-tourer-2015`, `bmw-5-series-touring-2010`, `chevrolet-suburban-2021`, `citroen-ds3-2010`, `ds-4-2021`, `honda-jazz-2015`, `honda-passport-2019`, `hyundai-inster-2025`, `hyundai-ioniq-9-2025`, `jeep-wrangler-unlimited-2018`, `land-rover-range-rover-2022`, `mercedes-c-class-sedan-2021`, `mercedes-e-class-sedan-2023`, `mini-aceman-2024`, `opel-frontera-2024`, `peugeot-508-sedan-2011`, `renault-clio-2026`, `renault-grand-scenic-2009`, `renault-twingo-2007`, `suzuki-baleno-2016`, `toyota-4runner-2010`, `toyota-prius-plus-2012`, `volkswagen-e-golf-2014`, `volkswagen-golf-sv-2014`, `volvo-ex90-2024` |
+| Floor length with seats upright | 4 | `honda-passport-2019`, `honda-passport-2026`, `hyundai-ioniq-2016`, `mercedes-e-class-sedan-2016` |
+
+### Candidates still awaiting sufficient geometry
+
+- Chevrolet Equinox 2018–2024. The 39.3 in floor length for the sampled 2018–2024 generation still needs a narrow floor width and at least one opening dimension. The earlier evidence table also tracks the 2010–2017 and 2025– generations. [SteadyHome Equinox measurements](https://www.steadyhomemobility.com/scooter-fit/chevrolet-equinox).
+- Chevrolet Trax, Toyota Corolla Cross, Toyota Camry XV80, Kia Carnival, Nissan Sentra, Nissan Altima and the North American Honda HR-V remain priorities where a matching generation and body needs the minimum set of dimensions. The historical notes below record previously checked figures.
+- Pickups excluded from catalogue additions include Ford F-Series, Maverick and Ranger, Chevrolet Silverado and Colorado, GMC Sierra and Canyon, Ram Pickup, Toyota Tacoma and Tundra, Nissan Frontier and Titan, Honda Ridgeline, Jeep Gladiator, Rivian R1T and Tesla Cybertruck. Each is a pickup.
+
+### Measurement sources introduced in this pass
+
+183 distinct public URLs across 185 source entries. Each figure links to its source inside the car JSON. Direct measurements replaced 71 existing estimates where the source measured the actual aperture.
+
+| Source family | Distinct URLs |
+| --- | ---: |
+| ADAC | 54 |
+| km77 | 49 |
+| Manufacturer specifications or brochures | 45 |
+| RiDC via Wayback | 16 |
+| Other public measurements | 10 |
+| Ausfahrt.TV | 9 |
+
+---
+
+The earlier notes below record their original findings. The current JSON files and the dated gap tables above supersede those statuses for cars added or completed in this pass.
+
+## US collection — incomplete candidates and remaining work
 
 Read/triaged **2026-12-11**. The tables below list candidates without a qualifying JSON file for the stated body/generation; separate measurement-upgrade lists also cover existing estimated records. A volume, exterior width or passenger headroom cannot substitute for cargo floor geometry. The initial priority order comes from the requested 2024–2025 US sellers; this is not a newly calculated sales ranking.
 
-## Public pages read, but required dimensions still missing
+### Public pages read, but required dimensions still missing
 
 The table retains only relevant figures from each individual page. Inches and cubic feet below are the original units. `Up` means behind the rearmost row unless the page's identity is uncertain. `NA` was treated as unknown, never zero. Some other fields can be added later to existing JSON files; this table concerns missing generation/body records.
 
@@ -37,7 +99,7 @@ The table retains only relevant figures from each individual page. Inches and cu
 | 2025 Volkswagen Tiguan  SE R-Line Black 2.0T 4MOTION; US generation/body identity unresolved in comparator | volume behind row 2: 26.5 cu ft | floor length, floor width and opening; source trim SE R-Line Black appears to refer to outgoing body; do not assume new 2025 body or transfer short European Tiguan | [Published specifications](https://www.caranddriver.com/volkswagen/tiguan/specs/2025/volkswagen_tiguan_volkswagen-tiguan_2025) |
 | 2025 BMW X3  30 xDrive Sports Activity Vehicle; 2025– G45 | volume behind row 2: 31.5 cu ft | floor length, floor width and opening; existing G01 file ends in 2024 | [Published specifications](https://www.caranddriver.com/bmw/x3/specs/2025/bmw_x3_bmw-x3_2025) |
 
-## Pass 2: resolved candidates and remaining priorities
+### Pass 2: resolved candidates and remaining priorities
 
 Pass 2 researched 80 publishable candidates and retains **59 new generation/body files** (124 in this worktree). A concurrent merge added 176 European records to main; the 21 overlapping generations were removed from our additions, as listed below. Corolla sedan, Elantra AD, Mazda CX-50, the current Expedition/MAX and Navigator/L are among the completed candidates; Escape/Kuga 2013 is covered by the concurrent collector and is skipped here. The generation/body, sampled trim and transfer conditions are in each JSON. This does not resolve every priority vehicle: 41 of the 59 retained additions are wholly estimated US transfers and need local validation.
 
@@ -114,7 +176,7 @@ These pages expose the stated cargo figures but still fail the minimum geometry 
 | 2016 Chrysler Town & Country  Touring-L 4dr Wgn  Features and Specs | published wheelhouse width (in): 49; internal cargo height (in): 46.2; volume behind Front Row (cu ft): 143.8; volume behind Second Row (cu ft): 83.3; volume behind Third Row (cu ft): 33 | floor length and opening | [Specifications](https://www.caranddriver.com/chrysler/town-country/specs/2016/chrysler_town-country_chrysler-town-country_2016) |
 | 2016 GMC Acadia  SL FWD 4dr  Features and Specs | volume behind Front Row (cu ft): 116.1; volume behind Second Row (cu ft): 70.1; volume behind Third Row (cu ft): 24.1 | floor length, narrowest floor width and opening | [Specifications](https://www.caranddriver.com/gmc/acadia/specs/2016/gmc_acadia_gmc-acadia_2016) |
 
-## Existing records needing better measurements
+### Existing records needing better measurements
 
 - Replace the 63 locally retained wholly estimated European-to-US transfers and the Rogue/X-Trail transferred widths/apertures with US-specific measurements. They are explicitly labelled estimates in JSON, not verified market equivalence.
 - Murano 2025: Nissan publishes 39.7 × 55.9 × 29.8 in general cargo dimensions for SV, but does not identify 55.9 in as a narrowest/wheelhouse clearance. Both floor width and aperture are explicit weak proxies. Measure both before using its fit results. [Nissan primary sheet](https://usa.nissannews.com/en-US/releases/2025-nissan-murano-specifications).
@@ -124,7 +186,7 @@ These pages expose the stated cargo figures but still fail the minimum geometry 
 - Internal cargo height remains null in RiDC-derived files because an opening height is not the cargo area's internal height.
 - Check the older Tahoe's published 11.10 in third-row floor length before replacing its intentionally null upright field.
 
-## Generations skipped after the concurrent main merge
+### Generations skipped after the concurrent main merge
 
 Verified against main commit `e08eb4d003714a812708202f96088afab01f4574` (PR #65). Different US/European starting years or badge spellings do not create a new generation. Their `markets` are left untouched; a later owner may verify US equivalence. Generated pages for our discarded drafts were removed.
 
@@ -154,11 +216,11 @@ Verified against main commit `e08eb4d003714a812708202f96088afab01f4574` (PR #65)
 
 The 176 remote additions were inspected through public GitHub reads, not copied into or modified in this worktree. Integrate current main and regenerate pages/counts before merging this collection.
 
-## Pickups — deliberately skipped
+### Pickups — deliberately skipped
 
 Ford F-Series/F-150/Super Duty — **pickup**; Chevrolet Silverado — **pickup**; Ram 1500/HD — **pickup**; GMC Sierra — **pickup**; Toyota Tacoma — **pickup**; Toyota Tundra — **pickup**; Nissan Frontier — **pickup**; Ford Ranger — **pickup**; Ford Maverick — **pickup**; Honda Ridgeline — **pickup**; Hyundai Santa Cruz — **pickup**; Jeep Gladiator — **pickup**. Their boxes need a separate model/fit workflow.
 
-## Access notes
+### Access notes
 
 The public RiDC web reader returned individual pages and their boot sections; a direct command-line fetch of its make index returned HTTP 403. No headers, login, CAPTCHA or bot protection were bypassed. Kia Media's Sorento specification page could not be opened by the web reader and supplied no imported dimensions. The second pass read SteadyHome's Equinox page: it supplies only the 39.3 in upright floor length, explicitly leaving width and opening unmeasured, so Equinox still does not qualify. Its measurements are not extended to Equinox 2025. Only listed cargo fields and links from selected individual vehicle pages were retained; no database exports were downloaded.
 

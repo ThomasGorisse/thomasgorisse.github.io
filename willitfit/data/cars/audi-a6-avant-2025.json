@@ -1,0 +1,70 @@
+{
+  "id": "audi-a6-avant-2025",
+  "make": "Audi",
+  "model": "A6 Avant",
+  "generation": "6th generation C9 (PHEV test car)",
+  "years": "2025–2026",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi A6 Avant",
+    "en-GB": "Audi A6 Avant",
+    "fr-FR": "Audi A6 Avant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 84,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 6, opening width (Audi A6 Avant 2.0 TFSI e-hybrid quattro), converted from 840 mm"
+    },
+    "openingHeight": {
+      "value": 57,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 6, opening height (Audi A6 Avant 2.0 TFSI e-hybrid quattro), converted from 570 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 116,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length behind upright rear seats (Audi A6 Avant 2.0 TFSI e-hybrid quattro), converted from 1160 mm"
+    },
+    "floorWidth": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor width (Audi A6 Avant 2.0 TFSI e-hybrid quattro), converted from 1045 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 199,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length with rear seats folded (Audi A6 Avant 2.0 TFSI e-hybrid quattro), converted from 1990 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 405,
+    "cuFtSeatsUp": 14.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Audi A6 Avant 2.0 TFSI e-hybrid quattro",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6585-audi-a6-avant-20-tfsi-e-hybrid-quattro-s-tronic/audi-a6-avant-20-tfsi-e-hybrid-quattro-s-tronic.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}
