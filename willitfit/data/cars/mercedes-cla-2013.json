@@ -1,0 +1,79 @@
+{
+  "id": "mercedes-cla-2013",
+  "make": "Mercedes-Benz",
+  "model": "CLA",
+  "generation": "1st generation C117 (2013–2019)",
+  "years": "2013–2019",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz CLA",
+    "en-GB": "Mercedes-Benz CLA",
+    "fr-FR": "Mercedes-Benz CLA",
+    "de-DE": "Mercedes-Benz CLA",
+    "it-IT": "Mercedes-Benz CLA",
+    "es-ES": "Mercedes-Benz CLA"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 60.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 608 mm"
+    },
+    "openingHeight": {
+      "value": 47.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 475 mm (loading sill 68.4 cm / 684 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 902 mm"
+    },
+    "floorWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1052 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1747 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz Mercedes Benz CLA Urban 180 1.6 90kW 122 PS 4dr coupe 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210228121924/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-cla-urban-180-16-90kw-122-ps-4dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "opel-astra-sports-tourer-2010",
+  "make": "Opel",
+  "model": "Astra Sports Tourer",
+  "generation": "4th generation J Estate (2010–2015)",
+  "years": "2010–2015",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Astra Sports Tourer",
+    "en-GB": "Vauxhall Astra Sports Tourer",
+    "fr-FR": "Opel Astra Sports Tourer",
+    "de-DE": "Opel Astra Sports Tourer",
+    "it-IT": "Opel Astra Sports Tourer",
+    "es-ES": "Opel Astra Sports Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1013 mm"
+    },
+    "openingHeight": {
+      "value": 72.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 728 mm (loading sill 62.2 cm / 622 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1045 mm"
+    },
+    "floorWidth": {
+      "value": 102.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1027 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1703 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Opel Vauxhall Astra Sports Tourer 1.4 Turbo ecoFlex Start Stop Selection 5dr estate 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220812053057/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-astra-sports-tourer-14-turbo-ecoflex-start",
+      "read": "2026-12-12"
+    }
+  ]
+}

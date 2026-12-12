@@ -1,0 +1,78 @@
+{
+  "id": "citroen-c4-2010",
+  "make": "Citroën",
+  "model": "C4",
+  "generation": "2nd generation B7 (2010–2018)",
+  "years": "2010–2018",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "FR",
+    "DE",
+    "IT",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C4",
+    "en-GB": "Citroën C4",
+    "fr-FR": "Citroën C4",
+    "de-DE": "Citroën C4",
+    "it-IT": "Citroën C4",
+    "es-ES": "Citroën C4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 975 mm"
+    },
+    "openingHeight": {
+      "value": 81.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 814 mm (loading sill 70.5 cm / 705 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 835 mm"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 940 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 155.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1550 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Citroën Citroen C4 Exclusive HDi 150 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210514202154/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c4-exclusive-hdi-150-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

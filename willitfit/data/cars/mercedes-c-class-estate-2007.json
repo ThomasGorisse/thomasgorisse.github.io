@@ -1,0 +1,78 @@
+{
+  "id": "mercedes-c-class-estate-2007",
+  "make": "Mercedes-Benz",
+  "model": "C-Class Estate",
+  "generation": "3rd generation S204 (2007–2014)",
+  "years": "2007–2014",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz C-Class Wagon",
+    "en-GB": "Mercedes-Benz C-Class Estate",
+    "fr-FR": "Mercedes-Benz Classe C Break",
+    "de-DE": "Mercedes-Benz C-Klasse T-Modell",
+    "it-IT": "Mercedes-Benz Classe C Station Wagon",
+    "es-ES": "Mercedes-Benz Clase C Estate"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1010 mm"
+    },
+    "openingHeight": {
+      "value": 78.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 781 mm (loading sill 60.0 cm / 600 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1020 mm"
+    },
+    "floorWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 940 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1780 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz Mercedes Benz C200 CDI 5dr estate 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210413162852/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-c200-cdi-5dr-estate-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}
