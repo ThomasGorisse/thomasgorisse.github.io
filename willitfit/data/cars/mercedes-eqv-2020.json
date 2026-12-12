@@ -1,0 +1,78 @@
+{
+  "id": "mercedes-eqv-2020",
+  "make": "Mercedes-Benz",
+  "model": "EQV",
+  "generation": "1st generation W447 Long (2020–)",
+  "years": "2020–2026",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz EQV",
+    "en-GB": "Mercedes-Benz EQV",
+    "fr-FR": "Mercedes-Benz EQV",
+    "de-DE": "Mercedes-Benz EQV",
+    "it-IT": "Mercedes-Benz EQV",
+    "es-ES": "Mercedes-Benz EQV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 132.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1322 mm"
+    },
+    "openingHeight": {
+      "value": 119.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1192 mm (loading sill 52.2 cm / 522 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 900 mm"
+    },
+    "floorWidth": {
+      "value": 118.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1185 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1745 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mercedes-Benz EQV 300 lang (90 kWh) 4dr mpv 2022 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705120030/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/eqv-300-lang-90-kwh-4dr-mpv-2022",
+      "read": "2026-12-12"
+    }
+  ]
+}
