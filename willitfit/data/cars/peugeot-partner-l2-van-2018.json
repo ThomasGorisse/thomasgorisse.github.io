@@ -1,0 +1,79 @@
+{
+  "id": "peugeot-partner-l2-van-2018",
+  "make": "Peugeot",
+  "model": "Partner L2 Van",
+  "generation": "3rd generation K9 Long L2H1 Panel Van (2018–)",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Partner L2 Van",
+    "en-GB": "Peugeot Partner L2 Van",
+    "fr-FR": "Peugeot Partner L2 Van",
+    "de-DE": "Peugeot Partner L2 Kastenwagen",
+    "it-IT": "Peugeot Partner Long Furgone",
+    "es-ES": "Peugeot Partner Long Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.1,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1241 mm"
+    },
+    "openingHeight": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening height, converted from 1196 mm (loading sill 57.1–61.0 cm / 571–610 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 216.7,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 Long load length at floor, converted from 2167 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1229 mm (max load width 1550 mm)"
+    },
+    "height": {
+      "value": 124.3,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 load height, converted from 1243 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3800,
+    "cuFtSeatsUp": 134.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Peugeot Van Dimensions (Partner L2H1 Long)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/peugeot-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

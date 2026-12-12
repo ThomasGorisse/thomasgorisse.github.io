@@ -1,0 +1,79 @@
+{
+  "id": "citroen-berlingo-van-xl-2018",
+  "make": "Citroën",
+  "model": "Berlingo Van XL",
+  "generation": "3rd generation K9 XL LWB Panel Van (2018–)",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Berlingo Van XL",
+    "en-GB": "Citroën Berlingo Van XL",
+    "fr-FR": "Citroën Berlingo Van XL",
+    "de-DE": "Citroën Berlingo Kastenwagen XL",
+    "it-IT": "Citroën Berlingo Van XL",
+    "es-ES": "Citroën Berlingo Van XL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.2,
+      "estimated": false,
+      "src": 0,
+      "note": "rear barn door opening width, converted from 1242 mm"
+    },
+    "openingHeight": {
+      "value": 113.7,
+      "estimated": false,
+      "src": 0,
+      "note": "rear barn door opening height, converted from 1137 mm (loading sill 54.8 cm / 548 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 216.7,
+      "estimated": false,
+      "src": 0,
+      "note": "XL LWB cargo length at floor, converted from 2167 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1229 mm (max cargo width 1550 mm)"
+    },
+    "height": {
+      "value": 127.0,
+      "estimated": false,
+      "src": 0,
+      "note": "XL cargo height, converted from 1270 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3900,
+    "cuFtSeatsUp": 137.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Citroën Van Dimensions (Berlingo Van LWB / XL)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/citroen-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

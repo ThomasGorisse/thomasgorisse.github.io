@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-boxer-l2h2-van-2014",
+  "make": "Peugeot",
+  "model": "Boxer L2H2 Van",
+  "generation": "2nd generation Facelift L2H2 Panel Van (2014–)",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot Boxer L2H2 Van",
+    "en-GB": "Peugeot Boxer L2H2 Van",
+    "fr-FR": "Peugeot Boxer L2H2 Van",
+    "de-DE": "Peugeot Boxer L2H2 Kastenwagen",
+    "it-IT": "Peugeot Boxer L2H2 Furgone",
+    "es-ES": "Peugeot Boxer L2H2 Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 156.2,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1562 mm"
+    },
+    "openingHeight": {
+      "value": 179.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H2 rear door opening height, converted from 1790 mm (loading sill 53.5–56.5 cm / 535–565 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 312.0,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H2 load length at floor, converted from 3120 mm (load volume 11.5 m³ / 11,500 L)"
+    },
+    "floorWidth": {
+      "value": 142.2,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1422 mm (max load width 1870 mm)"
+    },
+    "height": {
+      "value": 193.2,
+      "estimated": false,
+      "src": 0,
+      "note": "H2 maximum load height, converted from 1932 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Peugeot Van Dimensions (Boxer L2H2)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/peugeot-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

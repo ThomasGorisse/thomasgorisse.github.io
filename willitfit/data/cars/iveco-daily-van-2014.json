@@ -1,0 +1,79 @@
+{
+  "id": "iveco-daily-van-2014",
+  "make": "Iveco",
+  "model": "Daily Van",
+  "generation": "6th generation L1H1 SWB Panel Van (2014–)",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Iveco Daily Van",
+    "en-GB": "Iveco Daily Van",
+    "fr-FR": "Iveco Daily Van",
+    "de-DE": "Iveco Daily Kastenwagen",
+    "it-IT": "Iveco Daily Furgone",
+    "es-ES": "Iveco Daily Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 153.0,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door aperture width, converted from 1530 mm"
+    },
+    "openingHeight": {
+      "value": 145.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 rear door aperture height, converted from 1450 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 261.0,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 3000 mm wheelbase load compartment floor length, converted from 2610 mm"
+    },
+    "floorWidth": {
+      "value": 132.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1320 mm (max internal width 1800 mm)"
+    },
+    "height": {
+      "value": 145.0,
+      "estimated": false,
+      "src": 0,
+      "note": "H1 load compartment height, converted from 1450 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 7300,
+    "cuFtSeatsUp": 257.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Iveco Daily Dimensions (L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/iveco-daily-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

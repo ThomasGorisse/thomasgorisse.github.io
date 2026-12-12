@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-transporter-t6-l2-van-2015",
+  "make": "Volkswagen",
+  "model": "Transporter T6 L2 Van",
+  "generation": "6th generation T6/T6.1 L2H1 LWB Panel Van (2015–2024)",
+  "years": "2015–2024",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Transporter T6 L2 Van",
+    "en-GB": "Volkswagen Transporter T6 L2 Van",
+    "fr-FR": "Volkswagen Transporter T6 L2 Van",
+    "de-DE": "VW Transporter T6 L2 Kastenwagen",
+    "it-IT": "Volkswagen Transporter T6 L2 Furgone",
+    "es-ES": "Volkswagen Transporter T6 L2 Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 147.3,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door / tailgate opening width, converted from 1473 mm"
+    },
+    "openingHeight": {
+      "value": 129.9,
+      "estimated": false,
+      "src": 0,
+      "note": "tailgate opening height (Low Roof), converted from 1299 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 297.5,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 LWB load length at floor, converted from 2975 mm"
+    },
+    "floorWidth": {
+      "value": 124.4,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1244 mm (max internal width 1700 mm)"
+    },
+    "height": {
+      "value": 141.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Low Roof internal load height, converted from 1410 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6700,
+    "cuFtSeatsUp": 236.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Volkswagen Van Dimensions (Transporter T6 L2H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/volkswagen-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

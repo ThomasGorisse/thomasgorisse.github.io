@@ -1,0 +1,79 @@
+{
+  "id": "opel-combo-cargo-xl-2018",
+  "make": "Opel",
+  "model": "Combo Cargo XL",
+  "generation": "5th generation E L2H1 XL Panel Van (2018–)",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Combo Cargo XL",
+    "en-GB": "Vauxhall Combo Cargo XL",
+    "fr-FR": "Opel Combo Cargo XL",
+    "de-DE": "Opel Combo Cargo XL",
+    "it-IT": "Opel Combo Cargo XL",
+    "es-ES": "Opel Combo Cargo XL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.1,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door aperture width, converted from 1241 mm"
+    },
+    "openingHeight": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door aperture height, converted from 1196 mm (loading sill 54.8–61.0 cm / 548–610 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 216.7,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 XL load length at floor, converted from 2167 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "maximum width between wheel arches, converted from 1229 mm"
+    },
+    "height": {
+      "value": 124.3,
+      "estimated": false,
+      "src": 0,
+      "note": "L2H1 maximum load height, converted from 1243 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3900,
+    "cuFtSeatsUp": 137.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Vauxhall Van Dimensions (Combo Cargo L2H1 XL)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/vauxhall-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}
