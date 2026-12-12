@@ -121,7 +121,16 @@ export function renderCar(c, cars, template) {
     ['What if a measurement is missing?', 'Not reported means the source does not supply that dimension. The calculation uses an explicitly estimated generic app preset for each missing value. Confirm those inputs on your own vehicle before relying on the verdict.'],
     ['Does cargo volume tell me what fits?', 'Volume alone does not describe the opening or the narrowest floor width. The fit estimate checks a rectangular load and a floor diagonal; trim, seat backs and the loading path can still prevent a fit.']
   ];
-  const relatedCars = [...new Set([...cars.filter(x => x.id !== c.id && x.make === c.make).slice(0, 4), ...cars.filter(x => x.id !== c.id && x.body === c.body).slice(0, 4)])].slice(0, 8);
+  // Neighbours in the sorted list, both sides and wrapping round, so every car is linked from its
+  // siblings (same make, then same body) instead of every page pointing at the same first few.
+  const around = (group, n) => {
+    const i = group.findIndex(x => x.id === c.id);
+    const out = [];
+    for (let k = 1; out.length < n && k < group.length; k++)
+      for (const j of [i + k, i - k]) { const x = group[(j % group.length + group.length) % group.length]; if (x.id !== c.id && !out.includes(x) && out.length < n) out.push(x); }
+    return out;
+  };
+  const relatedCars = [...new Set([...around(cars.filter(x => x.make === c.make), 4), ...around(cars.filter(x => x.body === c.body), 8)])].slice(0, 8);
   const values = { title, description, canonical, url, name: label(c), years: years(c), generation: c.generation || c.body, word, id: c.id };
   const raw = {
     specs: measured(c), inputs,
