@@ -1,0 +1,80 @@
+{
+  "id": "lancia-thema-2011",
+  "make": "Lancia",
+  "model": "Thema",
+  "generation": "2nd generation LX Sedan (2011–2014)",
+  "years": "2011–2014",
+  "body": "sedan",
+  "markets": [
+    "IT",
+    "DE",
+    "FR",
+    "ES",
+    "AT",
+    "CH",
+    "NL",
+    "BE",
+    "PL"
+  ],
+  "names": {
+    "en-US": "Lancia Thema",
+    "en-GB": "Lancia Thema",
+    "fr-FR": "Lancia Thema",
+    "de-DE": "Lancia Thema",
+    "it-IT": "Lancia Thema",
+    "es-ES": "Lancia Thema"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth (minimum of 96–145 cm range)"
+    },
+    "floorWidth": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 42.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 462,
+    "cuFtSeatsUp": 16.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Lancia Thema (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/lancia/thema/2012/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

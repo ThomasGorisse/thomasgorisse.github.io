@@ -1,0 +1,87 @@
+{
+  "id": "infiniti-q60-2017",
+  "make": "Infiniti",
+  "model": "Q60",
+  "generation": "2nd generation CV37 Coupé (2017–2020)",
+  "years": "2017–2020",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Infiniti Q60",
+    "en-GB": "Infiniti Q60",
+    "fr-FR": "Infiniti Q60",
+    "de-DE": "Infiniti Q60",
+    "it-IT": "Infiniti Q60",
+    "es-ES": "Infiniti Q60"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 80.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 86.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth (minimum of 86–90 cm range)"
+    },
+    "floorWidth": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (80–127 cm range)"
+    },
+    "height": {
+      "value": 29.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 342,
+    "cuFtSeatsUp": 12.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Infiniti Q60 Coupé (2017) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/infiniti/q60/2017/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

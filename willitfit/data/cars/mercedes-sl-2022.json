@@ -1,0 +1,87 @@
+{
+  "id": "mercedes-sl-2022",
+  "make": "Mercedes-Benz",
+  "model": "SL",
+  "generation": "7th generation R232 Roadster (2022–)",
+  "years": "2022–2026",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz SL",
+    "en-GB": "Mercedes-Benz SL",
+    "fr-FR": "Mercedes-Benz SL",
+    "de-DE": "Mercedes-Benz SL",
+    "it-IT": "Mercedes-Benz SL",
+    "es-ES": "Mercedes-Benz SL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 80.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 32.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 85 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 240,
+    "cuFtSeatsUp": 8.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Mercedes-Benz SL (2022) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/sl/2022/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
