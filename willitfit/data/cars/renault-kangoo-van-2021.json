@@ -1,0 +1,79 @@
+{
+  "id": "renault-kangoo-van-2021",
+  "make": "Renault",
+  "model": "Kangoo Van",
+  "generation": "3rd generation ML Standard Van (2021–)",
+  "years": "2021–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "DE",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Kangoo Van",
+    "en-GB": "Renault Kangoo Van",
+    "fr-FR": "Renault Kangoo Van",
+    "de-DE": "Renault Kangoo Rapid",
+    "it-IT": "Renault Kangoo Van",
+    "es-ES": "Renault Kangoo Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.6,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening width, converted from 1256 mm"
+    },
+    "openingHeight": {
+      "value": 111.5,
+      "estimated": false,
+      "src": 0,
+      "note": "rear door opening height, converted from 1115 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 180.6,
+      "estimated": false,
+      "src": 0,
+      "note": "maximum load length at floor, converted from 1806 mm"
+    },
+    "floorWidth": {
+      "value": 124.8,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1248 mm (max load width 1570 mm)"
+    },
+    "height": {
+      "value": 121.5,
+      "estimated": false,
+      "src": 0,
+      "note": "maximum interior load height, converted from 1215 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3300,
+    "cuFtSeatsUp": 116.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Renault Van Dimensions (Kangoo 3 ML)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/renault-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

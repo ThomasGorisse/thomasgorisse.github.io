@@ -1,0 +1,75 @@
+{
+  "id": "fiat-fiorino-van-2008",
+  "make": "Fiat",
+  "model": "Fiorino Van",
+  "generation": "3rd generation Type 225 Panel Van (2008–2024)",
+  "years": "2008–2024",
+  "body": "van",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Fiat Fiorino Cargo",
+    "en-GB": "Fiat Fiorino Van",
+    "fr-FR": "Fiat Fiorino Cargo",
+    "de-DE": "Fiat Fiorino Kastenwagen",
+    "it-IT": "Fiat Fiorino Cargo",
+    "es-ES": "Fiat Fiorino Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.6,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from width between wheel arches (1046 mm); rear door opening width not separately listed"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 152.3,
+      "estimated": false,
+      "src": 0,
+      "note": "load length at floor, converted from 1523 mm (loading sill 52.7 cm / 527 mm)"
+    },
+    "floorWidth": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1046 mm (max width 1473 mm)"
+    },
+    "height": {
+      "value": 120.5,
+      "estimated": false,
+      "src": 0,
+      "note": "maximum interior load height, converted from 1205 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Vanify – Fiat Van Dimensions (Fiorino Cargo)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/fiat-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

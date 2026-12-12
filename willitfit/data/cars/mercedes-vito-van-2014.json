@@ -1,0 +1,76 @@
+{
+  "id": "mercedes-vito-van-2014",
+  "make": "Mercedes-Benz",
+  "model": "Vito Van",
+  "generation": "3rd generation W447 L1H1 Panel Van (2014–)",
+  "years": "2014–2026",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz Metris Cargo Van",
+    "en-GB": "Mercedes-Benz Vito Panel Van",
+    "fr-FR": "Mercedes-Benz Vito Fourgon",
+    "de-DE": "Mercedes-Benz Vito Kastenwagen",
+    "it-IT": "Mercedes-Benz Vito Furgone",
+    "es-ES": "Mercedes-Benz Vito Furgón"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from width between wheel arches (1270 mm); rear door aperture width not separately listed"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 256.8,
+      "estimated": false,
+      "src": 0,
+      "note": "L1H1 load compartment length, converted from 2568 mm"
+    },
+    "floorWidth": {
+      "value": 127.0,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1270 mm (max width 1685 mm)"
+    },
+    "height": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "interior load height, converted from 1391 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5500,
+    "cuFtSeatsUp": 194.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Mercedes Van Dimensions (Vito L1H1)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/mercedes-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}

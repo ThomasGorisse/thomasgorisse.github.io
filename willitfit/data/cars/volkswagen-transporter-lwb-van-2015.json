@@ -1,0 +1,79 @@
+{
+  "id": "volkswagen-transporter-lwb-van-2015",
+  "make": "Volkswagen",
+  "model": "Transporter LWB Van",
+  "generation": "T6 / T6.1 L2H1 LWB Panel Van (2015–2024)",
+  "years": "2015–2024",
+  "body": "van",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Transporter LWB Van",
+    "en-GB": "Volkswagen Transporter LWB Van",
+    "fr-FR": "Volkswagen Transporter Fourgon Long",
+    "de-DE": "Volkswagen Transporter Kastenwagen Lang",
+    "it-IT": "Volkswagen Transporter Furgone Passo Lungo",
+    "es-ES": "Volkswagen Transporter Furgón Batalla Larga"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 147.3,
+      "estimated": false,
+      "src": 0,
+      "note": "rear tailgate / wing doors opening width, converted from 1473 mm"
+    },
+    "openingHeight": {
+      "value": 129.9,
+      "estimated": false,
+      "src": 0,
+      "note": "rear tailgate opening height, converted from 1299 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 297.5,
+      "estimated": false,
+      "src": 0,
+      "note": "LWB L2H1 load length at floor, converted from 2975 mm"
+    },
+    "floorWidth": {
+      "value": 124.4,
+      "estimated": false,
+      "src": 0,
+      "note": "width between wheel arches, converted from 1244 mm (max internal width 1700 mm)"
+    },
+    "height": {
+      "value": 141.0,
+      "estimated": false,
+      "src": 0,
+      "note": "low-roof internal load height, converted from 1410 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6700,
+    "cuFtSeatsUp": 236.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vanify – Volkswagen Van Dimensions (Transporter T6.1 LWB)",
+      "kind": "comparator",
+      "url": "https://vanify.co.uk/volkswagen-van-dimensions/",
+      "read": "2026-12-12"
+    }
+  ]
+}
