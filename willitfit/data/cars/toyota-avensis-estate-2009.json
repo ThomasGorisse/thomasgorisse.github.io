@@ -1,0 +1,72 @@
+{
+  "id": "toyota-avensis-estate-2009",
+  "make": "Toyota",
+  "model": "Avensis Touring Sports",
+  "generation": "3rd generation T27 estate (facelift sample)",
+  "years": "2009–2018",
+  "body": "estate",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Avensis Touring Sports",
+    "en-GB": "Toyota Avensis Touring Sports",
+    "fr-FR": "Toyota Avensis Touring Sports"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width"
+    },
+    "openingHeight": {
+      "value": 74,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height"
+    },
+    "floorLengthSeatsUp": {
+      "value": 99,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 115,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 41,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 174,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Toyota Avensis Touring Sports 150D Executive (2015-2018) - km77.com",
+      "url": "https://www.km77.com/coches/toyota/avensis/2016/touring-sports/executive/avensis-touring-sports-150d-executive/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "volvo-ex90-2024",
+  "make": "Volvo",
+  "model": "EX90",
+  "generation": "1st generation (seven-seat Core Single Motor)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volvo EX90",
+    "en-GB": "Volvo EX90",
+    "fr-FR": "Volvo EX90"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 113.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row three, the shorter of the 53 and 120 cm figures)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 53,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind row three, the shorter of the 53 and 120 cm figures)"
+    },
+    "floorWidth": {
+      "value": 113.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind row three, the shorter of the 53 and 120 cm figures)"
+    },
+    "height": {
+      "value": 46,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (behind row three, the shorter of the 53 and 120 cm figures)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Volvo EX90 Core Single Motor 279 CV 7 plazas (2023-2025) - km77.com",
+      "url": "https://www.km77.com/coches/volvo/ex90/2023/estandar/estandar/ex90-core-single-motor-7-plazas/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

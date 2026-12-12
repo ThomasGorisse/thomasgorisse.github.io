@@ -1,0 +1,70 @@
+{
+  "id": "mini-countryman-2024",
+  "make": "MINI",
+  "model": "Countryman Electric",
+  "generation": "3rd generation U25 (electric)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MINI Countryman Electric",
+    "en-GB": "MINI Countryman Electric",
+    "fr-FR": "MINI Countryman Electric"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening width (MINI Countryman E Favoured Trim), converted from 860 mm"
+    },
+    "openingHeight": {
+      "value": 59,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening height (MINI Countryman E Favoured Trim), converted from 590 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length behind upright rear seats (MINI Countryman E Favoured Trim), converted from 855 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor width (MINI Countryman E Favoured Trim), converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 163,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length with rear seats folded (MINI Countryman E Favoured Trim), converted from 1630 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 355,
+    "cuFtSeatsUp": 12.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – MINI Countryman E Favoured Trim",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1793201071/mini-countryman-e-favoured-trim_ruswcu.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

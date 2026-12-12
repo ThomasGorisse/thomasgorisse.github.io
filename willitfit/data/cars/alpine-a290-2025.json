@@ -1,0 +1,66 @@
+{
+  "id": "alpine-a290-2025",
+  "make": "Alpine",
+  "model": "A290",
+  "generation": "1st generation (GTS Premiere Edition)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Alpine A290",
+    "en-GB": "Alpine A290",
+    "fr-FR": "Alpine A290"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 62,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 56,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Alpine A290 GTS Premiere Edition (2024) - km77.com",
+      "url": "https://www.km77.com/coches/alpine/a290/2025/estandar/estandar/a290-gts-premiere-edition/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

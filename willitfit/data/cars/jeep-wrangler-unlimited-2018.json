@@ -1,0 +1,63 @@
+{
+  "id": "jeep-wrangler-unlimited-2018",
+  "make": "Jeep",
+  "model": "Wrangler Unlimited",
+  "generation": "JL four-door Sahara (non-hybrid European sample)",
+  "years": "2018–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Jeep Wrangler Unlimited",
+    "en-GB": "Jeep Wrangler Unlimited",
+    "fr-FR": "Jeep Wrangler Unlimited"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Jeep Wrangler 5 puertas Sahara (2018) - km77.com",
+      "url": "https://www.km77.com/coches/jeep/wrangler/2018/5-puertas/sahara/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

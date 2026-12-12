@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 64,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture height in ADAC cargo diagram, p. 4 (PHEV Luxury), converted from 640 mm"
     },
     "floorLengthSeatsUp": {
       "value": 85.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 177,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear seats folded in ADAC cargo diagram, p. 4 (PHEV Luxury), converted from 1770 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260413202422/https://www.km77.com/coches/mg/hs/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – MG HS 1.5T GDI PHEV Luxury",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6573_mg-hs-15t-gdi-phev-luxury-automatik/mg-hs-15t-gdi-phev-luxury-automatik.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

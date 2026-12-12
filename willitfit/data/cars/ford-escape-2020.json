@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.2,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 41.4 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 106.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Lower rear opening width, p. 3; direct measurement replaces the 105.2 cm floor-width proxy, converted from 42.1 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 77.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening height, p. 3, converted from 30.4 in"
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/ford/escape/specs/2025/ford_escape_ford-escape_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ford Media – 2020 Escape technical specifications",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/escape/2020-Ford-Escape-Tech-Specs.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

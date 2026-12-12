@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated US aperture proxy from European minimum internal trunk width, 101 cm. Hatch opening unmeasured; trim and taper may reduce clearance."
+      "value": 79,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 101 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 74,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
       "value": 79,
@@ -40,7 +43,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 146,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 171 and 146 cm positions"
     }
   },
   "volume": {
@@ -53,6 +59,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jaguar/i-pace/2018/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - Jaguar I-PACE 2018 - km77.com",
+      "url": "https://www.km77.com/coches/jaguar/i-pace/2018/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

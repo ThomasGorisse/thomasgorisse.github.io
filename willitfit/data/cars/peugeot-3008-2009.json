@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 95.1,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 100 cm floor-width proxy, converted from 951 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 74.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated clear height from sill to top of opening: RiDC floor-to-top span of 884 mm less 135 mm sill step, converted from 749 mm"
     },
     "floorLengthSeatsUp": {
       "value": 80.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 155,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1550 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260213171359/https://www.km77.com/coches/peugeot/3008/2014/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Peugeot 3008 155 THP Allure 5dr 4x4 2014",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20240713093051/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-3008-155-thp-allure-5dr-4x4-2014",
+      "read": "2026-12-12"
     }
   ]
 }

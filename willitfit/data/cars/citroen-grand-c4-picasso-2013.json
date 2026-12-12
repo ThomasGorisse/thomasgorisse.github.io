@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 113.4,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured aperture width at the bottom of the opening; direct measurement replaces the 112 cm floor-width proxy, converted from 1134 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 83.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC height from boot floor to top of opening, with a flush sill, converted from 836 mm"
     },
     "floorLengthSeatsUp": {
       "value": 30.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 186.4,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC floor length with both the middle and rearmost rows folded, converted from 1864 mm"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260118041453/https://www.km77.com/coches/citroen/grand-c4-picasso/2013/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Citroen Grand C4 Picasso Exclusive 115 Blue HDI 110KW/150PS 5dr MPV 2013",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20251016170127/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-grand-c4-picasso-exclusive-115-blue-hdi",
+      "read": "2026-12-12"
     }
   ]
 }

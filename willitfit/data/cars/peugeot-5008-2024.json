@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 92,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (battery-electric test car); direct measurement replaces the 104 cm floor-width proxy, converted from 920 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 65.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (battery-electric test car), converted from 655 mm"
     },
     "floorLengthSeatsUp": {
       "value": 102.0,
@@ -45,7 +48,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 188.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (battery-electric test car), converted from 1885 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260412225535/https://www.km77.com/coches/peugeot/5008/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Peugeot e-5008 210 GT",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6500-peugeot-e-5008-210-gt/peugeot-e-5008-210-gt.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

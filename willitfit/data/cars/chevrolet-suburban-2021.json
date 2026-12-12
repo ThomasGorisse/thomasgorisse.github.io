@@ -1,0 +1,68 @@
+{
+  "id": "chevrolet-suburban-2021",
+  "make": "Chevrolet",
+  "model": "Suburban",
+  "generation": "12th generation T1XX (US sample)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Chevrolet Suburban",
+    "en-GB": "Chevrolet Suburban",
+    "fr-FR": "Chevrolet Suburban"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.5,
+      "estimated": true,
+      "src": 1,
+      "note": "Estimated opening width using the published width between wheel housings; the hatch aperture is unverified, converted from 49.4 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 97,
+      "estimated": true,
+      "src": 0,
+      "note": "Reported floor length behind the upright third row on the T1XX body; comparator measurement basis not published, converted from 38.2 in"
+    },
+    "floorWidth": {
+      "value": 125.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo floor width between wheel housings, converted from 49.4 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "ItemFits – Chevrolet Suburban cargo geometry",
+      "url": "https://itemfits.com/fit/vehicle/chevrolet-suburban",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Car and Driver – 2025 Chevrolet Suburban LS 2WD specifications",
+      "url": "https://www.caranddriver.com/chevrolet/suburban/specs/2025/chevrolet_suburban_chevrolet-suburban_2025",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

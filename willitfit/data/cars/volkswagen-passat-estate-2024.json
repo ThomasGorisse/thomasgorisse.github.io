@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 100 cm floor-width proxy, converted from 910 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 63,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 630 mm"
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 201,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 2010 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260208133822/https://www.km77.com/coches/volkswagen/passat/2024/variant/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Volkswagen Passat Variant 2.0 TDI Business",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6453-vw-passat-variant-20-tdi-business-dsg/vw-passat-variant-20-tdi-business-dsg.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

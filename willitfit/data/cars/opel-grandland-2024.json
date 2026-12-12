@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 91.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 102 cm floor-width proxy, converted from 915 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 65,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height, converted from 650 mm"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 174,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded, converted from 1740 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251206085453/https://www.km77.com/coches/opel/grandland/2025/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Opel Grandland 1.2 DI Turbo Hybrid GS",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6524-opel-grandland-12-di-turbo-hybrid-gs-edct/opel-grandland-12-di-turbo-hybrid-gs-edct.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

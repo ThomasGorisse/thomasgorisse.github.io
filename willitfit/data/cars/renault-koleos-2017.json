@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 106 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 73,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 minimum measured height of the boot opening"
     },
     "floorLengthSeatsUp": {
       "value": 75.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 162,
+      "estimated": false,
+      "src": 1,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smaller of the published 185 and 162 cm positions"
     }
   },
   "volume": {
@@ -62,6 +68,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260215204614/https://www.km77.com/coches/renault/koleos/2017/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "kind": "comparator",
+      "name": "Mediciones hechas por km77 - Renault Koleos (2017) - km77.com",
+      "url": "https://www.km77.com/coches/renault/koleos/2017/estandar/mediciones-propias/detalle",
+      "read": "2026-12-12"
     }
   ]
 }

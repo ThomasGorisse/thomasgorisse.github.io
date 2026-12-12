@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 99.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear hatch opening width on launch model, p. 27; direct measurement replaces the 100 cm floor-width proxy, converted from 996 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 60.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical rear hatch opening on launch model, p. 27, converted from 606 mm"
     },
     "floorLengthSeatsUp": {
       "value": 67.0,
@@ -48,7 +51,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 130.4,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC floor length with rear seats folded down or removed, converted from 1304 mm"
     }
   },
   "volume": {
@@ -62,6 +68,18 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251205094221/https://www.km77.com/coches/ford/fiesta/2013/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ford – New Fiesta launch press kit",
+      "url": "https://www.australiancar.reviews/_pdfs/Ford_Fiesta_Mk6-WS_PressKit_200812.pdf",
+      "kind": "press-kit",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Ford Fiesta Titanium 1.6 TI VCT 5dr hatch 2008",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210924070627/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-fiesta-titanium-16-ti-vct-5dr-hatch-2008",
+      "read": "2026-12-12"
     }
   ]
 }

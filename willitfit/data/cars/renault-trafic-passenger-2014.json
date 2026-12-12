@@ -1,0 +1,67 @@
+{
+  "id": "renault-trafic-passenger-2014",
+  "make": "Renault",
+  "model": "Trafic Passenger",
+  "generation": "3rd generation, L1H1 8/9-seat with tailgate",
+  "years": "2014–2026",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Trafic Passenger",
+    "en-GB": "Renault Trafic Passenger",
+    "fr-FR": "Renault Trafic Passenger"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139.1,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 8/9-seat with tailgate, rear door aperture width (p. 13), rear entry at 70 mm above load floor, converted from 1391 mm"
+    },
+    "openingHeight": {
+      "value": 129.5,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 8/9-seat with tailgate, rear door aperture height (p. 13), converted from 1295 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 73.6,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 8/9-seat with tailgate, load-floor length behind upright seats (p. 13), behind row three with tailgate closed, converted from 736 mm"
+    },
+    "floorWidth": {
+      "value": 123,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation, L1H1 8/9-seat with tailgate, load-floor width between wheel arches (p. 13), converted from 1230 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1050,
+    "cuFtSeatsUp": 37.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Renault – Trafic Passenger dimensions",
+      "kind": "brochure",
+      "url": "https://cdn.group.renault.com/ren/gb/transversal-assets/brochures/van-ebrochures/TRAFIC-Passenger-eBrochure.pdf.asset.pdf/d5d5baf508.pdf#page=13",
+      "read": "2026-12-12"
+    }
+  ]
+}

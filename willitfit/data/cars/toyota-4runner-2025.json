@@ -1,0 +1,65 @@
+{
+  "id": "toyota-4runner-2025",
+  "make": "Toyota",
+  "model": "4Runner",
+  "generation": "6th generation N500 (five-seat, non-hybrid sample)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota 4Runner",
+    "en-GB": "Toyota 4Runner",
+    "fr-FR": "Toyota 4Runner"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "liftgate opening height (2025 five-seat non-hybrid owner measurement), converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0,
+      "note": "cargo floor length with rear seats upright (2025 five-seat non-hybrid owner measurement), converted from 42 in"
+    },
+    "floorWidth": {
+      "value": 109.2,
+      "estimated": false,
+      "src": 0,
+      "note": "floor width between wheel housings (2025 five-seat non-hybrid owner measurement), converted from 43 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 182.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Liftgate to front seat in normal driving position, rear seats folded, converted from 72 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "4Runner6G – Measured 2025 non-hybrid cargo dimensions",
+      "url": "https://www.4runner6g.com/forum/threads/cargo-area-dimensions-non-hybrid-with-without-3rd-row-seats-measurements-length-width-height.2379/",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

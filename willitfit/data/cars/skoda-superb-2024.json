@@ -1,0 +1,70 @@
+{
+  "id": "skoda-superb-2024",
+  "make": "Škoda",
+  "model": "Superb",
+  "generation": "4th generation liftback",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Superb",
+    "en-GB": "Škoda Superb",
+    "fr-FR": "Škoda Superb"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening width (Škoda Superb 1.5 TSI mHEV Selection), converted from 960 mm"
+    },
+    "openingHeight": {
+      "value": 54,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, opening height (Škoda Superb 1.5 TSI mHEV Selection), converted from 540 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 112.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length behind upright rear seats (Škoda Superb 1.5 TSI mHEV Selection), converted from 1125 mm"
+    },
+    "floorWidth": {
+      "value": 101,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor width (Škoda Superb 1.5 TSI mHEV Selection), converted from 1010 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 201,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (Škoda Superb 1.5 TSI mHEV Selection), converted from 2010 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 560,
+    "cuFtSeatsUp": 19.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Škoda Superb 1.5 TSI mHEV Selection",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6446-skoda-superb-15-tsi-mhev-selection-dsg/skoda-superb-15-tsi-mhev-selection-dsg.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

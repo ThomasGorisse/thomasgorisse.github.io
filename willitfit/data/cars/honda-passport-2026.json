@@ -1,0 +1,68 @@
+{
+  "id": "honda-passport-2026",
+  "make": "Honda",
+  "model": "Passport",
+  "generation": "4th generation (two-row US body)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Passport",
+    "en-GB": "Honda Passport",
+    "fr-FR": "Honda Passport"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": null
+    },
+    "openingHeight": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "liftgate opening height (owner measurement, low end of the reported 31–32 in range), converted from 31 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Width at the narrowest point of the cargo area reported by an owner, converted from 44 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 203.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Reported length with the rear seats down in a 2026 Passport, converted from 80 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "r/hondapassport – 2026 Passport cargo measurement",
+      "url": "https://www.reddit.com/r/hondapassport/comments/1kh0ilm/2026_cargo_measurement/",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "r/hondapassport – owner comparison of 2023 and 2026 cargo space",
+      "url": "https://www.reddit.com/r/hondapassport/comments/1tlz7bi/cargo_dimension/",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

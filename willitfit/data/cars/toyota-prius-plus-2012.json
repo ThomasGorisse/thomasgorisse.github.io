@@ -1,0 +1,66 @@
+{
+  "id": "toyota-prius-plus-2012",
+  "make": "Toyota",
+  "model": "Prius+",
+  "generation": "1st European Prius+ (XW40 MPV)",
+  "years": "2012–2020",
+  "body": "mpv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Prius+",
+    "en-GB": "Toyota Prius+",
+    "fr-FR": "Toyota Prius+"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row two, third row stowed)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 98,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright (behind row two, third row stowed)"
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (behind row two, third row stowed)"
+    },
+    "height": {
+      "value": 35,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (behind row two, third row stowed)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Toyota Prius+ 1.8 HSD Executive (2012-2012) - km77.com",
+      "url": "https://www.km77.com/coches/toyota/prius2/2012/estandar/executive/prius-hibrido-hsd-executive/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

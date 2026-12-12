@@ -16,16 +16,19 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.9,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 41.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 112.5,
+      "estimated": false,
+      "src": 1,
+      "note": "North American liftgate opening width, p. 10, converted from 1125 mm. Direct manufacturer measurement replaces the previous wheelhouse-width proxy."
     },
     "openingHeight": {
-      "value": null
+      "value": 78.2,
+      "estimated": false,
+      "src": 1,
+      "note": "North American liftgate opening height, p. 10, converted from 782 mm."
     },
     "floorLengthSeatsUp": {
-      "value": 95.0,
+      "value": 95,
       "estimated": false,
       "src": 0,
       "note": "37.4 in × 2.54; floor behind rearmost upright row. 2025 Mazda CX-5 2.5 S Select Package AWD."
@@ -47,7 +50,7 @@
     }
   },
   "volume": {
-    "litresSeatsUp": 824.0,
+    "litresSeatsUp": 824,
     "cuFtSeatsUp": 29.1,
     "src": 0
   },
@@ -57,6 +60,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/mazda/cx-5/specs/2025/mazda_cx-5_mazda-cx-5_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mazda Canada – 2025 CX-5 specifications and features",
+      "kind": "manufacturer",
+      "url": "https://filecache.mediaroom.com/mr5mr_mazdaca/223344/download/2025%20Mazda%20CX-5%20Specifications%20and%20Features.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

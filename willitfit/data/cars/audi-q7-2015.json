@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 102,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (five-seat test car); direct measurement replaces the 108 cm floor-width proxy, converted from 1020 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 82,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (five-seat test car), converted from 820 mm"
     },
     "floorLengthSeatsUp": {
       "value": 120.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 202.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (five-seat test car), converted from 2025 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260521020523/https://www.km77.com/coches/audi/q7/2015/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Audi Q7 50 TDI quattro",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6476-audi-q7-50-tdi-quattro-tiptronic-5-sitzer/audi-q7-50-tdi-quattro-tiptronic-5-sitzer.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "citroen-berlingo-van-2018",
+  "make": "Citroën",
+  "model": "Berlingo Van",
+  "generation": "3rd generation K9, M panel van",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Berlingo Van",
+    "en-GB": "Citroën Berlingo Van",
+    "fr-FR": "Citroën Berlingo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.7,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation K9, M panel van, rear door aperture width (p. 13), at top of opening (1241 mm at floor), converted from 1087 mm"
+    },
+    "openingHeight": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation K9, M panel van, rear door aperture height (p. 13), converted from 1196 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 181.7,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation K9, M panel van, load-floor length behind upright seats (p. 13), without Extenso load-through; rear lock can subtract about 60 mm, converted from 1817 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "3rd generation K9, M panel van, load-floor width between wheel arches (p. 13), converted from 1229 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3300,
+    "cuFtSeatsUp": 116.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Citroën – Berlingo Van dimensions",
+      "kind": "brochure",
+      "url": "https://d1amhj1m505d5v.cloudfront.net/wp-content/uploads/sites/21/2018/07/citroen-berlingo-van-prices-specifications-brochure-october-2023.pdf#page=13",
+      "read": "2026-12-12"
+    }
+  ]
+}

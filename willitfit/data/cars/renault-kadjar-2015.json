@@ -48,7 +48,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 161.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1615 mm"
     }
   },
   "volume": {
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20241108235640/https://www.km77.com/coches/renault/kadjar/2015/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Renault Kadjar TCe 160 GPF Bose Edition",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1598521963/ADAC-eV/KOR/Text/PDF/Renault_Kadjar_TCe_160_GPF_Bose_Edition_EDC_zncmjd.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

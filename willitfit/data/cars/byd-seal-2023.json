@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 92,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 101 cm floor-width proxy, converted from 920 mm"
     },
     "openingHeight": {
       "value": null
@@ -48,7 +48,10 @@
       "note": "km77 measured interior boot height"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 191,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded, converted from 1910 mm"
     }
   },
   "volume": {
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260313044506/https://www.km77.com/coches/byd/seal/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – BYD Seal Design",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6432-byd-seal-design/byd-seal-design.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 90,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening width (five-seat plug-in hybrid test car); direct measurement replaces the 105 cm floor-width proxy, converted from 900 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 69,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, opening height (five-seat plug-in hybrid test car), converted from 690 mm"
     },
     "floorLengthSeatsUp": {
       "value": 106.0,
@@ -45,7 +48,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 198,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (five-seat plug-in hybrid test car), converted from 1980 mm"
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251210141555/https://www.km77.com/coches/hyundai/santa-fe/2018/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Hyundai Santa Fe 1.6 T-GDI PHEV Signature 4WD",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6235-hyundai-santa-fe-16-t-gdi-plug-in-hybrid-signature-paket-4wd-automatik-5-sitzer/hyundai-santa-fe-16-t-gdi-plug-in-hybrid-signature-paket-4wd-automatik-5-sitzer.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "id": "ford-transit-van-2015",
+  "make": "Ford",
+  "model": "Transit Cargo Van",
+  "generation": "4th-generation platform (US regular wheelbase, low roof)",
+  "years": "2015–2026",
+  "body": "van",
+  "markets": [
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Transit Cargo Van",
+    "en-GB": "Ford Transit Cargo Van",
+    "fr-FR": "Ford Transit Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 156.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo door opening width, converted from 61.7 in"
+    },
+    "openingHeight": {
+      "value": 125.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo door opening height, regular wheelbase, low roof, converted from 49.5 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 320,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum floor length behind the front seats in the regular-wheelbase Cargo Van, converted from 126 in"
+    },
+    "floorWidth": {
+      "value": 139.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo floor width between wheelhouses, converted from 54.8 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ford – 2020 Transit dimensions and capabilities",
+      "url": "https://pictures.dealer.com/kellehermotorfordfd/c4bdd21b0a0e09a7404529c23e901f47.pdf",
+      "kind": "brochure",
+      "read": "2026-12-12"
+    }
+  ]
+}

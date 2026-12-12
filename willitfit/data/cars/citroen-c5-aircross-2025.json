@@ -1,0 +1,70 @@
+{
+  "id": "citroen-c5-aircross-2025",
+  "make": "Citroën",
+  "model": "C5 Aircross",
+  "generation": "2nd generation (ë-C5 Aircross test car)",
+  "years": "2025–2026",
+  "body": "suv",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C5 Aircross",
+    "en-GB": "Citroën C5 Aircross",
+    "fr-FR": "Citroën C5 Aircross"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening width (Citroën ë-C5 Aircross 210 Komfort Range Max), converted from 895 mm"
+    },
+    "openingHeight": {
+      "value": 66,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening height (Citroën ë-C5 Aircross 210 Komfort Range Max), converted from 660 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 93.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length behind upright rear seats (Citroën ë-C5 Aircross 210 Komfort Range Max), converted from 935 mm"
+    },
+    "floorWidth": {
+      "value": 100.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor width (Citroën ë-C5 Aircross 210 Komfort Range Max), converted from 1005 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (Citroën ë-C5 Aircross 210 Komfort Range Max), converted from 1775 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 435,
+    "cuFtSeatsUp": 15.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Citroën ë-C5 Aircross 210 Komfort Range Max",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6640-citroen-e-c5-aircross-210-komfort-range-max/citroen-e-c5-aircross-210-komfort-range-max.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

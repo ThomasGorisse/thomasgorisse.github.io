@@ -1,0 +1,69 @@
+{
+  "id": "hyundai-ioniq-2016",
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "generation": "1st generation (28 kWh tested)",
+  "years": "2016–2022",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai Ioniq Electric",
+    "en-GB": "Hyundai Ioniq Electric",
+    "fr-FR": "Hyundai Ioniq Electric"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width (original electric test car)"
+    },
+    "openingHeight": {
+      "value": 85,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height (original electric test car)"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width (original electric test car)"
+    },
+    "height": {
+      "value": 51,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover (original electric test car)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 158,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position (original electric test car)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Hyundai IONIQ (2016) - km77.com",
+      "url": "https://www.km77.com/coches/hyundai/ioniq/2016/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

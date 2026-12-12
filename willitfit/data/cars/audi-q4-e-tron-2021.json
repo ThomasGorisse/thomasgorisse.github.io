@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 92.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening width; direct measurement replaces the 101 cm floor-width proxy, converted from 925 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 59.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening height, converted from 595 mm"
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 172,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, floor length with rear seats folded, converted from 1720 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251006121630/https://www.km77.com/coches/audi/q4/2021/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Audi Q4 40 e-tron advanced",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6591-audi-q4-40-e-tron-advanced/audi-q4-40-e-tron-advanced.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

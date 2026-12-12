@@ -1,0 +1,66 @@
+{
+  "id": "vauxhall-combo-cargo-2018",
+  "make": "Vauxhall",
+  "model": "Combo Cargo",
+  "generation": "5th generation, L1H1 panel van",
+  "years": "2018–2026",
+  "body": "van",
+  "markets": [
+    "UK"
+  ],
+  "names": {
+    "en-US": "Vauxhall Combo Cargo",
+    "en-GB": "Vauxhall Combo Cargo",
+    "fr-FR": "Vauxhall Combo Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 124.1,
+      "estimated": false,
+      "src": 0,
+      "note": "5th generation, L1H1 panel van, rear door aperture width (p. 31), maximum, converted from 1241 mm"
+    },
+    "openingHeight": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "5th generation, L1H1 panel van, rear door aperture height (p. 31), converted from 1196 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 181.7,
+      "estimated": false,
+      "src": 0,
+      "note": "5th generation, L1H1 panel van, load-floor length behind upright seats (p. 31), without load-through, converted from 1817 mm"
+    },
+    "floorWidth": {
+      "value": 122.9,
+      "estimated": false,
+      "src": 0,
+      "note": "5th generation, L1H1 panel van, load-floor width between wheel arches (p. 31), converted from 1229 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3300,
+    "cuFtSeatsUp": 116.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vauxhall – Combo Cargo dimensions",
+      "kind": "brochure",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/brochure-library/commercial-vehicles/movano/price-guide.pdf#page=31",
+      "read": "2026-12-12"
+    }
+  ]
+}

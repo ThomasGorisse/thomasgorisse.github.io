@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 116.3,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated using floor width 45.8″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+      "value": 111.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Lower rear gate opening width, p. 3; direct measurement replaces the 116.3 cm floor-width proxy, converted from 44 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 80,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear gate opening height, p. 3, converted from 31.5 in"
     },
     "floorLengthSeatsUp": {
       "value": 105.4,
@@ -40,7 +43,10 @@
       "value": null
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 192.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum floor length with rear seats folded, p. 3, converted from 75.9 in"
     }
   },
   "volume": {
@@ -53,6 +59,12 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/subaru-outback",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Subaru of America – 2026 Outback product specifications",
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Outback_Specs_-_FINAL_v2.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

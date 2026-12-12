@@ -16,13 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 115.1,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 45.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 117.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Ford rear cargo opening width at floor, 2019 Edge, p. 3; direct measurement replaces the 115.1 cm floor-width proxy, converted from 46.4 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 79.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Ford rear cargo opening height, 2019 Edge, p. 3, converted from 31.3 in"
     },
     "floorLengthSeatsUp": {
       "value": 105.9,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/ford/edge/specs/2020/ford_edge_ford-edge_2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Ford Media – 2019 Edge technical specifications",
+      "kind": "manufacturer",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2019/edge/2019-edge.pdf#page=3",
+      "read": "2026-12-12"
     }
   ]
 }

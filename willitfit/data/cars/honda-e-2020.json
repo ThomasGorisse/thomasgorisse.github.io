@@ -1,0 +1,72 @@
+{
+  "id": "honda-e-2020",
+  "make": "Honda",
+  "model": "e",
+  "generation": "1st generation",
+  "years": "2020–2024",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda e",
+    "en-GB": "Honda e",
+    "fr-FR": "Honda e"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 72,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening width"
+    },
+    "openingHeight": {
+      "value": 70,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 minimum measured boot opening height"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 73,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 34,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": 122,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 boot lip to front passenger seatback with rear seats folded, smallest published position"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Honda e (2020) - km77.com",
+      "url": "https://www.km77.com/coches/honda/e/2020/estandar/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

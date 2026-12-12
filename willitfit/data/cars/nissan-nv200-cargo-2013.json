@@ -1,0 +1,67 @@
+{
+  "id": "nissan-nv200-cargo-2013",
+  "make": "Nissan",
+  "model": "NV200 Compact Cargo",
+  "generation": "North American long-wheelbase M20 cargo van",
+  "years": "2013–2021",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Nissan NV200 Compact Cargo",
+    "en-GB": "Nissan NV200 Compact Cargo",
+    "fr-FR": "Nissan NV200 Compact Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear-door opening width from specifications table, North American cargo van, p. 8, converted from 1292 mm"
+    },
+    "openingHeight": {
+      "value": 123.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear-door opening height from specifications table, North American cargo van, p. 8, converted from 1233 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 210.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum cargo length with the front passenger seat upright, North American cargo van, p. 8, converted from 2104 mm"
+    },
+    "floorWidth": {
+      "value": 121.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo width at wheelhouse floor, North American cargo van, p. 8, converted from 1219 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 3474,
+    "cuFtSeatsUp": 122.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Nissan Canada – 2020 NV200 Compact Cargo brochure",
+      "kind": "brochure",
+      "url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2020_nv200.pdf#page=8",
+      "read": "2026-12-12"
+    }
+  ]
+}

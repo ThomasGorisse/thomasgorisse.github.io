@@ -1,0 +1,69 @@
+{
+  "id": "nissan-micra-2025",
+  "make": "Nissan",
+  "model": "Micra",
+  "generation": "6th generation (electric)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Micra",
+    "en-GB": "Nissan Micra",
+    "fr-FR": "Nissan Micra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 86,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening width (Nissan Micra 52 kWh Evolve), converted from 860 mm"
+    },
+    "openingHeight": {
+      "value": 52,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, opening height (Nissan Micra 52 kWh Evolve), converted from 520 mm"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length behind upright rear seats (Nissan Micra 52 kWh Evolve), converted from 605 mm"
+    },
+    "floorWidth": {
+      "value": 98,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor width (Nissan Micra 52 kWh Evolve), converted from 980 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 125.5,
+      "estimated": false,
+      "src": 0,
+      "note": "ADAC cargo diagram, p. 5, floor length with rear seats folded (Nissan Micra 52 kWh Evolve), converted from 1255 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "ADAC Autotest – Nissan Micra 52 kWh Evolve",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6622-nissan-micra-52-kwh-evolve/nissan-micra-52-kwh-evolve.pdf",
+      "read": "2026-12-12"
+    }
+  ]
+}

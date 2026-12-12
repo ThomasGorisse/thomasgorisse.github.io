@@ -1,0 +1,72 @@
+{
+  "id": "mitsubishi-space-star-2013",
+  "make": "Mitsubishi",
+  "model": "Space Star",
+  "generation": "A00 hatchback (2020 facelift sample)",
+  "years": "2013–2024",
+  "body": "hatchback",
+  "markets": [
+    "FR"
+  ],
+  "names": {
+    "en-US": "Mitsubishi Space Star",
+    "en-GB": "Mitsubishi Space Star",
+    "fr-FR": "Mitsubishi Space Star"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 74,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening width on Mitsubishi Space Star Select+"
+    },
+    "openingHeight": {
+      "value": 80,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear opening height on Mitsubishi Space Star Select+"
+    },
+    "floorLengthSeatsUp": {
+      "value": 56,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats upright floor length on Mitsubishi Space Star Select+"
+    },
+    "floorWidth": {
+      "value": 99,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior floor width on Mitsubishi Space Star Select+"
+    },
+    "height": {
+      "value": 43,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured height to luggage cover on Mitsubishi Space Star Select+"
+    },
+    "floorLengthSeatsDown": {
+      "value": 113,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured rear seats folded floor length on Mitsubishi Space Star Select+"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 235,
+    "cuFtSeatsUp": 8.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV Kofferraum-Check – Mitsubishi Space Star Select+",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-mitsubishi-space-star/",
+      "read": "2026-12-12"
+    }
+  ]
+}

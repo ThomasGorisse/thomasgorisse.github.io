@@ -1,0 +1,66 @@
+{
+  "id": "mercedes-c-class-sedan-2021",
+  "make": "Mercedes-Benz",
+  "model": "C-Class Sedan",
+  "generation": "W206 sedan",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz C-Class Sedan",
+    "en-GB": "Mercedes-Benz C-Class Sedan",
+    "fr-FR": "Mercedes-Benz C-Class Sedan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth with seats upright"
+    },
+    "floorWidth": {
+      "value": 93,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot floor width"
+    },
+    "height": {
+      "value": 32,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured height under luggage cover"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mediciones hechas por km77 - Mercedes-Benz Clase C Berlina (2021) - km77.com",
+      "url": "https://www.km77.com/coches/mercedes/clase-c/2021/berlina/mediciones-propias/detalle",
+      "kind": "comparator",
+      "read": "2026-12-12"
+    }
+  ]
+}

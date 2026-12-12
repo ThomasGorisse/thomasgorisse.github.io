@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 87,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening width; direct measurement replaces the 101 cm floor-width proxy, converted from 870 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 62,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 5, opening height, converted from 620 mm"
     },
     "floorLengthSeatsUp": {
       "value": 78.0,
@@ -49,7 +52,10 @@
       "note": "km77 measured boot height to parcel shelf"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 164,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded, converted from 1640 mm"
     }
   },
   "volume": {
@@ -63,6 +69,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260207130038/https://www.km77.com/coches/ford/explorer/2024/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Ford Explorer EV Extended Range Premium AWD",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6491-ford-explorer-ev-extended-range-79-kwh-premium-awd/ford-explorer-ev-extended-range-79-kwh-premium-awd.pdf",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -22,7 +22,10 @@
       "note": "Estimated opening width from 42.5 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
     },
     "openingHeight": {
-      "value": null
+      "value": 76.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear gate opening height, p. 8, converted from 30 in"
     },
     "floorLengthSeatsUp": {
       "value": 106.2,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/subaru/outback/specs/2015/subaru_outback_subaru-outback_2015",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Subaru of America – 2016 Outback product specifications",
+      "url": "https://sube.net/media/pdfs/outback/2016_outback_specs.pdf",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }

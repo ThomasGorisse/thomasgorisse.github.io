@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 121.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 127.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Largest rear opening width W206 for the normal-wheelbase five-seater, p. 36; direct measurement replaces the 121 cm floor-width proxy, converted from 1275 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 109.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Body opening height H202 for the normal-wheelbase five-seater, p. 36, converted from 1096 mm"
     },
     "floorLengthSeatsUp": {
       "value": 132.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251212004327/https://www.km77.com/coches/volkswagen/id-buzz/2022/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Volkswagen Commercial Vehicles – ID. Buzz converter guidelines, September 2024",
+      "url": "https://www.mycarusermanual.com/vw/id.buzz/van/2022-2025/technical-data-for-planning--2-1-1-vehicle-dimensions",
+      "kind": "manufacturer",
+      "read": "2026-12-12"
     }
   ]
 }
