@@ -1,0 +1,89 @@
+{
+  "id": "volkswagen-polo-1994",
+  "make": "Volkswagen",
+  "model": "Polo",
+  "generation": "3rd generation 6N / 6N2 Hatchback (1994–2001)",
+  "years": "1994–2001",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Polo",
+    "en-GB": "Volkswagen Polo",
+    "fr-FR": "Volkswagen Polo",
+    "de-DE": "Volkswagen Polo",
+    "it-IT": "Volkswagen Polo",
+    "es-ES": "Volkswagen Polo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (929 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 41.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 412 mm"
+    },
+    "floorWidth": {
+      "value": 92.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 929 mm (max width 976 mm)"
+    },
+    "height": {
+      "value": 49.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 497 mm (983 mm to roof) (loading sill 64.8 cm / 648 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1248 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 245,
+    "cuFtSeatsUp": 8.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Polo III Hatchback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/polo/iii/hatchback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "lotus-eletre-2023",
+  "make": "Lotus",
+  "model": "Eletre",
+  "generation": "1st generation Type 132 Electric SUV (2023–)",
+  "years": "2023–2027",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Lotus Eletre",
+    "en-GB": "Lotus Eletre",
+    "fr-FR": "Lotus Eletre",
+    "de-DE": "Lotus Eletre",
+    "it-IT": "Lotus Eletre",
+    "es-ES": "Lotus Eletre"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 105.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 84 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Lotus Eletre X (2027) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/lotus/eletre-x/2027/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

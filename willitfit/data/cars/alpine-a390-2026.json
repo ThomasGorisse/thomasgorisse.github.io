@@ -1,0 +1,86 @@
+{
+  "id": "alpine-a390-2026",
+  "make": "Alpine",
+  "model": "A390",
+  "generation": "1st generation Electric Sport Fastback (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Alpine A390",
+    "en-GB": "Alpine A390",
+    "fr-FR": "Alpine A390",
+    "de-DE": "Alpine A390",
+    "it-IT": "Alpine A390",
+    "es-ES": "Alpine A390"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 532,
+    "cuFtSeatsUp": 18.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Alpine A390 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/alpine/a390/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

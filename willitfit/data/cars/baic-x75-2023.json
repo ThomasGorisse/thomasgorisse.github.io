@@ -1,0 +1,79 @@
+{
+  "id": "baic-x75-2023",
+  "make": "BAIC",
+  "model": "X75 / Beijing 7",
+  "generation": "1st generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "PL",
+    "ES",
+    "DE",
+    "AT",
+    "CH",
+    "IT",
+    "BE",
+    "NL"
+  ],
+  "names": {
+    "en-US": "BAIC X75",
+    "en-GB": "BAIC X75",
+    "fr-FR": "BAIC X75",
+    "de-DE": "BAIC Beijing 7",
+    "it-IT": "BAIC X75",
+    "es-ES": "BAIC X75"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 78 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 410,
+    "cuFtSeatsUp": 14.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BAIC X75 (2023) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/baic/x75/2023/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

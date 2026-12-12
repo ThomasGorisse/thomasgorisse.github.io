@@ -1,0 +1,81 @@
+{
+  "id": "changan-deepal-s05-2024",
+  "make": "Changan",
+  "model": "Deepal S05",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "DE",
+    "UK",
+    "ES",
+    "PT",
+    "PL"
+  ],
+  "names": {
+    "en-US": "Changan Deepal S05",
+    "en-GB": "Changan Deepal S05",
+    "fr-FR": "Changan Deepal S05",
+    "de-DE": "Changan Deepal S05",
+    "it-IT": "Changan Deepal S05",
+    "es-ES": "Changan Deepal S05"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 80 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 492,
+    "cuFtSeatsUp": 17.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Changan Deepal S05 (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/changan/deepal-s05/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
