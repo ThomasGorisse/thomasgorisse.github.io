@@ -1,0 +1,75 @@
+{
+  "id": "nissan-qashqai-plus-2-2008",
+  "make": "Nissan",
+  "model": "Qashqai+2",
+  "generation": "1st generation NJ10 7-seat (2008–2013)",
+  "years": "2008–2013",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Qashqai+2",
+    "en-GB": "Nissan Qashqai+2",
+    "fr-FR": "Nissan Qashqai+2",
+    "de-DE": "Nissan Qashqai+2",
+    "it-IT": "Nissan Qashqai+2",
+    "es-ES": "Nissan Qashqai+2"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1173 mm"
+    },
+    "openingHeight": {
+      "value": 75.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 753 mm (loading sill 76.9 cm / 769 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 105.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1052 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 119.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1197 mm (24.6 cm / 246 mm behind upright 3rd row on 7-seat model)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan Qashqai +2 tekna 2.0 4WD 5dr 4x4 2009 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210624112348/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nissan-qashqai-2-tekna-20-4wd-5dr-4x4-2009",
+      "read": "2026-12-12"
+    }
+  ]
+}

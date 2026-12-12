@@ -1,0 +1,75 @@
+{
+  "id": "toyota-iq-2008",
+  "make": "Toyota",
+  "model": "iQ",
+  "generation": "1st generation AJ10 (2008–2015)",
+  "years": "2008–2015",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota iQ",
+    "en-GB": "Toyota iQ",
+    "fr-FR": "Toyota iQ",
+    "de-DE": "Toyota iQ",
+    "it-IT": "Toyota iQ",
+    "es-ES": "Toyota iQ"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 77.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 777 mm"
+    },
+    "openingHeight": {
+      "value": 71.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 713 mm (loading sill 82.3 cm / 823 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 93.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 939 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 70.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC rear seats folded down, converted from 707 mm (16.2 cm / 162 mm behind upright rear seats)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Toyota iQ 1.33 3dr hatch 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201029185255/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-iq-133-3dr-hatch-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}

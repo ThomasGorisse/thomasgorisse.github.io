@@ -1,0 +1,76 @@
+{
+  "id": "lexus-gs-2012",
+  "make": "Lexus",
+  "model": "GS",
+  "generation": "4th generation L10 (2012–2018)",
+  "years": "2012–2018",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Lexus GS",
+    "en-GB": "Lexus GS",
+    "fr-FR": "Lexus GS",
+    "de-DE": "Lexus GS",
+    "it-IT": "Lexus GS",
+    "es-ES": "Lexus GS"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1089 mm"
+    },
+    "openingHeight": {
+      "value": 50.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 509 mm (loading sill 69.6 cm / 696 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 84.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 843 mm"
+    },
+    "floorWidth": {
+      "value": 84.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 849 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Lexus GS 300h Executive 4dr saloon 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705113853/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/lexus-gs-300h-executive-4dr-saloon-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

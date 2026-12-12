@@ -1,0 +1,79 @@
+{
+  "id": "saab-9-5-2010",
+  "make": "Saab",
+  "model": "9-5",
+  "generation": "2nd generation YS3G Saloon (2010–2012)",
+  "years": "2010–2012",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Saab 9-5",
+    "en-GB": "Saab 9-5",
+    "fr-FR": "Saab 9-5",
+    "de-DE": "Saab 9-5",
+    "it-IT": "Saab 9-5",
+    "es-ES": "Saab 9-5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 814 mm"
+    },
+    "openingHeight": {
+      "value": 50.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 505 mm (loading sill 74.9 cm / 749 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1037 mm"
+    },
+    "floorWidth": {
+      "value": 105.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1051 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1709 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Saab 9-5 Vector 2.0 TiD 5dr saloon 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022184957/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/saab-9-5-vector-20-tid-5dr-saloon-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

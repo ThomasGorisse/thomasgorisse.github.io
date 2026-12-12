@@ -1,0 +1,75 @@
+{
+  "id": "chevrolet-captiva-2006",
+  "make": "Chevrolet",
+  "model": "Captiva",
+  "generation": "1st generation C100/C140 (2006–2015)",
+  "years": "2006–2015",
+  "body": "suv",
+  "markets": [
+    "IT",
+    "ES",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Chevrolet Captiva",
+    "en-GB": "Chevrolet Captiva",
+    "fr-FR": "Chevrolet Captiva",
+    "de-DE": "Chevrolet Captiva",
+    "it-IT": "Chevrolet Captiva",
+    "es-ES": "Chevrolet Captiva"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 969 mm"
+    },
+    "openingHeight": {
+      "value": 82.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 826 mm (loading sill 76.9 cm / 769 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 96.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 969 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 100.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1006 mm (27.6 cm / 276 mm behind upright 3rd row on 7-seat model)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Chevrolet Captiva 2.4 LT 2WD 5dr 4x4 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210115153816/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/chevrolet-captiva-24-lt-2wd-5dr-4x4-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}
