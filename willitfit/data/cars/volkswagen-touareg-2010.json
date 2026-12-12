@@ -1,0 +1,84 @@
+{
+  "id": "volkswagen-touareg-2010",
+  "make": "Volkswagen",
+  "model": "Touareg",
+  "generation": "2nd generation 7P (2010–2018)",
+  "years": "2010–2018",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Volkswagen Touareg",
+    "en-GB": "Volkswagen Touareg",
+    "fr-FR": "Volkswagen Touareg",
+    "de-DE": "Volkswagen Touareg",
+    "it-IT": "Volkswagen Touareg",
+    "es-ES": "Volkswagen Touareg"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 111.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 94–110 cm range with sliding rear bench)"
+    },
+    "floorWidth": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 580,
+    "cuFtSeatsUp": 20.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Touareg (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/touareg/2015/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

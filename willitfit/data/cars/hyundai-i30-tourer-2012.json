@@ -1,0 +1,86 @@
+{
+  "id": "hyundai-i30-tourer-2012",
+  "make": "Hyundai",
+  "model": "i30 Tourer",
+  "generation": "2nd generation GD Estate (2012–2017)",
+  "years": "2012–2017",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Hyundai i30 Tourer",
+    "en-GB": "Hyundai i30 Tourer",
+    "fr-FR": "Hyundai i30 SW",
+    "de-DE": "Hyundai i30 Kombi",
+    "it-IT": "Hyundai i30 Wagon",
+    "es-ES": "Hyundai i30 CW"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 64 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 528,
+    "cuFtSeatsUp": 18.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Hyundai i30 CW (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/i30/2015/cw/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

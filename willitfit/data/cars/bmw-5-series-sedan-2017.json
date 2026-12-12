@@ -1,0 +1,87 @@
+{
+  "id": "bmw-5-series-sedan-2017",
+  "make": "BMW",
+  "model": "5 Series Sedan",
+  "generation": "7th generation G30 Saloon (2017–2023)",
+  "years": "2017–2023",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 5 Series Sedan",
+    "en-GB": "BMW 5 Series Saloon",
+    "fr-FR": "BMW Série 5 Berline",
+    "de-DE": "BMW 5er Limousine",
+    "it-IT": "BMW Serie 5 Berlina",
+    "es-ES": "BMW Serie 5 Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 81.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 103–112 cm range)"
+    },
+    "floorWidth": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (81–138 cm range)"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 530,
+    "cuFtSeatsUp": 18.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BMW Serie 5 Berlina (2017) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-5/2017/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

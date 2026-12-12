@@ -1,0 +1,86 @@
+{
+  "id": "volkswagen-passat-sedan-2010",
+  "make": "Volkswagen",
+  "model": "Passat Sedan",
+  "generation": "7th generation B7 Saloon (2010–2014)",
+  "years": "2010–2014",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Passat Sedan",
+    "en-GB": "Volkswagen Passat Saloon",
+    "fr-FR": "Volkswagen Passat Berline",
+    "de-DE": "Volkswagen Passat Limousine",
+    "it-IT": "Volkswagen Passat Berlina",
+    "es-ES": "Volkswagen Passat Berlina"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 73 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 565,
+    "cuFtSeatsUp": 20.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Volkswagen Passat Berlina (2011) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volkswagen/passat/2011/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
