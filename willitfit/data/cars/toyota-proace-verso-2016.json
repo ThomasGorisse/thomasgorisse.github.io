@@ -1,0 +1,86 @@
+{
+  "id": "toyota-proace-verso-2016",
+  "make": "Toyota",
+  "model": "Proace Verso",
+  "generation": "1st generation Medium K0 MPV (2016–)",
+  "years": "2016–2026",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Proace Verso",
+    "en-GB": "Toyota Proace Verso",
+    "fr-FR": "Toyota Proace Verso",
+    "de-DE": "Toyota Proace Verso",
+    "it-IT": "Toyota Proace Verso",
+    "es-ES": "Toyota Proace Verso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 3rd row (40–64 cm with sliding seats)"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (116–129 cm range)"
+    },
+    "height": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 58 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 950,
+    "cuFtSeatsUp": 33.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Proace Medio (2016) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/toyota/proace/2016/medio/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

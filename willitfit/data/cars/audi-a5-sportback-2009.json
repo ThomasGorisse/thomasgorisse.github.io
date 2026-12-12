@@ -1,0 +1,83 @@
+{
+  "id": "audi-a5-sportback-2009",
+  "make": "Audi",
+  "model": "A5 Sportback",
+  "generation": "1st generation 8T (2009–2016)",
+  "years": "2009–2016",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi A5 Sportback",
+    "en-GB": "Audi A5 Sportback",
+    "fr-FR": "Audi A5 Sportback",
+    "de-DE": "Audi A5 Sportback",
+    "it-IT": "Audi A5 Sportback",
+    "es-ES": "Audi A5 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm) (loading sill 67.6 cm / 676 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1061 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 480,
+    "cuFtSeatsUp": 17.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Audi A5 8T Sportback",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/audi/a5/8t/sportback/",
+      "read": "2026-12-12"
+    }
+  ]
+}

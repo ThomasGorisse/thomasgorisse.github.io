@@ -1,0 +1,86 @@
+{
+  "id": "opel-agila-2008",
+  "make": "Opel",
+  "model": "Agila",
+  "generation": "2nd generation B (2008–2014)",
+  "years": "2008–2014",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Opel Agila",
+    "en-GB": "Vauxhall Agila",
+    "fr-FR": "Opel Agila",
+    "de-DE": "Opel Agila",
+    "it-IT": "Opel Agila",
+    "es-ES": "Opel Agila"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1004 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 61.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 610 mm"
+    },
+    "floorWidth": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1004 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 125.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1250 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 225,
+    "cuFtSeatsUp": 7.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Opel Agila B",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/opel/agila/b/",
+      "read": "2026-12-12"
+    }
+  ]
+}

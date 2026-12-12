@@ -1,0 +1,84 @@
+{
+  "id": "audi-a3-sedan-2013",
+  "make": "Audi",
+  "model": "A3 Sedan",
+  "generation": "3rd generation 8V Saloon (2013–2020)",
+  "years": "2013–2020",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A3 Sedan",
+    "en-GB": "Audi A3 Saloon",
+    "fr-FR": "Audi A3 Berline",
+    "de-DE": "Audi A3 Limousine",
+    "it-IT": "Audi A3 Sedan",
+    "es-ES": "Audi A3 Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm) (loading sill 68.8 cm / 688 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 951 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 425,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Audi A3 8V Limousine",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/audi/a3/8v/limousine/",
+      "read": "2026-12-12"
+    }
+  ]
+}
