@@ -47,6 +47,12 @@
       "estimated": true,
       "src": 0,
       "note": "1140 mm ÷ 10; rear seats folded. Estimated US transfer from RiDC European Model X 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified. Third row ONLY folded; second row upright, not all rear seats down."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 114,
+      "estimated": true,
+      "src": 1,
+      "note": "RiDC measured the 2018 European seven-seat car with the rearmost row folded, converted from 1140 mm. Estimated transfer to North American trim."
     }
   },
   "volume": {
@@ -59,6 +65,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-x-5dr-saloon-2018",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2018 Tesla Model X seven-seat test (Wayback snapshot)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220812033208/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-x-5dr-saloon-2018",
+      "read": "2026-12-12"
     }
   ]
 }

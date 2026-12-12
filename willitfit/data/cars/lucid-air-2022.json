@@ -1,0 +1,66 @@
+{
+  "id": "lucid-air-2022",
+  "make": "Lucid",
+  "model": "Air",
+  "generation": "1st generation, sedan",
+  "years": "2022–2026",
+  "body": "sedan",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Lucid Air",
+    "en-CA": "Lucid Air",
+    "fr-CA": "Lucid Air"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 151,
+      "estimated": true,
+      "src": 0,
+      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+    },
+    "openingHeight": {
+      "value": 41,
+      "estimated": true,
+      "src": 0,
+      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103,
+      "estimated": true,
+      "src": 0,
+      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+    },
+    "floorWidth": {
+      "value": 104,
+      "estimated": true,
+      "src": 0,
+      "note": "NAF measured floor width on the Norwegian test car; estimated transfer to North American trim"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "NAF boot measurements – Lucid Air",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/lucid-air?tab=test",
+      "read": "2026-12-12"
+    }
+  ]
+}

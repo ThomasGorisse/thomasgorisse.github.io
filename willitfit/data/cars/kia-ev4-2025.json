@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 55,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture height in the annotated test photo, converted from 550 mm"
     },
     "floorLengthSeatsUp": {
       "value": 77.0,
@@ -70,6 +73,12 @@
       "name": "km77 – KIA EV4 (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/ev4/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Kia EV4 81.4 kWh Earth hatchback",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6580-kia-ev4-814-kwh-earth/kia-ev4-814-kwh-earth.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

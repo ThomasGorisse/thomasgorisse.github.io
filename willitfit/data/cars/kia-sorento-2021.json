@@ -25,7 +25,10 @@
       "note": "31 in × 2.54; US vehicle; measured July 2026."
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 33,
+      "estimated": true,
+      "src": 1,
+      "note": "Shorter quoted boot depth for the seven-seat MQ4 facelift with row three upright. Estimated transfer from European test car to US trim."
     },
     "floorWidth": {
       "value": 108.0,
@@ -37,6 +40,12 @@
       "value": null
     },
     "floorLengthSeatsDown": {
+      "value": 104.6,
+      "estimated": false,
+      "src": 0,
+      "note": "41.2 in × 2.54; third row ONLY folded, second row upright; US vehicle; measured July 2026. All-rear-seats-down length unmeasured."
+    },
+    "floorLengthSeatsUp5": {
       "value": 104.6,
       "estimated": false,
       "src": 0,
@@ -53,6 +62,12 @@
       "kind": "comparator",
       "url": "https://www.steadyhomemobility.com/scooter-fit/kia-sorento",
       "read": "2026-12-11"
+    },
+    {
+      "name": "km77 – Kia Sorento MQ4 2024 facelift measured cargo depths",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/sorento/2024/estandar/estandar/mediciones-propias",
+      "read": "2026-12-12"
     }
   ]
 }

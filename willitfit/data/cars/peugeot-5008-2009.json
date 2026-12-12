@@ -33,19 +33,19 @@
       "note": "RiDC height from boot floor to top of opening, with a flush sill, converted from 856 mm"
     },
     "floorLengthSeatsUp": {
-      "value": 96.0,
+      "value": 96,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (26 cm behind 3rd row upright)"
     },
     "floorWidth": {
-      "value": 107.0,
+      "value": 107,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches"
     },
     "height": {
-      "value": 51.0,
+      "value": 51,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot height to tonneau cover"

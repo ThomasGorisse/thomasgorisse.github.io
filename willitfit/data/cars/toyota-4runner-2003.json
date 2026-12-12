@@ -1,0 +1,72 @@
+{
+  "id": "toyota-4runner-2003",
+  "make": "Toyota",
+  "model": "4Runner",
+  "generation": "4th generation N210, two-row cargo layout",
+  "years": "2003–2009",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Toyota 4Runner",
+    "en-CA": "Toyota 4Runner",
+    "fr-CA": "Toyota 4Runner"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 129.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured width at the base of the rear opening, converted from 51 in"
+    },
+    "openingHeight": {
+      "value": 88.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 35 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 106.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Published reference depth behind row two; measurement method undisclosed, converted from 42 in"
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": true,
+      "src": 1,
+      "note": "Published reference width at the wheel wells; measurement method undisclosed, converted from 41 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Toyota 4Runner Forum – fourth-generation rear aperture measurements",
+      "kind": "comparator",
+      "url": "https://www.toyota-4runner.org/threads/quick-help-how-wide-is-rear-cargo-door.35582/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Algorithm Overland – Toyota 4Runner cargo by generation",
+      "kind": "comparator",
+      "url": "https://www.algorithmoverland.com/gear/toyota-4runner",
+      "read": "2026-12-12"
+    }
+  ]
+}

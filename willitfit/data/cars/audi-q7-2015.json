@@ -34,19 +34,19 @@
       "note": "ADAC cargo diagram, p. 4, opening height (five-seat test car), converted from 820 mm"
     },
     "floorLengthSeatsUp": {
-      "value": 120.0,
+      "value": 120,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
     },
     "floorWidth": {
-      "value": 108.0,
+      "value": 108,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches"
     },
     "height": {
-      "value": 41.0,
+      "value": 41,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot height to tonneau cover"
@@ -74,6 +74,12 @@
       "name": "ADAC Autotest – Audi Q7 50 TDI quattro",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6476-audi-q7-50-tdi-quattro-tiptronic-5-sitzer/audi-q7-50-tdi-quattro-tiptronic-5-sitzer.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Audi Q7 3.0 TDI quattro 7 plazas measurements",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/q7/2015/estandar/estandar/q7-30-tdi-272-cv-quattro-tiptronic-8-vel-7-plazas/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

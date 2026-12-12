@@ -62,6 +62,12 @@
       "estimated": false,
       "src": 0,
       "note": "RiDC back row folded down, converted from 1672 mm"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 94,
+      "estimated": true,
+      "src": 1,
+      "note": "Measured behind the second row with the third row folded on a North American six-seat Sport, converted from 37 in; estimated transfer to the catalogue’s seven-seat layout"
     }
   },
   "volume": {
@@ -73,6 +79,12 @@
       "name": "RiDC – Mazda 5 Sports-Line 1.6 CD 5dr MPV 2011 (Wayback Machine copy)",
       "kind": "ridc",
       "url": "http://web.archive.org/web/20210120091230/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mazda-5-sports-line-16-cd-5dr-mpv-2011",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Four Paw Drive – 2012 Mazda5 Sport cargo measurements",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/06/06/2012-mazda-mazda5-sport/",
       "read": "2026-12-12"
     }
   ]

@@ -21,7 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 118,
+      "estimated": true,
+      "src": 1,
+      "note": "Comparator reports 1180 mm for the Prado 150 swing-door aperture. Exact trim and location of the width measurement are unspecified."
     },
     "openingHeight": {
       "value": 88,
@@ -63,6 +66,18 @@
       "name": "Ausfahrt.TV Kofferraum-Check – Toyota Land Cruiser J150 (cargo behind second row)",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/toyota-landcruiser-j15-2009-2024-kofferraum-test/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "RigBlueprint – Toyota Prado 150 rear door aperture",
+      "kind": "comparator",
+      "url": "https://rigblueprint.com/vehicles/toyota-prado-150/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "86 Prado – 2020 Land Cruiser Prado seven-seat cargo measurements",
+      "kind": "comparator",
+      "url": "https://86prado.com/prado-trunk/",
       "read": "2026-12-12"
     }
   ]

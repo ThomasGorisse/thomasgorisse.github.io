@@ -35,7 +35,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 46,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 95.0,
@@ -69,6 +72,12 @@
       "name": "km77 – BYD Han (2023) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/byd/han/2023/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – BYD Han AWD",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/byd-han?tab=test",
       "read": "2026-12-12"
     }
   ]

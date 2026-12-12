@@ -1,0 +1,79 @@
+{
+  "id": "dodge-grand-caravan-2008",
+  "make": "Dodge",
+  "model": "Grand Caravan",
+  "generation": "5th generation, Stow ’n Go",
+  "years": "2008–2020",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Dodge Grand Caravan",
+    "en-CA": "Dodge Grand Caravan",
+    "fr-CA": "Dodge Grand Caravan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 2,
+      "note": "Owner-measured width at a rectangular clearance of 37.5 in tall. Opening broadens near the floor., converted from 36 in"
+    },
+    "openingHeight": {
+      "value": 95.3,
+      "estimated": false,
+      "src": 2,
+      "note": "Owner-measured height at a width of 36 in, converted from 37.5 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 123.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Published wheelhouse width, converted from 1236 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 243.8,
+      "estimated": true,
+      "src": 1,
+      "note": "Conservative minimum from a 4 × 8 ft sheet fitting flat with both rear rows stowed and front seats slightly forward, converted from 96 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 934,
+    "cuFtSeatsUp": 33,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Dodge – 2014 Grand Caravan specifications",
+      "kind": "press-kit",
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2014_DG_Grand_Caravan_SP.pdf#page=3",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Dodge – 2014 Grand Caravan owner manual, Rear Cargo Area",
+      "kind": "manufacturer",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Grand_Caravan/274.pdf#page=282",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "DodgeForum – owner aperture measurements, 2008 Grand Caravan SXT",
+      "kind": "comparator",
+      "url": "https://dodgeforum.com/forum/dodge-caravan/372865-whats-the-height-of-the-rear-door-opening.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 85.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Published five-seat Scénic boot opening height, converted from 858 mm"
     },
     "floorLengthSeatsUp": {
       "value": 85.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251214013824/https://www.km77.com/coches/renault/scenic/2012/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Renault Scénic III short body",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/renault/scenic-2009-jz",
+      "read": "2026-12-12"
     }
   ]
 }

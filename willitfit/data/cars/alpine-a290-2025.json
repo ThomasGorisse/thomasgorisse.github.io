@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 74,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured boot opening height, A290 GTS, converted from 740 mm"
     },
     "floorLengthSeatsUp": {
       "value": 62,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Alpine A290 GTS Premiere Edition (2024) - km77.com",
       "url": "https://www.km77.com/coches/alpine/a290/2025/estandar/estandar/a290-gts-premiere-edition/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express group test – Alpine A290 vs Peugeot E-208 GTi",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370568/alpine-a290-vs-peugeot-e-208-gti-en-garde-french-ev-hot-hatch-duel",
       "read": "2026-12-12"
     }
   ]

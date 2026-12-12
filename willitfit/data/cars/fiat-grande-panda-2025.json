@@ -30,13 +30,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured aperture width in the ADAC cargo photo, converted from 860 mm. Replaces the 102 cm floor-width proxy."
     },
     "openingHeight": {
-      "value": null
+      "value": 57,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured aperture clearance in the ADAC cargo photo, converted from 570 mm"
     },
     "floorLengthSeatsUp": {
       "value": 64.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Fiat Grande Panda (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/fiat/grande-panda/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Fiat Grande Panda Elektro RED",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6527-fiat-grande-panda-electric-red/fiat-grande-panda-electric-red.pdf",
       "read": "2026-12-12"
     }
   ]

@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 70.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Published boot opening height for this generation and body, converted from 702 mm"
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260521200213/https://www.km77.com/coches/audi/a6/2015/avant/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Audi A6 C7 Avant",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a6-2011-c7",
+      "read": "2026-12-12"
     }
   ]
 }

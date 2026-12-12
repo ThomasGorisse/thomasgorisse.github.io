@@ -1,0 +1,73 @@
+{
+  "id": "honda-pilot-2016",
+  "make": "Honda",
+  "model": "Pilot",
+  "generation": "3rd generation YF5/YF6, three-row configuration",
+  "years": "2016–2022",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Honda Pilot",
+    "en-CA": "Honda Pilot",
+    "fr-CA": "Honda Pilot"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.8,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using measured wheel-house width as a proxy; hatch taper unmeasured, converted from 46 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 41.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Edmunds measured the load floor behind the upright third row, converted from 16.5 in"
+    },
+    "floorWidth": {
+      "value": 116.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor width at the wheel wells, converted from 46 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 198.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length from the front seatbacks to the rear door with both rear rows folded, converted from 78 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 119.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured maximum capacity with row three folded and the second row in use, converted from 47 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 524,
+    "cuFtSeatsUp": 18.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Edmunds long-term test – 2016 Honda Pilot cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.edmunds.com/honda/pilot/2016/long-term-road-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "mercedes-gl-class-2007",
+  "make": "Mercedes-Benz",
+  "model": "GL-Class",
+  "generation": "1st generation X164, seven-seat North American body",
+  "years": "2007–2012",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz GL-Class",
+    "en-CA": "Mercedes-Benz GL-Class",
+    "fr-CA": "Mercedes-Benz GL-Class"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.6,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated using the manufacturer wheel-house width as a proxy; opening taper unmeasured, converted from 40.4 in"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 48,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo depth behind the upright third row, converted from 18.9 in"
+    },
+    "floorWidth": {
+      "value": 102.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Published smallest width between the wheel wells, converted from 40.4 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 212.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo length with the second and third rows folded, converted from 83.8 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 130.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo length with the third row folded, converted from 51.5 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mercedes-Benz – 2007 GL-Class brochure, interior dimensions",
+      "kind": "brochure",
+      "url": "https://www.w124performance.com/docs/mb/brochures/2007_brochures/2007_GL-class_v2.0.pdf#page=42",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "subaru-forester-2003",
+  "make": "Subaru",
+  "model": "Forester",
+  "generation": "2nd generation SG",
+  "years": "2003–2008",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Subaru Forester",
+    "en-CA": "Subaru Forester",
+    "fr-CA": "Subaru Forester"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured width at the base of the rear opening, converted from 36 in"
+    },
+    "openingHeight": {
+      "value": 81.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height of the rear opening, converted from 32.25 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length behind the upright rear seats, converted from 31.5 in"
+    },
+    "floorWidth": {
+      "value": 95.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Narrowest measured clearance at the wheel-house cargo hooks, converted from 37.5 in"
+    },
+    "height": {
+      "value": 78.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured cargo floor-to-ceiling height; the lower reported point used if height varies, converted from 31 in"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured floor length to the top of the folded rear seatbacks, converted from 62 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Cars101 – 2007 Subaru Forester cargo-area measurements",
+      "kind": "comparator",
+      "url": "https://www.cars101.com/subaru/forester/forester2007.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

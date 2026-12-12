@@ -1,0 +1,82 @@
+{
+  "id": "ford-expedition-2007",
+  "make": "Ford",
+  "model": "Expedition",
+  "generation": "3rd generation, standard body with three rows",
+  "years": "2007–2017",
+  "body": "suv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Expedition",
+    "en-CA": "Ford Expedition",
+    "fr-CA": "Ford Expedition"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk",
+    "fr-CA": "coffre"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 144,
+      "estimated": true,
+      "src": 1,
+      "note": "Ford Special Service Vehicle rear opening width at the floor; same-generation civilian body trim equivalence unverified, converted from 56.7 in"
+    },
+    "openingHeight": {
+      "value": 87.9,
+      "estimated": true,
+      "src": 1,
+      "note": "Ford Special Service Vehicle rear opening height; civilian body trim equivalence unverified, converted from 34.6 in"
+    },
+    "floorLengthSeatsUp": {
+      "value": 33.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Published floor depth behind the upright third row, converted from 13.1 in"
+    },
+    "floorWidth": {
+      "value": 125,
+      "estimated": false,
+      "src": 0,
+      "note": "Published wheel-house clearance, converted from 49.2 in"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 209.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo depth behind the first row with both rear rows folded, converted from 82.5 in"
+    },
+    "floorLengthSeatsUp5": {
+      "value": 112.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo depth behind the second row with the third row folded, converted from 44.4 in"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 527,
+    "cuFtSeatsUp": 18.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Car and Driver – 2017 Ford Expedition XLT 4x4 specifications",
+      "kind": "comparator",
+      "url": "https://www.caranddriver.com/ford/expedition/specs/2017/ford_expedition-expedition-max_ford-expedition_2017",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2017 Expedition and Expedition EL Special Service Vehicle specifications",
+      "kind": "brochure",
+      "url": "https://policeinterceptor.com/pdf/2017%20Ford%20Police%20brochure.pdf#page=23",
+      "read": "2026-12-12"
+    }
+  ]
+}

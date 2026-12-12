@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 88,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured boot opening height, same-generation facelifted DS No4, converted from 880 mm"
     },
     "floorLengthSeatsUp": {
       "value": 73,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - DS 4 (2021) - km77.com",
       "url": "https://www.km77.com/coches/ds/ds-4/2021/estandar/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express group test – BMW X2 vs DS No4",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370164/bmw-x2-vs-ds-no4-french-fashionista-takes-bavarian-bruiser",
       "read": "2026-12-12"
     }
   ]

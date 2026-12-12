@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 64,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured vertical clearance through the rear opening on the Norwegian test car"
     },
     "floorLengthSeatsUp": {
       "value": 101.5,
@@ -70,6 +73,12 @@
       "name": "km77 – Mazda 6e (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mazda/6e/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF boot measurements – Mazda 6e",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mazda-6e?tab=test",
       "read": "2026-12-12"
     }
   ]
