@@ -1,0 +1,78 @@
+{
+  "id": "renault-megane-estate-2009",
+  "make": "Renault",
+  "model": "Mégane Estate",
+  "generation": "3rd generation Grandtour / Sport Tourer (2009–2016)",
+  "years": "2009–2016",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Mégane Estate",
+    "en-GB": "Renault Megane Sport Tourer",
+    "fr-FR": "Renault Mégane Estate",
+    "de-DE": "Renault Mégane Grandtour",
+    "it-IT": "Renault Mégane SporTour",
+    "es-ES": "Renault Mégane Sport Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1000 mm"
+    },
+    "openingHeight": {
+      "value": 75.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 753 mm (loading sill 56.0 cm / 560 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 970 mm"
+    },
+    "floorWidth": {
+      "value": 110.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1103 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1678 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Megane Grandtour dCi 110 FAP 1.5 5dr estate 2009 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210122201213/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-megane-grandtour-dci-110-fap-15-5dr-estate",
+      "read": "2026-12-12"
+    }
+  ]
+}

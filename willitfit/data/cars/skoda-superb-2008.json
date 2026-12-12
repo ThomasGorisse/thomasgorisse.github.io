@@ -1,0 +1,78 @@
+{
+  "id": "skoda-superb-2008",
+  "make": "Škoda",
+  "model": "Superb",
+  "generation": "2nd generation B6 (2008–2015)",
+  "years": "2008–2015",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Superb",
+    "en-GB": "Skoda Superb",
+    "fr-FR": "Škoda Superb",
+    "de-DE": "Škoda Superb",
+    "it-IT": "Škoda Superb",
+    "es-ES": "Škoda Superb"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 941 mm"
+    },
+    "openingHeight": {
+      "value": 69.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 697 mm (loading sill 71.5 cm / 715 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1084 mm"
+    },
+    "floorWidth": {
+      "value": 100.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1007 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 198.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1982 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Skoda Superb 2.0 TDi 5dr saloon 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210119151517/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-superb-20-tdi-5dr-saloon-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}

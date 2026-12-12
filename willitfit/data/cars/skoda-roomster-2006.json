@@ -1,0 +1,78 @@
+{
+  "id": "skoda-roomster-2006",
+  "make": "Škoda",
+  "model": "Roomster",
+  "generation": "1st generation 5J (2006–2015)",
+  "years": "2006–2015",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Roomster",
+    "en-GB": "Skoda Roomster",
+    "fr-FR": "Škoda Roomster",
+    "de-DE": "Škoda Roomster",
+    "it-IT": "Škoda Roomster",
+    "es-ES": "Škoda Roomster"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1022 mm"
+    },
+    "openingHeight": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1004 mm (loading sill 63.4 cm / 634 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 802 mm"
+    },
+    "floorWidth": {
+      "value": 100.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1003 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 124.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1245 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Škoda Skoda Roomster Comfort 1.2 TSi 5dr MPV 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201027174114/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-roomster-comfort-12-tsi-5dr-mpv-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}
