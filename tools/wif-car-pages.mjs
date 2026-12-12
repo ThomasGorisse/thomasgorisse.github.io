@@ -243,7 +243,11 @@ export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'),
     out.set(p, block(readFileSync(p,'utf8'), `<p><a href="/willitfit/cars/">See all ${cars.length} cars</a></p>`, '<footer'));
   }
   const sitemap = join(root, 'sitemap.xml');
-  out.set(sitemap, block(readFileSync(sitemap,'utf8'), ['/willitfit/cars/', ...cars.map(path)].map(p => `  <url><loc>${ORIGIN}${p}</loc></url>`).join('\n'), '</urlset>'));
+  // lastmod = the newest day a source was read for that car, so Google can tell fresh pages apart.
+  const read = c => (c.sources || []).map(s => s.read || '').filter(r => /^\d{4}-\d{2}-\d{2}$/.test(r)).sort().pop();
+  const newest = cars.map(read).filter(Boolean).sort().pop();
+  const entry = (p, day) => `  <url><loc>${ORIGIN}${p}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}</url>`;
+  out.set(sitemap, block(readFileSync(sitemap,'utf8'), [entry('/willitfit/cars/', newest), ...cars.map(c => entry(path(c), read(c)))].join('\n'), '</urlset>'));
   return out;
 }
 export function generate(options = {}, write = false) {
