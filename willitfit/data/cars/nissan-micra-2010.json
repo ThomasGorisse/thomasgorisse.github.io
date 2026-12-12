@@ -1,0 +1,78 @@
+{
+  "id": "nissan-micra-2010",
+  "make": "Nissan",
+  "model": "Micra",
+  "generation": "4th generation K13 (2010–2017)",
+  "years": "2010–2017",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Micra",
+    "en-GB": "Nissan Micra",
+    "fr-FR": "Nissan Micra",
+    "de-DE": "Nissan Micra",
+    "it-IT": "Nissan Micra",
+    "es-ES": "Nissan Micra"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 908 mm"
+    },
+    "openingHeight": {
+      "value": 91.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 913 mm (loading sill 68.5 cm / 685 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 58.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 587 mm"
+    },
+    "floorWidth": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 995 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 98.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 989 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan Micra tekna 1.2 DIG-S 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210115233239/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nissan-micra-tekna-12-dig-s-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

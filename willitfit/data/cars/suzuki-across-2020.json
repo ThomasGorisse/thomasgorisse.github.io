@@ -1,0 +1,78 @@
+{
+  "id": "suzuki-across-2020",
+  "make": "Suzuki",
+  "model": "Across",
+  "generation": "1st generation (2020–)",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Suzuki Across",
+    "en-GB": "Suzuki Across",
+    "fr-FR": "Suzuki Across",
+    "de-DE": "Suzuki Across",
+    "it-IT": "Suzuki Across",
+    "es-ES": "Suzuki Across"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1040 mm"
+    },
+    "openingHeight": {
+      "value": 77.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 776 mm (loading sill 71.0 cm / 710 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1010 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1805 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Suzuki Across 2.5 Plug-in-Hybrid 5dr saloon 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705105558/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/across-25-plug-hybrid-5dr-saloon-2021-1",
+      "read": "2026-12-12"
+    }
+  ]
+}

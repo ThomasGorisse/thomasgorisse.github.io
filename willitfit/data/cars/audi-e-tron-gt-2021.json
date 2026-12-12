@@ -1,0 +1,79 @@
+{
+  "id": "audi-e-tron-gt-2021",
+  "make": "Audi",
+  "model": "e-tron GT",
+  "generation": "1st generation FW (2021–)",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi e-tron GT",
+    "en-GB": "Audi e-tron GT",
+    "fr-FR": "Audi e-tron GT",
+    "de-DE": "Audi e-tron GT",
+    "it-IT": "Audi e-tron GT",
+    "es-ES": "Audi e-tron GT"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 914 mm"
+    },
+    "openingHeight": {
+      "value": 44.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 445 mm (loading sill 67.5 cm / 675 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1040 mm"
+    },
+    "floorWidth": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 890 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 189.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1890 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi e-tron GT quattro 4dr coupe 2021 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220705105938/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-tron-gt-quattro-4dr-coupe-2021",
+      "read": "2026-12-12"
+    }
+  ]
+}
