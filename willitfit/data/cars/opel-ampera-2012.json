@@ -1,0 +1,82 @@
+{
+  "id": "opel-ampera-2012",
+  "make": "Opel",
+  "model": "Ampera",
+  "generation": "1st generation PHEV (2012–2015)",
+  "years": "2012–2015",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "DE",
+    "CH",
+    "AT",
+    "NO",
+    "SE",
+    "UK",
+    "FR",
+    "IT",
+    "ES"
+  ],
+  "names": {
+    "en-US": "Opel Ampera",
+    "en-GB": "Vauxhall Ampera",
+    "fr-FR": "Opel Ampera",
+    "de-DE": "Opel Ampera",
+    "it-IT": "Opel Ampera",
+    "es-ES": "Opel Ampera"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 38.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 84 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 310,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Opel Ampera (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/opel/ampera/2012/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

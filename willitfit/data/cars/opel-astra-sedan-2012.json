@@ -1,0 +1,81 @@
+{
+  "id": "opel-astra-sedan-2012",
+  "make": "Opel",
+  "model": "Astra Sedan",
+  "generation": "4th generation Astra J 4-Door Saloon (2012–2018)",
+  "years": "2012–2018",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "PT",
+    "ES",
+    "DE",
+    "AT",
+    "CH",
+    "NL",
+    "BE",
+    "IT",
+    "IE"
+  ],
+  "names": {
+    "en-US": "Opel Astra Sedan",
+    "en-GB": "Vauxhall Astra Saloon",
+    "fr-FR": "Opel Astra Sedan",
+    "de-DE": "Opel Astra Limousine",
+    "it-IT": "Opel Astra Sedan",
+    "es-ES": "Opel Astra Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 54.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 74 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Opel Astra Sedán (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/opel/astra/2012/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

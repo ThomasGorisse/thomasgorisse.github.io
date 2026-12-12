@@ -1,0 +1,80 @@
+{
+  "id": "dacia-logan-2021",
+  "make": "Dacia",
+  "model": "Logan",
+  "generation": "3rd generation Sedan (2021–)",
+  "years": "2021–2026",
+  "body": "sedan",
+  "markets": [
+    "PL",
+    "ES",
+    "PT",
+    "BE",
+    "NL",
+    "CH",
+    "AT",
+    "DE",
+    "FR",
+    "IT"
+  ],
+  "names": {
+    "en-US": "Dacia Logan",
+    "en-GB": "Dacia Logan",
+    "fr-FR": "Dacia Logan",
+    "de-DE": "Dacia Logan",
+    "it-IT": "Dacia Logan",
+    "es-ES": "Dacia Logan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "km77 – Dacia Logan 4 puertas (2021) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/dacia/logan/2021/4-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
