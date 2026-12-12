@@ -1,0 +1,82 @@
+{
+  "id": "toyota-gr-yaris-2020",
+  "make": "Toyota",
+  "model": "GR Yaris",
+  "generation": "1st generation XP210 AWD 3-Door (2020–)",
+  "years": "2020–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota GR Yaris",
+    "en-GB": "Toyota GR Yaris",
+    "fr-FR": "Toyota GR Yaris",
+    "de-DE": "Toyota GR Yaris",
+    "it-IT": "Toyota GR Yaris",
+    "es-ES": "Toyota GR Yaris"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 89.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Kofferraum-Check measured interior boot width (89 cm)"
+    },
+    "openingHeight": {
+      "value": 58.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height at opening (58 cm; loading sill 69 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check depth at floor behind 2nd row (56 cm; 52 cm at top)"
+    },
+    "floorWidth": {
+      "value": 89.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check interior boot width (89 cm)"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check height to parcel shelf (36 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 120.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check depth with rear seats folded (120 cm; 160 cm to pushed-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 174,
+    "cuFtSeatsUp": 6.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check.de – Toyota GR Yaris Kofferraum Test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/toyota-gr-yaris-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}

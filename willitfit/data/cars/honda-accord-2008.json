@@ -1,0 +1,78 @@
+{
+  "id": "honda-accord-2008",
+  "make": "Honda",
+  "model": "Accord",
+  "generation": "8th generation CU European Saloon (2008–2015)",
+  "years": "2008–2015",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda Accord",
+    "en-GB": "Honda Accord",
+    "fr-FR": "Honda Accord",
+    "de-DE": "Honda Accord",
+    "it-IT": "Honda Accord",
+    "es-ES": "Honda Accord"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 948 mm"
+    },
+    "openingHeight": {
+      "value": 52.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 526 mm (loading sill 67.0 cm / 670 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1110 mm"
+    },
+    "floorWidth": {
+      "value": 76.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 764 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 186.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1869 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda Accord Executive 2.0 4dr saloon 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200804113232/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/honda-accord-executive-20-4dr-saloon-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

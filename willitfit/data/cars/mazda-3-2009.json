@@ -1,0 +1,79 @@
+{
+  "id": "mazda-3-2009",
+  "make": "Mazda",
+  "model": "3",
+  "generation": "2nd generation BL Hatchback (2009–2013)",
+  "years": "2009–2013",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda 3",
+    "en-GB": "Mazda 3",
+    "fr-FR": "Mazda 3",
+    "de-DE": "Mazda 3",
+    "it-IT": "Mazda 3",
+    "es-ES": "Mazda 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 91.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 911 mm"
+    },
+    "openingHeight": {
+      "value": 81.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 811 mm (loading sill 68.9 cm / 689 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 872 mm"
+    },
+    "floorWidth": {
+      "value": 103.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1032 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 166.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1668 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Mazda 3 2.2 CD Edition (DPF) 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210225185552/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mazda-3-22-cd-edition-dpf-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

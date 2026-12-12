@@ -1,0 +1,78 @@
+{
+  "id": "volkswagen-golf-estate-2007",
+  "make": "Volkswagen",
+  "model": "Golf Estate",
+  "generation": "5th/6th generation Variant (2007–2013)",
+  "years": "2007–2013",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Golf SportWagen",
+    "en-GB": "Volkswagen Golf Estate",
+    "fr-FR": "Volkswagen Golf SW",
+    "de-DE": "Volkswagen Golf Variant",
+    "it-IT": "Volkswagen Golf Variant",
+    "es-ES": "Volkswagen Golf Variant"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1007 mm"
+    },
+    "openingHeight": {
+      "value": 74.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 742 mm (loading sill 63.7 cm / 637 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1054 mm"
+    },
+    "floorWidth": {
+      "value": 100.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1004 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 169.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1696 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volkswagen Golf 5 Variant Trendline 1.6 TDI 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201019235756/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-golf-5-variant-trendline-16-tdi-5dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

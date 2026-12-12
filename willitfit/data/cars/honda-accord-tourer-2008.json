@@ -1,0 +1,78 @@
+{
+  "id": "honda-accord-tourer-2008",
+  "make": "Honda",
+  "model": "Accord Tourer",
+  "generation": "8th generation CW Estate (2008–2015)",
+  "years": "2008–2015",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Honda Accord Tourer",
+    "en-GB": "Honda Accord Tourer",
+    "fr-FR": "Honda Accord Tourer",
+    "de-DE": "Honda Accord Tourer",
+    "it-IT": "Honda Accord Tourer",
+    "es-ES": "Honda Accord Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1080 mm"
+    },
+    "openingHeight": {
+      "value": 71.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 713 mm (loading sill 59.6 cm / 596 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1079 mm"
+    },
+    "floorWidth": {
+      "value": 78.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 785 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 193.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1930 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda Accord Tourer 2.2 i DTEC 5dr estate 2008 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200814050015/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/honda-accord-tourer-22-i-dtec-5dr-estate-2008",
+      "read": "2026-12-12"
+    }
+  ]
+}
