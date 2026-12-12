@@ -1,0 +1,90 @@
+{
+  "id": "bmw-8-series-gran-coupe-2019",
+  "make": "BMW",
+  "model": "8 Series Gran Coupé",
+  "generation": "1st generation G16 (2019–)",
+  "years": "2019–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW 8 Series Gran Coupé",
+    "en-GB": "BMW 8 Series Gran Coupé",
+    "fr-FR": "BMW Série 8 Gran Coupé",
+    "de-DE": "BMW 8er Gran Coupé",
+    "it-IT": "BMW Serie 8 Gran Coupé",
+    "es-ES": "BMW Serie 8 Gran Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 80.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (80 cm)"
+    },
+    "openingHeight": {
+      "value": 46.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (46 cm; loading sill 76 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (108 cm)"
+    },
+    "floorWidth": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (80 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 170.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (170 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 440,
+    "cuFtSeatsUp": 15.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 BMW M850i xDrive Gran Coupe (G16)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-bmw-m850i-xdrive-gran-coupe-g16/",
+      "read": "2026-12-12"
+    }
+  ]
+}

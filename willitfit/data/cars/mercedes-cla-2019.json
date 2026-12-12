@@ -1,0 +1,90 @@
+{
+  "id": "mercedes-cla-2019",
+  "make": "Mercedes-Benz",
+  "model": "CLA",
+  "generation": "2nd generation C118 (2019–2025)",
+  "years": "2019–2025",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz CLA",
+    "en-GB": "Mercedes-Benz CLA",
+    "fr-FR": "Mercedes-Benz CLA",
+    "de-DE": "Mercedes-Benz CLA",
+    "it-IT": "Mercedes-Benz CLA",
+    "es-ES": "Mercedes-Benz CLA"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (92 cm) (loading sill 77 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (105 cm)"
+    },
+    "floorWidth": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (92 cm)"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior trunk height (37 cm; loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 152.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (152 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 460,
+    "cuFtSeatsUp": 16.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 Mercedes-Benz CLA 250 4Matic Edition1 (C118)",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-mercedes-benz-cla-250-4matic-edition1-c118/",
+      "read": "2026-12-12"
+    }
+  ]
+}

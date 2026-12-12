@@ -1,0 +1,90 @@
+{
+  "id": "mazda-3-sedan-2019",
+  "make": "Mazda",
+  "model": "3 Sedan",
+  "generation": "4th generation BP Fastback Sedan (2019–)",
+  "years": "2019–2026",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mazda3 Sedan",
+    "en-GB": "Mazda3 Saloon",
+    "fr-FR": "Mazda3 Berline",
+    "de-DE": "Mazda3 Fastback",
+    "it-IT": "Mazda3 Sedan",
+    "es-ES": "Mazda3 Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (100 cm)"
+    },
+    "openingHeight": {
+      "value": 53.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot opening/interior height (53 cm; loading sill 77 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (110 cm)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (100 cm)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 174.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (174 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2019 Mazda3 Fastback Skyactiv-X 2.0 M Hybrid",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2019-mazda3-fastback-skyactiv-x-2-0-m-hybrid/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "toyota-gt86-2012",
+  "make": "Toyota",
+  "model": "GT86",
+  "generation": "1st generation ZN6 (2012–2020)",
+  "years": "2012–2020",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota 86",
+    "en-GB": "Toyota GT86",
+    "fr-FR": "Toyota GT86",
+    "de-DE": "Toyota GT86",
+    "it-IT": "Toyota GT86",
+    "es-ES": "Toyota GT86"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 102.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm) (loading sill 70 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (80 cm)"
+    },
+    "floorWidth": {
+      "value": 102.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (102 cm)"
+    },
+    "height": {
+      "value": 35.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior trunk height (35 cm; loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 135.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (135 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 243,
+    "cuFtSeatsUp": 8.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2020 Toyota GT86 Pure",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2020-toyota-gt86-pure/",
+      "read": "2026-12-12"
+    }
+  ]
+}

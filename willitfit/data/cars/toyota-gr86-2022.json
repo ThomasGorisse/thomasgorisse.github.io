@@ -1,0 +1,90 @@
+{
+  "id": "toyota-gr86-2022",
+  "make": "Toyota",
+  "model": "GR86",
+  "generation": "2nd generation ZN8 (2022–2024)",
+  "years": "2022–2024",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota GR86",
+    "en-GB": "Toyota GR86",
+    "fr-FR": "Toyota GR86",
+    "de-DE": "Toyota GR86",
+    "it-IT": "Toyota GR86",
+    "es-ES": "Toyota GR86"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (103 cm) (loading sill 70 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (79 cm)"
+    },
+    "floorWidth": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (103 cm)"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior trunk height (36 cm; loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 135.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (135 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 276,
+    "cuFtSeatsUp": 9.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2022 Toyota GR86 Pure",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2022-toyota-gr86-pure/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "ds-9-2021",
+  "make": "DS Automobiles",
+  "model": "DS 9",
+  "generation": "1st generation X83 (2021–2024)",
+  "years": "2021–2024",
+  "body": "sedan",
+  "markets": [
+    "FR",
+    "BE",
+    "NL",
+    "CH",
+    "AT",
+    "DE",
+    "IT",
+    "ES",
+    "PT",
+    "PL",
+    "UK"
+  ],
+  "names": {
+    "en-US": "DS 9",
+    "en-GB": "DS 9",
+    "fr-FR": "DS 9",
+    "de-DE": "DS 9",
+    "it-IT": "DS 9",
+    "es-ES": "DS 9"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "derived from Ausfahrt.TV measured narrowest boot width (100 cm) (loading sill 77 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth to rear seat base (104 cm)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured boot width at narrowest point (100 cm)"
+    },
+    "height": {
+      "value": 37.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured interior trunk height (37 cm; loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Ausfahrt.TV measured floor depth with rear seats folded (180 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 510,
+    "cuFtSeatsUp": 18.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ausfahrt.TV – 2021 DS 9 E-Tense 225 Rivoli+ AT8",
+      "kind": "comparator",
+      "url": "https://ausfahrt.tv/2021-ds-9-e-tense-225-rivoli-at8/",
+      "read": "2026-12-12"
+    }
+  ]
+}
