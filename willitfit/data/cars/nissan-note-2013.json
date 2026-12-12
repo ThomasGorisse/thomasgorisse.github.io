@@ -1,0 +1,78 @@
+{
+  "id": "nissan-note-2013",
+  "make": "Nissan",
+  "model": "Note",
+  "generation": "2nd generation E12 (2013–2017)",
+  "years": "2013–2017",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Nissan Note",
+    "en-GB": "Nissan Note",
+    "fr-FR": "Nissan Note",
+    "de-DE": "Nissan Note",
+    "it-IT": "Nissan Note",
+    "es-ES": "Nissan Note"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 92.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 920 mm"
+    },
+    "openingHeight": {
+      "value": 82.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 829 mm (loading sill 64.7 cm / 647 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 640 mm"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 960 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 146.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1460 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Nissan Note 1.2 DIG-S tekna 5dr mpv 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201022184422/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nissan-note-12-dig-s-tekna-5dr-mpv-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}

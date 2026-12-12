@@ -1,0 +1,78 @@
+{
+  "id": "kgm-tivoli-2015",
+  "make": "KGM",
+  "model": "Tivoli",
+  "generation": "1st generation SsangYong / KGM Tivoli (2015–)",
+  "years": "2015–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "IT",
+    "DE",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "SsangYong Tivoli",
+    "en-GB": "KGM Tivoli",
+    "fr-FR": "KGM Tivoli",
+    "de-DE": "KGM Tivoli",
+    "it-IT": "KGM Tivoli",
+    "es-ES": "KGM Tivoli"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 940 mm"
+    },
+    "openingHeight": {
+      "value": 71.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 715 mm (loading sill 82.5 cm / 825 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 68.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 685 mm"
+    },
+    "floorWidth": {
+      "value": 106.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1065 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 145.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1455 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – KGM Tivoli 1.5 GDI-T 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20200811035709/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tivoli-15-gdi-t-5dr-saloon-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "volvo-v70-2007",
+  "make": "Volvo",
+  "model": "V70",
+  "generation": "3rd generation P3 (2007–2016)",
+  "years": "2007–2016",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volvo V70",
+    "en-GB": "Volvo V70",
+    "fr-FR": "Volvo V70",
+    "de-DE": "Volvo V70",
+    "it-IT": "Volvo V70",
+    "es-ES": "Volvo V70"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1156 mm"
+    },
+    "openingHeight": {
+      "value": 72.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 726 mm (loading sill 65.6 cm / 656 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1095 mm"
+    },
+    "floorWidth": {
+      "value": 113.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1135 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 188.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1885 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Volvo V70 T5 Summum Geartronic 5dr estate 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220707050340/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-v70-t5-summum-geartronic-5dr-estate-2014",
+      "read": "2026-12-12"
+    }
+  ]
+}
