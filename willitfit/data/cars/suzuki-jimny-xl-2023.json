@@ -1,0 +1,73 @@
+{
+  "id": "suzuki-jimny-xl-2023",
+  "make": "Suzuki",
+  "model": "Jimny XL",
+  "generation": "JC74 five-door long-wheelbase SUV (Nomade in Japan)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Suzuki Jimny XL",
+    "en-AU": "Suzuki Jimny XL",
+    "en-NZ": "Suzuki Jimny XL"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Lower rear aperture span. Upper span is 1030 mm (1015 mm)."
+    },
+    "openingHeight": {
+      "value": 85,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (850 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 59,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (590 mm)."
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated floor clearance uses the lower aperture span as a conservative proxy. The drawing shows 1210 mm higher up inside the load area (1015 mm)."
+    },
+    "height": {
+      "value": 96,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (960 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 124,
+      "estimated": false,
+      "src": 0,
+      "note": "Length with the second row folded. The folded seatbacks are raised above the boot floor (1240 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 211,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Suzuki Japan – Jimny Nomade five-door press information, cargo drawing",
+      "kind": "press-kit",
+      "url": "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf#page=8",
+      "read": "2026-12-12"
+    }
+  ]
+}

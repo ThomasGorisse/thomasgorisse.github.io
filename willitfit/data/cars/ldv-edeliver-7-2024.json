@@ -1,0 +1,67 @@
+{
+  "id": "ldv-edeliver-7-2024",
+  "make": "LDV",
+  "model": "eDeliver 7 SWB Van",
+  "generation": "1st generation, short wheelbase and low roof",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "LDV eDeliver 7 SWB Van",
+    "en-AU": "LDV eDeliver 7 SWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 142.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1425 mm)."
+    },
+    "openingHeight": {
+      "value": 124.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1242 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 254.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2547 mm)."
+    },
+    "floorWidth": {
+      "value": 139,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1390 mm)."
+    },
+    "height": {
+      "value": 132.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1328 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5900,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "LDV Australia – eDeliver 7 specifications",
+      "kind": "brochure",
+      "url": "https://admin.i-motor.com.au/ssl/CMS/files_cms/95290_ldv-edeliver7-specs-jan24.pdf#page=3",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ldv-deliver-9-lwb-2020",
+  "make": "LDV",
+  "model": "Deliver 9 LWB Van",
+  "generation": "1st generation, long wheelbase, Australian mid roof / New Zealand high roof",
+  "years": "2020–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "LDV Deliver 9 LWB Van",
+    "en-AU": "LDV Deliver 9 LWB Van",
+    "en-NZ": "LDV Deliver 9 LWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 157,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1570 mm)."
+    },
+    "openingHeight": {
+      "value": 186.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1864 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 341.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (3413 mm)."
+    },
+    "floorWidth": {
+      "value": 136,
+      "estimated": false,
+      "src": 1,
+      "note": "Smaller published width between wheel arches for the matching cargo body (NZ sheet). AU sheet lists 1366 mm (1360 mm)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "LDV Australia – MY24 Deliver 9 van specifications",
+      "kind": "brochure",
+      "url": "https://resource.digitaldealer.com.au/pdf/54787357768da01e2ae91d212899569.pdf#page=3",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "LDV New Zealand – Deliver 9 technical specifications",
+      "kind": "brochure",
+      "url": "https://www.ldv.co.nz/media/43qlvbf5/fad-2857-01-ldv-nz-my24-salespack-deliver9bigger-warranty-nov25.pdf#page=5",
+      "read": "2026-12-12"
+    }
+  ]
+}

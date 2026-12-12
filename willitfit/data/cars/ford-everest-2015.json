@@ -1,0 +1,75 @@
+{
+  "id": "ford-everest-2015",
+  "make": "Ford",
+  "model": "Everest",
+  "generation": "UA / U375 seven-seat generation",
+  "years": "2015–2022",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Ford Everest",
+    "en-AU": "Ford Everest",
+    "en-NZ": "Ford Everest"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated rear aperture width from the measured Chinese-market boot width (1100 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 42,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (420 mm)."
+    },
+    "floorWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Chinese-market rear cargo width used as a floor-width estimate. Span is unspecified (1100 mm)."
+    },
+    "height": {
+      "value": 76,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (760 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 198,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (1980 mm)."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 110,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length behind the second row, third row folded (1100 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Autohome – seven-seat Ford Everest boot measurements and comparison",
+      "kind": "comparator",
+      "url": "https://www.autohome.com.cn/3518/0/32/Section.html?pvareaid=101503",
+      "read": "2026-12-12"
+    }
+  ]
+}

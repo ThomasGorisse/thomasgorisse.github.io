@@ -1,0 +1,75 @@
+{
+  "id": "gwm-tank-300-2020",
+  "make": "GWM",
+  "model": "Tank 300",
+  "generation": "1st generation five-seat SUV",
+  "years": "2020–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "GWM Tank 300",
+    "en-AU": "GWM Tank 300",
+    "en-NZ": "GWM Tank 300"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 108,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated rear aperture width from the measured interior cargo width (1080 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 79,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (790 mm)."
+    },
+    "floorWidth": {
+      "value": 108,
+      "estimated": true,
+      "src": 0,
+      "note": "Measured interior cargo width used as a floor-width estimate. Span is unspecified (1080 mm)."
+    },
+    "height": {
+      "value": 68,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (680 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 150,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (1500 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Autohome – cargo-dimension comparison of six off-road SUVs",
+      "kind": "comparator",
+      "url": "https://www.autohome.com.cn/drive/202501/1303715-3.html",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "GWM Australia – Tank 300 model and range",
+      "kind": "manufacturer",
+      "url": "https://www.gwmanz.com/au/models/suv/tank-300/",
+      "read": "2026-12-12"
+    }
+  ]
+}

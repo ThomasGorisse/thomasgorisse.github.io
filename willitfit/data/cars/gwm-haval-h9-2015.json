@@ -1,0 +1,72 @@
+{
+  "id": "gwm-haval-h9-2015",
+  "make": "GWM",
+  "model": "Haval H9",
+  "generation": "1st generation seven-seat SUV",
+  "years": "2015–2021",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "GWM Haval H9",
+    "en-AU": "GWM Haval H9",
+    "en-NZ": "GWM Haval H9"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated swing-door aperture width from the seven-seat test cargo width. Separate door clearance is unpublished (1100 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 110,
+      "estimated": true,
+      "src": 0,
+      "note": "Seven-seat boot width used for the floor. Test does not identify a narrowest span, and the five-seat test measured 1120 mm at its narrowest (1100 mm)."
+    },
+    "height": {
+      "value": 86,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (860 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 186,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (1860 mm)."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 98,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length behind the second row, third row folded (980 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Autohome – Haval H9 cargo measurements, seven-seat and five-seat tests",
+      "kind": "comparator",
+      "url": "https://www.autohome.com.cn/3298/5453/32/Section.html",
+      "read": "2026-12-12"
+    }
+  ]
+}

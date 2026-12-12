@@ -1,0 +1,66 @@
+{
+  "id": "ldv-edeliver-3-2020",
+  "make": "LDV",
+  "model": "eDeliver 3",
+  "generation": "1st generation, New Zealand short-wheelbase panel van",
+  "years": "2020–2026",
+  "body": "van",
+  "markets": [
+    "NZ"
+  ],
+  "names": {
+    "en-US": "LDV eDeliver 3",
+    "en-AU": "LDV eDeliver 3",
+    "en-NZ": "LDV eDeliver 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 122,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the width between wheel arches (1220 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 216,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2160 mm)."
+    },
+    "floorWidth": {
+      "value": 122,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1220 mm)."
+    },
+    "height": {
+      "value": 133,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1330 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 4500,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "LDV New Zealand – eDeliver 3 technical specifications",
+      "kind": "brochure",
+      "url": "https://www.ldv.co.nz/media/qqrdfohj/ldv-nz-my24-edeliver-3.pdf#page=4",
+      "read": "2026-12-12"
+    }
+  ]
+}

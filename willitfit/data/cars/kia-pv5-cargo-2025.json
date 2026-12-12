@@ -1,0 +1,73 @@
+{
+  "id": "kia-pv5-cargo-2025",
+  "make": "Kia",
+  "model": "PV5 Cargo",
+  "generation": "1st generation standard-roof panel van",
+  "years": "2025–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Kia PV5 Cargo",
+    "en-AU": "Kia PV5 Cargo",
+    "en-NZ": "Kia PV5 Cargo"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 134.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Published rear opening span (1343 mm). Kia New Zealand also lists a narrower 920 mm span."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 225.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2255 mm)."
+    },
+    "floorWidth": {
+      "value": 133,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1330 mm)."
+    },
+    "height": {
+      "value": 152,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1520 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 4420,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Kia New Zealand – PV5 cargo range and specifications",
+      "kind": "manufacturer",
+      "url": "https://www.kia.co.nz/vehicles/pv5/range-and-specifications/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Kia Australia – PV5 Cargo mechanical and feature list",
+      "kind": "brochure",
+      "url": "https://www.kia.com/content/dam/kwcms/au/en/images/pdf/pv5/kia-pv5-brochure.pdf#page=2",
+      "read": "2026-12-12"
+    }
+  ]
+}

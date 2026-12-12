@@ -1,0 +1,73 @@
+{
+  "id": "renault-trafic-lwb-van-2001",
+  "make": "Renault",
+  "model": "Trafic LWB Van",
+  "generation": "X83 second generation long-wheelbase standard-roof panel van",
+  "years": "2001–2014",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "Renault Trafic LWB Van",
+    "en-AU": "Renault Trafic LWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 139,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1390 mm)."
+    },
+    "openingHeight": {
+      "value": 132,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1320 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 281.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2815 mm)."
+    },
+    "floorWidth": {
+      "value": 126.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1268 mm)."
+    },
+    "height": {
+      "value": 138.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1387 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 5900,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Vauxhall – X83 Vivaro panel van dimensional drawings, equivalent Renault Trafic body",
+      "kind": "brochure",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/historical-brochures/discounted-models/vivaro/Vivaro_september_2011.pdf#page=42",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Carsales – Australian long-wheelbase X83 Trafic",
+      "kind": "comparator",
+      "url": "https://www.carsales.com.au/cars/details/2012-renault-trafic-lwb-auto/OAG-AD-24600595/",
+      "read": "2026-12-12"
+    }
+  ]
+}

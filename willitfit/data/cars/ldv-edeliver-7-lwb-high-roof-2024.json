@@ -1,0 +1,67 @@
+{
+  "id": "ldv-edeliver-7-lwb-high-roof-2024",
+  "make": "LDV",
+  "model": "eDeliver 7 LWB High Roof Van",
+  "generation": "1st generation, long wheelbase and high roof",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "LDV eDeliver 7 LWB High Roof Van",
+    "en-AU": "LDV eDeliver 7 LWB High Roof Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 142.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1425 mm)."
+    },
+    "openingHeight": {
+      "value": 149.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1494 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 291.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2913 mm)."
+    },
+    "floorWidth": {
+      "value": 139,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1390 mm)."
+    },
+    "height": {
+      "value": 169.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1693 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 8700,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "LDV Australia – eDeliver 7 specifications",
+      "kind": "brochure",
+      "url": "https://admin.i-motor.com.au/ssl/CMS/files_cms/95290_ldv-edeliver7-specs-jan24.pdf#page=3",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "peugeot-expert-l2-van-2007",
+  "make": "Peugeot",
+  "model": "Expert L2 Van",
+  "generation": "G9 second generation long-wheelbase panel van",
+  "years": "2007–2016",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "Peugeot Expert L2 Van",
+    "en-AU": "Peugeot Expert L2 Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 123.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1237 mm)."
+    },
+    "openingHeight": {
+      "value": 127.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1272 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 258.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2584 mm)."
+    },
+    "floorWidth": {
+      "value": 125,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1250 mm)."
+    },
+    "height": {
+      "value": 145,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1450 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6000,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Peugeot Australia – Expert G9 L1/L2 cargo area dimensions",
+      "kind": "brochure",
+      "url": "https://xr793.org/wp-content/uploads/2023/07/2011-Peugeot-Expert-Specs-AUS.pdf#page=5",
+      "read": "2026-12-12"
+    }
+  ]
+}

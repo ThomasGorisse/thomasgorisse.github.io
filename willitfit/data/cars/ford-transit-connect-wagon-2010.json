@@ -1,0 +1,65 @@
+{
+  "id": "ford-transit-connect-wagon-2010",
+  "make": "Ford",
+  "model": "Transit Connect Passenger Wagon",
+  "generation": "1st generation North American five-seat high-roof wagon",
+  "years": "2010–2013",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect Passenger Wagon",
+    "en-CA": "Ford Transit Connect Passenger Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 127.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening width at the floor (50.2 in)."
+    },
+    "openingHeight": {
+      "value": 132.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening height (52.1 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 122.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Floor width at the wheelhouses (48.1 in)."
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 205.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum floor length with second-row seating folded (81 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": 78.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford – 2012 Transit Connect U.S. van and wagon cargo specifications",
+      "kind": "brochure",
+      "url": "https://www.auto-brochures.com/makes/Ford/Transit%20Connect/Ford_US%20Transit_Connect_2012.pdf#page=11",
+      "read": "2026-12-12"
+    }
+  ]
+}

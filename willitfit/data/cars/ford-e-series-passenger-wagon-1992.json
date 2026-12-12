@@ -1,0 +1,67 @@
+{
+  "id": "ford-e-series-passenger-wagon-1992",
+  "make": "Ford",
+  "model": "E-Series Passenger Wagon",
+  "generation": "4th generation Econoline regular-wheelbase E-150 passenger wagon",
+  "years": "1992–2014",
+  "body": "mpv",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford E-Series Passenger Wagon",
+    "en-CA": "Ford E-Series Passenger Wagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 138.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening width at the floor (54.4 in)."
+    },
+    "openingHeight": {
+      "value": 118.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear opening height (46.8 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": null
+    },
+    "floorWidth": {
+      "value": 129.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Wagon cargo width between wheelhouses (51.1 in)."
+    },
+    "height": {
+      "value": 131.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (51.9 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 306.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum interior floor length with the removable rear benches taken out (120.6 in)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Ford – 2014 E-Series Wagon source book, rear and interior dimensions",
+      "kind": "manufacturer",
+      "url": "https://madocumentupload.marketingassociates.com/api/Document/GetFile?v1=4309787&v2=053118020646&v3=60&v4=2dfa97e6871b527e44606b907d90396026fb793956a0b226b4fcf345&v5=False",
+      "read": "2026-12-12"
+    }
+  ]
+}

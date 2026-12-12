@@ -1,0 +1,73 @@
+{
+  "id": "farizon-v7e-2026",
+  "make": "Farizon",
+  "model": "V7E",
+  "generation": "1st generation short-wheelbase low-roof electric cargo van",
+  "years": "2026–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Farizon V7E",
+    "en-AU": "Farizon V7E",
+    "en-NZ": "Farizon V7E"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Rear aperture width estimated from the measured wheel-arch clearance (1251 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 268.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Australian load-space length. NZ lists more than 2870 mm without specifying the same measurement endpoints (2685 mm)."
+    },
+    "floorWidth": {
+      "value": 125.1,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1251 mm)."
+    },
+    "height": {
+      "value": 169,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1690 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 6950,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "CarExpert Australia – Farizon V7E load-space dimension table",
+      "kind": "comparator",
+      "url": "https://origin.carexpert.com.au/car-reviews/2026-farizon-v7e-review",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Farizon New Zealand – V7E specification and pricing",
+      "kind": "manufacturer",
+      "url": "https://www.farizon.nz/v7e",
+      "read": "2026-12-12"
+    }
+  ]
+}

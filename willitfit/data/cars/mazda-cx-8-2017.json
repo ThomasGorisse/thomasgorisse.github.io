@@ -1,0 +1,81 @@
+{
+  "id": "mazda-cx-8-2017",
+  "make": "Mazda",
+  "model": "CX-8",
+  "generation": "KG three-row SUV, dimensions from the late-2022 refresh",
+  "years": "2017–2023",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Mazda CX-8",
+    "en-AU": "Mazda CX-8",
+    "en-NZ": "Mazda CX-8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture width from the published wheelhouse span. Aperture width is unpublished (1000 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 50,
+      "estimated": false,
+      "src": 0,
+      "note": "Published cargo length with the third row upright (500 mm)."
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "Mazda Japan wheelhouse span with third row folded (1000 mm)."
+    },
+    "height": {
+      "value": 74,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (740 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 189,
+      "estimated": false,
+      "src": 0,
+      "note": "Shorter published length with both rear rows folded (1890 mm)."
+    },
+    "floorLengthSeatsUp5": {
+      "value": 110,
+      "estimated": false,
+      "src": 0,
+      "note": "Shorter published length with third row folded (1100 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Mazda Japan – CX-8 KG luggage-compartment dimensions, November 2022 update",
+      "kind": "manufacturer",
+      "url": "https://www.faq.mazda.com/faq/show/6884?back=front%2Fcategory%3Ashow&category_id=78&faq_id=7533&keyword=USB&page=10&site_domain=default&sort=sort_access&sort_order=desc",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mazda Australia – CX-8 updates for 2023",
+      "kind": "press-kit",
+      "url": "https://www.mazda.com.au/mazda-news/mazda-cx-8-whats-new-for-2023/",
+      "read": "2026-12-12"
+    }
+  ]
+}

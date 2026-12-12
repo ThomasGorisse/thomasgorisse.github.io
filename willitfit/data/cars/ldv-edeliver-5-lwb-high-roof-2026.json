@@ -1,0 +1,73 @@
+{
+  "id": "ldv-edeliver-5-lwb-high-roof-2026",
+  "make": "LDV",
+  "model": "eDeliver 5 LWB High Roof Van",
+  "generation": "1st generation, long wheelbase and high roof",
+  "years": "2026–2026",
+  "body": "van",
+  "markets": [
+    "AU"
+  ],
+  "names": {
+    "en-US": "LDV eDeliver 5 LWB High Roof Van",
+    "en-AU": "LDV eDeliver 5 LWB High Roof Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 130.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1305 mm)."
+    },
+    "openingHeight": {
+      "value": 149,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1490 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 304.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (3042 mm)."
+    },
+    "floorWidth": {
+      "value": 125,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1250 mm)."
+    },
+    "height": {
+      "value": 167.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1675 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 8700,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "WhichCar – Australian LDV eDeliver 5 specifications and cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.whichcar.com.au/news/ldv-edeliver-5-fully-electric-van-lands-in-australia",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "LDV Australia – eDeliver 5 model range",
+      "kind": "manufacturer",
+      "url": "https://www.ldvautomotive.com.au/vehicles/ldv-edeliver-5/",
+      "read": "2026-12-12"
+    }
+  ]
+}

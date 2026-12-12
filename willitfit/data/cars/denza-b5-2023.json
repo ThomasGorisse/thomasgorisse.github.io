@@ -1,0 +1,75 @@
+{
+  "id": "denza-b5-2023",
+  "make": "Denza",
+  "model": "B5",
+  "generation": "1st generation five-seat SUV (Fangchengbao Bao 5 in China)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Denza B5",
+    "en-AU": "Denza B5",
+    "en-NZ": "Denza B5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured tailgate aperture width on Chinese-market Bao 5 (1150 mm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 78.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (785 mm)."
+    },
+    "floorWidth": {
+      "value": 112,
+      "estimated": false,
+      "src": 0,
+      "note": "Lower of the two measured interior widths (1120 mm)."
+    },
+    "height": {
+      "value": 97,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (970 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": 171,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all rear rows folded (1710 mm)."
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Autohome – cargo-dimension comparison of six off-road SUVs",
+      "kind": "comparator",
+      "url": "https://www.autohome.com.cn/drive/202501/1303715-3.html",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – Fangchengbao Bao 5 aperture test, via Autohome",
+      "kind": "comparator",
+      "url": "https://chejiahao.autohome.com.cn/info/14905590",
+      "read": "2026-12-12"
+    }
+  ]
+}

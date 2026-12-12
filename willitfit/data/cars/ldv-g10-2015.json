@@ -1,0 +1,69 @@
+{
+  "id": "ldv-g10-2015",
+  "make": "LDV",
+  "model": "G10 Cargo Van",
+  "generation": "1st generation, tailgate cargo van",
+  "years": "2015–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "LDV G10 Cargo Van",
+    "en-AU": "LDV G10 Cargo Van",
+    "en-NZ": "LDV G10 Cargo Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 137,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1370 mm)."
+    },
+    "openingHeight": {
+      "value": 117.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1179 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 250,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2500 mm)."
+    },
+    "floorWidth": {
+      "value": 127.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1278 mm)."
+    },
+    "height": {
+      "value": 127,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1270 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "LDV New Zealand – G10 Cargo Van technical specifications",
+      "kind": "brochure",
+      "url": "https://www.ldv.co.nz/media/hrzjq41b/g10.pdf#page=4",
+      "read": "2026-12-12"
+    }
+  ]
+}

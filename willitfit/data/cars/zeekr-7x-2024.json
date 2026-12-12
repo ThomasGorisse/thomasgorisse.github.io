@@ -1,0 +1,67 @@
+{
+  "id": "zeekr-7x-2024",
+  "make": "Zeekr",
+  "model": "7X",
+  "generation": "1st generation, five-seat SUV",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Zeekr 7X",
+    "en-AU": "Zeekr 7X",
+    "en-NZ": "Zeekr 7X"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured hatch opening width (109 cm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 102,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor depth (102 cm)."
+    },
+    "floorWidth": {
+      "value": 106,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured boot floor width (106 cm)."
+    },
+    "height": {
+      "value": 47,
+      "estimated": false,
+      "src": 0,
+      "note": "NAF measured height from the floor to the top of the rear seat back (47 cm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 539,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "NAF – Zeekr 7X boot measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/zeekr-7x?tab=test",
+      "read": "2026-12-12"
+    }
+  ]
+}

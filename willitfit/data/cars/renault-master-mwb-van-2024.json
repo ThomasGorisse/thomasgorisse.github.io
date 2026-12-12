@@ -1,0 +1,75 @@
+{
+  "id": "renault-master-mwb-van-2024",
+  "make": "Renault",
+  "model": "Master MWB Van",
+  "generation": "4th generation mid-wheelbase standard-height L2H2 van",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Renault Master MWB Van",
+    "en-AU": "Renault Master MWB Van",
+    "en-NZ": "Renault Master MWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 158,
+      "estimated": false,
+      "src": 0,
+      "note": "Australian L2H2 rear door opening width (1580 mm)."
+    },
+    "openingHeight": {
+      "value": 175.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Smaller published rear aperture height for the New Zealand 10.8 m³ body. AU sheet lists 1820 mm (1755 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 308.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Smaller published maximum cargo-bay length for the Australian L2H2. NZ 10.8 m³ sheet lists 3225 mm (3083 mm)."
+    },
+    "floorWidth": {
+      "value": 138,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1380 mm)."
+    },
+    "height": {
+      "value": 188.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Smaller published internal height on the New Zealand 10.8 m³ body. AU sheet lists 1894 mm (1885 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Renault Australia – New Master dimensions, L2H2",
+      "kind": "brochure",
+      "url": "https://cdn.yeecar.com.au/uploads/file/20260121/renault_master_spec.pdf#page=5",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault New Zealand – All-new Master load bay dimensions",
+      "kind": "manufacturer",
+      "url": "https://www.renault.co.nz/vans/all-new-master",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ford-transit-connect-lwb-van-2014",
+  "make": "Ford",
+  "model": "Transit Connect Cargo Van LWB",
+  "generation": "2nd generation North American long-wheelbase two-seat panel van",
+  "years": "2014–2023",
+  "body": "van",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "names": {
+    "en-US": "Ford Transit Connect Cargo Van LWB",
+    "en-CA": "Ford Transit Connect Cargo Van LWB"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-CA": "trunk"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 125.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo opening width (49.3 in)."
+    },
+    "openingHeight": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear cargo opening height (44 in)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 221.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Cargo length at the floor behind the front seats (87.3 in)."
+    },
+    "floorWidth": {
+      "value": 122.7,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheelhouses (48.3 in)."
+    },
+    "height": {
+      "value": 126.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Maximum internal cargo height (49.7 in)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": 130.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Ford – 2014 Transit Connect van and wagon brochure",
+      "kind": "brochure",
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/ford/2014-transitconnect.pdf#page=19",
+      "read": "2026-12-12"
+    }
+  ]
+}

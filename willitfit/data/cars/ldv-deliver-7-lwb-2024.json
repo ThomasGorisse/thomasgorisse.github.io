@@ -1,0 +1,76 @@
+{
+  "id": "ldv-deliver-7-lwb-2024",
+  "make": "LDV",
+  "model": "Deliver 7 LWB Van",
+  "generation": "1st generation, long wheelbase",
+  "years": "2024–2026",
+  "body": "van",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "LDV Deliver 7 LWB Van",
+    "en-AU": "LDV Deliver 7 LWB Van",
+    "en-NZ": "LDV Deliver 7 LWB Van"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 142.5,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1425 mm)."
+    },
+    "openingHeight": {
+      "value": 134.2,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1342 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 291.3,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (2913 mm)."
+    },
+    "floorWidth": {
+      "value": 139,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1390 mm)."
+    },
+    "height": {
+      "value": 142.8,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1428 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 7200,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "LDV Australia – Deliver 7 van specifications",
+      "kind": "brochure",
+      "url": "https://imotor-cms-uploads.s3.ap-southeast-2.amazonaws.com/jotxsrmfgwhhuzsb5y6sq98dqt8k#page=3",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "LDV New Zealand – Deliver 7 technical specifications",
+      "kind": "brochure",
+      "url": "https://ldv.co.nz/media/oopju31f/deliver-7.pdf#page=4",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "foton-eview-connect-2026",
+  "make": "Foton",
+  "model": "eView Connect Low Roof",
+  "generation": "Low-roof electric cargo van",
+  "years": "2026–2026",
+  "body": "van",
+  "markets": [
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Foton eView Connect Low Roof",
+    "en-AU": "Foton eView Connect Low Roof",
+    "en-NZ": "Foton eView Connect Low Roof"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 140,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture width (1400 mm)."
+    },
+    "openingHeight": {
+      "value": 132,
+      "estimated": false,
+      "src": 0,
+      "note": "Rear aperture height (1320 mm)."
+    },
+    "floorLengthSeatsUp": {
+      "value": 310,
+      "estimated": false,
+      "src": 0,
+      "note": "Load-floor length with all seats upright (3100 mm)."
+    },
+    "floorWidth": {
+      "value": 125,
+      "estimated": false,
+      "src": 0,
+      "note": "Width between wheel arches (1250 mm)."
+    },
+    "height": {
+      "value": 145,
+      "estimated": false,
+      "src": 0,
+      "note": "Internal cargo height (1450 mm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 7500,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Foton New Zealand – eView Connect low- and high-roof cargo specifications",
+      "kind": "brochure",
+      "url": "https://media.adtorqueedge.com/new-cars/foton-nz/e-view-connect/brochure.pdf#page=4",
+      "read": "2026-12-12"
+    }
+  ]
+}

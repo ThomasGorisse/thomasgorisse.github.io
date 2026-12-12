@@ -1,0 +1,73 @@
+{
+  "id": "geely-ex5-2024",
+  "make": "Geely",
+  "model": "EX5",
+  "generation": "1st generation (Galaxy E5 in China)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "AU",
+    "NZ"
+  ],
+  "names": {
+    "en-US": "Geely EX5",
+    "en-AU": "Geely EX5",
+    "en-NZ": "Geely EX5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-AU": "boot",
+    "en-NZ": "boot"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100,
+      "estimated": true,
+      "src": 0,
+      "note": "Estimated aperture width uses the minimum boot-floor width of the tested Geely E5 (100 cm)."
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 84,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum depth in the km77 Geely E5 row. The maximum is 87 cm (84 cm)."
+    },
+    "floorWidth": {
+      "value": 100,
+      "estimated": false,
+      "src": 0,
+      "note": "Minimum width in the km77 Geely E5 row (100 cm)."
+    },
+    "height": {
+      "value": 45,
+      "estimated": false,
+      "src": 0,
+      "note": "Measured height to the luggage cover (45 cm)."
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 461,
+    "cuFtSeatsUp": null,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Zeekr X and Geely E5 boot measurements, dimensions table",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/zeekr/x/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Geely – EX5 launch in Australia and New Zealand",
+      "kind": "press-kit",
+      "url": "https://newsroom.geely.com/geely-auto-debuts-australia-new-zealand",
+      "read": "2026-12-12"
+    }
+  ]
+}
