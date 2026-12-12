@@ -1,0 +1,78 @@
+{
+  "id": "ford-grand-tourneo-connect-2014",
+  "make": "Ford",
+  "model": "Grand Tourneo Connect",
+  "generation": "2nd generation Long (2014–2022)",
+  "years": "2014–2022",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Grand Tourneo Connect",
+    "en-GB": "Ford Grand Tourneo Connect",
+    "fr-FR": "Ford Grand Tourneo Connect",
+    "de-DE": "Ford Grand Tourneo Connect",
+    "it-IT": "Ford Grand Tourneo Connect",
+    "es-ES": "Ford Grand Tourneo Connect"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1196 mm"
+    },
+    "openingHeight": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1140 mm (loading sill 55.5 cm / 555 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 55.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 7-seat behind 3rd row upright, converted from 559 mm"
+    },
+    "floorWidth": {
+      "value": 119.4,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1194 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 127.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC behind 2nd row with 3rd row folded down, converted from 1271 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Grand Tourneo Connect 1.6 TDCi Titanium 5dr estate 2014 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210302201708/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-grand-tourneo-connect-16-tdci-titanium-5dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

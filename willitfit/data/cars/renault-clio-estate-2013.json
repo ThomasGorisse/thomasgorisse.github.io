@@ -1,0 +1,77 @@
+{
+  "id": "renault-clio-estate-2013",
+  "make": "Renault",
+  "model": "Clio Estate",
+  "generation": "4th generation Estate / Grandtour (2013–2019)",
+  "years": "2013–2019",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Renault Clio Estate",
+    "en-GB": "Renault Clio Sport Tourer",
+    "fr-FR": "Renault Clio Estate",
+    "de-DE": "Renault Clio Grandtour",
+    "it-IT": "Renault Clio Sporter",
+    "es-ES": "Renault Clio Sport Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 103.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1035 mm"
+    },
+    "openingHeight": {
+      "value": 68.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 687 mm (loading sill 59.9 cm / 599 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 85.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 852 mm"
+    },
+    "floorWidth": {
+      "value": 96.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 961 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 160.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1602 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Renault Clio Grandtour dCi 90 55kW 5dr estate 2013 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201125022249/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-clio-grandtour-dci-90-55kw-5dr-estate-2013",
+      "read": "2026-12-12"
+    }
+  ]
+}
