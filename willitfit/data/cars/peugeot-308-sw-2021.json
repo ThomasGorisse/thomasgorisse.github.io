@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.9,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Peugeot width between wheel housings (1029 mm); tailgate aperture width not separately published"
+      "value": 78,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot aperture span in the ADAC annotated rear-view photo (780 mm converted to cm); replaces the 102.9 cm estimate"
     },
     "openingHeight": {
       "value": 60,

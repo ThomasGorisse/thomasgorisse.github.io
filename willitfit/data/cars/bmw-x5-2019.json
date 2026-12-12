@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 109.4,
-      "estimated": true,
-      "src": 0,
-      "note": "1094 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1094 mm converted to cm); replaces the 109.4 cm estimate"
     },
     "openingHeight": {
       "value": 79.9,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x5-5dr-saloon-2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "X5 5dr saloon 2020 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210118004219/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x5-5dr-saloon-2020",
+      "read": "2026-12-12"
     }
   ]
 }

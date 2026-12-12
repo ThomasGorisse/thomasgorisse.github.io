@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.5,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 103,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 104.5 cm estimate"
     },
     "openingHeight": {
       "value": 46,

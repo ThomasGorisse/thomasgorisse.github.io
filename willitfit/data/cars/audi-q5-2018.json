@@ -19,10 +19,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.5,
-      "estimated": true,
-      "src": 0,
-      "note": "1125 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 113.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the FY SUV (1133 mm converted to cm); replaces the 112.5 cm estimate"
     },
     "openingHeight": {
       "value": 78.7,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q5-20-quattro-5dr-saloon-2017",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Audi Q5 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/q5-2020-fy-80a",
+      "read": "2026-12-12"
     }
   ]
 }

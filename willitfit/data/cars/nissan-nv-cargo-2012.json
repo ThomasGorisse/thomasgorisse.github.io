@@ -27,7 +27,10 @@
       "note": "Published maximum rear door opening width, converted from 61.6 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 124.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear door opening height for the standard-roof NV Cargo in the early-generation U.S. brochure (48.9 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 304.8,
@@ -60,6 +63,12 @@
       "name": "Nissan – 2015 NV Cargo press kit",
       "kind": "press-kit",
       "url": "https://usa.nissannews.com/en-US/releases/release-fbb23577838a4e59864b1b2dd8a376cb",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Nissan – 2013 NV Cargo brochure",
+      "kind": "brochure",
+      "url": "https://cdn.dealereprocess.org/cdn/brochures/nissan/2013-nvcargo.pdf#page=15",
       "read": "2026-12-12"
     }
   ]

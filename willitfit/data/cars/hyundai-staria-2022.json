@@ -29,13 +29,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 123.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 109,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper tailgate span on the Staria Hybrid Signature in the ADAC rear-view diagram (1090 mm converted to cm); replaces the 123 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 119,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical opening from the load sill in the ADAC rear-view diagram (1190 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 79.0,
@@ -66,6 +69,12 @@
       "name": "km77 – Hyundai Staria (2022) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/hyundai/staria/2022/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Hyundai Staria HEV Signature",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6530-hyundai-staria-16-t-gdi-hev-signature-automatik/hyundai-staria-16-t-gdi-hev-signature-automatik.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

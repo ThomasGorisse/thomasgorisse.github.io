@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 69.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 60,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured front luggage compartment opening width; replaces the 69 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 40,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured front luggage compartment opening height"
     },
     "floorLengthSeatsUp": {
       "value": 39.0,
@@ -81,6 +84,12 @@
       "name": "km77 – Porsche 911 Coupé (2019) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/porsche/911/2019/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Porsche 911 Coupé (2019) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/porsche/911/2019/coupe/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

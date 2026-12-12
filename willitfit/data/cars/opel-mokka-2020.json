@@ -22,16 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.1,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Vauxhall UK maximum loadspace width (1021 mm); tailgate aperture width not separately published"
+      "value": 95,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the Mokka-e test vehicle; replaces the 102.1 cm estimate"
     },
     "openingHeight": {
-      "value": 78.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Vauxhall UK maximum loadspace height (780 mm); tailgate aperture height not separately published"
+      "value": 68,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the Mokka-e test vehicle; replaces the 78 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 66.7,
@@ -69,6 +69,12 @@
       "kind": "brochure",
       "url": "https://nd-mediagallery2-public-production.s3.amazonaws.com/5a82179119b8a54a5cb816a13e518797/webmokkapricespecguide.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "NAF – Opel Mokka cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/opel-mokka-e",
+      "read": "2026-12-12"
     }
   ]
 }

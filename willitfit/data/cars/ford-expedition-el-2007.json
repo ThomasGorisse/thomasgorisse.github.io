@@ -22,9 +22,9 @@
   "cm": {
     "openingWidth": {
       "value": 144,
-      "estimated": true,
-      "src": 1,
-      "note": "Ford Special Service Vehicle rear opening width at the floor; same-generation civilian body trim equivalence unverified, converted from 56.7 in"
+      "estimated": false,
+      "src": 3,
+      "note": "Rear cargo opening width at the floor of the long-wheelbase Expedition EL (56.7 in converted to cm); replaces the 144 cm estimate"
     },
     "openingHeight": {
       "value": 86.6,
@@ -82,6 +82,12 @@
       "name": "Ford – 2007 Expedition owner guide, EL (US) and Max (Canada)",
       "kind": "manufacturer",
       "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/07exdog1e.pdf#page=202",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2016 Fleet Preview Guide",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2020/03/2016-Ford-Fleet-Preview-Guide.pdf#page=22",
       "read": "2026-12-12"
     }
   ]

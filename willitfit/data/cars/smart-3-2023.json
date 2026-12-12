@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check narrowest boot width (99 cm)"
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 99 cm estimate"
     },
     "openingHeight": {
       "value": 65.0,
@@ -75,6 +75,12 @@
       "name": "Kofferraum-Check – smart #3",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/smart-3-kofferraum-test/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Smart #3 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/smart-3",
       "read": "2026-12-12"
     }
   ]

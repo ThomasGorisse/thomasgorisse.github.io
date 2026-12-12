@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1080 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 60.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the Vectra C Caravan estate (608 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 117.0,
@@ -80,6 +83,12 @@
       "name": "AutoCentrum.pl – Opel Vectra C Kombi",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/opel/vectra/c/kombi/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Opel Vectra Estate cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/opel/vectra-2005-vectra-c",
       "read": "2026-12-12"
     }
   ]

@@ -1,5 +1,86 @@
 # Will It Fit catalogue gaps
 
+## Measured opening widths and key gaps · 2026-12-12
+
+The catalogue has 1,065 generations. This pass updated 166 existing records and added zero cars in every market.
+
+Measured apertures replaced 146 of 468 opening-width estimates. There were 82 narrower readings, 27 confirmations at the same width, and 37 wider readings. The median absolute difference was 5.8 cm. Among the narrower readings, the median decrease was 9 cm. 322 opening widths still carry their previous estimate. The measurement notes identify the span when the source specifies it, including upper, lower, beltline, minimum, or maximum width.
+
+55 of the original 320 incomplete records now have all four key figures. 265 still have at least one key gap. Some cars appear under more than one field.
+
+| Key figure | Still missing | Filled in this pass |
+| --- | ---: | ---: |
+| Opening width | 9 | 4 |
+| Opening height | 244 | 49 |
+| Floor length with all rows upright | 18 | 5 |
+| Narrow floor width | 0 | 0 |
+
+Remaining sources commonly publish interior width, shelf clearance, hatch height above ground, or cargo volume. Some measurements cover a different body, market trim, or seat configuration. A separate set of RiDC links had no readable public snapshot. The Rivian R2's production hatch width remains unverified. In several three-row cars the published dimensions begin behind row two, or the cargo well behind row three has no usable floor-length figure. [Rivian R2 measurement record](https://sundryard.com/rivian-r2-measurement-dataset#measurements), [Grand Cherokee L tape measurements](https://www.steadyhomemobility.com/scooter-fit/jeep-grand-cherokee-l), [Sedona cargo-well review](https://4pdrive.wordpress.com/2012/05/02/2006-kia-sedona/).
+
+The catalogue schema accepts apertures from 40 cm and floor lengths from 30 cm. Some published measurements fall below those limits. Examples include the BMW 520d's 285 mm opening, the Mazda3 SportSedán's 370 mm minimum opening height, and the Toyota iQ's 162 mm floor length behind the upright seats. [ADAC 520d diagram](https://assets.adac.de/image/upload/v1769495895/ADAC-eV/KOR/Text/PDF/bmw-520d-steptronic_bsxsyn.pdf#page=4), [km77 Mazda3 SportSedán](https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias/detalle), [RiDC Toyota iQ snapshot](http://web.archive.org/web/20201029185255/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-iq-133-3dr-hatch-2010).
+
+### Cars with a key gap
+
+**Opening width**
+
+`chevrolet-equinox-2010`, `chrysler-pacifica-2017`, `cupra-terramar-2024`, `honda-odyssey-2011`, `jeep-grand-cherokee-2011`, `jeep-grand-cherokee-l-2021`, `rivian-r2-2027`, `toyota-4runner-2025`, `toyota-fj-cruiser-2007`
+
+**Floor length with all rows upright**
+
+`chevrolet-captiva-2006`, `chevrolet-tahoe-2015`, `chevrolet-traverse-2024`, `chrysler-town-country-2008`, `dodge-grand-caravan-2008`, `honda-element-2003`, `honda-odyssey-2011`, `honda-passport-2019`, `kia-sedona-2006`, `lexus-gx-460-2010`, `lucid-gravity-2025`, `nissan-qashqai-plus-2-2008`, `suzuki-jimny-2018`, `toyota-iq-2008`, `toyota-sequoia-2001`, `toyota-sienna-2004`, `toyota-sienna-2011`, `volkswagen-caddy-2004`
+
+**Opening height**
+
+- `alfa-romeo-159-sportwagon-2006`, `alpine-a390-2026`, `aston-martin-dbx-2020`, `audi-a2-1999`, `audi-a3-sedan-2013`, `audi-a4-avant-2001`, `audi-a4-avant-2004`, `audi-a5-sportback-2009`, `audi-a6-avant-1998`, `audi-a6-avant-2005`, `audi-a6-sedan-2011`, `audi-a6-sedan-2025`, `audi-a7-sportback-2011`, `audi-a8-2010`, `audi-a8-2018`
+- `baic-x75-2023`, `bmw-2-series-active-tourer-2014`, `bmw-2-series-cabrio-2015`, `bmw-2-series-coupe-2014`, `bmw-2-series-gran-tourer-2015`, `bmw-3-series-touring-2005`, `bmw-4-series-cabrio-2021`, `bmw-4-series-gran-coupe-2014`, `bmw-5-series-sedan-2023`, `bmw-5-series-touring-1997`, `bmw-5-series-touring-2010`, `bmw-6-series-coupe-2011`, `bmw-6-series-gran-coupe-2012`, `bmw-7-series-2008`, `bmw-7-series-2015`
+- `bmw-i3-sedan-2027`, `bmw-x4-2014`, `bmw-x4-2019`, `bmw-xm-2023`, `bmw-z4-2019`, `buick-enclave-2008`, `byd-dolphin-g-2026`, `byd-seal-2023`, `byd-seal-6-2024`, `changan-deepal-s07-2024`, `chevrolet-aveo-sedan-2011`, `chevrolet-cruze-2011`, `chevrolet-malibu-2012`, `chevrolet-spark-2010`, `chevrolet-suburban-2007`
+- `chevrolet-suburban-2015`, `chevrolet-suburban-2021`, `chevrolet-tahoe-2007`, `chrysler-town-country-2008`, `citroen-c-elysee-2013`, `citroen-c3-aircross-2024`, `citroen-c4-picasso-2013`, `citroen-c6-2005`, `citroen-c8-2002`, `citroen-ds3-2010`, `citroen-xsara-picasso-1999`, `dacia-logan-2021`, `dfsk-600-2024`, `dfsk-f5-2020`, `ds-5-2011`
+- `ds-9-2021`, `ds-no8-2025`, `ebro-s400-2025`, `ebro-s700-2025`, `ebro-s800-2025`, `ebro-s900-2026`, `fiat-500e-2020`, `fiat-doblo-2001`, `fiat-doblo-2010`, `fiat-seicento-1998`, `fiat-tipo-sedan-2016`, `ford-bronco-2021`, `ford-focus-estate-2011`, `ford-focus-sedan-2011`, `ford-mondeo-estate-2001`
+- `ford-mustang-2015`, `ford-tourneo-courier-2014`, `ford-tourneo-custom-lwb-2013`, `geely-e2-2026`, `geely-starray-2025`, `gwm-ora-07-2024`, `honda-jazz-2015`, `honda-passport-2019`, `honda-pilot-2016`, `honda-prelude-2026`, `honda-zr-v-2023`, `hyundai-elantra-2011`, `hyundai-elantra-2017`, `hyundai-i30-2012`, `hyundai-i30-tourer-2012`
+- `hyundai-i40-sedan-2012`, `hyundai-veloster-2011`, `ineos-grenadier-2022`, `jaecoo-5-2025`, `jaecoo-7-2024`, `jaecoo-8-2025`, `jaguar-f-pace-2017`, `jaguar-xe-2015`, `jaguar-xf-2016`, `jaguar-xf-sportbrake-2012`, `jaguar-xj-2010`, `jeep-compass-2007`, `jeep-wrangler-unlimited-2018`, `kgm-rexton-2024`, `kgm-torres-2024`
+- `kia-ceed-sportswagon-2012`, `kia-ev4-sedan-2025`, `kia-k4-2026`, `kia-optima-2016`, `kia-optima-sportswagon-2016`, `kia-rio-2017`, `kia-sorento-2015`, `lancia-thema-2011`, `lancia-ypsilon-2024`, `land-rover-range-rover-2013`, `land-rover-range-rover-sport-2005`, `land-rover-range-rover-sport-2023`, `leapmotor-b05-2026`, `leapmotor-c10-2024`, `leapmotor-t03-2024`
+- `lexus-gx-550-2024`, `lexus-is-2013`, `lincoln-corsair-2020`, `lotus-eletre-2023`, `maserati-levante-2016`, `maxus-euniq-5-2022`, `mazda-3-sedan-2013`, `mazda-6-tourer-2013`, `mazda-cx-6e-2026`, `mercedes-c-class-coupe-2011`, `mercedes-c-class-sedan-2021`, `mercedes-cla-2019`, `mercedes-e-class-coupe-2017`, `mercedes-e-class-sedan-2009`, `mercedes-e-class-sedan-2023`
+- `mercedes-metris-passenger-2016`, `mercedes-s-class-2013`, `mercedes-s-class-2021`, `mercedes-sl-2022`, `mercedes-t-class-2022`, `mercedes-vaneo-2002`, `mg-mg4-urban-2026`, `mg-mgs6-2026`, `mg-zs-2024`, `mini-convertible-2016`, `mini-cooper-2024`, `mini-coupe-2012`, `mitsubishi-i-miev-2011`, `mitsubishi-outlander-2025`, `mitsubishi-pajero-2007`
+- `nissan-murano-2015`, `nissan-murano-2025`, `nissan-pathfinder-2022`, `omoda-5-2024`, `omoda-7-2025`, `omoda-9-2025`, `opel-agila-2008`, `opel-ampera-2012`, `opel-astra-2009`, `opel-astra-estate-1998`, `opel-astra-estate-2004`, `opel-astra-sedan-2012`, `opel-cascada-2013`, `opel-insignia-2008`, `peugeot-307-2001`
+- `peugeot-408-2022`, `peugeot-508-sedan-2011`, `peugeot-partner-van-1996`, `polestar-5-2025`, `porsche-911-2012`, `porsche-cayenne-coupe-2024`, `porsche-panamera-2009`, `renault-espace-1997`, `renault-grand-espace-1998`, `renault-grand-scenic-2004`, `renault-kadjar-2015`, `renault-kangoo-van-2008`, `renault-laguna-estate-2001`, `renault-latitude-2011`, `renault-scenic-1996`
+- `renault-talisman-estate-2016`, `renault-talisman-sedan-2016`, `renault-thalia-2008`, `renault-twingo-2026`, `saab-9-3-1998`, `saab-9-5-estate-1999`, `saturn-outlook-2007`, `seat-ibiza-2008`, `seat-leon-2020`, `seat-leon-estate-2013`, `seat-tarraco-2018`, `seat-toledo-2012`, `seres-3-2023`, `skoda-epiq-2027`, `skoda-fabia-1999`
+- `skoda-fabia-2007`, `skoda-fabia-combi-2008`, `skoda-octavia-1996`, `skoda-octavia-2004`, `skoda-octavia-estate-2005`, `skoda-peaq-2027`, `skoda-superb-2001`, `skoda-superb-2015`, `ssangyong-korando-2011`, `ssangyong-rodius-2013`, `subaru-e-outback-2026`, `subaru-legacy-estate-2009`, `subaru-uncharted-2026`, `suzuki-baleno-2016`, `suzuki-kizashi-2010`
+- `suzuki-s-cross-2013`, `swm-g01-2021`, `toyota-auris-2012`, `toyota-avensis-sedan-2009`, `toyota-c-hr-plus-2026`, `toyota-corolla-sedan-2020`, `toyota-corolla-verso-2004`, `toyota-gr86-2022`, `toyota-gt86-2012`, `toyota-land-cruiser-2024`, `toyota-sequoia-2001`, `toyota-sienna-2004`, `toyota-sienna-2011`, `toyota-supra-2019`, `volkswagen-beetle-2012`
+- `volkswagen-fox-2005`, `volkswagen-golf-1997`, `volkswagen-golf-estate-1999`, `volkswagen-golf-sv-2014`, `volkswagen-id-polo-2026`, `volkswagen-jetta-2011`, `volkswagen-new-beetle-1998`, `volkswagen-passat-cc-2008`, `volkswagen-passat-estate-1997`, `volkswagen-passat-estate-2005`, `volkswagen-passat-sedan-1996`, `volkswagen-passat-sedan-2010`, `volkswagen-phaeton-2002`, `volkswagen-polo-1994`, `volkswagen-polo-estate-1997`
+- `volkswagen-polo-sedan-1995`, `volkswagen-sharan-1995`, `volkswagen-touareg-2010`, `volvo-v70-1997`
+
+### Sources cited by updated figures
+
+The 213 updated figures cite 166 distinct URLs across 169 car–source pairs. This includes 130 appended source entries and 39 uses of sources already listed in those records.
+
+| Source family | Car–source pairs |
+| --- | ---: |
+| NAF | 41 |
+| Cataloge | 28 |
+| km77 | 18 |
+| ADAC | 16 |
+| RiDC (Wayback) | 16 |
+| Ford | 8 |
+| Subaru | 7 |
+| Renault | 6 |
+| Auto Express | 4 |
+| Nissan | 4 |
+| Land Rover | 3 |
+| The AA | 3 |
+| Audi | 2 |
+| Cars101 | 2 |
+| Four Paw Drive | 1 |
+| PriusChat | 1 |
+| Dacia press kit | 1 |
+| Drive Illustrated | 1 |
+| Friendship Jeep | 1 |
+| Hyundai | 1 |
+| Kofferraum-Check | 1 |
+| Citroën / Stellantis | 1 |
+| Nimble Camper | 1 |
+| Sinclair Škoda | 1 |
+| Honest John Vans | 1 |
+
 ## Cargo geometry and North American generations · 2026-12-12
 
 This pass completed all four key figures for 64 of the original [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object] incomplete records and filled 69 previously blank key fields. 113 of those records still have a key gap. It added 63 North American generation or body files, covering 63 US and 62 Canadian entries, with 37 complete on the four key figures. Market totals overlap. The catalogue now has 849 entries.

@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 97.7,
-      "estimated": true,
-      "src": 0,
-      "note": "977 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the B8 sedan (977 mm converted to cm); replaces the 97.7 cm estimate"
     },
     "openingHeight": {
       "value": 50.3,
@@ -56,6 +56,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a4-ambition-20tdi-4dr-saloon-2013",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Audi A4 Sedan cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/audi/a4-2008-b8-8k",
+      "read": "2026-12-12"
     }
   ]
 }

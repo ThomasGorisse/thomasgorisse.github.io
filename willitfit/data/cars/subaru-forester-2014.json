@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 107.2,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 42.2 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 100,
+      "estimated": false,
+      "src": 2,
+      "note": "Rear gate width at floor on the 2016 Forester with a power gate; replaces the 107.2 cm estimate"
     },
     "openingHeight": {
       "value": 81,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2015 Forester product specifications",
       "url": "https://www.sube.net/media/pdfs/forester/2015_Forester_specs.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Nimble Camper – 2016 Forester cargo measurements",
+      "kind": "comparator",
+      "url": "https://nimblecamper.com/car-camping-boot-dimensions-gallery/",
       "read": "2026-12-12"
     }
   ]

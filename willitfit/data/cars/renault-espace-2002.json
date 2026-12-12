@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 117.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1170 mm)"
+      "value": 110.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the Espace IV (1103 mm converted to cm); replaces the 117 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 104.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the Espace IV (1045 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 129.0,
@@ -83,6 +86,12 @@
       "name": "AutoCentrum.pl – Renault Espace IV",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/renault/espace/iv/van/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Renault Espace cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/renault/espace-2012-j81",
       "read": "2026-12-12"
     }
   ]

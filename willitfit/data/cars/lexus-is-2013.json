@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 84.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the XE30 sedan (857 mm converted to cm); replaces the 84 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – Lexus IS (2013) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/lexus/is/2013/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Lexus IS cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/lexus/is-2013-xe30",
       "read": "2026-12-12"
     }
   ]

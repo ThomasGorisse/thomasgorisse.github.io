@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot aperture span in the ADAC annotated rear-view photo (855 mm converted to cm); replaces the 96 cm estimate"
     },
     "openingHeight": {
       "value": 64.5,

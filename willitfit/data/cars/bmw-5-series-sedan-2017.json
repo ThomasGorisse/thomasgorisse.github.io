@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 81.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 92,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 81 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 42,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 103.0,
@@ -81,6 +84,12 @@
       "name": "km77 – BMW Serie 5 Berlina (2017) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/serie-5/2017/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "BMW Serie 5 Berlina (2017) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-5/2017/berlina/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

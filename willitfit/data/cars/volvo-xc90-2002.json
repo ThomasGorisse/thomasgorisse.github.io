@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.7,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1127 mm)"
+      "value": 73.7,
+      "estimated": false,
+      "src": 2,
+      "note": "Narrow end of the measured 29–42 in hatch aperture range on the first-generation XC90 (29 in converted to cm); replaces the 112.7 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 81.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the first-generation XC90 (818 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 125.2,
@@ -84,6 +87,18 @@
       "name": "AutoCentrum.pl – Volvo XC90 I",
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volvo/xc90/i/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Volvo XC90 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/volvo/xc90-2007",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Four Paw Drive – measured 2008 Volvo XC90 3.2 cargo dimensions",
+      "kind": "comparator",
+      "url": "https://4pdrive.wordpress.com/2012/08/25/2008-volvo-xc90-3-2/",
       "read": "2026-12-12"
     }
   ]

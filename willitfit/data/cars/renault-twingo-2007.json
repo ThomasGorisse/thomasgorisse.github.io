@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (rear-seat slider in the position reported by km77)"
+      "value": 88.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot access width at the bottom, dimension Y1 (886 mm converted to cm); replaces the 96 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 70,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot opening height, dimension Z (700 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 36,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Renault Twingo 2012 - km77.com",
       "url": "https://www.km77.com/coches/renault/twingo/2012/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – 2011 Twingo UK brochure",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2022/12/2011-Renault-Twingo-UK.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

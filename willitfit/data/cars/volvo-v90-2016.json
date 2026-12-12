@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 84,
+      "estimated": false,
+      "src": 2,
+      "note": "Minimum measured tailgate opening width; replaces the 108 cm estimate"
     },
     "openingHeight": {
       "value": 70,
@@ -73,6 +73,12 @@
       "name": "Ausfahrt.TV Kofferraum-Check – Volvo V90",
       "url": "https://kofferraum-check.de/kofferraum-check/volvo-v90-kofferraum-test/",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Volvo V90 (2016) detailed measurements",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/volvo/v90/2016/estandar/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

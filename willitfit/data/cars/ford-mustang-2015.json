@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 98.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 58,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 98 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "name": "km77 – Ford Mustang Fastback (2018) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ford/mustang/2018/fastback/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Ford Mustang Fastback (2018) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ford/mustang/2018/fastback/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

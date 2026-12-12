@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 90.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check narrowest boot width (90 cm)"
+      "value": 98,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 90 cm estimate"
     },
     "openingHeight": {
       "value": 68.0,
@@ -76,6 +76,12 @@
       "name": "Kofferraum-Check – BMW i4",
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/bmw-i4-kofferraum-test/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – BMW i4 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/bmw-i4",
       "read": "2026-12-12"
     }
   ]

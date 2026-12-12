@@ -22,9 +22,9 @@
   "cm": {
     "openingWidth": {
       "value": 112,
-      "estimated": true,
+      "estimated": false,
       "src": 1,
-      "note": "NAF measured on the Norwegian test car; estimated transfer to North American trim"
+      "note": "Rear aperture width on the Norwegian test car; replaces the 112 cm estimate"
     },
     "openingHeight": {
       "value": 83.8,

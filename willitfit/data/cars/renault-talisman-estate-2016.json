@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 103.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Lower tailgate opening width, dimension Y1 (1038 mm converted to cm); replaces the 110 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -48,7 +48,10 @@
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
-      "value": null
+      "value": 207.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum load length with rear seats folded, dimension Z1 (2076 mm converted to cm)"
     }
   },
   "volume": {
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251216090945/https://www.km77.com/coches/renault/talisman/2016/sport-tourer/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Renault Eurodrive – Talisman Estate dimension drawing",
+      "kind": "brochure",
+      "url": "https://www.renaulteurodrive.co.nz/RNZ/assets/file/renault-talisman-estate.pdf#page=2",
+      "read": "2026-12-12"
     }
   ]
 }

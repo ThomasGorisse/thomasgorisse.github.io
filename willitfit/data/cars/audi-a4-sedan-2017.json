@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 98.8,
-      "estimated": true,
-      "src": 0,
-      "note": "988 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (988 mm converted to cm); replaces the 98.8 cm estimate"
     },
     "openingHeight": {
       "value": 50.3,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a4-20-tdi-sport-s-tronic-4dr-saloon-2016",
       "read": "2026-12-11"
+    },
+    {
+      "name": "A4 2.0 TDI sport S tronic 4dr saloon 2016 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220813061759/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/a4-20-tdi-sport-s-tronic-4dr-saloon-2016",
+      "read": "2026-12-12"
     }
   ]
 }

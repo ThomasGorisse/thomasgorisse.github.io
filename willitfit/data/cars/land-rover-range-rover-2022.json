@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 93.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper boot aperture width on standard-wheelbase Range Rover, narrower than 1120 mm lower span (939 mm converted to cm); replaces the 105 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 84.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Published standard-wheelbase loadspace door aperture height (846 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 99,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Land Rover Range Rover SWB (2022) - km77.com",
       "url": "https://www.km77.com/coches/land-rover/range-rover/2022/swb/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Land Rover – Range Rover SWB technical specifications",
+      "kind": "press-kit",
+      "url": "https://cdn.uc.assets.prezly.com/4a1e8b47-2a15-48ef-8dde-479969a453df/-/inline/no/1.%2520RR_23MY_TECH_DATA_SWB_270122.pdf#page=1",
       "read": "2026-12-12"
     }
   ]

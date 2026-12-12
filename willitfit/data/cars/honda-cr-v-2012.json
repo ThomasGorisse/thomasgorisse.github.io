@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 107.8,
-      "estimated": true,
-      "src": 0,
-      "note": "1078 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1078 mm converted to cm); replaces the 107.8 cm estimate"
     },
     "openingHeight": {
       "value": 91.0,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cr-v-16-i-dtec-executive-4wd-5dr-saloon-2016",
       "read": "2026-12-11"
+    },
+    {
+      "name": "CR-V 1.6 i-DTEC Executive 4WD 5dr saloon 2016 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630192528/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cr-v-16-i-dtec-executive-4wd-5dr-saloon-2016",
+      "read": "2026-12-12"
     }
   ]
 }

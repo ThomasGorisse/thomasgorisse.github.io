@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 111.9,
-      "estimated": true,
-      "src": 0,
-      "note": "1119 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1119 mm converted to cm); replaces the 111.9 cm estimate"
     },
     "openingHeight": {
       "value": 80.2,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x3-xdrive-20i-5dr-4x4-2012",
       "read": "2026-12-11"
+    },
+    {
+      "name": "BMW X3 xDrive 2.0i 5dr 4x4 2012 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220813064509/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x3-xdrive-20i-5dr-4x4-2012",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -32,13 +32,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 76 cm)"
+      "value": 88,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 101 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 78,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 109.0,
@@ -68,6 +71,12 @@
       "name": "km77 – DFSK 580 (2019) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/dfsk/580/2019/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "DFSK 580 (2019) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/dfsk/580/2019/estandar/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

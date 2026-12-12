@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 94,
+      "estimated": false,
+      "src": 2,
+      "note": "Upper boot aperture span in the ADAC annotated rear-view photo (940 mm converted to cm); replaces the 103 cm estimate"
     },
     "openingHeight": {
       "value": 64,
@@ -73,6 +73,12 @@
       "name": "ADAC Autotest – MG HS 1.5T GDI PHEV Luxury",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6573_mg-hs-15t-gdi-phev-luxury-automatik/mg-hs-15t-gdi-phev-luxury-automatik.pdf",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – MG HS cargo diagram",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6573_mg-hs-15t-gdi-phev-luxury-automatik/mg-hs-15t-gdi-phev-luxury-automatik.pdf#page=4",
       "read": "2026-12-12"
     }
   ]

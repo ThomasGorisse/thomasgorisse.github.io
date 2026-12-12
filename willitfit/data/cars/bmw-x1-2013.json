@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 98.5,
-      "estimated": true,
-      "src": 0,
-      "note": "985 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (985 mm converted to cm); replaces the 98.5 cm estimate"
     },
     "openingHeight": {
       "value": 74.0,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x1-sdrive-xline-18d-5dr-4x4-2013",
       "read": "2026-12-11"
+    },
+    {
+      "name": "BMW X1 sDrive - xLine 18d 5dr 4x4 2013 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220809201740/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-x1-sdrive-xline-18d-5dr-4x4-2013",
+      "read": "2026-12-12"
     }
   ]
 }

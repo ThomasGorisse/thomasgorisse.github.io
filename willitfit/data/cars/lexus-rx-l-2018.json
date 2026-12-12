@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 114.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 114 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 76,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -81,6 +84,12 @@
       "name": "km77 – Lexus RX L (2018) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/lexus/rx/2018/l/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Lexus RX L (2018) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/lexus/rx/2018/l/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

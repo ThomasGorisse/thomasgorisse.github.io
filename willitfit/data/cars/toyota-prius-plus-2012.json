@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row two, third row stowed)"
+      "value": 71.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured upper hatch aperture on the 2014 North American Prius v body, the narrowest annotated width (28 in converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 70.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured side clearance through the 2014 Prius v hatch, 28.5 in at the centre (27.6 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 98,
@@ -60,6 +63,12 @@
       "name": "Mediciones hechas por km77 - Toyota Prius+ 1.8 HSD Executive (2012-2012) - km77.com",
       "url": "https://www.km77.com/coches/toyota/prius2/2012/estandar/executive/prius-hibrido-hsd-executive/mediciones-propias/detalle",
       "kind": "comparator",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "PriusChat – annotated 2014 Prius v cargo hatch measurements",
+      "kind": "comparator",
+      "url": "https://attachments.priuschat.com/attachment-files/2017/09/132752_PriusVhatch.pdf#page=1",
       "read": "2026-12-12"
     }
   ]

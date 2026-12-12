@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 94.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 94 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 43,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -81,6 +84,12 @@
       "name": "km77 – Mercedes-Benz Clase A Sedán (2019) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/clase-a/2019/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz Clase A Sedán (2019) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-a/2019/sedan/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

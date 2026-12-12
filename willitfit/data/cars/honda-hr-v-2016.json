@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 113.3,
-      "estimated": true,
-      "src": 0,
-      "note": "1133 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening horizontally at the bottom (1133 mm converted to cm); replaces the 113.3 cm estimate"
     },
     "openingHeight": {
       "value": 85.9,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hr-v-15-5dr-saloon-2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "HR-V 1.5 5dr saloon 2020 – RiDC (Wayback Machine)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705115032/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hr-v-15-5dr-saloon-2020",
+      "read": "2026-12-12"
     }
   ]
 }

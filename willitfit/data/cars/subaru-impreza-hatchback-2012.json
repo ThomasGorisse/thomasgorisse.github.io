@@ -33,7 +33,10 @@
       "note": "Measured height of the rear opening, converted from 30.25 in"
     },
     "floorLengthSeatsUp": {
-      "value": null
+      "value": 81.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo floor length behind the upright seatbacks in the five-door Impreza (814 mm converted to cm)"
     },
     "floorWidth": {
       "value": 106.7,
@@ -63,6 +66,12 @@
       "name": "Cars101 – 2014 Subaru Impreza cargo-area measurements",
       "kind": "comparator",
       "url": "https://www.cars101.com/subaru/impreza/impreza2014.html",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru Canada – 2012 Impreza specification sheet",
+      "kind": "manufacturer",
+      "url": "https://www.subaru.ca/content/7907/media/general/download/2011eblast/2012_impreza_specs_en_specificationsheet.pdf#page=11",
       "read": "2026-12-12"
     }
   ]

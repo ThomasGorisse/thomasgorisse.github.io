@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 102,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum cargo opening width for the BN five-door hatchback (1020 mm converted to cm); replaces the 102 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the BN five-door hatchback (735 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 81.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260115023327/https://www.km77.com/coches/mazda/mazda3/2014/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Mazda 3 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mazda/3-2016-bn",
+      "read": "2026-12-12"
     }
   ]
 }

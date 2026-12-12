@@ -16,7 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": null
+      "value": 91.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Upper hatch aperture span on the five-seat Sorento PHEV test car (915 mm converted to cm)"
     },
     "openingHeight": {
       "value": 78.7,
@@ -67,6 +70,12 @@
       "name": "km77 – Kia Sorento MQ4 2024 facelift measured cargo depths",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/sorento/2024/estandar/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Kia Sorento PHEV Spirit AWD cargo diagram",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6599-kia-sorento-16-t-gdi-plug-in-hybrid-spirit-awd-automatik-5-sitzer/kia-sorento-16-t-gdi-plug-in-hybrid-spirit-awd-automatik-5-sitzer.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

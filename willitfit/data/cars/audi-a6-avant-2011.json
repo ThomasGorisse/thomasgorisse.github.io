@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88.3,
+      "estimated": false,
+      "src": 2,
+      "note": "Narrower published tailgate span on the C7 Avant rear drawing, compared with 1031 mm at the bottom (883 mm converted to cm); replaces the 104 cm estimate"
     },
     "openingHeight": {
       "value": 70.2,
@@ -71,6 +71,12 @@
       "name": "Cataloge – Audi A6 C7 Avant",
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/a6-2011-c7",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Audi France – 2015 A6 Avant dimension drawing",
+      "kind": "brochure",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2016/06/Audi-A6-2015-FR.pdf#page=59",
       "read": "2026-12-12"
     }
   ]

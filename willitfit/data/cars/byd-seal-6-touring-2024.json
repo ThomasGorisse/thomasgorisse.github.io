@@ -29,13 +29,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 85,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper span of the tailgate aperture in the ADAC rear-view diagram (850 mm converted to cm); replaces the 102 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 61.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical opening clearance in the ADAC rear-view diagram (615 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 98.0,
@@ -69,6 +72,12 @@
       "name": "km77 – BYD Seal 6 Touring (2024) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/byd/seal-6/2024/touring/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – BYD Seal 6 Touring DM-i Comfort",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1794496552/byd-seal-6-touring-dm-i-comfort_fjnb6w.pdf#page=5",
       "read": "2026-12-12"
     }
   ]

@@ -36,13 +36,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 115.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 102,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the first-generation Fluence sedan (1020 mm converted to cm); replaces the 115 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 45.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the first-generation Fluence sedan (456 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -76,6 +79,12 @@
       "name": "km77 – Renault Fluence (2010) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/renault/fluence/2010/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Renault Fluence cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/renault/fluence-2010",
       "read": "2026-12-12"
     }
   ]

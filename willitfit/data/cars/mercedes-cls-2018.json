@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 86,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening width; replaces the 100 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 44,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum measured boot opening height"
     },
     "floorLengthSeatsUp": {
       "value": 109.0,
@@ -80,6 +83,12 @@
       "name": "km77 – Mercedes-Benz CLS Coupé (2018) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/cls/2018/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz CLS Coupé (2018) | Mediciones hechas por km77",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/cls/2018/coupe/mediciones-propias/detalle",
       "read": "2026-12-12"
     }
   ]

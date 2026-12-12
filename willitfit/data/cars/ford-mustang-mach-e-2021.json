@@ -16,16 +16,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.2,
-      "estimated": true,
-      "src": 0,
-      "note": "1082 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 109,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 108.2 cm estimate"
     },
     "openingHeight": {
-      "value": 78.0,
-      "estimated": true,
-      "src": 0,
-      "note": "780 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mustang Mach-E Extended Range 5dr saloon 2022; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 69,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture height on the NAF test vehicle; replaces the 78 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 87.0,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mustang-mach-e-extended-range-5dr-saloon-2022",
       "read": "2026-12-11"
+    },
+    {
+      "name": "NAF – Ford Mustang Mach-E cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/ford-mustang-mach-e",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 42.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 104.2,
+      "estimated": false,
+      "src": 2,
+      "note": "Maximum cargo opening width on the third-generation Crosstrek (1042 mm converted to cm); replaces the 109 cm estimate"
     },
     "openingHeight": {
       "value": 65,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2024 Crosstrek product specifications",
       "url": "https://www.sube.net/media/wysiwyg/landing_pages/crosstrek/2024_Crosstrek_Specifications.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru New Zealand – 2023 Crosstrek launch",
+      "kind": "press-kit",
+      "url": "https://www.subaru.co.nz/about/news/subarus-new-crosstrek-chapter-starts-now",
       "read": "2026-12-12"
     }
   ]

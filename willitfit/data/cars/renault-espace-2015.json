@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 114.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 114,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum cargo opening width for the Espace V (1140 mm converted to cm); replaces the 114 cm estimate"
     },
     "openingHeight": {
       "value": 80,

@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 101.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured boot opening width for the Alpine A390 GTS test car (1015 mm converted to cm); replaces the 99 cm estimate"
     },
     "openingHeight": {
       "value": null
@@ -80,6 +80,12 @@
       "name": "km77 – Alpine A390 (2026) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/alpine/a390/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express – Alpine A390 and Porsche Macan EV cargo test",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370745/porsche-macan-vs-alpine-a390-sportiest-ev-suvs-go-head-head",
       "read": "2026-12-12"
     }
   ]

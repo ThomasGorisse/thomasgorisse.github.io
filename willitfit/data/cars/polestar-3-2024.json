@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109.4,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Polestar official cargo floor width between wheel housings (1,094 mm); rear opening width not separately published"
+      "value": 96,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 109.4 cm estimate"
     },
     "openingHeight": {
       "value": 64.0,
@@ -86,6 +86,12 @@
       "name": "Polestar UK – Polestar 3 Technical Specifications",
       "kind": "manufacturer",
       "url": "https://www.polestar.com/uk/polestar-3/specifications/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Polestar 3 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/polestar-polestar-3",
       "read": "2026-12-12"
     }
   ]

@@ -25,10 +25,10 @@
       "note": "1103 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "openingHeight": {
-      "value": 75.2,
-      "estimated": true,
-      "src": 0,
-      "note": "752 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 77.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the X253 SUV (775 mm converted to cm); replaces the 75.2 cm estimate"
     },
     "floorLengthSeatsUp": {
       "value": 92.0,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-250-d-4matic-9g-tronic-5dr-saloon-2015",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Mercedes-Benz GLC cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mercedes-benz/glc-2019-x253-c253",
+      "read": "2026-12-12"
     }
   ]
 }

@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.3,
-      "estimated": true,
-      "src": 1,
-      "note": "1123 mm ÷ 10; measured on UK Nissan X-Trail T32. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+      "value": 97.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Minimum cargo opening width for the 2020 Rogue in Nissan's body engineering comparison (975.3 mm converted to cm); replaces the 112.3 cm estimate"
     },
     "openingHeight": {
       "value": 79.4,
@@ -69,6 +69,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nissan-x-trail-16-dci-tekna-4x4i-5dr-4x4-2014",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Nissan – 2020 and 2021 Rogue body engineering comparison",
+      "kind": "manufacturer",
+      "url": "https://www.steel.org/wp-content/uploads/2022/06/Track-1-Session-2-Lyman-and-Lawson-Nissan.pdf#page=24",
+      "read": "2026-12-12"
     }
   ]
 }

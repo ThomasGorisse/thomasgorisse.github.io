@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear aperture width on the EV4 hatchback; replaces the 104 cm estimate"
     },
     "openingHeight": {
       "value": 55,
@@ -79,6 +79,12 @@
       "name": "ADAC Autotest – Kia EV4 81.4 kWh Earth hatchback",
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6580-kia-ev4-814-kwh-earth/kia-ev4-814-kwh-earth.pdf#page=5",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – Kia EV4 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/kia-ev4",
       "read": "2026-12-12"
     }
   ]

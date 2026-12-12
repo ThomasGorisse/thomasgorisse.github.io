@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 80.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Cargo opening height for the W246 B-Class (808 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 61.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260312023451/https://www.km77.com/coches/mercedes/clase-b/2012/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Cataloge – Mercedes-Benz B-Class cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/mercedes-benz/b-2011-w246",
+      "read": "2026-12-12"
     }
   ]
 }

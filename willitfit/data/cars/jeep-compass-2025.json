@@ -30,13 +30,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.5,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 103,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear boot opening width on the third-generation Compass e-Hybrid test vehicle (1030 mm converted to cm); replaces the 102.5 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 75.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear boot opening height on the third-generation Compass e-Hybrid test vehicle (755 mm converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 85.0,
@@ -70,6 +73,12 @@
       "name": "km77 – Jeep Compass (2025) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jeep/compass/2025/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express – Kia Sportage vs Jeep Compass cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370796/kia-sportage-vs-jeep-compass-family-suv-hybrids-face",
       "read": "2026-12-12"
     }
   ]

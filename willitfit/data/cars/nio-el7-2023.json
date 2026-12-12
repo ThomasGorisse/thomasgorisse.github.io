@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (106 cm)"
+      "value": 115,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear aperture width on the NAF test vehicle; replaces the 106 cm estimate"
     },
     "openingHeight": {
       "value": 74.0,
@@ -73,6 +73,12 @@
       "name": "Ausfahrt.TV – 2023 Nio EL7 100 kWh",
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2023-nio-el7-100-kwh/",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – NIO EL7 cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/nio-el7",
       "read": "2026-12-12"
     }
   ]

@@ -27,7 +27,10 @@
       "note": "Published maximum rear door opening width, converted from 61.7 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 126.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear door aperture on the NV Passenger van in the Canadian brochure (49.8 in converted to cm)"
     },
     "floorLengthSeatsUp": {
       "value": 48,
@@ -64,6 +67,12 @@
       "name": "Nissan – 2015 NV Passenger press kit",
       "kind": "press-kit",
       "url": "https://usa.nissannews.com/en-US/releases/us-2015-nissan-nv-passenger-press-kit?selectedTabId=photos",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Nissan Canada – NV Passenger dimensions",
+      "kind": "brochure",
+      "url": "https://www.nissan.ca/content/dam/Nissan/Canada/vehicle-brochures/2019/NVPassenger_Brochure_EN.pdf#page=14",
       "read": "2026-12-12"
     }
   ]

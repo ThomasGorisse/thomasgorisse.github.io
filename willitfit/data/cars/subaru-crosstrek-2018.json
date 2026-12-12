@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 109.0,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 42.9 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 103.9,
+      "estimated": false,
+      "src": 2,
+      "note": "Liftgate opening width at beltline across six Canadian Crosstrek trims (1039 mm converted to cm); replaces the 109 cm estimate"
     },
     "openingHeight": {
       "value": 65.5,
@@ -68,6 +68,12 @@
       "name": "Subaru of America – 2019 Crosstrek product specifications",
       "url": "https://www.sube.net/media/wysiwyg/landing_pages/crosstrek/2019_CrosstrekSpec.pdf",
       "kind": "manufacturer",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru Canada – 2018 Crosstrek specifications",
+      "kind": "manufacturer",
+      "url": "https://www.subaru.ca/Print/Specifications.aspx?CarIds=1055%2C1053%2C1057%2C1059%2C1060%2C1061&GroupID=5&WebSiteID=282&t=1501027880002",
       "read": "2026-12-12"
     }
   ]
