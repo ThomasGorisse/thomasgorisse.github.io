@@ -1,0 +1,78 @@
+{
+  "id": "audi-q3-sportback-2019",
+  "make": "Audi",
+  "model": "Q3 Sportback",
+  "generation": "1st generation F3 Sportback (2019–2025)",
+  "years": "2019–2025",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Audi Q3 Sportback",
+    "en-GB": "Audi Q3 Sportback",
+    "fr-FR": "Audi Q3 Sportback",
+    "de-DE": "Audi Q3 Sportback",
+    "it-IT": "Audi Q3 Sportback",
+    "es-ES": "Audi Q3 Sportback"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 113.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1136 mm"
+    },
+    "openingHeight": {
+      "value": 73.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 735 mm (loading sill 80.1 cm / 801 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 91.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 910 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1000 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 167.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1670 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Audi Q3 Sportback 5dr saloon 2020 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210128115600/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q3-sportback-5dr-saloon-2020",
+      "read": "2026-12-12"
+    }
+  ]
+}

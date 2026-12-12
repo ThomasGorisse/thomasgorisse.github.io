@@ -1,0 +1,78 @@
+{
+  "id": "ford-ka-plus-2016",
+  "make": "Ford",
+  "model": "Ka+",
+  "generation": "3rd generation Ka+ (2016–2020)",
+  "years": "2016–2020",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Ka+",
+    "en-GB": "Ford Ka+",
+    "fr-FR": "Ford Ka+",
+    "de-DE": "Ford Ka+",
+    "it-IT": "Ford Ka+",
+    "es-ES": "Ford Ka+"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 79.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 795 mm"
+    },
+    "openingHeight": {
+      "value": 86.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 865 mm (loading sill 73.2 cm / 732 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 60.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 600 mm"
+    },
+    "floorWidth": {
+      "value": 98.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 986 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1210 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Ka+ 1.25dr hatch 2018 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210226151000/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ka-125dr-hatch-2018",
+      "read": "2026-12-12"
+    }
+  ]
+}

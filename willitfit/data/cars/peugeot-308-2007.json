@@ -1,0 +1,78 @@
+{
+  "id": "peugeot-308-2007",
+  "make": "Peugeot",
+  "model": "308",
+  "generation": "1st generation T7 (2007–2013)",
+  "years": "2007–2013",
+  "body": "hatchback",
+  "markets": [
+    "ES",
+    "FR",
+    "IT",
+    "DE",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Peugeot 308",
+    "en-GB": "Peugeot 308",
+    "fr-FR": "Peugeot 308",
+    "de-DE": "Peugeot 308",
+    "it-IT": "Peugeot 308",
+    "es-ES": "Peugeot 308"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 980 mm"
+    },
+    "openingHeight": {
+      "value": 84.2,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 842 mm (loading sill 77.0 cm / 770 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 83.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 830 mm"
+    },
+    "floorWidth": {
+      "value": 105.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1055 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 143.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1430 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Peugeot 308 Access 100 Vti 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220703093438/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/peugeot-308-access-100-vti-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}

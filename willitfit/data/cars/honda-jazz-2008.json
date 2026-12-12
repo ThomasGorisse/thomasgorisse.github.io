@@ -1,0 +1,79 @@
+{
+  "id": "honda-jazz-2008",
+  "make": "Honda",
+  "model": "Jazz",
+  "generation": "2nd generation GE (2008–2015)",
+  "years": "2008–2015",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Honda Fit",
+    "en-GB": "Honda Jazz",
+    "fr-FR": "Honda Jazz",
+    "de-DE": "Honda Jazz",
+    "it-IT": "Honda Jazz",
+    "es-ES": "Honda Jazz"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 84.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 841 mm"
+    },
+    "openingHeight": {
+      "value": 85.6,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 856 mm (loading sill 59.3 cm / 593 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 54.1,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 541 mm"
+    },
+    "floorWidth": {
+      "value": 101.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1017 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 143.7,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1437 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Honda Jazz Exclusive CVT 1.4 Hybrid 5dr hatch 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20220807193248/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/honda-jazz-exclusive-cvt-14-hybrid-5dr-hatch-2011",
+      "read": "2026-12-12"
+    }
+  ]
+}
