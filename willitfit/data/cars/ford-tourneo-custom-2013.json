@@ -4,7 +4,7 @@
   "model": "Tourneo Custom",
   "generation": "1st generation V362 (2013–2023)",
   "years": "2013–2023",
-  "body": "van",
+  "body": "mpv",
   "markets": [
     "DE",
     "IT",
@@ -45,7 +45,7 @@
       "value": 62.2,
       "estimated": false,
       "src": 0,
-      "note": "RiDC back row upright, converted from 622 mm"
+      "note": "RiDC back row (3rd row) upright, converted from 622 mm"
     },
     "floorWidth": {
       "value": 121.5,
@@ -60,7 +60,7 @@
       "value": 150.3,
       "estimated": false,
       "src": 0,
-      "note": "RiDC back row folded down, converted from 1503 mm"
+      "note": "RiDC back row (3rd row) folded down, converted from 1503 mm"
     }
   },
   "volume": {
