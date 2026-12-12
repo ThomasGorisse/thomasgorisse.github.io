@@ -1,0 +1,88 @@
+{
+  "id": "volkswagen-id-7-tourer-2024",
+  "make": "Volkswagen",
+  "model": "ID.7 Tourer",
+  "generation": "1st generation Estate (2024–)",
+  "years": "2024–2026",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen ID.7 Tourer",
+    "en-GB": "Volkswagen ID.7 Tourer",
+    "fr-FR": "Volkswagen ID.7 Tourer",
+    "de-DE": "Volkswagen ID.7 Tourer",
+    "it-IT": "Volkswagen ID.7 Tourer",
+    "es-ES": "Volkswagen ID.7 Tourer"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from VW Newsroom width between wheel arches (1000 mm); tailgate aperture width not separately published"
+    },
+    "openingHeight": {
+      "value": 67.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 69 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.5,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Newsroom luggage compartment floor length up to rear bench seat, converted from 1075 mm"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Newsroom width between wheel arches, converted from 1000 mm"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 194.8,
+      "estimated": false,
+      "src": 0,
+      "note": "VW Newsroom load area length with rear seat backrests folded down, converted from 1948 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 605,
+    "cuFtSeatsUp": 21.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Volkswagen Newsroom – The new ID.7 Tourer: Luggage compartment",
+      "kind": "press-kit",
+      "url": "https://www.volkswagen-newsroom.com/en/the-new-id7-tourer-the-world-premiere-18150/luggage-compartment-tourer-rear-end-with-maximum-usability-18154",
+      "read": "2026-12-12"
+    },
+    {
+      "name": "Kofferraum-Check – VW ID.7 Tourer",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/kofferraum-test-volkswagen-vw-id-7-tourer/",
+      "read": "2026-12-12"
+    }
+  ]
+}

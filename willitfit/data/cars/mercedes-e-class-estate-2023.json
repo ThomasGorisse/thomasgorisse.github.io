@@ -1,0 +1,82 @@
+{
+  "id": "mercedes-e-class-estate-2023",
+  "make": "Mercedes-Benz",
+  "model": "E-Class Estate",
+  "generation": "6th generation S214 (2023–)",
+  "years": "2023–2026",
+  "body": "estate",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz E-Class Wagon",
+    "en-GB": "Mercedes-Benz E-Class Estate",
+    "fr-FR": "Mercedes-Benz Classe E Break",
+    "de-DE": "Mercedes-Benz E-Klasse T-Modell",
+    "it-IT": "Mercedes-Benz Classe E Station Wagon",
+    "es-ES": "Mercedes-Benz Clase E Estate"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width (110 cm)"
+    },
+    "openingHeight": {
+      "value": 62.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at opening (62–68 cm; loading sill 67 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (106 cm at top)"
+    },
+    "floorWidth": {
+      "value": 110.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf (PHEV floor)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 178.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (212 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Mercedes-Benz E-Klasse T-Modell (S214)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-mercedes-benz-e-klasse-t-modell-phev-s214-2024-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

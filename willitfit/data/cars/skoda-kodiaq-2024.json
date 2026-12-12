@@ -1,0 +1,81 @@
+{
+  "id": "skoda-kodiaq-2024",
+  "make": "Škoda",
+  "model": "Kodiaq",
+  "generation": "2nd generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Škoda Kodiaq",
+    "en-GB": "Skoda Kodiaq",
+    "fr-FR": "Škoda Kodiaq",
+    "de-DE": "Škoda Kodiaq",
+    "it-IT": "Škoda Kodiaq",
+    "es-ES": "Škoda Kodiaq"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check measured narrowest boot width (100 cm)"
+    },
+    "openingHeight": {
+      "value": 74.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 77 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 115.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind 2nd row upright (115–117 cm; 57 cm behind 3rd row on 7-seat)"
+    },
+    "floorWidth": {
+      "value": 100.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured boot width between wheel arches"
+    },
+    "height": {
+      "value": 44.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 180.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with 2nd row folded (up to 220 cm to front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Škoda Kodiaq (2. Generation)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-skoda-kodiaq-7-sitzer-2-generation/",
+      "read": "2026-12-12"
+    }
+  ]
+}

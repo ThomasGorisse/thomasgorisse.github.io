@@ -1,0 +1,79 @@
+{
+  "id": "mercedes-cla-2025",
+  "make": "Mercedes-Benz",
+  "model": "CLA",
+  "generation": "3rd generation C174 (2025–)",
+  "years": "2025–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Mercedes-Benz CLA",
+    "en-GB": "Mercedes-Benz CLA",
+    "fr-FR": "Mercedes-Benz CLA",
+    "de-DE": "Mercedes-Benz CLA",
+    "it-IT": "Mercedes-Benz CLA",
+    "es-ES": "Mercedes-Benz CLA"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width (90 cm)"
+    },
+    "openingHeight": {
+      "value": 40.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 79 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 103.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (93 cm at top)"
+    },
+    "floorWidth": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 161.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (174 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – Mercedes-Benz CLA (Typ C174, 2025–)",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/kofferraum-test-mercedes-benz-cla-typ-c174-2025-bis/",
+      "read": "2026-12-12"
+    }
+  ]
+}

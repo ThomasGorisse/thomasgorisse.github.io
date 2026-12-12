@@ -1,0 +1,82 @@
+{
+  "id": "bmw-i4-2021",
+  "make": "BMW",
+  "model": "i4",
+  "generation": "1st generation G26 Gran Coupé (2021–)",
+  "years": "2021–2026",
+  "body": "hatchback",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "BMW i4",
+    "en-GB": "BMW i4",
+    "fr-FR": "BMW i4",
+    "de-DE": "BMW i4",
+    "it-IT": "BMW i4",
+    "es-ES": "BMW i4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 90.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Kofferraum-Check narrowest boot width (90 cm)"
+    },
+    "openingHeight": {
+      "value": 68.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height at boot opening (loading sill 73 cm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 98.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured floor depth behind rear seats (86 cm at top)"
+    },
+    "floorWidth": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured narrowest boot width"
+    },
+    "height": {
+      "value": 47.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": 162.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Kofferraum-Check measured depth with rear seats folded (200 cm to slid-forward front seat)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "Kofferraum-Check – BMW i4",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/eautos/bmw-i4-kofferraum-test/",
+      "read": "2026-12-12"
+    }
+  ]
+}
