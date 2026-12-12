@@ -1,0 +1,86 @@
+{
+  "id": "dacia-logan-mcv-2006",
+  "make": "Dacia",
+  "model": "Logan MCV",
+  "generation": "1st generation Estate / MPV (2006–2012)",
+  "years": "2006–2012",
+  "body": "estate",
+  "markets": [
+    "PL",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "SE",
+    "DK"
+  ],
+  "names": {
+    "en-US": "Dacia Logan MCV",
+    "en-GB": "Dacia Logan MCV",
+    "fr-FR": "Dacia Logan MCV",
+    "de-DE": "Dacia Logan MCV",
+    "it-IT": "Dacia Logan MCV",
+    "es-ES": "Dacia Logan MCV"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 100.9,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1009 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 450 mm (behind 3rd row in 7-seat layout; 700 L in 5-seat / 198 L in 7-seat layout)"
+    },
+    "floorWidth": {
+      "value": 100.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1009 mm"
+    },
+    "height": {
+      "value": 90.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 906 mm (loading sill 56.4 cm / 564 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 150.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1500 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 700,
+    "cuFtSeatsUp": 24.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Dacia Logan I MCV",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/dacia/logan/i/mcv/",
+      "read": "2026-12-12"
+    }
+  ]
+}

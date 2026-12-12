@@ -1,0 +1,83 @@
+{
+  "id": "citroen-c5-estate-2001",
+  "make": "Citroën",
+  "model": "C5 Estate",
+  "generation": "1st generation Break / Estate (2001–2008)",
+  "years": "2001–2008",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C5 Estate",
+    "en-GB": "Citroën C5 Estate",
+    "fr-FR": "Citroën C5 Break",
+    "de-DE": "Citroën C5 Kombi",
+    "it-IT": "Citroën C5 Break",
+    "es-ES": "Citroën C5 Break"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.6,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1126 mm) (loading sill 56.4 cm / 564 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1088 mm"
+    },
+    "floorWidth": {
+      "value": 112.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1126 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 563,
+    "cuFtSeatsUp": 19.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Citroën C5 I Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/citroen/c5/i/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

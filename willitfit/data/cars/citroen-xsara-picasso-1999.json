@@ -1,0 +1,89 @@
+{
+  "id": "citroen-xsara-picasso-1999",
+  "make": "Citroën",
+  "model": "Xsara Picasso",
+  "generation": "1st generation (1999–2010)",
+  "years": "1999–2010",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën Xsara Picasso",
+    "en-GB": "Citroën Xsara Picasso",
+    "fr-FR": "Citroën Xsara Picasso",
+    "de-DE": "Citroën Xsara Picasso",
+    "it-IT": "Citroën Xsara Picasso",
+    "es-ES": "Citroën Xsara Picasso"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1160 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 82.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 820 mm"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1160 mm (published boot width)"
+    },
+    "height": {
+      "value": 56.9,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 569 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1448 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 550,
+    "cuFtSeatsUp": 19.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Citroën Xsara Picasso",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/citroen/xsara-picasso/",
+      "read": "2026-12-12"
+    }
+  ]
+}

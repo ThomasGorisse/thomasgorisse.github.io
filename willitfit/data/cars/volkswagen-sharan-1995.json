@@ -1,0 +1,89 @@
+{
+  "id": "volkswagen-sharan-1995",
+  "make": "Volkswagen",
+  "model": "Sharan",
+  "generation": "1st generation 7M (1995–2010)",
+  "years": "1995–2010",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Volkswagen Sharan",
+    "en-GB": "Volkswagen Sharan",
+    "fr-FR": "Volkswagen Sharan",
+    "de-DE": "Volkswagen Sharan",
+    "it-IT": "Volkswagen Sharan",
+    "es-ES": "Volkswagen Sharan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 112.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1120 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 36.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 362 mm (behind 3rd row in 7-seat layout)"
+    },
+    "floorWidth": {
+      "value": 112.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1120 mm"
+    },
+    "height": {
+      "value": 59.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 590 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 203.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2032 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 255,
+    "cuFtSeatsUp": 9.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Volkswagen Sharan I",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/sharan/i/",
+      "read": "2026-12-12"
+    }
+  ]
+}
