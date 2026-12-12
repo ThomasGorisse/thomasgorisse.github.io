@@ -1,0 +1,90 @@
+{
+  "id": "subaru-forester-2008",
+  "make": "Subaru",
+  "model": "Forester",
+  "generation": "3rd generation SH (2008–2013)",
+  "years": "2008–2013",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Subaru Forester",
+    "en-GB": "Subaru Forester",
+    "fr-FR": "Subaru Forester",
+    "de-DE": "Subaru Forester",
+    "it-IT": "Subaru Forester",
+    "es-ES": "Subaru Forester"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 107.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1073 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 960 mm"
+    },
+    "floorWidth": {
+      "value": 107.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1073 mm (max width 1587 mm)"
+    },
+    "height": {
+      "value": 86.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 863 mm (829 mm with sunroof)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 157.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1570 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 450,
+    "cuFtSeatsUp": 15.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Subaru Forester III",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/subaru/forester/iii/",
+      "read": "2026-12-12"
+    }
+  ]
+}

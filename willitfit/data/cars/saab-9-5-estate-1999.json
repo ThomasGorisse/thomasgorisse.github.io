@@ -1,0 +1,89 @@
+{
+  "id": "saab-9-5-estate-1999",
+  "make": "Saab",
+  "model": "9-5 Estate",
+  "generation": "1st generation YS3E SportCombi (1999–2010)",
+  "years": "1999–2010",
+  "body": "estate",
+  "markets": [
+    "SE",
+    "NO",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PL",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Saab 9-5 SportCombi",
+    "en-GB": "Saab 9-5 Estate",
+    "fr-FR": "Saab 9-5 Estate",
+    "de-DE": "Saab 9-5 SportCombi",
+    "it-IT": "Saab 9-5 Estate",
+    "es-ES": "Saab 9-5 Estate"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 108.7,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1087 mm"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1010 mm (max width 1350 mm)"
+    },
+    "height": {
+      "value": 80.6,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 806 mm (464 mm to load cover) (loading sill 55.3 cm / 553 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 173.2,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1732 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 415,
+    "cuFtSeatsUp": 14.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Saab 9-5 I Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/saab/9-5/i/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "renault-espace-2002",
+  "make": "Renault",
+  "model": "Espace",
+  "generation": "4th generation J81 (2002–2014)",
+  "years": "2002–2014",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Espace",
+    "en-GB": "Renault Espace",
+    "fr-FR": "Renault Espace",
+    "de-DE": "Renault Espace",
+    "it-IT": "Renault Espace",
+    "es-ES": "Renault Espace"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 117.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1170 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 129.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1290 mm (behind 2nd row; 220 mm behind 3rd row)"
+    },
+    "floorWidth": {
+      "value": 117.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1170 mm"
+    },
+    "height": {
+      "value": 50.1,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 501 mm (loading sill 56.2 cm / 562 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 221.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2215 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 291,
+    "cuFtSeatsUp": 10.3,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Espace IV",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/espace/iv/van/",
+      "read": "2026-12-12"
+    }
+  ]
+}

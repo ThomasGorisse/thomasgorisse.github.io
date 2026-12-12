@@ -1,0 +1,89 @@
+{
+  "id": "renault-grand-scenic-2004",
+  "make": "Renault",
+  "model": "Grand Scénic",
+  "generation": "2nd generation 7-seat (2004–2009)",
+  "years": "2004–2009",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Renault Grand Scénic",
+    "en-GB": "Renault Grand Scénic",
+    "fr-FR": "Renault Grand Scénic",
+    "de-DE": "Renault Grand Scénic",
+    "it-IT": "Renault Grand Scénic",
+    "es-ES": "Renault Grand Scénic"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 110.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1105 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 110.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1103 mm (5-seat configuration behind 2nd row)"
+    },
+    "floorWidth": {
+      "value": 110.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1105 mm"
+    },
+    "height": {
+      "value": 51.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 510 mm (loading sill 61.4 cm / 614 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 1900 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 702,
+    "cuFtSeatsUp": 24.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Renault Grand Scénic II",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/renault/grand-scenic/ii/grand-scenic/",
+      "read": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "citroen-c8-2002",
+  "make": "Citroën",
+  "model": "C8",
+  "generation": "1st generation (2002–2014)",
+  "years": "2002–2014",
+  "body": "mpv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Citroën C8",
+    "en-GB": "Citroën C8",
+    "fr-FR": "Citroën C8",
+    "de-DE": "Citroën C8",
+    "it-IT": "Citroën C8",
+    "es-ES": "Citroën C8"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 115.3,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1153 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 111.8,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1118 mm (5-seat configuration behind 2nd row; 370 mm behind 3rd row (225 L))"
+    },
+    "floorWidth": {
+      "value": 115.3,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1153 mm (max width 1430 mm)"
+    },
+    "height": {
+      "value": 99.5,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 995 mm (to roof line) (loading sill 61.4 cm / 614 mm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 201.4,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2014 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 1160,
+    "cuFtSeatsUp": 41.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Citroën C8",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/citroen/c8/",
+      "read": "2026-12-12"
+    }
+  ]
+}

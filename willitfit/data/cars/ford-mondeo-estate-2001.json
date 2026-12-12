@@ -1,0 +1,89 @@
+{
+  "id": "ford-mondeo-estate-2001",
+  "make": "Ford",
+  "model": "Mondeo Estate",
+  "generation": "3rd generation Mk3 Turnier (2001–2007)",
+  "years": "2001–2007",
+  "body": "estate",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Mondeo Estate",
+    "en-GB": "Ford Mondeo Estate",
+    "fr-FR": "Ford Mondeo SW",
+    "de-DE": "Ford Mondeo Turnier",
+    "it-IT": "Ford Mondeo SW",
+    "es-ES": "Ford Mondeo Sportbreak"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 114.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from AutoCentrum.pl narrowest boot width (1140 mm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 105.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length to rear seat back, converted from 1050 mm"
+    },
+    "floorWidth": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl width between wheel arches, converted from 1140 mm (max width 1400 mm)"
+    },
+    "height": {
+      "value": 72.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl boot height, converted from 720 mm"
+    },
+    "floorLengthSeatsDown": {
+      "value": 200.0,
+      "estimated": false,
+      "src": 0,
+      "note": "AutoCentrum.pl floor length with rear seats folded, converted from 2000 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 540,
+    "cuFtSeatsUp": 19.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "AutoCentrum.pl – Ford Mondeo III Kombi",
+      "kind": "comparator",
+      "url": "https://www.autocentrum.pl/dane-techniczne/ford/mondeo/iii/kombi/",
+      "read": "2026-12-12"
+    }
+  ]
+}
