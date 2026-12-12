@@ -55,12 +55,6 @@
       "estimated": false,
       "src": 0,
       "note": "Ausfahrt.TV measured rear seats folded floor length on Toyota Land Cruiser J150 (cargo behind second row)"
-    },
-    "floorLengthSeatsUp5": {
-      "value": 100,
-      "estimated": false,
-      "src": 2,
-      "note": "Owner-measured low end of the 100–114 cm floor depth, with the third row stowed and sliding second row in its rearmost position, on a Japanese seven-seat TX-L"
     }
   },
   "volume": {

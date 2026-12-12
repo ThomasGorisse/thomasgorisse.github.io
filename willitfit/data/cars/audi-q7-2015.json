@@ -34,19 +34,19 @@
       "note": "ADAC cargo diagram, p. 4, opening height (five-seat test car), converted from 820 mm"
     },
     "floorLengthSeatsUp": {
-      "value": 120.0,
+      "value": 120,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
     },
     "floorWidth": {
-      "value": 108.0,
+      "value": 108,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches"
     },
     "height": {
-      "value": 41.0,
+      "value": 41,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot height to tonneau cover"
@@ -56,12 +56,6 @@
       "estimated": false,
       "src": 1,
       "note": "ADAC cargo diagram, p. 4, floor length with rear seats folded (five-seat test car), converted from 2025 mm"
-    },
-    "floorLengthSeatsUp5": {
-      "value": 120,
-      "estimated": false,
-      "src": 2,
-      "note": "Minimum boot depth for the seven-seat test car with row three folded"
     }
   },
   "volume": {

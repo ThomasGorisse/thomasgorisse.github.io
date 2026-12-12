@@ -33,13 +33,13 @@
       "note": "ADAC cargo diagram, p. 4, opening height (five-seat plug-in hybrid test car), converted from 690 mm"
     },
     "floorLengthSeatsUp": {
-      "value": 106.0,
+      "value": 106,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
     },
     "floorWidth": {
-      "value": 105.0,
+      "value": 105,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches"
@@ -52,12 +52,6 @@
       "estimated": false,
       "src": 1,
       "note": "ADAC cargo diagram, p. 3, floor length with rear seats folded (five-seat plug-in hybrid test car), converted from 1980 mm"
-    },
-    "floorLengthSeatsUp5": {
-      "value": 106,
-      "estimated": false,
-      "src": 2,
-      "note": "Measured boot floor depth behind row two with row three folded on the seven-seat Style 7S"
     }
   },
   "volume": {

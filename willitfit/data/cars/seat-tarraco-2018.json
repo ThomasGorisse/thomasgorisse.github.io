@@ -22,7 +22,7 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
+      "value": 103,
       "estimated": true,
       "src": 0,
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
@@ -31,31 +31,25 @@
       "value": null
     },
     "floorLengthSeatsUp": {
-      "value": 102.0,
+      "value": 102,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot floor depth behind 2nd row (5-seat / 3rd row folded)"
     },
     "floorWidth": {
-      "value": 103.0,
+      "value": 103,
       "estimated": false,
       "src": 0,
       "note": "km77 measured minimum boot width between wheel arches"
     },
     "height": {
-      "value": 41.0,
+      "value": 41,
       "estimated": false,
       "src": 0,
       "note": "km77 measured boot height to tonneau cover"
     },
     "floorLengthSeatsDown": {
       "value": null
-    },
-    "floorLengthSeatsUp5": {
-      "value": 102,
-      "estimated": false,
-      "src": 1,
-      "note": "Minimum measured boot depth behind row two with row three folded on the seven-seat Style Edition"
     }
   },
   "volume": {
