@@ -1,0 +1,89 @@
+{
+  "id": "polestar-5-2025",
+  "make": "Polestar",
+  "model": "5",
+  "generation": "1st generation GT (2025–)",
+  "years": "2025–2026",
+  "body": "hatchback",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PT",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Polestar 5",
+    "en-GB": "Polestar 5",
+    "fr-FR": "Polestar 5",
+    "de-DE": "Polestar 5",
+    "it-IT": "Polestar 5",
+    "es-ES": "Polestar 5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official rear door opening width (99 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo floor length to rear seat back at floor height (95 cm)"
+    },
+    "floorWidth": {
+      "value": 80.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo floor width between wheel housings (80 cm; 126 cm between side pockets)"
+    },
+    "height": {
+      "value": 58.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official floor to divider section height (58 cm; 33 cm folded seat to inner roof)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 190.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo floor length to front seat back at floor height (190 cm)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 365,
+    "cuFtSeatsUp": 12.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Polestar UK – Polestar 5 Technical Specifications",
+      "kind": "manufacturer",
+      "url": "https://www.polestar.com/uk/polestar-5/specifications/",
+      "read": "2026-12-12"
+    }
+  ]
+}

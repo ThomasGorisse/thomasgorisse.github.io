@@ -1,0 +1,86 @@
+{
+  "id": "kia-k4-2026",
+  "make": "Kia",
+  "model": "K4",
+  "generation": "1st generation European Hatchback (2026–)",
+  "years": "2026–2026",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Kia K4",
+    "en-GB": "Kia K4",
+    "fr-FR": "Kia K4",
+    "de-DE": "Kia K4",
+    "it-IT": "Kia K4",
+    "es-ES": "Kia K4"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.5,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 81–83 cm range)"
+    },
+    "floorWidth": {
+      "value": 101.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (101.5–133 cm range)"
+    },
+    "height": {
+      "value": 43.5,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 72 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 438,
+    "cuFtSeatsUp": 15.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – KIA K4 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/k4/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

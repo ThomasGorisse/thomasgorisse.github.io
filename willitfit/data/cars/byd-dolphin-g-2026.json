@@ -1,0 +1,86 @@
+{
+  "id": "byd-dolphin-g-2026",
+  "make": "BYD",
+  "model": "Dolphin G",
+  "generation": "1st generation PHEV (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "BYD Dolphin G",
+    "en-GB": "BYD Dolphin G",
+    "fr-FR": "BYD Dolphin G",
+    "de-DE": "BYD Dolphin G",
+    "it-IT": "BYD Dolphin G",
+    "es-ES": "BYD Dolphin G"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 425,
+    "cuFtSeatsUp": 15.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD DOLPHIN G (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/dolphin-g/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

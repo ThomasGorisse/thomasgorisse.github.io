@@ -1,0 +1,92 @@
+{
+  "id": "polestar-3-2024",
+  "make": "Polestar",
+  "model": "3",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "NO",
+    "SE",
+    "DK",
+    "NL",
+    "BE",
+    "CH",
+    "AT",
+    "DE",
+    "UK",
+    "FR",
+    "IT",
+    "ES",
+    "PT",
+    "IE",
+    "US"
+  ],
+  "names": {
+    "en-US": "Polestar 3",
+    "en-GB": "Polestar 3",
+    "fr-FR": "Polestar 3",
+    "de-DE": "Polestar 3",
+    "it-IT": "Polestar 3",
+    "es-ES": "Polestar 3"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.4,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from Polestar official cargo floor width between wheel housings (1,094 mm); rear opening width not separately published"
+    },
+    "openingHeight": {
+      "value": 64.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official rear storage door opening height (64 cm; cargo floor height to ground 78.8 cm / 788 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.6,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo length to rear seat back at floor height, converted from 1,016 mm (102 cm rounded)"
+    },
+    "floorWidth": {
+      "value": 109.4,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo floor width between wheel housings, converted from 1,094 mm (126 cm between side pockets)"
+    },
+    "height": {
+      "value": 50.0,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo height to inner roof (50 cm; 42 cm floor to parcel shelf)"
+    },
+    "floorLengthSeatsDown": {
+      "value": 187.9,
+      "estimated": false,
+      "src": 0,
+      "note": "Polestar official cargo length to front seat back at floor height, converted from 1,879 mm (188 cm rounded)"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 484,
+    "cuFtSeatsUp": 17.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "Polestar UK – Polestar 3 Technical Specifications",
+      "kind": "manufacturer",
+      "url": "https://www.polestar.com/uk/polestar-3/specifications/",
+      "read": "2026-12-12"
+    }
+  ]
+}

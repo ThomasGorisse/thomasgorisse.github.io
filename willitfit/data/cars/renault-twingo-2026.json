@@ -1,0 +1,85 @@
+{
+  "id": "renault-twingo-2026",
+  "make": "Renault",
+  "model": "Twingo E-Tech",
+  "generation": "4th generation Electric (2026–)",
+  "years": "2026–2026",
+  "body": "hatchback",
+  "markets": [
+    "FR",
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "DE",
+    "IT",
+    "ES",
+    "DK",
+    "SE",
+    "NO",
+    "IE"
+  ],
+  "names": {
+    "en-US": "Renault Twingo E-Tech",
+    "en-GB": "Renault Twingo E-Tech",
+    "fr-FR": "Renault Twingo E-Tech",
+    "de-DE": "Renault Twingo E-Tech",
+    "it-IT": "Renault Twingo E-Tech",
+    "es-ES": "Renault Twingo E-Tech"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 61.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 77 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 205,
+    "cuFtSeatsUp": 7.2,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Renault Twingo (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/renault/twingo/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

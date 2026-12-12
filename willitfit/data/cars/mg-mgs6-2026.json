@@ -1,0 +1,83 @@
+{
+  "id": "mg-mgs6-2026",
+  "make": "MG",
+  "model": "MGS6",
+  "generation": "1st generation EV SUV (2026–)",
+  "years": "2026–2026",
+  "body": "suv",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "MG MGS6",
+    "en-GB": "MG MGS6",
+    "fr-FR": "MG MGS6",
+    "de-DE": "MG MGS6",
+    "it-IT": "MG MGS6",
+    "es-ES": "MG MGS6"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 80 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright (minimum of 81–93 cm range)"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (101–129 cm range)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 674,
+    "cuFtSeatsUp": 23.8,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – MG MGS6 (2026) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mg/mgs6/2026/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
