@@ -1,0 +1,75 @@
+{
+  "id": "alfa-romeo-159-sportwagon-2006",
+  "make": "Alfa Romeo",
+  "model": "159 Sportwagon",
+  "generation": "Type 939 Estate (2006–2011)",
+  "years": "2006–2011",
+  "body": "estate",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Alfa Romeo 159 Sportwagon",
+    "en-GB": "Alfa Romeo 159 Sportwagon",
+    "fr-FR": "Alfa Romeo 159 Sportwagon",
+    "de-DE": "Alfa Romeo 159 Sportwagon",
+    "it-IT": "Alfa Romeo 159 Sportwagon",
+    "es-ES": "Alfa Romeo 159 Sportwagon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 93.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 933 mm"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 101.8,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row upright, converted from 1018 mm"
+    },
+    "floorWidth": {
+      "value": 92.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 925 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 177.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row folded down, converted from 1770 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Alfa Romeo 159 Sportwagon 2.0 JTDM 16v Eco 5dr estate 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201024141307/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/alfa-romeo-159-sportwagon-20-jtdm-16v-eco-5dr",
+      "read": "2026-12-12"
+    }
+  ]
+}

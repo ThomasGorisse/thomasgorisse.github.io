@@ -1,0 +1,77 @@
+{
+  "id": "fiat-freemont-2011",
+  "make": "Fiat",
+  "model": "Freemont",
+  "generation": "1st generation JC (2011–2016)",
+  "years": "2011–2016",
+  "body": "mpv",
+  "markets": [
+    "IT",
+    "DE",
+    "ES",
+    "FR"
+  ],
+  "names": {
+    "en-US": "Fiat Freemont",
+    "en-GB": "Fiat Freemont",
+    "fr-FR": "Fiat Freemont",
+    "de-DE": "Fiat Freemont",
+    "it-IT": "Fiat Freemont",
+    "es-ES": "Fiat Freemont"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 104.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1040 mm"
+    },
+    "openingHeight": {
+      "value": 81.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 815 mm (loading sill 78.8 cm / 788 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 41.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row, 7-seat) upright, converted from 413 mm"
+    },
+    "floorWidth": {
+      "value": 91.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 919 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 104.9,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1049 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Fiat Freemont Urban 2.0 JTD Multijet 16V 5dr MPV 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20210306104936/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-freemont-urban-20-jtd-multijet-16v-5dr-mpv",
+      "read": "2026-12-12"
+    }
+  ]
+}

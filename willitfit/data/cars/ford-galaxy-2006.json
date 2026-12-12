@@ -1,0 +1,78 @@
+{
+  "id": "ford-galaxy-2006",
+  "make": "Ford",
+  "model": "Galaxy",
+  "generation": "2nd generation Mk2 (2006–2015)",
+  "years": "2006–2015",
+  "body": "mpv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Ford Galaxy",
+    "en-GB": "Ford Galaxy",
+    "fr-FR": "Ford Galaxy",
+    "de-DE": "Ford Galaxy",
+    "it-IT": "Ford Galaxy",
+    "es-ES": "Ford Galaxy"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 121.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot opening width at bottom, converted from 1210 mm"
+    },
+    "openingHeight": {
+      "value": 106.3,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC vertical height of boot opening, converted from 1063 mm (loading sill 60.0 cm / 600 mm)"
+    },
+    "floorLengthSeatsUp": {
+      "value": 41.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC back row (3rd row, 7-seat) upright, converted from 410 mm"
+    },
+    "floorWidth": {
+      "value": 114.0,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC boot floor width at narrowest point, converted from 1140 mm"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": 120.5,
+      "estimated": false,
+      "src": 0,
+      "note": "RiDC 3rd row folded down (behind 2nd row), converted from 1205 mm"
+    }
+  },
+  "volume": {
+    "litresSeatsUp": null,
+    "cuFtSeatsUp": null
+  },
+  "sources": [
+    {
+      "name": "RiDC – Ford Galaxy Titanium 2.0 TDCi DPF 5dr MPV 2010 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "http://web.archive.org/web/20201021194209/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-galaxy-titanium-20-tdci-dpf-5dr-mpv-2010",
+      "read": "2026-12-12"
+    }
+  ]
+}
