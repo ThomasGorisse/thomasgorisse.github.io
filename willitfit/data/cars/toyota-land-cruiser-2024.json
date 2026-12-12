@@ -1,0 +1,77 @@
+{
+  "id": "toyota-land-cruiser-2024",
+  "make": "Toyota",
+  "model": "Land Cruiser",
+  "generation": "5th generation 250 Series (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Toyota Land Cruiser",
+    "en-GB": "Toyota Land Cruiser",
+    "fr-FR": "Toyota Land Cruiser",
+    "de-DE": "Toyota Land Cruiser",
+    "it-IT": "Toyota Land Cruiser",
+    "es-ES": "Toyota Land Cruiser"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 116.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 107.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth behind 2nd row with 3rd row folded (25 cm behind 3rd row upright on 7-seat)"
+    },
+    "floorWidth": {
+      "value": 116.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (maximum 123 cm)"
+    },
+    "height": {
+      "value": 36.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 88 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 556,
+    "cuFtSeatsUp": 19.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Land Cruiser (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/toyota/land-cruiser/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

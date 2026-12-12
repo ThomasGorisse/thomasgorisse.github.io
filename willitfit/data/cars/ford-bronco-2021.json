@@ -1,0 +1,76 @@
+{
+  "id": "ford-bronco-2021",
+  "make": "Ford",
+  "model": "Bronco",
+  "generation": "6th generation 4-Door (2021–)",
+  "years": "2021–2026",
+  "body": "suv",
+  "markets": [
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "US"
+  ],
+  "names": {
+    "en-US": "Ford Bronco",
+    "en-GB": "Ford Bronco",
+    "fr-FR": "Ford Bronco",
+    "de-DE": "Ford Bronco",
+    "it-IT": "Ford Bronco",
+    "es-ES": "Ford Bronco"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 109.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 87.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 57.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 81 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 471,
+    "cuFtSeatsUp": 16.6,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Ford Bronco (2021) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ford/bronco/2021/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

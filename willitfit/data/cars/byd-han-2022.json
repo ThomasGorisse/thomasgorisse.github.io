@@ -1,0 +1,75 @@
+{
+  "id": "byd-han-2022",
+  "make": "BYD",
+  "model": "Han",
+  "generation": "1st generation EV (2022–)",
+  "years": "2022–2026",
+  "body": "sedan",
+  "markets": [
+    "DE",
+    "ES",
+    "IT",
+    "FR"
+  ],
+  "names": {
+    "en-US": "BYD Han",
+    "en-GB": "BYD Han",
+    "fr-FR": "BYD Han",
+    "de-DE": "BYD Han",
+    "it-IT": "BYD Han",
+    "es-ES": "BYD Han"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 97.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 95.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 97.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 67 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 410,
+    "cuFtSeatsUp": 14.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – BYD Han (2023) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/byd/han/2023/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

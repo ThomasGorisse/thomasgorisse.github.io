@@ -1,0 +1,77 @@
+{
+  "id": "jaguar-xf-2016",
+  "make": "Jaguar",
+  "model": "XF",
+  "generation": "2nd generation X260 Sedan (2016–2024)",
+  "years": "2016–2024",
+  "body": "sedan",
+  "markets": [
+    "UK",
+    "DE",
+    "IT",
+    "ES",
+    "FR",
+    "US"
+  ],
+  "names": {
+    "en-US": "Jaguar XF",
+    "en-GB": "Jaguar XF",
+    "fr-FR": "Jaguar XF",
+    "de-DE": "Jaguar XF",
+    "it-IT": "Jaguar XF",
+    "es-ES": "Jaguar XF"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 85.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 113.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 85.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 33.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 70 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 415,
+    "cuFtSeatsUp": 14.7,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Jaguar XF Berlina (2016) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/jaguar/xf/2016/berlina/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
