@@ -1,0 +1,75 @@
+{
+  "id": "lancia-ypsilon-2024",
+  "make": "Lancia",
+  "model": "Ypsilon",
+  "generation": "4th generation (2024–)",
+  "years": "2024–2026",
+  "body": "hatchback",
+  "markets": [
+    "IT",
+    "ES",
+    "FR",
+    "DE"
+  ],
+  "names": {
+    "en-US": "Lancia Ypsilon",
+    "en-GB": "Lancia Ypsilon",
+    "fr-FR": "Lancia Ypsilon",
+    "de-DE": "Lancia Ypsilon",
+    "it-IT": "Lancia Ypsilon",
+    "es-ES": "Lancia Ypsilon"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 66.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 56.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 309,
+    "cuFtSeatsUp": 10.9,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Lancia Ypsilon (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/lancia/ypsilon/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

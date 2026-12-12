@@ -1,0 +1,76 @@
+{
+  "id": "cupra-tavascan-2024",
+  "make": "Cupra",
+  "model": "Tavascan",
+  "generation": "1st generation (2024–)",
+  "years": "2024–2026",
+  "body": "suv",
+  "markets": [
+    "ES",
+    "DE",
+    "IT",
+    "FR",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Cupra Tavascan",
+    "en-GB": "Cupra Tavascan",
+    "fr-FR": "Cupra Tavascan",
+    "de-DE": "Cupra Tavascan",
+    "it-IT": "Cupra Tavascan",
+    "es-ES": "Cupra Tavascan"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 101.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 90.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 101.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 45.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 75 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 540,
+    "cuFtSeatsUp": 19.1,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – CUPRA Tavascan (2024) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/cupra/tavascan/2024/estandar/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
