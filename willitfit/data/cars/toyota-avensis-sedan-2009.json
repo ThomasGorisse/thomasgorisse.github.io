@@ -1,0 +1,86 @@
+{
+  "id": "toyota-avensis-sedan-2009",
+  "make": "Toyota",
+  "model": "Avensis Sedan",
+  "generation": "3rd generation T27 Saloon (2009–2018)",
+  "years": "2009–2018",
+  "body": "sedan",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "Toyota Avensis Sedan",
+    "en-GB": "Toyota Avensis Saloon",
+    "fr-FR": "Toyota Avensis Berline",
+    "de-DE": "Toyota Avensis Limousine",
+    "it-IT": "Toyota Avensis Berlina",
+    "es-ES": "Toyota Avensis Sedán"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 96.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 109.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 96.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 43.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 71 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 509,
+    "cuFtSeatsUp": 18.0,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Toyota Avensis Sedán (2012) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/toyota/avensis/2012/sedan/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

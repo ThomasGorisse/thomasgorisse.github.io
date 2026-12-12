@@ -1,0 +1,84 @@
+{
+  "id": "audi-a5-coupe-2016",
+  "make": "Audi",
+  "model": "A5 Coupé",
+  "generation": "2nd generation F5 Coupé (2016–2024)",
+  "years": "2016–2024",
+  "body": "coupe",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK",
+    "US"
+  ],
+  "names": {
+    "en-US": "Audi A5 Coupé",
+    "en-GB": "Audi A5 Coupé",
+    "fr-FR": "Audi A5 Coupé",
+    "de-DE": "Audi A5 Coupé",
+    "it-IT": "Audi A5 Coupé",
+    "es-ES": "Audi A5 Coupé"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 99.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 69 cm)"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 94.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth (minimum of 94–105 cm range)"
+    },
+    "floorWidth": {
+      "value": 99.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches (99–122 cm range)"
+    },
+    "height": {
+      "value": null
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 465,
+    "cuFtSeatsUp": 16.4,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – Audi A5 Coupé (2016) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/audi/a5/2016/coupe/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}

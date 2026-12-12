@@ -1,0 +1,86 @@
+{
+  "id": "ds-5-2011",
+  "make": "DS Automobiles",
+  "model": "DS 5",
+  "generation": "1st generation (2011–2018)",
+  "years": "2011–2018",
+  "body": "hatchback",
+  "markets": [
+    "NL",
+    "BE",
+    "AT",
+    "CH",
+    "PT",
+    "PL",
+    "SE",
+    "NO",
+    "DK",
+    "IE",
+    "DE",
+    "FR",
+    "IT",
+    "ES",
+    "UK"
+  ],
+  "names": {
+    "en-US": "DS 5",
+    "en-GB": "DS 5",
+    "fr-FR": "DS 5 / Citroën DS5",
+    "de-DE": "DS 5",
+    "it-IT": "DS 5",
+    "es-ES": "DS 5"
+  },
+  "trunkWord": {
+    "en-US": "trunk",
+    "en-GB": "boot",
+    "fr-FR": "coffre",
+    "de-DE": "Kofferraum",
+    "it-IT": "bagagliaio",
+    "es-ES": "maletero"
+  },
+  "cm": {
+    "openingWidth": {
+      "value": 119.0,
+      "estimated": true,
+      "src": 0,
+      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+    },
+    "openingHeight": {
+      "value": null
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot floor depth, rear seats upright"
+    },
+    "floorWidth": {
+      "value": 119.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured minimum boot width between wheel arches"
+    },
+    "height": {
+      "value": 58.0,
+      "estimated": false,
+      "src": 0,
+      "note": "km77 measured boot height to parcel shelf (loading sill 79 cm)"
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "volume": {
+    "litresSeatsUp": 468,
+    "cuFtSeatsUp": 16.5,
+    "src": 0
+  },
+  "sources": [
+    {
+      "name": "km77 – DS 5 5 puertas (2015) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/ds/ds-5/2015/5-puertas/mediciones-propias",
+      "read": "2026-12-12"
+    }
+  ]
+}
