@@ -365,6 +365,7 @@ export function App() {
           <a href="https://sceneview.dev/">SceneView</a>
           <a href="/arcamera/">3D AR Viewer</a>
           <a href="/willitfit/">Will It Fit</a>
+          <a href="/willitfit/cars/">413 car trunk sizes</a>
           <a href="https://sceneview.dev/shopify/">SceneView 3D for Shopify</a>
           <a href="/arcamera/privacy/">Privacy</a>
         </nav>
