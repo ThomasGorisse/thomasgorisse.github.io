@@ -25,10 +25,10 @@
       "note": "90 cm, minimum boot aperture width in the Kia Sportage 1.7 CRDi x-Tech 4x2 (QL) column. Replaces opening-width estimate 103.9 cm."
     },
     "openingHeight": {
-      "value": 80.5,
-      "estimated": true,
-      "src": 0,
-      "note": "805 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 67.5,
+      "estimated": false,
+      "src": 2,
+      "note": "The annotated boot photo gives a 675–825 mm vertical range, with 675 mm at the rear opening. The upper floor position is flush with the sill. (675 mm − 0 mm) ÷ 10 = 67.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 87.0,
@@ -67,6 +67,12 @@
       "name": "km77 – Kia Sportage 1.7 CRDi x-Tech 4x2 (QL) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/sportage/2016/estandar/x-tech/sportage-17-crdi-x-tech-4x2-115-cv/mediciones-propias/detalle",
+      "read": "2026-12-13"
+    },
+    {
+      "name": "ADAC Autotest – Kia Sportage 1.6 T-GDI GT-Line AWD DCT7 (QL)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5459_KIA_Sportage_1_6_T_GDI_GT_Line_AWD_DCT7/KIA_Sportage_1_6_T_GDI_GT_Line_AWD_DCT7.pdf#page=4",
       "read": "2026-12-13"
     }
   ]

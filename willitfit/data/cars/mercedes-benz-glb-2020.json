@@ -22,10 +22,10 @@
       "note": "1.050 mm on the page (quote re-checked 2026-12-13: “Eff. Breite Gepäckraumzugang mm 1.050”); replaces estimate 106.2"
     },
     "openingHeight": {
-      "value": 87.6,
-      "estimated": true,
-      "src": 0,
-      "note": "876 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GLB 220 d AMG Line 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 72.0,
+      "estimated": false,
+      "src": 2,
+      "note": "The rear-view photo measures 720 mm from the sill to the top of the two-row SUV's opening. 720 mm ÷ 10 = 72.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 101.0,
@@ -64,6 +64,12 @@
       "name": "media.mercedes-benz.at – Mercedes-Benz GLB (two-row)",
       "kind": "press-kit",
       "url": "https://media.mercedes-benz.at/news-der-neue-mercedes-benz-glb-und-der-neue-mercedes-amg-glb-35-4matic?id=95584&menueid=24115&l=deutsch",
+      "read": "2026-12-13"
+    },
+    {
+      "name": "ADAC Autotest – Mercedes-Benz GLB 220 d AMG Line Premium 4MATIC (X247)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6391-mercedes-benz-glb-220-d-amg-line-premium-4matic-8g-dct/mercedes-benz-glb-220-d-amg-line-premium-4matic-8g-dct.pdf#page=4",
       "read": "2026-12-13"
     }
   ]

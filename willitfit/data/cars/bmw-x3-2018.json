@@ -25,10 +25,10 @@
       "note": "110 cm, minimum boot aperture width in the BMW X3 xDrive20d (G01) column. Replaces opening-width estimate 112.0 cm."
     },
     "openingHeight": {
-      "value": 78.7,
-      "estimated": true,
-      "src": 0,
-      "note": "787 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 80.0,
+      "estimated": false,
+      "src": 2,
+      "note": "The G01 LCI test measures 80 cm at the boot opening and records a flush load floor (0 cm step). 80 cm − 0 cm = 80.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 95.2,
@@ -67,6 +67,12 @@
       "name": "km77 – BMW X3 xDrive20d (G01) Mediciones propias",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/x3/2018/estandar/estandar/x3-xdrive20d/mediciones-propias/detalle",
+      "read": "2026-12-13"
+    },
+    {
+      "name": "Kofferraum-Check – BMW X3 G01 LCI",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/bmw-x3-g01-kofferraum-test/",
       "read": "2026-12-13"
     }
   ]
