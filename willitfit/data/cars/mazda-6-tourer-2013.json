@@ -28,9 +28,9 @@
     },
     "openingHeight": {
       "value": 73.0,
-      "estimated": false,
+      "estimated": true,
       "src": 2,
-      "note": "Measured hatch-opening height on the Mazda6 Skyactiv-G 194 estate (73 cm). The test lists 48 cm to the cargo cover separately. Replaces the missing opening height."
+      "note": "Read from a test video, not a written measurement: kept as an estimate. Measured hatch-opening height on the Mazda6 Skyactiv-G 194 estate (73 cm). The test lists 48 cm to the cargo cover separately. Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": 104.0,
