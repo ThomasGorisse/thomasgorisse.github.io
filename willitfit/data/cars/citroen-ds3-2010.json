@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 83.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (835 mm), replaces floor-width estimate 96.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 56.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (811 mm floor-to-opening-top less 245 mm floor-to-sill = 566 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 54,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/citroen/ds3/2010/3-puertas/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Citroën DS3 Chic VTi 95 (2010), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706001013/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-ds3-chic-vti-95-14-3dr-hatch-2010",
+      "read": "2026-12-13"
     }
   ]
 }

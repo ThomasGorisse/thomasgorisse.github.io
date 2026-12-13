@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 117.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 113.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span, five-seat body (1132 mm), replaces floor-width estimate 117.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 82.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (837 mm floor-to-opening-top less 10 mm floor-to-sill = 827 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251207133844/https://www.km77.com/coches/citroen/c4-picasso/2013/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Citroën C4 Picasso Intensive e-HDi (2013), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706154241/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-c4-picasso-intensive-e-hdi-115-85kw-5dr-mpv",
+      "read": "2026-12-13"
     }
   ]
 }

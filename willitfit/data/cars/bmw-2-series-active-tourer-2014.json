@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (smaller of the reported 74 and 87 cm depths)"
+      "value": 102.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, lower span, 5–10 cm above sill (102.3 cm), replaces floor-width estimate 101.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 75.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening height, center of opening (75.3 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 74,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/bmw/serie-2-active-tourer/2014/active-tourer/estandar/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Forum Samochodowe – BMW 2 Series Active Tourer F45 boot measurements",
+      "kind": "comparator",
+      "url": "https://www.forumsamochodowe.pl/wymiary-bagaznika/74-bmw-serii-2-active-tourer-f45/",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 115.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 107.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (1071 mm), replaces floor-width estimate 115.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 61.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (769 mm floor-to-opening-top less 158 mm floor-to-sill = 611 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20211202013623/https://www.km77.com/coches/ford/focus/2011/sportbreak/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Ford Focus Turnier 1.6 EcoBoost (2011), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20211126234556/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ford-focus-turnier-16-ecoboost-5dr-estate-2011",
+      "read": "2026-12-13"
     }
   ]
 }
