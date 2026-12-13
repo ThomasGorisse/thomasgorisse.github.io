@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+      "value": 99.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Width at the bottom of the B6 (3C) Variant tailgate opening (99 cm). Replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 76.0,
+      "estimated": false,
+      "src": 1,
+      "note": "B6 (3C) Variant tailgate opening height (76 cm). Fills previously unreported aperture height."
     },
     "floorLengthSeatsUp": {
       "value": 113.2,
@@ -85,6 +88,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/passat/b6/variant/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "MeinPassat – B5.5 and B6 Variant aperture tape measurements",
+      "kind": "comparator",
+      "url": "https://www.meinpassat.de/threads/ein-paar-masse-des-neuen-variant.39852/",
+      "read": "2026-12-13"
     }
   ]
 }
