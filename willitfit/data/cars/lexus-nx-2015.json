@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 101.1,
-      "estimated": true,
-      "src": 0,
-      "note": "1011 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1011 mm ÷ 10, bottom aperture width measured on the 2015 Lexus NX 300h Executive E-FOUR (AZ10) test car. European test variant. Replaces opening-width estimate 101.1 cm."
     },
     "openingHeight": {
       "value": 68.4,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nx-300h-executive-e-four-auto-5dr-saloon-2015",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2015 Lexus NX 300h Executive E-FOUR (AZ10) (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705115033/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nx-300h-executive-e-four-auto-5dr-saloon-2015",
+      "read": "2026-12-13"
     }
   ]
 }

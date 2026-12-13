@@ -19,10 +19,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.3,
-      "estimated": true,
-      "src": 0,
-      "note": "1103 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 97.0,
+      "estimated": false,
+      "src": 2,
+      "note": "97 cm, minimum boot aperture width in the Mercedes-Benz GLC 300 4MATIC (X253) column. Replaces opening-width estimate 110.3 cm."
     },
     "openingHeight": {
       "value": 77.5,
@@ -68,6 +68,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/mercedes-benz/glc-2019-x253-c253",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Mercedes-Benz GLC 300 4MATIC (X253) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-glc/2019/estandar/estandar/glc-300-4matic/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

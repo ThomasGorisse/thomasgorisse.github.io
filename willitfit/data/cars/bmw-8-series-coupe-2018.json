@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 81.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Kofferraum-Check measured boot width (81 cm)"
+      "value": 83.0,
+      "estimated": false,
+      "src": 1,
+      "note": "83 cm, minimum boot aperture width in the BMW 8 Series Coupé (G15) column. Replaces floor-width estimate 81.0 cm."
     },
     "openingHeight": {
       "value": 44.0,
@@ -74,6 +74,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/bmw-m8-coupe-g15-kofferraum-test/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – BMW 8 Series Coupé (G15) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-8/2018/coupe/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

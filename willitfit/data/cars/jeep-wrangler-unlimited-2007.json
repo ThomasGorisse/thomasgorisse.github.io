@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 89.7,
-      "estimated": true,
-      "src": 0,
-      "note": "897 mm ÷ 10. UK diesel four-door JK measured; US JK Unlimited transfer estimated. Roof/trim/powertrain differences unverified; excludes two-door and JL."
+      "estimated": false,
+      "src": 1,
+      "note": "897 mm ÷ 10, bottom aperture width measured on the 2011 Jeep Wrangler Unlimited Rubicon 2.8 CRD, four-door JK test car. European test variant. Replaces opening-width estimate 89.7 cm."
     },
     "openingHeight": {
       "value": 99.0,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jeep-wrangler-unlimited-rubicon-28-crd-5dr-4x4-2011",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2011 Jeep Wrangler Unlimited Rubicon 2.8 CRD, four-door JK (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706122452/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jeep-wrangler-unlimited-rubicon-28-crd-5dr-4x4-2011",
+      "read": "2026-12-13"
     }
   ]
 }

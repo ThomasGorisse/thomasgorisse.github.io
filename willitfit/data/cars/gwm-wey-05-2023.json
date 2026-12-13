@@ -28,10 +28,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
+      "value": 113.0,
       "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check boot width (102 cm)"
+      "src": 1,
+      "note": "Owner measurement posted in an owners' club forum, not a published measurement: kept as an estimate. 113 cm, measured tailgate opening width on the WEY 05. Replaces floor-width estimate 102.0 cm."
     },
     "openingHeight": {
       "value": 70.0,
@@ -74,6 +74,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-check-gwm-wey-05/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "WEY Club – WEY 05 photographed boot measurements",
+      "kind": "comparator",
+      "url": "https://wey-club.ru/threads/%D0%A0%D0%B0%D0%B7%D0%BC%D0%B5%D1%80%D1%8B-%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%D0%B0-wey-05.89/",
+      "read": "2026-12-13"
     }
   ]
 }

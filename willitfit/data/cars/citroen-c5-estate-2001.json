@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 112.6,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1126 mm) (loading sill 56.4 cm / 564 mm)"
+      "value": 116.0,
+      "estimated": false,
+      "src": 2,
+      "note": "116 cm, measured tailgate aperture on the first-generation C5 Break. Replaces floor-width estimate 112.6 cm."
     },
     "openingHeight": {
       "value": 82,
@@ -87,6 +87,12 @@
       "kind": "comparator",
       "url": "https://www.theaa.com/staticdocs/pdf/carreports/AA_REPORTS/CITROEN_C5_ESTATE_FIRST_DRIVE_JUL01.PDF#page=1",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Citroën C5 Break boot test",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/citroen/c5/2001/break/informacion/citroen-c5-break-2001-maletero-amplio-y-funcional-pero-de-forma-irregular",
+      "read": "2026-12-13"
     }
   ]
 }

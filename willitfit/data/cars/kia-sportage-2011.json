@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 103.9,
-      "estimated": true,
-      "src": 0,
-      "note": "1039 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1039 mm ÷ 10, bottom aperture width measured on the 2014 Kia Sportage 1.6 GDI Vision 2WD (SL) test car. European test variant. Replaces opening-width estimate 103.9 cm."
     },
     "openingHeight": {
       "value": 69.5,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-sportage-16-gdi-vision-2wd-5dr-4x4-2014",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2014 Kia Sportage 1.6 GDI Vision 2WD (SL) (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210121074319/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-sportage-16-gdi-vision-2wd-5dr-4x4-2014",
+      "read": "2026-12-13"
     }
   ]
 }

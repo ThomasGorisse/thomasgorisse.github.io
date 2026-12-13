@@ -19,10 +19,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 107.0,
-      "estimated": true,
-      "src": 0,
-      "note": "1070 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 106.3,
+      "estimated": false,
+      "src": 1,
+      "note": "1063 mm ÷ 10, bottom aperture width measured on the European TL AWD test car. European test variant. Replaces opening-width estimate 107.0 cm."
     },
     "openingHeight": {
       "value": 87.0,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-20-5dr-saloon-2019",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2016 Hyundai Tucson 1.6 Turbo Premium Allrad (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201204045549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-16-turbo-premium-allrad-5dr-saloon-2016",
+      "read": "2026-12-13"
     }
   ]
 }

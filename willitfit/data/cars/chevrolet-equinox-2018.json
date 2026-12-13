@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 116.1,
-      "estimated": true,
-      "src": 1,
-      "note": "Comparator estimate for the liftgate opening width, converted from 45.7 in"
+      "value": 116.0,
+      "estimated": false,
+      "src": 2,
+      "note": "116 cm, measured liftgate opening on the facelifted third-generation Equinox tested in China. Replaces opening-width estimate 116.1 cm."
     },
     "openingHeight": {
       "value": 78.7,
@@ -71,6 +71,12 @@
       "kind": "comparator",
       "url": "https://itemfits.com/fit/vehicle/chevrolet-equinox",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – 2022 Chevrolet Equinox practicality test",
+      "kind": "comparator",
+      "url": "https://www.12365auto.com/scbg/20220725/483932-all.shtml",
+      "read": "2026-12-13"
     }
   ]
 }

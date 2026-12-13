@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.7,
-      "estimated": true,
-      "src": 0,
-      "note": "1107 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLE 250 d 9G-TRONIC 5dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 101.0,
+      "estimated": false,
+      "src": 1,
+      "note": "101 cm, minimum boot aperture width in the Mercedes-Benz GLE SUV (W166) column. Replaces opening-width estimate 110.7 cm."
     },
     "openingHeight": {
       "value": 84.1,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gle-250-d-9g-tronic-5dr-saloon-2016",
       "read": "2026-12-11"
+    },
+    {
+      "name": "km77 – Mercedes-Benz GLE SUV (W166) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mercedes/clase-gle2/2016/estandar/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

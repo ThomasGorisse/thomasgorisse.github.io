@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 142.2,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from width between wheel arches (1422 mm); rear door opening width not separately listed"
+      "value": 156.2,
+      "estimated": false,
+      "src": 2,
+      "note": "1562 mm ÷ 10, rear double-door opening for the X290 L1H1 panel van. Replaces floor-width estimate 142.2 cm."
     },
     "openingHeight": {
       "value": 152,
@@ -80,6 +80,12 @@
       "kind": "brochure",
       "url": "https://globalvans.co.uk/avm/images/vans/FIDU/Fiat%20Ducato%20Brochure.pdf#page=14",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Fiat Professional – 2016 Ducato technical price list, p. 3",
+      "kind": "brochure",
+      "url": "https://www.media.stellantis.com/uploads/at/AT/Preislisten/FIAT_PROF/Preisliste_Ducato_1_16.pdf#page=3",
+      "read": "2026-12-13"
     }
   ]
 }
