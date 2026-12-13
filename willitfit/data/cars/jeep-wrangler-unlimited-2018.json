@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 105.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Four-door JL swing-gate opening width, 1052 mm from the published metric column. The press sheet also prints an inconsistent imperial value; replaces floor-width estimate 102.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 90.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Four-door JL minimum liftgate opening height, 907.8 mm from the published metric column"
     },
     "floorLengthSeatsUp": {
       "value": 94,
@@ -58,6 +61,12 @@
       "url": "https://www.km77.com/coches/jeep/wrangler/2018/5-puertas/sahara/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Jeep – all-new 2018 Wrangler specifications, four-door",
+      "kind": "press-kit",
+      "url": "https://www.jlwranglerforums.com/forum/attachments/2018_jp_wrangler_specifications1jn6243i6usb73hvoh515l07bc-pdf.6012/#page=7",
+      "read": "2026-12-13"
     }
   ]
 }

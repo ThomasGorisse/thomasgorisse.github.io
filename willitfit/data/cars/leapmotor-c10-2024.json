@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 110.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear opening width, 1100 mm on the first-generation C10; replaces floor-width estimate 106.0"
     },
     "openingHeight": {
       "value": null
@@ -70,6 +70,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/leapmotor/c10/2024/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – 2026 Leapmotor C10 practical test",
+      "kind": "comparator",
+      "url": "https://m.12365auto.com/scbg/20251224/560527_4.shtml",
+      "read": "2026-12-13"
     }
   ]
 }

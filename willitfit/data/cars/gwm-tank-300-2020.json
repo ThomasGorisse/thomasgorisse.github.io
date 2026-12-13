@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated rear aperture width from the measured interior cargo width (1080 mm)."
+      "value": 110.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear opening width, 1100 mm on the five-seat City Edition; replaces floor-width estimate 108.0"
     },
     "openingHeight": {
       "value": null
@@ -70,6 +70,12 @@
       "kind": "manufacturer",
       "url": "https://www.gwmanz.com/au/models/suv/tank-300/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – 2023 Tank 300 City Edition practical test",
+      "kind": "comparator",
+      "url": "https://m.12365auto.com/scbg/20230402/501451-all.shtml",
+      "read": "2026-12-13"
     }
   ]
 }

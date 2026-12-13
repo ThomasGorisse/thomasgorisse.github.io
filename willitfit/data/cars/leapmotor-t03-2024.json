@@ -30,13 +30,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 83.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 70.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Aperture width, 700 mm on the rear-opening diagram; replaces floor-width estimate 83.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 60.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Aperture height, 600 mm on the rear-opening diagram"
     },
     "floorLengthSeatsUp": {
       "value": 56.0,
@@ -71,6 +74,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/leapmotor/t03/2024/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Leapmotor T03, rear-aperture diagram",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6549-leapmotor-t03/leapmotor-t03.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }
