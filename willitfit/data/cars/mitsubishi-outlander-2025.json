@@ -29,13 +29,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Published minimum tailgate opening width for the facelifted GN0W PHEV (approximately 960 mm). The maximum width is approximately 1155 mm. It replaces the floor-width estimate of 108.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 80.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Published maximum tailgate opening height for the facelifted GN0W PHEV (approximately 800 mm). The catalogue’s parcel shelf height measures a different span."
     },
     "floorLengthSeatsUp": {
       "value": 91.0,
@@ -70,6 +73,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mitsubishi/outlander/2025/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Mitsubishi Motors Japan – Outlander PHEV GN0W tailgate aperture, October 2024 facelift",
+      "kind": "manufacturer",
+      "url": "https://faq.mitsubishi-motors.co.jp/faq/show/1123?site_domain=default",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 92.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Published minimum boot opening width (923 mm from a 923–1022 mm range). Opel measures the narrower wheel-arch span separately. It replaces the floor-width estimate of 99.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -81,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/opel/cascada/2013/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Opel – Cascada June 2013 price list and technical data",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Cascada-2013-06-24.pdf#page=18",
+      "read": "2026-12-13"
     }
   ]
 }

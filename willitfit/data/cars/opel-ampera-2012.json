@@ -42,7 +42,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 52.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Published liftgate opening height (528 mm). The catalogue’s parcel shelf height measures a different span."
     },
     "floorLengthSeatsUp": {
       "value": 79.0,
@@ -77,6 +80,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/opel/ampera/2012/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Opel – Ampera April 2012 specifications, luggage-compartment dimensions",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Ampera-2012-04-30.pdf#page=11",
+      "read": "2026-12-13"
     }
   ]
 }

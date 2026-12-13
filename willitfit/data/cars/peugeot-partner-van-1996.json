@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 116.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl cargo width (1160 mm; loading sill 57.0 cm / 570 mm)"
+      "value": 120.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear door aperture width for the 4140 mm long Partner panel van (1200 mm). It replaces the floor-width estimate of 116.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 110.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear door aperture height for the 4140 mm long Partner panel van (1100 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 134.0,
@@ -80,6 +83,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/peugeot/partner/i/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "BLVH – First-generation Peugeot Partner 1.6 diesel panel van aperture specifications",
+      "kind": "comparator",
+      "url": "https://blvh.co.uk/assets/uploaded/files/documents/8.pdf#page=1",
+      "read": "2026-12-13"
     }
   ]
 }

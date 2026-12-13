@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 80 cm)"
+      "value": 110.0,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured hatch opening width (110 cm). It replaces the floor-width estimate of 101.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 76.0,
+      "estimated": false,
+      "src": 1,
+      "note": "NAF measured hatch opening height (76 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 81.0,
@@ -78,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mg/mgs6/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "NAF – MGS6 EV cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/mg-s6",
+      "read": "2026-12-13"
     }
   ]
 }

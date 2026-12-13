@@ -41,12 +41,15 @@
   "cm": {
     "openingWidth": {
       "value": 114.1,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Vanify minimum internal load width (1141 mm; sill height 58.8–60.9 cm)"
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear aperture width on the standard Kangoo II Express, dimension Y, taken 1 m above the loading sill (1141 mm). The width at 100 mm above the sill is 1219 mm. It replaces the floor-width estimate of 114.1 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 112.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear loading height, dimension Z (1129 mm). Renault lists the internal rear height separately for the standard Kangoo II Express."
     },
     "floorLengthSeatsUp": {
       "value": 173.1,
@@ -83,6 +86,12 @@
       "kind": "comparator",
       "url": "https://vanify.co.uk/renault-van-dimensions/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – Kangoo II Express brochure, rear dimensions",
+      "kind": "brochure",
+      "url": "https://blog.le-parnass.com/catalogue_pdf/renault_kangooexpress.pdf#page=29",
+      "read": "2026-12-13"
     }
   ]
 }
