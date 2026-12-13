@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
+      "value": 106.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Maximum width of the Octavia Combi II tailgate aperture (1061 mm). Replaces floor-width estimate 101.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -78,6 +78,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/skoda/octavia/ii/kombi/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Škoda Media – Octavia Combi press kit, comparison with Octavia Combi II",
+      "kind": "press-kit",
+      "url": "https://www.skoda-media.de/model_text/genpdf/15250#page=2",
+      "read": "2026-12-13"
     }
   ]
 }

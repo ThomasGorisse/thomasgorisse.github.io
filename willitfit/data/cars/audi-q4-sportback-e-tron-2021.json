@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (100 cm)"
+      "value": 108.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture span shown in the Q4 Sportback dimensions drawing (1089 mm). Replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
       "value": 67.0,
@@ -88,6 +88,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2023-audi-q4-sportback-40-e-tron-s-line/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Audi – Q4 Sportback e-tron dimensions drawing",
+      "kind": "manufacturer",
+      "url": "https://media.audi.com/is/content/audi/global/assets/dimensions/q4-e-tron/Q4%20Sportback%20e-tron%20Abmessungen.pdf#page=1",
+      "read": "2026-12-13"
     }
   ]
 }

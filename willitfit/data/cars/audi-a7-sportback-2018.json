@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+      "value": 96.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture span shown in the C8 Sportback dimensions drawing (960 mm). Replaces floor-width estimate 104.0 cm."
     },
     "openingHeight": {
       "value": 71.0,
@@ -88,6 +88,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2019-audi-a7-sportback-45-tfsi-quattro-s-tronic/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Audi – 2018 A7 Sportback brochure, dimensions",
+      "kind": "brochure",
+      "url": "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Ab9fb8bac-6b3c-4d4c-9daa-16196206a464/original/as/New_A7_Sportback_brochure_2018.pdf#page=77",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 101.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 108.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Width of the liftback load opening (1082 mm). Replaces floor-width estimate 101.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -63,6 +63,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260122033547/https://www.km77.com/coches/skoda/superb/2015/berlina/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Autoweb – 2015 Škoda Superb liftback launch",
+      "kind": "comparator",
+      "url": "https://autoweb.cz/nova-skoda-superb-2015-prostornejsi-o-75-kg-lehci-a-s-vykony-az-do-280-koni/",
+      "read": "2026-12-13"
     }
   ]
 }

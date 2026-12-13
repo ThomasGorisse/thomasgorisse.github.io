@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (104 cm)"
+      "value": 113.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear aperture span shown in the FY Sportback dimensions drawing (1133 mm). Replaces floor-width estimate 104.0 cm."
     },
     "openingHeight": {
       "value": 76.0,
@@ -88,6 +88,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2021-audi-sq5-sportback-tdi-quattro-tiptronic-mhev/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Audi – Q5 Sportback through 2024 dimensions drawing",
+      "kind": "manufacturer",
+      "url": "https://www.audi.com/en/publications/dimensions/dimensions-q5-sportback-bis-2024-1603/download#page=1",
+      "read": "2026-12-13"
     }
   ]
 }
