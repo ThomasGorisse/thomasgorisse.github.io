@@ -42,15 +42,15 @@
   "cm": {
     "openingWidth": {
       "value": 101.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "Width at the bottom of the B5.5 (3BG) Variant tailgate opening (101 cm). Replaces floor-width estimate 100.3 cm."
+      "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. Width at the bottom of the B5.5 (3BG) Variant tailgate opening (101 cm). Replaces floor-width estimate 100.3 cm."
     },
     "openingHeight": {
       "value": 80.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "B5.5 (3BG) Variant tailgate opening height (80 cm). Fills previously unreported aperture height."
+      "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. B5.5 (3BG) Variant tailgate opening height (80 cm). Fills previously unreported aperture height."
     },
     "floorLengthSeatsUp": {
       "value": 112.4,

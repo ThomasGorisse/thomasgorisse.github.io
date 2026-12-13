@@ -42,15 +42,15 @@
   "cm": {
     "openingWidth": {
       "value": 99.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "Width at the bottom of the B6 (3C) Variant tailgate opening (99 cm). Replaces floor-width estimate 100.0 cm."
+      "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. Width at the bottom of the B6 (3C) Variant tailgate opening (99 cm). Replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
       "value": 76.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "B6 (3C) Variant tailgate opening height (76 cm). Fills previously unreported aperture height."
+      "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. B6 (3C) Variant tailgate opening height (76 cm). Fills previously unreported aperture height."
     },
     "floorLengthSeatsUp": {
       "value": 113.2,

@@ -42,9 +42,9 @@
   "cm": {
     "openingWidth": {
       "value": 60.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "Narrowest opening width, measured at the bottom (60 cm, 80 cm at the widest point). Replaces floor-width estimate 103.0 cm."
+      "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. Narrowest opening width, measured at the bottom (60 cm, 80 cm at the widest point). Replaces floor-width estimate 103.0 cm."
     },
     "openingHeight": {
       "value": null
