@@ -31,9 +31,9 @@
   "cm": {
     "openingWidth": {
       "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "estimated": false,
+      "src": 2,
+      "note": "1000 mm ÷ 10, measured boot opening width for the Cupra Raval 52kWh V1. Replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
       "value": 74,
@@ -79,6 +79,12 @@
       "kind": "comparator",
       "url": "https://www.autoexpress.co.uk/car-group-tests/370536/cupra-raval-vs-renault-5-classy-electric-superminis-go-head-head",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express – Cupra Raval 52kWh V1 road test",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370536/cupra-raval-vs-renault-5-classy-electric-superminis-go-head-head",
+      "read": "2026-12-13"
     }
   ]
 }

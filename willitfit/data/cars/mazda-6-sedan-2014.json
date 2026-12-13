@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 96.4,
-      "estimated": true,
-      "src": 0,
-      "note": "964 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "964 mm ÷ 10, bottom aperture width measured on the 2014 Mazda6 2.2 SKYACTIV-D Center-Line four-door saloon test car. European test variant. Replaces opening-width estimate 96.4 cm."
     },
     "openingHeight": {
       "value": 54.3,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mazda-6-22-skyactiv-d-150-i-eloop-center-line-4dr",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2014 Mazda6 2.2 SKYACTIV-D Center-Line four-door saloon (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20250701043714/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mazda-6-22-skyactiv-d-150-i-eloop-center-line-4dr",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 100.0,
+      "estimated": false,
+      "src": 2,
+      "note": "1000 mm ÷ 10, measured boot opening width for the DS No4 MHEV 145 Etoile. Replaces floor-width estimate 96.0 cm."
     },
     "openingHeight": {
       "value": 88,
@@ -70,6 +70,12 @@
       "kind": "comparator",
       "url": "https://www.autoexpress.co.uk/car-group-tests/370164/bmw-x2-vs-ds-no4-french-fashionista-takes-bavarian-bruiser",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Auto Express – DS No4 MHEV 145 Etoile road test",
+      "kind": "comparator",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/370164/bmw-x2-vs-ds-no4-french-fashionista-takes-bavarian-bruiser",
+      "read": "2026-12-13"
     }
   ]
 }

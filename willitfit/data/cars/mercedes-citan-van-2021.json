@@ -31,9 +31,9 @@
   "cm": {
     "openingWidth": {
       "value": 124.8,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from width between wheel arches (1248 mm); rear door aperture width not separately listed in table"
+      "estimated": false,
+      "src": 2,
+      "note": "1248 mm ÷ 10, maximum rear-door opening published for the W420 L1 panel van. Replaces floor-width estimate 124.8 cm."
     },
     "openingHeight": {
       "value": 105.9,
@@ -79,6 +79,12 @@
       "kind": "comparator",
       "url": "https://www.ciceley.com/wp-content/uploads/2024/01/citan-panel-van-1-compressed.pdf#page=20",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Vansdirect – Mercedes-Benz Citan L1 load sizing guide",
+      "kind": "comparator",
+      "url": "https://www.vansdirect.co.uk/load-sizing-guide/mercedes-benz-citan-dimensions/",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (106 cm)"
+      "value": 115.0,
+      "estimated": false,
+      "src": 1,
+      "note": "115 cm, measured maximum trunk opening on the XZ10 ES launched in China in 2018. Replaces floor-width estimate 106.0 cm."
     },
     "openingHeight": {
       "value": 48.0,
@@ -82,6 +82,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2020-lexus-es-300h-luxury-line/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang via Sohu – Lexus ES practicality test",
+      "kind": "comparator",
+      "url": "https://www.sohu.com/a/272140553_269032",
+      "read": "2026-12-13"
     }
   ]
 }

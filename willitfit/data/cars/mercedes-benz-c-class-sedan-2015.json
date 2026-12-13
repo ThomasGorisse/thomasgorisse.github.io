@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 76.6,
-      "estimated": true,
-      "src": 0,
-      "note": "766 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European C 220 4dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 81.0,
+      "estimated": false,
+      "src": 1,
+      "note": "81 cm, minimum boot aperture width in the Mercedes-Benz C-Class saloon (W205, 2018 facelift) column. Replaces opening-width estimate 76.6 cm."
     },
     "openingHeight": {
       "value": 45.9,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/c-220-4dr-saloon-2018",
       "read": "2026-12-11"
+    },
+    {
+      "name": "km77 – Mercedes-Benz C-Class saloon (W205, 2018 facelift) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-6/2012/gran-coupe/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

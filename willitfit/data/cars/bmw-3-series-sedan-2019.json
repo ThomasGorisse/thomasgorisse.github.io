@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "960 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European 320d 4dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 93.0,
+      "estimated": false,
+      "src": 1,
+      "note": "93 cm, minimum boot aperture width in the BMW 3 Series saloon (G20) column. Replaces opening-width estimate 96.0 cm."
     },
     "openingHeight": {
       "value": 50.7,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/320d-4dr-saloon-2019",
       "read": "2026-12-11"
+    },
+    {
+      "name": "km77 – BMW 3 Series saloon (G20) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/serie-3/2019/berlina/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

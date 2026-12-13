@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 104.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 105.1,
+      "estimated": false,
+      "src": 2,
+      "note": "1051 mm ÷ 10, bottom aperture width measured on the W246 Electric Drive test car. Replaces floor-width estimate 104.0 cm."
     },
     "openingHeight": {
       "value": 80.8,
@@ -72,6 +72,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/mercedes-benz/b-2011-w246",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – 2015 Mercedes-Benz B-Class Electric Drive Electric Art (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220119202832/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/b-class-electric-drive-electric-art-5dr-mpv-2015",
+      "read": "2026-12-13"
     }
   ]
 }

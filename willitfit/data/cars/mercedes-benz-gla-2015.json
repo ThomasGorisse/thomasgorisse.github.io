@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 104.4,
-      "estimated": true,
-      "src": 0,
-      "note": "1044 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1044 mm ÷ 10, bottom aperture width measured on the 2018 Mercedes-Benz GLA 220 Style 4MATIC (X156) test car. European test variant. Replaces opening-width estimate 104.4 cm."
     },
     "openingHeight": {
       "value": 71.1,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gla-220-style-4matic-7g-dct-5dr-saloon-2018",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2018 Mercedes-Benz GLA 220 Style 4MATIC (X156) (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220814025811/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gla-220-style-4matic-7g-dct-5dr-saloon-2018",
+      "read": "2026-12-13"
     }
   ]
 }

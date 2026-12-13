@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 60.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Kofferraum-Check narrowest boot width (60–109 cm)"
+      "value": 62.1,
+      "estimated": false,
+      "src": 1,
+      "note": "621 mm ÷ 10, bottom aperture width measured on the 2014 Jaguar F-Type Coupé Quickshift test car. Replaces floor-width estimate 60.0 cm."
     },
     "openingHeight": {
       "value": 46.0,
@@ -74,6 +74,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-jaguar-f-type/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – 2014 Jaguar F-Type Coupé Quickshift (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706123115/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jaguar-f-type-coupe-quickshift-3dr-coupe-2014",
+      "read": "2026-12-13"
     }
   ]
 }

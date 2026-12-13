@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm)"
+      "value": 94.0,
+      "estimated": false,
+      "src": 1,
+      "note": "94 cm, minimum boot aperture width in the Hyundai i30 Fastback (PD) column. Replaces floor-width estimate 102.0 cm."
     },
     "openingHeight": {
       "value": 65.0,
@@ -87,6 +87,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2019-hyundai-i30-fastback-n-2-0-t-gdi-performance-pd/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – Hyundai i30 Fastback (PD) Mediciones propias",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/hyundai/i30/2018/fastback/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

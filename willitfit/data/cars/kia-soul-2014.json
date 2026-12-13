@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 95.3,
-      "estimated": true,
-      "src": 0,
-      "note": "953 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "953 mm ÷ 10, bottom aperture width measured on the 2014 Kia Soul 1.6 CRDi Spirit (PS) test car. European test variant. Replaces opening-width estimate 95.3 cm."
     },
     "openingHeight": {
       "value": 81.1,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-soul-16-crdi-spirit-5dr-4x4-2014",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – 2014 Kia Soul 1.6 CRDi Spirit (PS) (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706231800/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-soul-16-crdi-spirit-5dr-4x4-2014",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (99 cm)"
+      "value": 110.0,
+      "estimated": false,
+      "src": 1,
+      "note": "1100 mm ÷ 10, measured liftgate opening on the facelifted first-generation XT4 28T tested in China. Replaces floor-width estimate 99.0 cm."
     },
     "openingHeight": {
       "value": 68.0,
@@ -78,6 +78,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2021-cadillac-xt4-350t-sport-awd-at9/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – 2024 Cadillac XT4 28T practicality test",
+      "kind": "comparator",
+      "url": "https://www.12365auto.com/scbg/20240210/522191_4.shtml",
+      "read": "2026-12-13"
     }
   ]
 }
