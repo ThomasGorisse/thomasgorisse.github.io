@@ -35,10 +35,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 98.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 87.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Published minimum boot opening width for the four-door saloon (871 mm from an 871–1049 mm range). It replaces the floor-width estimate of 98.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -76,6 +76,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/opel/astra/2012/sedan/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Opel – Astra J November 2012 price list and technical data",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-J-2012-11-19_alle.pdf#page=35",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -22,13 +22,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 103.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 90.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Published minimum five-door hatch opening width (904 mm from a 904–1006 mm range). It replaces the floor-width estimate of 103.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 77.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Published five-door hatch opening height (772 mm). The brochure separately lists 774 mm of interior clearance to the roof above the rear axle. The catalogue’s parcel shelf height measures a different span."
     },
     "floorLengthSeatsUp": {
       "value": 79.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20231130170427/https://www.km77.com/coches/opel/astra/2010/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Opel – Astra J five-door June 2010 price list and technical data",
+      "kind": "brochure",
+      "url": "https://opel-niedersachsen.de/media/files/Astra-J-2010-06-14.pdf#page=20",
+      "read": "2026-12-13"
     }
   ]
 }

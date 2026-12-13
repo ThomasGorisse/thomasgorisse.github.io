@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 139.2,
-      "estimated": true,
-      "src": 0,
-      "note": "Rear double-door opening width from North American cargo van with same doors; passenger trim clearance unverified, converted from 54.8 in"
+      "value": 127.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Published rear cargo-door opening width for the 126-inch-wheelbase three-row Passenger model (50 in). It replaces the cargo-van opening estimate of 139.2 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 121.9,
+      "estimated": false,
+      "src": 2,
+      "note": "Published rear cargo-door opening height for the 126-inch-wheelbase three-row Passenger model (48 in)."
     },
     "floorLengthSeatsUp": {
       "value": 69.9,
@@ -68,6 +71,12 @@
       "kind": "manufacturer",
       "url": "https://tfltruck.com/wp-content/uploads/2015/06/MY16-DOG_Metris.pdf#page=17",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz Vans – 2017 Metris Passenger specifications",
+      "kind": "brochure",
+      "url": "https://prod.cdn.secureoffersites.com/UploadFiles/MY17-MB-Vans-Family-Brochure638541529822399243.pdf#page=26",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.8,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1088 mm)"
+      "value": 105.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Published Astra H Estate tailgate aperture width (1058 mm). It replaces the floor-width estimate of 108.8 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 76.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Published Astra H Estate tailgate aperture height, dimension C (766 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 108.5,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/opel/astra/h/kombi/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Vauxhall – Astra H Estate February 2010 brochure, loadspace dimensions",
+      "kind": "brochure",
+      "url": "https://www.vauxhall.co.uk/content/dam/vauxhall/Home/PDFs/historical-brochures/discounted-models/astra-h/AstraH_February_2010.pdf#page=35",
+      "read": "2026-12-13"
     }
   ]
 }
