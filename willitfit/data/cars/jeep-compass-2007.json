@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 98.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 97.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum liftgate opening width, 976 mm on the first-generation facelift; replaces floor-width estimate 98.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 63.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Minimum liftgate opening height, 634 mm. Catalogue interior figure is measured to the parcel shelf"
     },
     "floorLengthSeatsUp": {
       "value": 77.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jeep/compass/2011/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Jeep – 2012 Compass Canadian specifications",
+      "kind": "press-kit",
+      "url": "https://www.fcapresskit.ca/2012/data/contents/Press-Releases/Jeep/Compass/CN_2012_JP_Compass_SP.pdf#page=5",
+      "read": "2026-12-13"
     }
   ]
 }

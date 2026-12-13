@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 81.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Approx. 810 mm measured at the L405 tailgate opening by Land Rover Cheltenham. Catalogue interior figure is measured to the parcel shelf"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -72,6 +75,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/land-rover/range-rover/2013/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "FullFatRR – L405 tailgate measured at Land Rover Cheltenham",
+      "kind": "comparator",
+      "url": "https://www.fullfatrr.com/forum/post585051.html",
+      "read": "2026-12-13"
     }
   ]
 }

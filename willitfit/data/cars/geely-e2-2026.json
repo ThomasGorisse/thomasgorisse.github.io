@@ -35,10 +35,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 95.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 108.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured rear opening width, 1080 mm on the first-generation Xingyuan (Geely E2 / EX2 in export markets); replaces floor-width estimate 95.0"
     },
     "openingHeight": {
       "value": null
@@ -76,6 +76,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/geely/e2/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang via Sina Auto – 2025 Geely Xingyuan practical test",
+      "kind": "comparator",
+      "url": "https://k.sina.com.cn/article_7857141524_1d452771401903i7m4.html",
+      "read": "2026-12-13"
     }
   ]
 }

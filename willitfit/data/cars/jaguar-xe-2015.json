@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 85.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 88.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot opening width, 88 cm measured 5–10 cm above the sill; replaces floor-width estimate 85.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 53.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Boot opening height, 53 cm between the upper and lower edges at the centre"
     },
     "floorLengthSeatsUp": {
       "value": 95.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jaguar/xe/2015/berlina/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Forum Samochodowe – Jaguar XE sedan boot measurements",
+      "kind": "comparator",
+      "url": "https://www.forumsamochodowe.pl/wymiary-bagaznika/67-jaguar-xe/",
+      "read": "2026-12-13"
     }
   ]
 }

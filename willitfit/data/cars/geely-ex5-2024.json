@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated aperture width uses the minimum boot-floor width of the tested Geely E5 (100 cm)."
+      "value": 114.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured rear opening width, 1140 mm on the Geely Galaxy E5 (EX5 in export markets); replaces floor-width estimate 100.0"
     },
     "openingHeight": {
       "value": null
@@ -68,6 +68,12 @@
       "kind": "press-kit",
       "url": "https://newsroom.geely.com/geely-auto-debuts-australia-new-zealand",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang via Sina – 2024 Geely Galaxy E5 practical test",
+      "kind": "comparator",
+      "url": "https://k.sina.com.cn/article_7857141524_1d45277140190209v4.html",
+      "read": "2026-12-13"
     }
   ]
 }

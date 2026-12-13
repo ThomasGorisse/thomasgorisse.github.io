@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 127.2,
-      "estimated": true,
-      "src": 0,
-      "note": "Rear aperture width estimated from the width between wheel arches (1272 mm)."
+      "value": 130.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner-measured rear door opening width, reported as 1.3 m (rounded); replaces floor-width estimate 127.2"
     },
     "openingHeight": {
-      "value": null
+      "value": 130.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Owner-measured rear door opening height, reported as 1.3 m (rounded)"
     },
     "floorLengthSeatsUp": {
       "value": 237.5,
@@ -62,6 +65,12 @@
       "kind": "brochure",
       "url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/iload/docs/Hyundai_iLoad_Specifications_Sheet.pdf#page=2",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Drive mate – Australian Hyundai iLoad panel van owner measurements",
+      "kind": "comparator",
+      "url": "https://drivemate.au/l/hyundai-iload-auto-super-useful-van/66c81bf5-e657-4ae4-a019-d5ad3dcba2ed",
+      "read": "2026-12-13"
     }
   ]
 }

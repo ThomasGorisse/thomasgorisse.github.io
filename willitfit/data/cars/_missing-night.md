@@ -1,0 +1,58 @@
+# Will It Fit opening dimensions · night pass, lot 2
+
+2026-12-13
+
+- `ford-mondeo-estate-2001` · `openingWidth`, `openingHeight` · ADAC used-car report gives volume. Ford Club Polska and Mondeo Klub Polska forum pages returned HTTP 403.
+- `ford-tourneo-courier-2014` · `openingWidth`, `openingHeight` · Ford press specifications give a 1345 mm opening width, over 15 cm above the 98 cm floor figure. Cataloge has empty aperture fields, and Ford gives interior height.
+- `ford-transit-courier-crew-van-2024` · `openingWidth`, `openingHeight` · Ford NZ Double Cab brochure gives internal dimensions. The 1235 × 1120 mm Ford EU aperture table is for the panel van.
+- `geely-e2-2026` · `openingHeight` · CheZhiWang gives the opening span along the hatch and the vertical floor-to-roof figure. Geely EX2 specifications give volume.
+- `geely-ex5-2024` · `openingHeight` · CheZhiWang gives the opening span along the hatch and the vertical floor-to-roof figure. Geely specifications give volume.
+- `geely-starray-2025` · `openingWidth`, `openingHeight` · Geely Starray EM-i brochure gives volume. The Sina comparison concerns the Chinese Galaxy Starship 7 and does not establish a matching aperture.
+- `gmc-envoy-2002` · `openingWidth`, `openingHeight` · Cars.com and The Car Connection 2002 tables omit rear door dimensions. GMC's contemporary spec sheet gives cargo area height.
+- `gwm-haval-h9-2015` · `openingWidth`, `openingHeight` · China News reports volume for the seven-seat 2015 H9. CheZhiWang's aperture figures are for the second generation.
+- `gwm-ora-07-2024` · `openingWidth`, `openingHeight` · GWM DE gives volume. 24auto and Chexun describe the small opening without dimensions.
+- `gwm-tank-300-2020` · `openingHeight` · CheZhiWang gives opening length and floor-to-roof height, with no vertical clear aperture.
+- `honda-jazz-2015` · `openingWidth`, `openingHeight` · ADAC GK road test gives volume and loading sill. No matching RiDC replay was available.
+- `honda-passport-2019` · `openingWidth`, `openingHeight` · Honda's 2019 manual and accessory instructions omit the dimensions. Honda Service Express opening diagram found by search is for an older Passport.
+- `honda-pilot-2016` · `openingWidth`, `openingHeight` · Cars.com lists rear opening fields without figures. Edmunds measured depths and interior width. Owner forum discussions yielded no verified dimensions.
+- `honda-prelude-2026` · `openingWidth`, `openingHeight` · Honda Info Center and Honda Japan describe the opening and publish volume. Carsensor gives cargo-interior dimensions.
+- `honda-zr-v-2023` · `openingWidth`, `openingHeight` · Honda's ZR-V FAQ reports tailgate-open overall height. Web CARTOP gives floor and interior measurements. Motor Magazine's 1400 mm opening width exceeds the 103 cm floor width by over 15 cm. No matching RiDC replay was available.
+- `hyundai-elantra-2011` · `openingWidth`, `openingHeight` · Hyundai Malaysia brochure and 2011 owner manual give exterior dimensions and trunk operation.
+- `hyundai-elantra-2017` · `openingWidth`, `openingHeight` · Hyundai's 2017 international brochure gives exterior dimensions. NHTSA test sheets and the owner manual give no aperture.
+- `hyundai-i30-2012` · `openingWidth`, `openingHeight` · Cataloge leaves the GD aperture fields empty. The matching RiDC Wayback replay returned HTTP 429.
+- `hyundai-i30-tourer-2012` · `openingWidth`, `openingHeight` · ADAC GD Kombi test profile and Auto Express Tourer review give volume. The hatchback's measurements do not apply.
+- `hyundai-i40-sedan-2012` · `openingWidth`, `openingHeight` · Hyundai i40 sedan technical sheet gives volume. Matching RiDC Wayback replay returned HTTP 429.
+- `hyundai-iload-crew-van-2008` · `openingWidth`, `openingHeight` · Hyundai Australian and UK crew-van brochures publish interior cargo dimensions and door equipment. The direct panel van opening measurements do not establish the crew van aperture.
+- `hyundai-staria-load-2021` · `openingWidth`, `openingHeight` · WhichCar and the Hyundai Australian brochure give the sliding-door aperture. Hyundai's published rear opening figures are for the later electric Staria.
+- `hyundai-veloster-2011` · `openingHeight` · Hyundai's Veloster brochure labels 1037 mm as opening length, and the RiDC Wayback replay returned HTTP 429.
+- `ineos-grenadier-2022` · `openingWidth`, `openingHeight` · INEOS press kit specifies 1255 mm with both rear doors open, over 15 cm above the 106 cm floor figure. Car and Driver leaves rear aperture fields empty.
+- `isuzu-mu-x-2013` · `openingWidth`, `openingHeight` · Isuzu's 2016 brochure gives volumes. The later MU-X has a programmable tailgate height.
+- `jaecoo-5-2025` · `openingWidth`, `openingHeight` · CarExpert's J5 review reports volume and loading examples. The J5 boot tape-measure video listing gives no written aperture figures.
+- `jaecoo-7-2024` · `openingWidth`, `openingHeight` · ADAC's Jaecoo 7 article gives volume. The Jaecoo manual describes the programmable tailgate and the Polish Hybrid spec sheet gives exterior dimensions.
+- `jaecoo-8-2025` · `openingWidth`, `openingHeight` · BabyDrive's Australian seven-seat test shows boot configurations without linear aperture measurements. The owner's manual covers tailgate operation.
+- `jaguar-f-pace-2017` · `openingWidth`, `openingHeight` · Jaguar's X761 dimension sheet labels width and height as loadspace measurements. The upper opening and sill are unmeasured.
+- `jaguar-xf-2016` · `openingWidth`, `openingHeight` · Jaguar XF X260 Cataloge leaves both fields blank. Forum Samochodowe labels an implausible 87 cm as sedan aperture height while adjacent dimensions also appear transposed. The RiDC Wayback replay returned HTTP 429.
+- `jaguar-xf-sportbrake-2012` · `openingWidth`, `openingHeight` · Jaguar's 2012 launch press kit and Auto Express review give loadspace capacity and floor geometry. The matching RiDC Wayback replay returned HTTP 429.
+- `jaguar-xj-2010` · `openingWidth`, `openingHeight` · Jaguar handbook's opening height section covers programmed lid position. The matching RiDC Wayback replay returned HTTP 429.
+- `kgm-rexton-2024` · `openingWidth`, `openingHeight` · KGM 2024 technical data and Australian equipment sheet give volume and interior layout. Auto.ru describes the opening without a measurement.
+- `kgm-torres-2024` · `openingWidth`, `openingHeight` · KGM's Torres design and specification material gives loadspace volume. EVX dimensions do not establish the petrol aperture.
+- `kia-ceed-sportswagon-2012` · `openingWidth`, `openingHeight` · ADAC and Automobil Revue search results for later Ceed bodies do not match the JD estate. The matching RiDC Wayback replay returned HTTP 429.
+- `kia-ev4-sedan-2025` · `openingWidth`, `openingHeight` · ADAC Fastback profile gives boot volume. The annotated ADAC EV4 GT and Kofferraum-Check tests measure the hatchback.
+- `kia-k4-2026` · `openingWidth`, `openingHeight` · Kia Media and Autocar K4 hatchback specifications give volume. No figures specific to the European aperture were verified.
+- `kia-optima-2016` · `openingWidth`, `openingHeight` · Cataloge's JF sedan fields are blank. Drom and Kia's owner manual give volume or opening instructions.
+- `kia-optima-sportswagon-2016` · `openingWidth`, `openingHeight` · Cataloge's Sportswagon aperture fields are blank. Auto Bild describes cargo capacity and CarWiki covers the powered tailgate stop.
+- `kia-rio-2017` · `openingWidth`, `openingHeight` · ADAC's Rio YB test describes a broad opening. Kia's MY17 hatch brochure gives volume. No matching RiDC replay was available.
+- `kia-sorento-2015` · `openingWidth`, `openingHeight` · Kia's UM press deck gives interior cargo length and width. Its French brochure describes the tailgate without dimensions.
+- `lancia-thema-2011` · `openingWidth`, `openingHeight` · Cataloge leaves aperture fields blank. The Lancia press kit and Quattroruote give capacity.
+- `lancia-ypsilon-2024` · `openingWidth`, `openingHeight` · Lancia's Spanish technical presentation and Motor1 give capacity or interior geometry without aperture figures.
+- `land-rover-range-rover-2013` · `openingWidth` · Land Rover 2014 brochure gives loadspace dimensions. The FullFatRR dealer measurement reports opening height only.
+- `land-rover-range-rover-sport-2005` · `openingWidth`, `openingHeight` · Range Rover Sport L320 workshop manual gives tailgate trim and seal details. The RiDC result had no accessible archived copy.
+- `land-rover-range-rover-sport-2023` · `openingWidth`, `openingHeight` · Land Rover's MY2023 brochure gives loadspace width and height. The owner's manual describes the programmed tailgate stop.
+- `ldv-edeliver-3-2020` · `openingWidth`, `openingHeight` · Maxus eDeliver 3 dealer material disagrees about rear opening width. The diagram also gives overall width and internal height, and the NZ specification only identifies the side aperture.
+- `leapmotor-b05-2026` · `openingHeight` · CheZhiWang's Lafa5 test specifies an opening length and a separate floor-to-roof height. Neither isolates vertical clearance through the aperture.
+- `leapmotor-c10-2024` · `openingHeight` · CheZhiWang's C10 test specifies an opening length and a separate floor-to-roof height. Neither isolates vertical clearance through the aperture.
+- `lincoln-corsair-2020` · `openingWidth`, `openingHeight` · Cars.com and The Car Connection 2020 specifications leave rear door opening fields blank. Lincoln's technical sheet gives capacity.
+- `lotus-eletre-2023` · `openingWidth`, `openingHeight` · NAF Lotus Eletre guide and Lotus's Australian brochure report volume. The NAF test tab gives no aperture dimensions.
+- `maserati-levante-2016` · `openingWidth`, `openingHeight` · Maserati's Levante brochure and alVolante's test report capacity, exterior dimensions and loading information without a measured aperture.
+- `maxus-euniq-5-2022` · `openingWidth`, `openingHeight` · NAF describes the Euniq5 with the third row folded. Drive Norway listings give interior figures without a verified seven-seat aperture.
+- `mazda-cx-6e-2026` · `openingWidth`, `openingHeight` · Mazda's Danish and French technical sheets give capacity. AutoRAI reports sill height to the ground and interior dimensions.
