@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 84.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 96.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (961 mm), replaces floor-width estimate 84.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -82,6 +82,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/serie-6/2011/coupe/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – BMW 650i Coupé M Sportpaket (2015), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210621014526/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/650i-coupe-m-sportpaket-steptronic-2dr-coupe-2015",
+      "read": "2026-12-13"
     }
   ]
 }

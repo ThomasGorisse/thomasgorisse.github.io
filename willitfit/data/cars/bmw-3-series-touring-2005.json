@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 93.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (930 mm)"
+      "value": 107.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (1071 mm), replaces floor-width estimate 93.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 64.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (702 mm floor-to-opening-top less 55 mm floor-to-sill = 647 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 92.0,
@@ -79,6 +82,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/bmw/seria-3/e90-91-92-93/touring-e91/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – BMW 320d Touring xDrive (2008), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210423002254/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-320d-touring-xdrive-20-5dr-estate-2008",
+      "read": "2026-12-13"
     }
   ]
 }

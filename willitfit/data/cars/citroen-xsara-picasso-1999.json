@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 116.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1160 mm)"
+      "value": 110.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (1100 mm), replaces floor-width estimate 116.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -84,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/citroen/xsara-picasso/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Citroën Xsara Picasso Desire 1.6, archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630193454/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-picasso-xsara-desire-16-5dr-mpv",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 125.1,
-      "estimated": true,
-      "src": 0,
-      "note": "Rear aperture width estimated from the measured wheel-arch clearance (1251 mm)."
+      "value": 133.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured opening width, rear barn-door opening on UK L1H1 body (1330 mm), replaces floor-width estimate 125.1 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 124.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured opening height, rear barn-door opening on UK L1H1 body (1245 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 268.5,
@@ -68,6 +71,12 @@
       "kind": "manufacturer",
       "url": "https://www.farizon.nz/v7e",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Carwow – Farizon V7E L1H1 rear-door aperture",
+      "kind": "comparator",
+      "url": "https://www.carwow.co.uk/farizon/v7e",
+      "read": "2026-12-13"
     }
   ]
 }

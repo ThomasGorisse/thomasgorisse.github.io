@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
+      "value": 101.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (1015 mm), replaces floor-width estimate 110.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 73.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening height, flush sill, floor to top of opening (730 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 103,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/bmw/serie-5/2010/touring/estandar/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – BMW 520i Touring (2011), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630184709/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-520i-touring-20-5dr-estate-2011",
+      "read": "2026-12-13"
     }
   ]
 }

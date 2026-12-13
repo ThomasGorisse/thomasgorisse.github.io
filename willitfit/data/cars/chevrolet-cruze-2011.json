@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 87.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (879 mm), replaces floor-width estimate 102.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 59.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (794 mm floor-to-opening-top less 198 mm floor-to-sill = 596 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 79.0,
@@ -80,6 +83,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/chevrolet/cruze/2011/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Chevrolet Cruze 2.0D hatchback (2011), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706163906/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/chevrolet-cruze-20d-5dr-hatch-2011",
+      "read": "2026-12-13"
     }
   ]
 }

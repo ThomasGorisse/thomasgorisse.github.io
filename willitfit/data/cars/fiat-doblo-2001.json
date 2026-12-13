@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 120.8,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1208 mm)"
+      "value": 120.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span, five-seat passenger body (1203 mm), replaces floor-width estimate 120.8 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 119.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening height, flush sill, floor to top of opening (1192 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -80,6 +83,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/fiat/doblo/i/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Fiat Doblò JTD Dynamic 1.9 five-seat MPV, archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20241004173723/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-doblo-jtd-dynamic-19-5dr-estate",
+      "read": "2026-12-13"
     }
   ]
 }

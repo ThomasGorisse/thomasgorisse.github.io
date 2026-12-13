@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 119.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 95.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span, Hybrid 4x4 five-door test car (954 mm), replaces floor-width estimate 119.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 43.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (618 mm floor-to-opening-top less 181 mm floor-to-sill = 437 mm) on the Hybrid 4x4 five-door test car."
     },
     "floorLengthSeatsUp": {
       "value": 81.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ds/ds-5/2015/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – DS 5 Hybrid 4x4 ETG6 hatchback (2015), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220817013837/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ds-5-hybrid-4x4-etg6-5dr-hatch-2015",
+      "read": "2026-12-13"
     }
   ]
 }

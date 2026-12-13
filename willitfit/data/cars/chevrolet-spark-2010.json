@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 71.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (715 mm), replaces floor-width estimate 96.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 63.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (820 mm floor-to-opening-top less 185 mm floor-to-sill = 635 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 47.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/chevrolet/spark/2013/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Chevrolet Spark LS hatchback (2010), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20211025062715/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/chevrolet-spark-ls-10-5dr-hatch-2010",
+      "read": "2026-12-13"
     }
   ]
 }
