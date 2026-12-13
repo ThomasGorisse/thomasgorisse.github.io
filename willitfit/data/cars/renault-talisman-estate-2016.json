@@ -27,7 +27,10 @@
       "note": "Lower tailgate opening width, dimension Y1 (1038 mm converted to cm); replaces the 110 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.6,
+      "estimated": false,
+      "src": 2,
+      "note": "Renault's Grandtour boot entry height (736 mm converted to cm). The existing interior height is measured to the cargo cover. Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": 104.0,
@@ -71,6 +74,12 @@
       "kind": "brochure",
       "url": "https://www.renaulteurodrive.co.nz/RNZ/assets/file/renault-talisman-estate.pdf#page=2",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Renault Belgium – Talisman Sedan and Grandtour dimensions",
+      "kind": "brochure",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2019/04/Renault-Talisman-2017-BE.pdf#page=54",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -27,7 +27,10 @@
       "note": "Maximum cargo opening width for the GJ-based Mazda 6 estate (1020 mm converted to cm); replaces the 104 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured hatch-opening height on the Mazda6 Skyactiv-G 194 estate (73 cm). The test lists 48 cm to the cargo cover separately. Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": 104.0,
@@ -68,6 +71,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/mazda/6-2018-gj",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Ausfahrt tv PLUS – Mazda6 Kombi cargo measurements",
+      "kind": "comparator",
+      "url": "https://www.youtube.com/watch?v=nFRhXxHWrOI&t=226s",
+      "read": "2026-12-13"
     }
   ]
 }

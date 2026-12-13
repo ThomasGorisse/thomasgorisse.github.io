@@ -27,7 +27,10 @@
       "note": "Owner-measured rear hatch opening width, converted from 52 in"
     },
     "openingHeight": {
-      "value": null
+      "value": 97.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Published rear liftgate opening height for the 2001 three-row Sequoia (38.3 in converted to cm). Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": null
@@ -58,6 +61,12 @@
       "kind": "comparator",
       "url": "https://www.reddit.com/r/toyotasequoia/comments/vsgec0/advice_would_be_appreciated_on_camping/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "The Car Connection – 2001 Toyota Sequoia cargo specifications",
+      "kind": "comparator",
+      "url": "https://www.thecarconnection.com/specifications/toyota_sequoia_2001",
+      "read": "2026-12-13"
     }
   ]
 }
