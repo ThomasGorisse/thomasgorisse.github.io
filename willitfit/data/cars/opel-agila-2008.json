@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.4,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1004 mm)"
+      "value": 88.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Published tailgate opening width at the beltline (886 mm). It replaces the floor-width estimate of 100.4 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 70.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Published tailgate opening height (707 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 61.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/opel/agila/b/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Opel – Agila B November 2008 price list and technical data",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Agila-B-2008-11-28.pdf#page=8",
+      "read": "2026-12-13"
     }
   ]
 }

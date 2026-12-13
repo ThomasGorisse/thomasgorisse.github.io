@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1100 mm)"
+      "value": 110.6,
+      "estimated": false,
+      "src": 1,
+      "note": "Published Astra G Caravan CNG hatch opening width at the beltline (1106 mm). It replaces the floor-width estimate of 110.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 74.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Published Astra G Caravan CNG hatch opening height (748 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -84,6 +87,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/opel/astra/g/kombi/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Opel – Astra G Caravan 1.6 CNG technical data",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-G-2003-02-Caravan-CNG.pdf#page=3",
+      "read": "2026-12-13"
     }
   ]
 }

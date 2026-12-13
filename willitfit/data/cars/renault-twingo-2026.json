@@ -39,10 +39,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 80.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Published lower boot opening width for the fourth-generation electric Twingo (800 mm). It replaces the floor-width estimate of 99.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -80,6 +80,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/renault/twingo/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Renault France – Twingo E-Tech électrique specifications",
+      "kind": "manufacturer",
+      "url": "https://www.renault.fr/vehicules-electriques/twingo-e-tech-electrique/comparateur-specifications.html?gradeCode=ENS_MDL2P1SERIELIM1",
+      "read": "2026-12-13"
     }
   ]
 }
