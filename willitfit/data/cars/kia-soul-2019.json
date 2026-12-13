@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 105.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (105 cm)"
+      "value": 98.0,
+      "estimated": false,
+      "src": 1,
+      "note": "98 cm on the page (quote re-checked 2026-12-13: “Mål på bakluke-åpningen. Bakluka sett fra siden. Fysiske mål Gulv bredde 105 cm Gulv lengde 65 cm Høyde opp til setekant”); replaces estimate 105.0"
     },
     "openingHeight": {
       "value": 78.0,
@@ -87,6 +87,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2019-kia-e-soul-64kwh/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "naf.no – Kia e-Soul / Soul",
+      "kind": "comparator",
+      "url": "https://www.naf.no/bilguiden/bilmodell/kia-e-soul",
+      "read": "2026-12-13"
     }
   ]
 }

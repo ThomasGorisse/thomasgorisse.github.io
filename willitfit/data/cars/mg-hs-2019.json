@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm)"
+      "value": 105.0,
+      "estimated": false,
+      "src": 1,
+      "note": "105 cm on the page (quote re-checked 2026-12-13: “Vano. Anchura máx. 105 cm”); replaces estimate 102.0"
     },
     "openingHeight": {
       "value": 72.0,
@@ -87,6 +87,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2021-mg-ehs-luxury-phev/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77.com – MG HS",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mg/ehs/2021/estandar/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check boot width (106 cm)"
+      "value": 106.2,
+      "estimated": false,
+      "src": 1,
+      "note": "1062mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1062mm”); replaces estimate 106.0"
     },
     "openingHeight": {
       "value": 69.0,
@@ -77,6 +77,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/kofferraum-check/bmw-6er-gran-turismo-g32-kofferraum-test/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC (archived) – BMW 6 Series Gran Turismo",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20250426174914/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/630d-gran-turismo-sport-line-steptronic-5dr-hatch",
+      "read": "2026-12-13"
     }
   ]
 }

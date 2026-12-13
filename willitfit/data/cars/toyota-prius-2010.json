@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 87.0,
-      "estimated": true,
-      "src": 0,
-      "note": "870 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 99.4,
+      "estimated": false,
+      "src": 1,
+      "note": "994mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 994mm”); replaces estimate 87.0"
     },
     "openingHeight": {
       "value": 63.8,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatchback-2009",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Toyota Prius",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210925030338/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatch-2012",
+      "read": "2026-12-13"
     }
   ]
 }

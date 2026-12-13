@@ -40,10 +40,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1080 mm)"
+      "value": 103.8,
+      "estimated": false,
+      "src": 2,
+      "note": "1038 mm on the page (quote re-checked 2026-12-13: “Öffnungsbreite in Höhe Gürtellinie 1038”); replaces estimate 108.0"
     },
     "openingHeight": {
       "value": 60.8,
@@ -90,6 +90,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/opel/vectra-2005-vectra-c",
       "read": "2026-12-12"
+    },
+    {
+      "name": "opel-niedersachsen.de – Opel Vectra Estate",
+      "kind": "brochure",
+      "url": "https://www.opel-niedersachsen.de/media/files/Vectra-C-2004-11-26-Caravan.pdf",
+      "read": "2026-12-13"
     }
   ]
 }

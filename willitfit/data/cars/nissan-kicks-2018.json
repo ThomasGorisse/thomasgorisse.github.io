@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 97.3,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 38.3 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 100.0,
+      "estimated": false,
+      "src": 2,
+      "note": "100cm on the page (quote re-checked 2026-12-13: “引き続き、リヤハッチの開口寸法。リヤハッチの形状自体は非常に起伏激しいのだが、開口形状は素直なオーバルという印象だ。トノカバーレベルの幅寸法が100cmというのは、何か示し合わせでもあるのかと思うくらいどの車も必ず確保している。”); replaces estimate 97.3"
     },
     "openingHeight": {
       "value": 66,
@@ -69,6 +69,12 @@
       "kind": "comparator",
       "url": "https://itemfits.com/fit/vehicle/nissan-kicks",
       "read": "2026-12-12"
+    },
+    {
+      "name": "motor-fan.jp – Nissan Kicks",
+      "kind": "comparator",
+      "url": "https://motor-fan.jp/article/781613/",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 95.7,
-      "estimated": true,
-      "src": 0,
-      "note": "957 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "957mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 957mm”); replaces estimate 95.7"
     },
     "openingHeight": {
       "value": 50.1,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-320d-20d-4dr-saloon-2012",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – BMW 3 Series Sedan",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201029231100/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/320d-luxury-line-steptronic-4dr-saloon-2016",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -47,7 +47,10 @@
       "note": "Minimum measured boot opening width; replaces the 100 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 43.0,
+      "estimated": false,
+      "src": 2,
+      "note": "43 cm on the page (quote re-checked 2026-12-13: “Vano. Altura máx. 43 cm”)"
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -88,6 +91,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias/detalle",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77.com – Mazda 3 Sedan",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias/detalle",
+      "read": "2026-12-13"
     }
   ]
 }

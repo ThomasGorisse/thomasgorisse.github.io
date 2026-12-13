@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 111.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 108.2,
+      "estimated": false,
+      "src": 2,
+      "note": "1,082 mm on the page (quote re-checked 2026-12-13: “The width of the tailgate opening has been increased to 1,082 mm”); replaces estimate 111.0"
     },
     "openingHeight": {
       "value": 78,
@@ -74,6 +74,12 @@
       "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-mazda-cx-60-2022-bis/",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "uk.mazda-press.com – Mazda CX-60",
+      "kind": "press-kit",
+      "url": "https://uk.mazda-press.com/api/assets/download/c9de2146-a9d5-4210-9f6e-41cb0b4b5bbb_Pdf",
+      "read": "2026-12-13"
     }
   ]
 }

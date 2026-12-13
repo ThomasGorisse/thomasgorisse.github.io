@@ -46,7 +46,10 @@
       "note": "Measured boot opening width for the Alpine A390 GTS test car (1015 mm converted to cm); replaces the 99 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 86.0,
+      "estimated": false,
+      "src": 2,
+      "note": "860 mm on the page (quote re-checked 2026-12-13: “Boot opening (H/W) 795/1,075mm 1,160/1,100mm 870/1,050mm 860/1,010mm”)"
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -87,6 +90,12 @@
       "kind": "comparator",
       "url": "https://www.autoexpress.co.uk/car-group-tests/370745/porsche-macan-vs-alpine-a390-sportiest-ev-suvs-go-head-head",
       "read": "2026-12-12"
+    },
+    {
+      "name": "autoexpress.co.uk – Alpine A390",
+      "kind": "press-kit",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/369200/premium-electric-suv-supertest-bmw-ix3-vs-tesla-model-y-audi-sq6-alpine-a390",
+      "read": "2026-12-13"
     }
   ]
 }

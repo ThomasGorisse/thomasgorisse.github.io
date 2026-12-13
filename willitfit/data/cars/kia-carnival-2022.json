@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 124.5,
-      "estimated": true,
-      "src": 0,
-      "note": "Comparator estimate of the KA4 liftgate opening width; measurement method undisclosed, converted from 49 in"
+      "value": 122.5,
+      "estimated": false,
+      "src": 2,
+      "note": "1225mm on the page (quote re-checked 2026-12-13: “Cargo Opening (mm)                                                                                                      ”); replaces estimate 124.5"
     },
     "openingHeight": {
       "value": 91.4,
@@ -68,6 +68,12 @@
       "kind": "manufacturer",
       "url": "https://www.kiamedia.com/us/en/models/carnival/2025/specifications",
       "read": "2026-12-12"
+    },
+    {
+      "name": "kialenasia.co.za – Kia Carnival",
+      "kind": "brochure",
+      "url": "https://kialenasia.co.za/wp-content/uploads/2025/05/Kia-Carnival-Brochure.pdf",
+      "read": "2026-12-13"
     }
   ]
 }

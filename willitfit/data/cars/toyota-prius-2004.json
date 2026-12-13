@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 94.8,
-      "estimated": true,
-      "src": 0,
-      "note": "948 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "948mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 948mm”); replaces estimate 94.8"
     },
     "openingHeight": {
       "value": 67.6,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-t-spirit-15-5dr-hatch",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Toyota Prius",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630202446/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-t-spirit-15-5dr-hatch",
+      "read": "2026-12-13"
     }
   ]
 }

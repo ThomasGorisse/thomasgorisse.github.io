@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (100 cm)"
+      "value": 94.9,
+      "estimated": false,
+      "src": 1,
+      "note": "949 mm on the page (quote re-checked 2026-12-13: “Szerokość otworu klapy bagażnika mm 949”); replaces estimate 100.0"
     },
     "openingHeight": {
       "value": 53.0,
@@ -85,6 +85,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2019-mazda3-fastback-skyactiv-x-2-0-m-hybrid/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "auto.dziennik.pl – Mazda 3 Sedan",
+      "kind": "comparator",
+      "url": "https://auto.dziennik.pl/artykuly/8702007,mazda-3-cena-silnik-20-opinie-wady-zalety-wideo.html",
+      "read": "2026-12-13"
     }
   ]
 }

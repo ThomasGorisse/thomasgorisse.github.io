@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.2,
-      "estimated": true,
-      "src": 0,
-      "note": "1062 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLB 220 d AMG Line 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 105.0,
+      "estimated": false,
+      "src": 1,
+      "note": "1.050 mm on the page (quote re-checked 2026-12-13: “Eff. Breite Gepäckraumzugang mm 1.050”); replaces estimate 106.2"
     },
     "openingHeight": {
       "value": 87.6,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glb-220-d-amg-line-5dr-saloon-2024",
       "read": "2026-12-11"
+    },
+    {
+      "name": "media.mercedes-benz.at – Mercedes-Benz GLB (two-row)",
+      "kind": "press-kit",
+      "url": "https://media.mercedes-benz.at/news-der-neue-mercedes-benz-glb-und-der-neue-mercedes-amg-glb-35-4matic?id=95584&menueid=24115&l=deutsch",
+      "read": "2026-12-13"
     }
   ]
 }
