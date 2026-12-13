@@ -22,10 +22,10 @@
       "note": "1064mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1064mm”); replaces estimate 106.7"
     },
     "openingHeight": {
-      "value": 73.2,
+      "value": 63.4,
       "estimated": true,
       "src": 0,
-      "note": "732 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 732 mm minus boot sill height to floor of car 98 mm = 634 mm. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 96.0,

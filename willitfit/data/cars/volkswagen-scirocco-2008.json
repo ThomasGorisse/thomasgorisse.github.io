@@ -36,10 +36,10 @@
       "note": "RiDC boot opening width at bottom, converted from 929 mm"
     },
     "openingHeight": {
-      "value": 75.1,
+      "value": 40.0,
       "estimated": false,
       "src": 0,
-      "note": "RiDC vertical height of boot opening, converted from 751 mm (loading sill 81.8 cm / 818 mm)"
+      "note": "RiDC clear height above the sill: vertical height of boot opening 751 mm minus boot sill height to floor of car 351 mm = 400 mm"
     },
     "floorLengthSeatsUp": {
       "value": 73.0,

@@ -22,10 +22,10 @@
       "note": "1044 mm ÷ 10, bottom aperture width measured on the 2018 Mercedes-Benz GLA 220 Style 4MATIC (X156) test car. European test variant. Replaces opening-width estimate 104.4 cm."
     },
     "openingHeight": {
-      "value": 71.1,
+      "value": 60.7,
       "estimated": true,
       "src": 0,
-      "note": "711 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 711 mm minus boot sill height to floor of car 104 mm = 607 mm. Estimated US transfer from RiDC European GLA 220 Style 4MATIC 7G-DCT 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 80.5,

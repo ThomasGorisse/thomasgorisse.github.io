@@ -41,7 +41,10 @@
       "note": "Maximum cargo opening width for the third-generation sedan (1059 mm converted to cm); replaces the 103 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 35.7,
+      "estimated": false,
+      "src": 2,
+      "note": "Dacia sheet \"Inaltime deschidere portbagaj\" (boot opening height), converted from 357 mm"
     },
     "floorLengthSeatsUp": {
       "value": 101.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/dacia/logan-2020",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Dacia Noul Logan 2021 product sheet (Romanian)",
+      "kind": "brochure",
+      "url": "https://www.autocobalcescu.ro/uploads/vehicles/dacia-fisa-produs/noul-logan-2021-fisa-produs-mai.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

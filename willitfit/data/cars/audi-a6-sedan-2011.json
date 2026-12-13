@@ -47,7 +47,10 @@
       "note": "Minimum cargo opening width for the C7 sedan (949 mm converted to cm); replaces the 104 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 36.9,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC clear height above the sill: vertical height of boot opening 491 mm minus boot sill height to floor of car 122 mm = 369 mm"
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -88,6 +91,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/a6-2011-c7",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Audi A6 3.0 TDI multitronic 4dr saloon 2011 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210511172210/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a6-30-tdi-multitronic-4dr-saloon-2011",
+      "read": "2026-12-13"
     }
   ]
 }

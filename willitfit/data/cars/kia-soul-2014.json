@@ -22,10 +22,10 @@
       "note": "953 mm ÷ 10, bottom aperture width measured on the 2014 Kia Soul 1.6 CRDi Spirit (PS) test car. European test variant. Replaces opening-width estimate 95.3 cm."
     },
     "openingHeight": {
-      "value": 81.1,
+      "value": 75.3,
       "estimated": true,
       "src": 0,
-      "note": "811 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 811 mm minus boot sill height to floor of car 58 mm = 753 mm. Estimated US transfer from RiDC European KIA Soul 1.6 CRDi Spirit 5dr 4x4 2014; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 65.4,

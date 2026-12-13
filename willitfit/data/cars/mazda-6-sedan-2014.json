@@ -22,10 +22,10 @@
       "note": "964 mm ÷ 10, bottom aperture width measured on the 2014 Mazda6 2.2 SKYACTIV-D Center-Line four-door saloon test car. European test variant. Replaces opening-width estimate 96.4 cm."
     },
     "openingHeight": {
-      "value": 54.3,
+      "value": 39.6,
       "estimated": true,
       "src": 0,
-      "note": "543 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 543 mm minus boot sill height to floor of car 147 mm = 396 mm. Estimated US transfer from RiDC European Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Center-Line 4dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 117.1,

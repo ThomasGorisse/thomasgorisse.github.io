@@ -22,10 +22,10 @@
       "note": "1022mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1022mm”); replaces estimate 102.2"
     },
     "openingHeight": {
-      "value": 74.3,
+      "value": 67.3,
       "estimated": true,
       "src": 0,
-      "note": "743 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 743 mm minus boot sill height to floor of car 70 mm = 673 mm. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 82.3,

@@ -22,10 +22,10 @@
       "note": "948mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 948mm”); replaces estimate 94.8"
     },
     "openingHeight": {
-      "value": 67.6,
+      "value": 65.1,
       "estimated": true,
       "src": 0,
-      "note": "676 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 676 mm minus boot sill height to floor of car 25 mm = 651 mm. Estimated US transfer from RiDC European Toyota Prius T Spirit 1.5 5dr hatch; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 88.9,

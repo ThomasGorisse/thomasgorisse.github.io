@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (985 mm converted to cm); replaces the 98.5 cm estimate"
     },
     "openingHeight": {
-      "value": 74.0,
+      "value": 68.5,
       "estimated": true,
       "src": 0,
-      "note": "740 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 740 mm minus boot sill height to floor of car 55 mm = 685 mm. Estimated US transfer from RiDC European BMW X1 sDrive - xLine 18d 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 87.8,

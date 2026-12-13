@@ -25,10 +25,10 @@
       "note": "Maximum cargo opening width for the BP five-door hatchback (927 mm converted to cm); replaces the 91.3 cm estimate"
     },
     "openingHeight": {
-      "value": 70.9,
+      "value": 51.4,
       "estimated": true,
       "src": 0,
-      "note": "709 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 709 mm minus boot sill height to floor of car 195 mm = 514 mm. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 84.0,

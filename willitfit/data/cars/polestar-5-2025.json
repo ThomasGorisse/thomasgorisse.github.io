@@ -46,7 +46,10 @@
       "note": "Polestar official rear door opening width (99 cm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 31.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Polestar dimension (F) \"Höhe der Kofferraumöffnung\" (boot opening height), converted from 315 mm"
     },
     "floorLengthSeatsUp": {
       "value": 95.0,
@@ -84,6 +87,12 @@
       "kind": "manufacturer",
       "url": "https://www.polestar.com/uk/polestar-5/specifications/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Polestar 5 specifications (German)",
+      "kind": "manufacturer",
+      "url": "https://www.polestar.com/de/polestar-5/specifications/",
+      "read": "2026-12-13"
     }
   ]
 }

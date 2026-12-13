@@ -25,10 +25,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (1133 mm converted to cm); replaces the 113.3 cm estimate"
     },
     "openingHeight": {
-      "value": 85.9,
+      "value": 78.6,
       "estimated": true,
       "src": 0,
-      "note": "859 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 859 mm minus boot sill height to floor of car 73 mm = 786 mm. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 81.0,

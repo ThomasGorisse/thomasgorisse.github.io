@@ -22,10 +22,10 @@
       "note": "Manufacturer minimum tailgate span (975 mm) for the Japanese-market 2018–2020 short rear body. Replaces opening-width estimate 99.0 cm."
     },
     "openingHeight": {
-      "value": 76.3,
+      "value": 70.4,
       "estimated": true,
       "src": 0,
-      "note": "763 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 763 mm minus boot sill height to floor of car 59 mm = 704 mm. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 80.5,

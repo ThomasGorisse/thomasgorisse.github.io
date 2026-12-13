@@ -25,10 +25,10 @@
       "note": "1146 mm ÷ 10, bottom aperture width measured on the 2016 Lexus RX 450h Luxury AWD, standard-length five-seat body test car. European test variant. Replaces opening-width estimate 114.6 cm."
     },
     "openingHeight": {
-      "value": 72.5,
+      "value": 71.4,
       "estimated": true,
       "src": 0,
-      "note": "725 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 725 mm minus boot sill height to floor of car 11 mm = 714 mm. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 99.6,

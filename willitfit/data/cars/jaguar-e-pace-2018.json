@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (997 mm converted to cm); replaces the 99.7 cm estimate"
     },
     "openingHeight": {
-      "value": 71.1,
+      "value": 69.5,
       "estimated": true,
       "src": 0,
-      "note": "711 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 711 mm minus boot sill height to floor of car 16 mm = 695 mm. Estimated US transfer from RiDC European E-Pace 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 86.0,

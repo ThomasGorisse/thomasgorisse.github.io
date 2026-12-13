@@ -25,10 +25,10 @@
       "note": "1039 mm ÷ 10, bottom aperture width measured on the 2014 Kia Sportage 1.6 GDI Vision 2WD (SL) test car. European test variant. Replaces opening-width estimate 103.9 cm."
     },
     "openingHeight": {
-      "value": 69.5,
+      "value": 68.1,
       "estimated": true,
       "src": 0,
-      "note": "695 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 695 mm minus boot sill height to floor of car 14 mm = 681 mm. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 88.5,
