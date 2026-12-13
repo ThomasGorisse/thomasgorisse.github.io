@@ -22,10 +22,10 @@
       "note": "957mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 957mm”); replaces estimate 95.7"
     },
     "openingHeight": {
-      "value": 30.0,
-      "estimated": false,
-      "src": 2,
-      "note": "The annotated boot photo gives a 300–500 mm vertical range, with 300 mm at the rear opening. 300 mm ÷ 10 = 30.0 cm."
+      "value": 50.1,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 501 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 98.6,
@@ -64,12 +64,6 @@
       "name": "RiDC (archived) – BMW 3 Series Sedan",
       "kind": "ridc",
       "url": "https://web.archive.org/web/20201029231100/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/320d-luxury-line-steptronic-4dr-saloon-2016",
-      "read": "2026-12-13"
-    },
-    {
-      "name": "ADAC Autotest – BMW 320i Sport Line Steptronic (F30 saloon)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5658_BMW_320i_Sport_Line_Steptronic/BMW_320i_Sport_Line_Steptronic.pdf#page=3",
       "read": "2026-12-13"
     }
   ]

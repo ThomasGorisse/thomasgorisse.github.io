@@ -25,10 +25,10 @@
       "note": "1063 mm ÷ 10, bottom aperture width measured on the European TL AWD test car. European test variant. Replaces opening-width estimate 107.0 cm."
     },
     "openingHeight": {
-      "value": 67.0,
-      "estimated": false,
-      "src": 2,
-      "note": "The annotated boot photo gives a 670–830 mm vertical range, with 670 mm at the rear opening. Page 4 confirms the floor is flush with the sill. (670 mm − 0 mm) ÷ 10 = 67.0 cm."
+      "value": 87.0,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 870 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -67,12 +67,6 @@
       "name": "RiDC – 2016 Hyundai Tucson 1.6 Turbo Premium Allrad (archived)",
       "kind": "ridc",
       "url": "https://web.archive.org/web/20201204045549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-16-turbo-premium-allrad-5dr-saloon-2016",
-      "read": "2026-12-13"
-    },
-    {
-      "name": "ADAC Autotest – Hyundai Tucson 2.0 CRDi Style 4WD Automatik (TL)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5831_Hyundai_Tucson_2_0_CRDi_Style_4WD_Automatik/Hyundai_Tucson_2_0_CRDi_Style_4WD_Automatik.pdf#page=3",
       "read": "2026-12-13"
     }
   ]

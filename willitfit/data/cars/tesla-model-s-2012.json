@@ -22,10 +22,10 @@
       "note": "1025mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1025mm”); replaces estimate 102.5"
     },
     "openingHeight": {
-      "value": 52.0,
-      "estimated": false,
-      "src": 2,
-      "note": "The annotated boot photo gives a 520–760 mm vertical range, with 520 mm at the rear opening. 520 mm ÷ 10 = 52.0 cm. The separately reported 16 cm floor step is already outside the clear opening."
+      "value": 72.5,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 725 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 113.5,
@@ -64,12 +64,6 @@
       "name": "RiDC (archived) – Tesla Model S",
       "kind": "ridc",
       "url": "https://web.archive.org/web/20220814033459/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tesla-model-s-performance-signature-e-motor-310kw",
-      "read": "2026-12-13"
-    },
-    {
-      "name": "ADAC Autotest – Tesla Model S P90D (pre-2021)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5531_Tesla_Model_S_P90D/Tesla_Model_S_P90D.pdf#page=3",
       "read": "2026-12-13"
     }
   ]

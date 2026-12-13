@@ -25,10 +25,10 @@
       "note": "Minimum cargo opening width for the FY SUV (1133 mm converted to cm); replaces the 112.5 cm estimate"
     },
     "openingHeight": {
-      "value": 66.0,
-      "estimated": false,
-      "src": 2,
-      "note": "The annotated boot photo gives a 660–835 mm vertical range, with 660 mm at the rear opening. 660 mm ÷ 10 = 66.0 cm."
+      "value": 78.7,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 787 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "floorLengthSeatsUp": {
       "value": 95.3,
@@ -68,12 +68,6 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/q5-2020-fy-80a",
       "read": "2026-12-12"
-    },
-    {
-      "name": "ADAC Autotest – Audi Q5 2.0 TDI design quattro S tronic (FY)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5592_Audi_Q5_2.0_TDI_design_quattro_S_tronic/Audi_Q5_2.0_TDI_design_quattro_S_tronic.pdf#page=3",
-      "read": "2026-12-13"
     }
   ]
 }

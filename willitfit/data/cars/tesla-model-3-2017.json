@@ -26,9 +26,9 @@
     },
     "openingHeight": {
       "value": 45.0,
-      "estimated": false,
+      "estimated": true,
       "src": 2,
-      "note": "The photo and measurements for the September 2021 Long Range show an opening height of approximately 45 cm (45.0 cm), measured at the aperture above the sill."
+      "note": "The photo and measurements for the September 2021 Long Range show an opening height of approximately 45 cm (45.0 cm), measured at the aperture above the sill. Approximate figure from an owner-run manual site, kept as an estimate."
     },
     "floorLengthSeatsUp": {
       "value": 106.5,

@@ -22,10 +22,10 @@
       "note": "1100 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European GLE 350 d 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "openingHeight": {
-      "value": 73.5,
-      "estimated": false,
-      "src": 1,
-      "note": "The annotated boot photo gives a 735–890 mm vertical range, with 735 mm at the rear opening. The floor is flush with the sill. (735 mm − 0 mm) ÷ 10 = 73.5 cm."
+      "value": 81.3,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 813 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GLE 350 d 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 105.0,
@@ -59,12 +59,6 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gle-350-d-5dr-saloon-2019",
       "read": "2026-12-11"
-    },
-    {
-      "name": "ADAC Autotest – Mercedes-Benz GLE 350 d 4MATIC 9G-TRONIC (V167 SUV)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5925_Mercedes_GLE_350_d_4MATIC_9G_TRONIC/Mercedes_GLE_350_d_4MATIC_9G_TRONIC.pdf#page=3",
-      "read": "2026-12-13"
     }
   ]
 }

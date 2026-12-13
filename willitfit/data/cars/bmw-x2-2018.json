@@ -22,10 +22,10 @@
       "note": "1020 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European X2 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "openingHeight": {
-      "value": 51.0,
-      "estimated": false,
-      "src": 1,
-      "note": "The annotated boot photo gives a 510–775 mm vertical range, with 510 mm at the rear opening. 510 mm ÷ 10 = 51.0 cm."
+      "value": 67.2,
+      "estimated": true,
+      "src": 0,
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 672 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X2 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 77.0,
@@ -59,12 +59,6 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x2-5dr-saloon-2018",
       "read": "2026-12-11"
-    },
-    {
-      "name": "ADAC Autotest – BMW X2 xDrive20d M Sport X Steptronic (F39)",
-      "kind": "comparator",
-      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5697_BMW_X2_xDrive20d_M_Sport_X_Steptronic/BMW_X2_xDrive20d_M_Sport_X_Steptronic.pdf#page=3",
-      "read": "2026-12-13"
     }
   ]
 }
