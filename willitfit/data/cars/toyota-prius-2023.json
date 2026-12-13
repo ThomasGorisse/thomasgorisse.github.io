@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 94.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (94 cm)"
+      "value": 78.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening span (785 mm) in the ADAC diagram for the XW60 plug-in hybrid. Replaces floor-width estimate 94.0 cm."
     },
     "openingHeight": {
       "value": 60.0,
@@ -88,6 +88,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2023-toyota-prius-plug-in-hybrid-executive/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Prius 2.0 Plug-in Hybrid Advanced",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6367-toyota-prius-20-plug-in-hybrid-advanced/toyota-prius-20-plug-in-hybrid-advanced.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

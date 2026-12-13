@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 95.0,
+      "value": 109.9,
       "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "src": 2,
+      "note": "Maximum span, not the narrowest: kept as an estimate. Maximum tailgate opening span in the tape-measured Japanese-market XG10 review photo (1099 mm). The top and bottom narrow. Replaces floor-width estimate 95.0 cm."
     },
     "openingHeight": {
       "value": 86,
@@ -75,6 +75,12 @@
       "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-toyota-corolla-cross-2022/",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "clicccar – Corolla Cross road test and luggage measurements",
+      "kind": "comparator",
+      "url": "https://clicccar.com/2022/05/09/1178901/",
+      "read": "2026-12-13"
     }
   ]
 }

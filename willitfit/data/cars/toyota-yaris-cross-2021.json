@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 140.2,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Toyota UK loadspace max width (1402 mm); narrowest width between wheel arches and tailgate aperture width not separately published"
+      "value": 89.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Upper tailgate opening span (890 mm) in the rear-view photo of the facelift Yaris Cross. Replaces floor-width estimate 140.2 cm."
     },
     "openingHeight": {
       "value": 85.2,
@@ -65,6 +65,12 @@
       "kind": "manufacturer",
       "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/221110M-Yaris-Cross-Tech-Spec.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Yaris Cross 1.5 Hybrid 130 Teamplayer",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6561_toyota-yaris-cross-15-hybrid-130-teamplayer-cvt/toyota-yaris-cross-15-hybrid-130-teamplayer-cvt.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

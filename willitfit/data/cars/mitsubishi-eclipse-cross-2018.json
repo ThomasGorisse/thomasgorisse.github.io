@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 99.0,
-      "estimated": true,
-      "src": 0,
-      "note": "990 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Eclipse Cross 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 97.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Manufacturer minimum tailgate span (975 mm) for the Japanese-market 2018–2020 short rear body. Replaces opening-width estimate 99.0 cm."
     },
     "openingHeight": {
       "value": 76.3,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/eclipse-cross-5dr-saloon-2018",
       "read": "2026-12-11"
+    },
+    {
+      "name": "Mitsubishi Motors Japan – Eclipse Cross opening dimensions",
+      "kind": "manufacturer",
+      "url": "https://faq.mitsubishi-motors.co.jp/faq/show/962?category_id=37&site_domain=default",
+      "read": "2026-12-13"
     }
   ]
 }

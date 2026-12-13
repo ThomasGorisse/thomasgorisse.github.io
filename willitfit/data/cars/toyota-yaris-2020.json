@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.4,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Toyota UK loadspace max width (1004 mm); tailgate aperture width not separately published"
+      "value": 76.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Tailgate opening span (760 mm) in the rear-view diagram of the facelift XP210 five-door hatch. Replaces floor-width estimate 100.4 cm."
     },
     "openingHeight": {
       "value": 83.7,
@@ -65,6 +65,12 @@
       "kind": "manufacturer",
       "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/230301-Yaris-Tech-Specs.pdf",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Yaris 1.5 Hybrid 130 Style Plus",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6516-toyota-yaris-15-hybrid-130-style-plus-cvt/toyota-yaris-15-hybrid-130-style-plus-cvt.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

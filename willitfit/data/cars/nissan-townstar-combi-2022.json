@@ -38,10 +38,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 108.0,
-      "estimated": true,
-      "src": 0,
-      "note": "derived from Ausfahrt.TV measured narrowest boot width (108 cm)"
+      "value": 119.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Five-seat L1 Combi tailgate width measured 100 mm above the load floor (1190 mm). Replaces floor-width estimate 108.0 cm."
     },
     "openingHeight": {
       "value": 113.0,
@@ -85,6 +85,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2022-nissan-townstar-dig-t-130-n-connecta/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Nissan Spain – Townstar Combi dimensions",
+      "kind": "manufacturer",
+      "url": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/dimensiones.html",
+      "read": "2026-12-13"
     }
   ]
 }

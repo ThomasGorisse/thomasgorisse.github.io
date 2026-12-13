@@ -27,7 +27,10 @@
       "note": "Published rear opening span (1343 mm). Kia New Zealand also lists a narrower 920 mm span."
     },
     "openingHeight": {
-      "value": null
+      "value": 124.3,
+      "estimated": false,
+      "src": 2,
+      "note": "Minimum rear door opening height (1243 mm, maximum 1300 mm) for the standard-roof van with a 2255 mm load floor."
     },
     "floorLengthSeatsUp": {
       "value": 225.5,
@@ -68,6 +71,12 @@
       "kind": "brochure",
       "url": "https://www.kia.com/content/dam/kwcms/au/en/images/pdf/pv5/kia-pv5-brochure.pdf#page=2",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Kia – PV5 Cargo technical specifications, via Manuals+",
+      "kind": "brochure",
+      "url": "https://manuals.plus/m/499cac8de13602d5b0e45b873bb6685ab3cb80b9f04ae22f27e13957fae3f7f2",
+      "read": "2026-12-13"
     }
   ]
 }

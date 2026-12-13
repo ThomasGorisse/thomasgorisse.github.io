@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from VW Newsroom width between wheel arches (1000 mm); tailgate aperture width not separately published"
+      "value": 93.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Rear hatch opening span (930 mm) in the ADAC diagram for the Tourer estate. Replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
       "value": 67.0,
@@ -83,6 +83,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/kofferraum-test-volkswagen-vw-id-7-tourer/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – ID.7 Tourer GTX 4MOTION",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6459-vw-id7-tourer-gtx-4motion/vw-id7-tourer-gtx-4motion.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

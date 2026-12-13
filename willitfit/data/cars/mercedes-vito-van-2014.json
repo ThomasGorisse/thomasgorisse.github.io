@@ -30,10 +30,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 127.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from width between wheel arches (1270 mm); rear door aperture width not separately listed"
+      "value": 139.2,
+      "estimated": false,
+      "src": 2,
+      "note": "Regular-roof W447 rear tailgate opening (1392 mm). Replaces floor-width estimate 127.0 cm."
     },
     "openingHeight": {
       "value": 126,
@@ -80,6 +80,12 @@
       "kind": "comparator",
       "url": "https://vanplot.com/blog/van-door-opening-sizes-what-fits-through",
       "read": "2026-12-12"
+    },
+    {
+      "name": "VanDimensions – Mercedes-Benz Vito W447",
+      "kind": "comparator",
+      "url": "https://vandimensions.com/database/mercedes/vito-3",
+      "read": "2026-12-13"
     }
   ]
 }

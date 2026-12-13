@@ -27,7 +27,10 @@
       "note": "Measured tailgate aperture width on Chinese-market Bao 5 (1150 mm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 91.0,
+      "estimated": false,
+      "src": 2,
+      "note": "Measured vertical rear aperture (910 mm), shown from the sill to the top of the side-hinged opening on the five-seat Chinese-market Bao 5."
     },
     "floorLengthSeatsUp": {
       "value": 78.5,
@@ -70,6 +73,12 @@
       "kind": "comparator",
       "url": "https://chejiahao.autohome.com.cn/info/14905590",
       "read": "2026-12-12"
+    },
+    {
+      "name": "CheZhiWang – 2023 Fangchengbao Bao 5 practicality test",
+      "kind": "comparator",
+      "url": "https://m.12365auto.com/scbg/20240322/524235_4.shtml",
+      "read": "2026-12-13"
     }
   ]
 }
