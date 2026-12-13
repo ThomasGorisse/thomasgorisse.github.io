@@ -22,10 +22,10 @@
       "note": "Minimum cargo opening width for the 2021 Rogue in Nissan's body engineering comparison (1029.7 mm converted to cm); replaces the 111.4 cm estimate"
     },
     "openingHeight": {
-      "value": 79.8,
-      "estimated": true,
-      "src": 1,
-      "note": "798 mm ÷ 10; measured on UK Nissan X-Trail T33. Estimated transfer to related Rogue body; US trim/floor equivalence unverified."
+      "value": 79.6,
+      "estimated": false,
+      "src": 2,
+      "note": "Nissan's cargo opening comparison gives 795.5 mm for the 2021 Rogue with the luggage board fitted. 795.5 mm ÷ 10 = 79.55 cm, rounded to 79.6 cm."
     },
     "floorLengthSeatsUp": {
       "value": 93.5,
@@ -74,7 +74,7 @@
       "name": "Nissan – 2020 and 2021 Rogue body engineering comparison",
       "kind": "manufacturer",
       "url": "https://www.steel.org/wp-content/uploads/2022/06/Track-1-Session-2-Lyman-and-Lawson-Nissan.pdf#page=24",
-      "read": "2026-12-12"
+      "read": "2026-12-13"
     }
   ]
 }

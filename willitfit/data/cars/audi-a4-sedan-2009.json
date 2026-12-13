@@ -25,7 +25,7 @@
       "value": 50.3,
       "estimated": true,
       "src": 0,
-      "note": "503 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 503 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Audi A4 Ambition 2.0TDI 4dr saloon 2013; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 105.8,

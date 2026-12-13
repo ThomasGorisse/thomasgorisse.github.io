@@ -22,10 +22,10 @@
       "note": "Hatch aperture span in the rear-view diagram (1010 mm) on the facelift E-Hybrid SUV. Replaces opening-width estimate 108.2 cm."
     },
     "openingHeight": {
-      "value": 71.0,
-      "estimated": true,
-      "src": 0,
-      "note": "710 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Cayenne E-Hybrid 5dr saloon 2024; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 71.5,
+      "estimated": false,
+      "src": 1,
+      "note": "The rear-view photo of the facelift E-Hybrid SUV measures 715 mm from the sill to the top of the opening. 715 mm ÷ 10 = 71.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 103.5,

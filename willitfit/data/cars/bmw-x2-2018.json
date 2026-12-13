@@ -25,7 +25,7 @@
       "value": 67.2,
       "estimated": true,
       "src": 0,
-      "note": "672 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X2 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 672 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X2 5dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 77.0,

@@ -25,10 +25,10 @@
       "note": "106 cm on the page (quote re-checked 2026-12-13: “Vano. Anchura máx. 106 cm”); replaces estimate 99.5"
     },
     "openingHeight": {
-      "value": 51.3,
+      "value": 45.0,
       "estimated": true,
-      "src": 0,
-      "note": "513 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "src": 2,
+      "note": "The photo and measurements for the September 2021 Long Range show an opening height of approximately 45 cm (45.0 cm), measured at the aperture above the sill. Approximate figure from an owner-run manual site, kept as an estimate."
     },
     "floorLengthSeatsUp": {
       "value": 106.5,
@@ -67,6 +67,12 @@
       "name": "km77.com – Tesla Model 3",
       "kind": "comparator",
       "url": "https://www.km77.com/coches/tesla/model-3/2018/sedan/estandar/model-3-traccion-trasera-autonomia-estandar-plus/mediciones-propias/detalle",
+      "read": "2026-12-13"
+    },
+    {
+      "name": "Model 3 Manual – 2021 Tesla Model 3 Long Range trunk measurements",
+      "kind": "comparator",
+      "url": "https://model3-manual.com/trunk_tour/",
       "read": "2026-12-13"
     }
   ]

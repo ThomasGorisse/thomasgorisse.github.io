@@ -25,10 +25,10 @@
       "note": "1093 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
     },
     "openingHeight": {
-      "value": 74.0,
-      "estimated": true,
-      "src": 0,
-      "note": "740 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "value": 66.0,
+      "estimated": false,
+      "src": 1,
+      "note": "The rear-view photo measures 660 mm from the sill to the top of the opening. 660 mm ÷ 10 = 66.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-220-d-amg-line-5dr-saloon-2023",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Mercedes-Benz GLC 220 d AMG Line Premium 4MATIC (X254 SUV)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6288-mercedes-benz-glc-220-d-amg-line-premium-4matic-9g-tronic/mercedes-benz-glc-220-d-amg-line-premium-4matic-9g-tronic.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }

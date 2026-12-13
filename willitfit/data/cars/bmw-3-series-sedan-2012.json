@@ -25,7 +25,7 @@
       "value": 50.1,
       "estimated": true,
       "src": 0,
-      "note": "501 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 501 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European BMW 320d 2.0d 4dr saloon 2012; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 98.6,
