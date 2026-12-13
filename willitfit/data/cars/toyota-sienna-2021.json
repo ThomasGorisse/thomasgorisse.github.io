@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 124.5,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated using floor width 49″ × 2.54 as opening-width proxy. Aperture unmeasured; taper/trim can reduce clearance; verify on vehicle."
+      "value": 127.0,
+      "estimated": false,
+      "src": 3,
+      "note": "Owner measured 50 in across the rounded hatch of the XL40 with row three stowed, matching the catalogue’s five-seat cargo layout. Clearance tapers near the edges. Replaces floor-width estimate 124.5 cm."
     },
     "openingHeight": {
       "value": 91.4,
@@ -77,6 +77,12 @@
       "kind": "comparator",
       "url": "https://itemfits.com/fit/vehicle/toyota-sienna",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Toyota Sienna owner tape measurement – XL40 hatch",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/ToyotaSienna/comments/vz005g/dimensions_of_the_sienna_cargo_area_with_third/",
+      "read": "2026-12-13"
     }
   ]
 }

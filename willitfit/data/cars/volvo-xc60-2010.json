@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 115.1,
-      "estimated": true,
-      "src": 0,
-      "note": "1151 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Volvo XC 60 Summum AWD Geartronic 2.4 D5 5dr 4x4 2008; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 116.6,
+      "estimated": false,
+      "src": 1,
+      "note": "US-market 2010 XC60 rear cargo door opening width (45.9 in). Replaces opening-width estimate 115.1 cm."
     },
     "openingHeight": {
       "value": 74.5,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-xc-60-summum-awd-geartronic-24-d5-5dr-4x4",
       "read": "2026-12-11"
+    },
+    {
+      "name": "The Car Connection – 2010 Volvo XC60 AWD 3.0T specifications",
+      "kind": "comparator",
+      "url": "https://www.thecarconnection.com/specifications/volvo_xc60_2010",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.1,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated using minimum cargo width 39.4 in × 2.54 as aperture-width proxy. Opening unmeasured; verify hatch taper and trim on vehicle."
+      "value": 102.9,
+      "estimated": false,
+      "src": 2,
+      "note": "Owner measured 40.5 in across mid-trim on the non-Prime hatch. The span varies by height and narrows near the headliner. Replaces floor-width estimate 100.1 cm."
     },
     "openingHeight": {
       "value": 78.7,
@@ -66,6 +66,12 @@
       "kind": "comparator",
       "url": "https://autoreviewnest.com/rav4-door-opening-dimensions-for-easy-loading/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RAV4 owner tape measurement – 2021 Adventure hatch",
+      "kind": "comparator",
+      "url": "https://www.reddit.com/r/rav4club/comments/u3iw1n/trying_to_find_the_width_of_the_opening_for_the/",
+      "read": "2026-12-13"
     }
   ]
 }

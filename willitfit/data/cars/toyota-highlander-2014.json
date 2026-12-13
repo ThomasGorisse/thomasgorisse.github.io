@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 119.4,
-      "estimated": true,
-      "src": 1,
-      "note": "Comparator-reported width near the base of the 2017–2019 hatch opening, converted from 47 in"
+      "value": 105.4,
+      "estimated": false,
+      "src": 2,
+      "note": "Owner measured 41.5 in near the top and 47 in near the bottom of the three-row XU50 hatch. Uses the narrower reported span. Replaces opening-width estimate 119.4 cm."
     },
     "openingHeight": {
       "value": 78.7,
@@ -73,6 +73,12 @@
       "kind": "comparator",
       "url": "https://vehiclecodex.com/how-big-is-the-trunk-of-a-toyota-highlander/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Wind Addict – 2017 Highlander Hybrid Limited Platinum tape measurements",
+      "kind": "comparator",
+      "url": "https://www.windaddict.com/",
+      "read": "2026-12-13"
     }
   ]
 }
