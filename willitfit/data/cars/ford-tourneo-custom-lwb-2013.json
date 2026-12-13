@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 122.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published (loading sill 58 cm)"
+      "value": 122.5,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening width, 1225 mm on the L2 with rear air conditioning. Ford lists 1404 mm without rear air conditioning; replaces floor-width estimate 122.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 129.7,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear opening height, 1297 mm on the L2 with 8/9 seats"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -80,6 +83,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ford/tourneo-custom/2013/batalla-larga/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Ford – 2013 Tourneo Custom L1/L2 brochure, rear aperture",
+      "kind": "brochure",
+      "url": "https://fr.readkong.com/page/fordtourneo-custom-8439028",
+      "read": "2026-12-13"
     }
   ]
 }
