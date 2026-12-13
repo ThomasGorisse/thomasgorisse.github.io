@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 90.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from Kofferraum-Check narrowest boot width (90 cm)"
+      "value": 84.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Rear-view aperture span (840 mm) on the C174 four-door test car. Replaces floor-width estimate 90.0 cm."
     },
     "openingHeight": {
       "value": 40.0,
@@ -74,6 +74,12 @@
       "kind": "comparator",
       "url": "https://kofferraum-check.de/eautos/kofferraum-test-mercedes-benz-cla-typ-c174-2025-bis/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – CLA 250+ EQ Progressive",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6559-mercedes-benz-cla-coupe-250plus-eq-progressive/mercedes-benz-cla-coupe-250plus-eq-progressive.pdf#page=4",
+      "read": "2026-12-13"
     }
   ]
 }
