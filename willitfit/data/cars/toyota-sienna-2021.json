@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 127.0,
-      "estimated": false,
+      "estimated": true,
       "src": 3,
-      "note": "Owner measured 50 in across the rounded hatch of the XL40 with row three stowed, matching the catalogue’s five-seat cargo layout. Clearance tapers near the edges. Replaces floor-width estimate 124.5 cm."
+      "note": "Owner tape measurement posted on Reddit, not a published measurement: kept as an estimate. Owner measured 50 in across the rounded hatch of the XL40 with row three stowed, matching the catalogue’s five-seat cargo layout. Clearance tapers near the edges. Replaces floor-width estimate 124.5 cm."
     },
     "openingHeight": {
       "value": 91.4,

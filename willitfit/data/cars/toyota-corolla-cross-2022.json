@@ -23,9 +23,9 @@
   "cm": {
     "openingWidth": {
       "value": 109.9,
-      "estimated": false,
+      "estimated": true,
       "src": 2,
-      "note": "Maximum tailgate opening span in the tape-measured Japanese-market XG10 review photo (1099 mm). The top and bottom narrow. Replaces floor-width estimate 95.0 cm."
+      "note": "Maximum span, not the narrowest: kept as an estimate. Maximum tailgate opening span in the tape-measured Japanese-market XG10 review photo (1099 mm). The top and bottom narrow. Replaces floor-width estimate 95.0 cm."
     },
     "openingHeight": {
       "value": 86,

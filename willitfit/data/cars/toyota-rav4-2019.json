@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 102.9,
-      "estimated": false,
+      "estimated": true,
       "src": 2,
-      "note": "Owner measured 40.5 in across mid-trim on the non-Prime hatch. The span varies by height and narrows near the headliner. Replaces floor-width estimate 100.1 cm."
+      "note": "Owner tape measurement posted on Reddit, not a published measurement: kept as an estimate. Owner measured 40.5 in across mid-trim on the non-Prime hatch. The span varies by height and narrows near the headliner. Replaces floor-width estimate 100.1 cm."
     },
     "openingHeight": {
       "value": 78.7,
