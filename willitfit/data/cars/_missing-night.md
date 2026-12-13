@@ -56,3 +56,4 @@
 - `maserati-levante-2016` · `openingWidth`, `openingHeight` · Maserati's Levante brochure and alVolante's test report capacity, exterior dimensions and loading information without a measured aperture.
 - `maxus-euniq-5-2022` · `openingWidth`, `openingHeight` · NAF describes the Euniq5 with the third row folded. Drive Norway listings give interior figures without a verified seven-seat aperture.
 - `mazda-cx-6e-2026` · `openingWidth`, `openingHeight` · Mazda's Danish and French technical sheets give capacity. AutoRAI reports sill height to the ground and interior dimensions.
+hyundai-iload-2008: openingWidth, openingHeight — only an owner-reported rounded 1.3 m in a rental listing (drivemate.au); not used (night review)

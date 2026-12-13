@@ -38,9 +38,9 @@
     },
     "openingHeight": {
       "value": 81.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "Approx. 810 mm measured at the L405 tailgate opening by Land Rover Cheltenham. Catalogue interior figure is measured to the parcel shelf"
+      "note": "Approximate (about 810 mm), reported in an owners' forum post as measured by a dealer, not a published measurement. Catalogue interior figure is measured to the parcel shelf"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
