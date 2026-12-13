@@ -29,9 +29,9 @@
   "cm": {
     "openingWidth": {
       "value": 113.0,
-      "estimated": false,
+      "estimated": true,
       "src": 1,
-      "note": "113 cm, measured tailgate opening width on the WEY 05. Replaces floor-width estimate 102.0 cm."
+      "note": "Owner measurement posted in an owners' club forum, not a published measurement: kept as an estimate. 113 cm, measured tailgate opening width on the WEY 05. Replaces floor-width estimate 102.0 cm."
     },
     "openingHeight": {
       "value": 70.0,
