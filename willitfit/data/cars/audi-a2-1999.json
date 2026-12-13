@@ -40,13 +40,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.1,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (961 mm) (loading sill 67.3 cm / 673 mm)"
+      "value": 91.8,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, lower span (upper span 869 mm) (918 mm), replaces floor-width estimate 96.1 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 68.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening height, vertical aperture (689 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 69.8,
@@ -78,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/audi/a2/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Audi A2 Club – measured tailgate aperture",
+      "kind": "comparator",
+      "url": "https://a2-freun.de/forum/forums/topic/22697-innenabmessung-heck%C3%B6ffnung/",
+      "read": "2026-12-13"
     }
   ]
 }

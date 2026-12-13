@@ -21,13 +21,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width (behind row two, third row stowed)"
+      "value": 107.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, lower span, 5–10 cm above sill, third row stowed (107.2 cm), replaces floor-width estimate 102.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 78.9,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening height, center of opening, third row stowed (78.9 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 92,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/bmw/serie-2-gran-tourer/2015/gran-tourer/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Forum Samochodowe – BMW 2 Series Gran Tourer F46 boot measurements",
+      "kind": "comparator",
+      "url": "https://www.forumsamochodowe.pl/wymiary-bagaznika/75-bmw-serii-2-gran-tourer-f46/",
+      "read": "2026-12-13"
     }
   ]
 }

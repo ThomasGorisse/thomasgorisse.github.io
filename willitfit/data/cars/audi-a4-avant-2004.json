@@ -41,13 +41,16 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 100.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1000 mm)"
+      "value": 101.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured opening width, bottom span (1010 mm), replaces floor-width estimate 100.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 67.3,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear opening height at the sill (718 mm floor-to-opening-top less 45 mm floor-to-sill = 673 mm)."
     },
     "floorLengthSeatsUp": {
       "value": 102.5,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/audi/a4/b7/avant/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Audi A4 Avant Ambition 1.8T (2008), archived",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201022144341/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a4-avant-ambition-18t-5dr-estate-2008",
+      "read": "2026-12-13"
     }
   ]
 }
