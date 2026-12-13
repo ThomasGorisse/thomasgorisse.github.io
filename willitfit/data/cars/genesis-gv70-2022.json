@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (1034 mm converted to cm); replaces the 103.4 cm estimate"
     },
     "openingHeight": {
-      "value": 71.1,
+      "value": 70.0,
       "estimated": true,
       "src": 0,
-      "note": "711 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European GV70 2.2D Sport AWD Automatik 5dr saloon 2021; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 711 mm minus boot sill height to floor of car 11 mm = 700 mm. Estimated US transfer from RiDC European GV70 2.2D Sport AWD Automatik 5dr saloon 2021; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 96.0,

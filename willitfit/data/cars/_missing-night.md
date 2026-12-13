@@ -1215,3 +1215,28 @@ RiDC measures vertically from the boot floor to the top of the opening. The reco
 - `audi-a6-sedan-2011` · `openingHeight` · RiDC clear height 36.9 cm (491 mm less a 122 mm sill) is under the checker's 40 cm floor for opening heights; not used until the schema allows low saloon apertures.
 - `dacia-logan-2021` · `openingHeight` · Dacia dimension sheet gives 35.7 cm, under the checker's 40 cm floor; not used.
 - `polestar-5-2025` · `openingHeight` · Polestar specifications give 31.5 cm, under the checker's 40 cm floor; not used.
+
+## RiDC sill step (13/12)
+
+These RiDC opening heights still include the step from the sill down to the boot floor, so they are upper bounds. The cited Wayback copy did not load, or its page lacks the figures.
+
+- `audi-a4-sedan-2009` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a4-ambition-20tdi-4dr-saloon-2013)
+- `audi-e-tron-sportback-2020` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q8-e-tron-sportback-55-advanced-quattro-5dr-saloon)
+- `audi-q5-2018` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/q5-20-quattro-5dr-saloon-2017)
+- `bmw-3-series-sedan-2012` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-320d-20d-4dr-saloon-2012)
+- `bmw-3-series-sedan-2019` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/320d-4dr-saloon-2019)
+- `bmw-x2-2018` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x2-5dr-saloon-2018)
+- `bmw-x3-2018` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x3-5dr-saloon-2018)
+- `hyundai-tucson-2016` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-20-5dr-saloon-2019)
+- `kia-sportage-2017` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sportage-16-t-gdi-gt-line-awd-dct7-5dr-saloon-2016)
+- `lexus-nx-2022` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/nx-350h-luxury-awd-5dr-saloon-2022)
+- `mercedes-benz-glb-2020` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glb-220-d-amg-line-5dr-saloon-2024)
+- `mercedes-benz-glc-2023` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/glc-220-d-amg-line-5dr-saloon-2023)
+- `mercedes-benz-gle-2020` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/gle-350-d-5dr-saloon-2019)
+- `nissan-rogue-2021` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/x-trail-15-5dr-saloon-2023)
+- `porsche-cayenne-e-hybrid-2019` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cayenne-e-hybrid-5dr-saloon-2024)
+- `tesla-model-3-2017` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-3-5dr-hatch-2019)
+- `tesla-model-y-2020` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/model-y-maximum-range-5dr-saloon-2023)
+- `toyota-prius-2010` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatchback-2009)
+- `tesla-model-s-2012` · `openingHeight` · Wayback copy of the cited RiDC page did not load or lacks “Boot sill height to floor of car”. [cited page](https://ridc.org.uk/print/pdf/node/3609)
+- `mini-hatch-3dr-2014`, `smart-forfour-2014` · `openingHeight` · The RiDC page lists 772 mm sill-to-floor and 223 mm sill-to-ground, apparently swapped. The 640 mm vertical height is kept, marked estimated.

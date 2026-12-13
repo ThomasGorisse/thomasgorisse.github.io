@@ -47,7 +47,10 @@
       "note": "Measured opening width, bottom span (961 mm), replaces floor-width estimate 84.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 25.7,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC clear height above the sill: vertical height of boot opening 486 mm minus boot sill height to floor of car 229 mm = 257 mm"
     },
     "floorLengthSeatsUp": {
       "value": 99.0,
@@ -84,7 +87,7 @@
       "read": "2026-12-12"
     },
     {
-      "name": "RiDC – BMW 650i Coupé M Sportpaket (2015), archived",
+      "name": "RiDC – BMW 650i Coupé M Sportpaket Steptronic 2dr coupé 2015 (Wayback Machine copy)",
       "kind": "ridc",
       "url": "https://web.archive.org/web/20210621014526/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/650i-coupe-m-sportpaket-steptronic-2dr-coupe-2015",
       "read": "2026-12-13"

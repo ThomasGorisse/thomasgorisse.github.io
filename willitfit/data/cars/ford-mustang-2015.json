@@ -47,7 +47,10 @@
       "note": "Minimum measured boot opening width; replaces the 98 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 24.9,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC clear height above the sill: vertical height of boot opening 454 mm minus boot sill height to floor of car 205 mm = 249 mm"
     },
     "floorLengthSeatsUp": {
       "value": 102.0,
@@ -88,6 +91,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ford/mustang/2018/fastback/mediciones-propias/detalle",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Ford Mustang Fastback 2dr coupé 2016 (Wayback Machine copy)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201204083814/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mustang-fastback-2dr-coupe-2016",
+      "read": "2026-12-13"
     }
   ]
 }

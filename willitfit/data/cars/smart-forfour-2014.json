@@ -37,9 +37,9 @@
     },
     "openingHeight": {
       "value": 64.0,
-      "estimated": false,
+      "estimated": true,
       "src": 0,
-      "note": "RiDC vertical height of boot opening, converted from 640 mm (loading sill 22.3 cm / 223 mm)"
+      "note": "RiDC vertical height of boot opening 640 mm, measured from the boot floor. Upper bound only: this RiDC page lists 772 mm sill-to-floor and 223 mm sill-to-ground, apparently swapped, so the step above the boot floor cannot be subtracted."
     },
     "floorLengthSeatsUp": {
       "value": 58.5,

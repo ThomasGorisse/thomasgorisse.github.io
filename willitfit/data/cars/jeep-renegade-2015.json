@@ -22,10 +22,10 @@
       "note": "982 mm ÷ 10, bottom aperture width measured on the 2015 Jeep Renegade 2.0 Multijet Limited Active Drive Low test car. European test variant. Replaces opening-width estimate 98.2 cm."
     },
     "openingHeight": {
-      "value": 89.1,
+      "value": 75.3,
       "estimated": true,
       "src": 0,
-      "note": "891 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 891 mm minus boot sill height to floor of car 138 mm = 753 mm. Estimated US transfer from RiDC European Renegade 2.0 Multijet Limited Active Drive Low Automatik 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 77.2,

@@ -22,10 +22,10 @@
       "note": "985mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 985mm”); replaces estimate 98.5"
     },
     "openingHeight": {
-      "value": 73.6,
+      "value": 70.5,
       "estimated": true,
       "src": 0,
-      "note": "736 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 736 mm minus boot sill height to floor of car 31 mm = 705 mm. Estimated US transfer from RiDC European Mini Countryman SD 2.0 D 5dr 4x4 2012; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 60.6,

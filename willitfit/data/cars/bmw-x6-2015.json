@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (1055 mm converted to cm); replaces the 105.5 cm estimate"
     },
     "openingHeight": {
-      "value": 70.9,
+      "value": 63.2,
       "estimated": true,
       "src": 0,
-      "note": "709 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 709 mm minus boot sill height to floor of car 77 mm = 632 mm. Estimated US transfer from RiDC European X6 xDrive30d Steptronic 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 100.4,

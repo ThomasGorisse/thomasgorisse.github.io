@@ -22,10 +22,10 @@
       "note": "1011 mm ÷ 10, bottom aperture width measured on the 2015 Lexus NX 300h Executive E-FOUR (AZ10) test car. European test variant. Replaces opening-width estimate 101.1 cm."
     },
     "openingHeight": {
-      "value": 68.4,
+      "value": 67.4,
       "estimated": true,
       "src": 0,
-      "note": "684 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 684 mm minus boot sill height to floor of car 10 mm = 674 mm. Estimated US transfer from RiDC European NX 300h Executive E-FOUR Auto 5dr saloon 2015; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 93.9,

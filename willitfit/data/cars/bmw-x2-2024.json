@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (985 mm converted to cm); replaces the 98.5 cm estimate"
     },
     "openingHeight": {
-      "value": 66.0,
+      "value": 57.1,
       "estimated": true,
       "src": 0,
-      "note": "660 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 660 mm minus boot sill height to floor of car 89 mm = 571 mm. Estimated US transfer from RiDC European X2 sDrive20i M Sportpaket 5dr saloon 2025; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 92.5,

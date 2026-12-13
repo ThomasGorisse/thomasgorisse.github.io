@@ -22,10 +22,10 @@
       "note": "766 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European C 220 4dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "openingHeight": {
-      "value": 45.9,
+      "value": 33.0,
       "estimated": true,
       "src": 0,
-      "note": "459 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European C 220 4dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 459 mm minus boot sill height to floor of car 129 mm = 330 mm. Estimated US transfer from RiDC European C 220 4dr saloon 2018; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 100.6,

@@ -8,7 +8,8 @@ const dir = process.argv[2] ?? fileURLToPath(new URL('../willitfit/data/cars/', 
 const bodies = new Set('hatchback sedan estate suv mpv van pickup coupe'.split(' '));
 const kinds = new Set('manufacturer press-kit brochure comparator open-data ridc archive'.split(' '));
 const fields = {
-  openingWidth: [40, 200], openingHeight: [40, 200],
+  // Saloon and coupé boot lids can open under 40 cm above the sill (A6 saloon, Logan, Mustang).
+  openingWidth: [40, 200], openingHeight: [20, 200],
   floorLengthSeatsUp: [30, 350], floorLengthSeatsDown: [30, 350],
   // Three-row cars: floor length behind the second row with the third row folded (optional).
   floorLengthSeatsUp5: [30, 350],

@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (1078 mm converted to cm); replaces the 107.8 cm estimate"
     },
     "openingHeight": {
-      "value": 92.2,
+      "value": 85.2,
       "estimated": true,
       "src": 0,
-      "note": "922 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 922 mm minus boot sill height to floor of car 70 mm = 852 mm. Estimated US transfer from RiDC European Audi Q3 1.4 TFSI5dr saloon 2014; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 87.0,

@@ -22,10 +22,10 @@
       "note": "RiDC measured the boot opening horizontally at the bottom (988 mm converted to cm); replaces the 98.8 cm estimate"
     },
     "openingHeight": {
-      "value": 50.3,
+      "value": 36.1,
       "estimated": true,
       "src": 0,
-      "note": "503 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
+      "note": "RiDC clear height above the sill: vertical height of boot opening 503 mm minus boot sill height to floor of car 142 mm = 361 mm. Estimated US transfer from RiDC European A4 2.0 TDI sport S tronic 4dr saloon 2016; US floor, drivetrain, seat and trim equivalence unverified."
     },
     "floorLengthSeatsUp": {
       "value": 107.4,
