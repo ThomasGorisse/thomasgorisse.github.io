@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 67.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Vertical through-loading clearance in the Volkswagen Service Training drawing (672 mm); Cataloge lists 813 mm to the roof. Fills previously unreported aperture height."
     },
     "floorLengthSeatsUp": {
       "value": 70.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/beetle/2012/coupe/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen Service Training – SSP 496, 2012 Beetle dimensions",
+      "kind": "manufacturer",
+      "url": "https://de.scribd.com/document/1074547911/SSP-496-Der-Beetle-2012-de",
+      "read": "2026-12-13"
     }
   ]
 }

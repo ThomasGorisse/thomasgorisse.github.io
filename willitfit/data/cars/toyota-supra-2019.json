@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 85.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 70.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Measured width at the loading aperture (70 cm). Replaces floor-width estimate 85.0 cm."
     },
     "openingHeight": {
       "value": null
@@ -82,6 +82,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/toyota/supra/2019/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Kofferraum-Check – Toyota GR Supra Mk5 loading test",
+      "kind": "comparator",
+      "url": "https://kofferraum-check.de/kofferraum-check/kofferraum-test-toyota-gr-supra-mk5-2019-2025/",
+      "read": "2026-12-13"
     }
   ]
 }
