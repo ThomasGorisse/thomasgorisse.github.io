@@ -46,7 +46,10 @@
       "note": "Measured boot opening width on the electric C-HR+ test car (945 mm converted to cm); replaces the 99 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 61.0,
+      "estimated": false,
+      "src": 2,
+      "note": "ADAC's rear-aperture measurement on the electric C-HR+ Teamplayer 77 kWh (610 mm converted to cm). The existing interior height is measured to the parcel shelf. Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": 84.0,
@@ -87,6 +90,12 @@
       "kind": "comparator",
       "url": "https://www.autoexpress.co.uk/car-group-tests/369685/skoda-elroq-vs-toyota-c-hr-can-our-car-year-fend-its-japanese-rival",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Toyota C-HR+ (77 kWh) Teamplayer, rear aperture",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6665-toyota-c-hrplus-77-kwh-teamplayer/toyota-c-hrplus-77-kwh-teamplayer.pdf#page=5",
+      "read": "2026-12-13"
     }
   ]
 }

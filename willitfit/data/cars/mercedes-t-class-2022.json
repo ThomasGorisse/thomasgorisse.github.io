@@ -35,7 +35,10 @@
       "note": "tailgate opening width, converted from 1260 mm (loading sill 56.1 cm / 561 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 112.1,
+      "estimated": false,
+      "src": 1,
+      "note": "Clear rear opening height in the standard-length T 160 d Style dimension drawing (1121 mm converted to cm). Replaces the missing opening height."
     },
     "floorLengthSeatsUp": {
       "value": 71.7,
@@ -67,6 +70,12 @@
       "kind": "comparator",
       "url": "https://mbpassion.de/2022/04/die-wichtigsten-laderaum-abmessungen-der-t-klasse-von-mercedes/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Mercedes-Benz – Classe T brochure, standard-length dimension drawing",
+      "kind": "brochure",
+      "url": "https://autocatalogarchive.com/wp-content/uploads/2024/10/Mercedes-Clase-T-2024-FR.pdf#page=19",
+      "read": "2026-12-13"
     }
   ]
 }
