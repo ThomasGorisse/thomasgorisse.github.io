@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.9,
-      "estimated": true,
-      "src": 2,
-      "note": "Owner tape measurement posted on Reddit, not a published measurement: kept as an estimate. Owner measured 40.5 in across mid-trim on the non-Prime hatch. The span varies by height and narrows near the headliner. Replaces floor-width estimate 100.1 cm."
+      "value": 104.0,
+      "estimated": false,
+      "src": 3,
+      "note": "1040mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1040mm”); replaces estimate 102.9"
     },
     "openingHeight": {
       "value": 78.7,
@@ -71,6 +71,12 @@
       "name": "RAV4 owner tape measurement – 2021 Adventure hatch",
       "kind": "comparator",
       "url": "https://www.reddit.com/r/rav4club/comments/u3iw1n/trying_to_find_the_width_of_the_opening_for_the/",
+      "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC (archived) – Toyota RAV4",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20230307215717/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rav4-5dr-saloon-2019",
       "read": "2026-12-13"
     }
   ]

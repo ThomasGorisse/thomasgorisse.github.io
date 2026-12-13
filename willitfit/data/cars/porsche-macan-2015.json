@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 106.7,
-      "estimated": true,
-      "src": 0,
-      "note": "1067 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Macan 5dr saloon 2019; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 106.4,
+      "estimated": false,
+      "src": 1,
+      "note": "1064mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1064mm”); replaces estimate 106.7"
     },
     "openingHeight": {
       "value": 73.2,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/macan-5dr-saloon-2019",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Porsche Macan (gasoline)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210924053014/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/porsche-macan-s-diesel-pdk-5dr-4x4-2014",
+      "read": "2026-12-13"
     }
   ]
 }

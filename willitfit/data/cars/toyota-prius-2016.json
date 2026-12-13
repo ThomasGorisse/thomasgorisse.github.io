@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 96.2,
-      "estimated": true,
-      "src": 0,
-      "note": "962 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Prius 1.8 5dr hatch 2017; US floor, drivetrain, seat and trim equivalence unverified."
+      "value": 91.3,
+      "estimated": false,
+      "src": 1,
+      "note": "913mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 913mm”); replaces estimate 96.2"
     },
     "openingHeight": {
       "value": 53.2,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/prius-18-5dr-hatch-2017",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Toyota Prius",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220522231509/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/prius-18-hybrid-executive-5dr-hatch-2016-0",
+      "read": "2026-12-13"
     }
   ]
 }

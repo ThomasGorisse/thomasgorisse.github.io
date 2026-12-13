@@ -20,9 +20,9 @@
   "cm": {
     "openingWidth": {
       "value": 108.9,
-      "estimated": true,
-      "src": 0,
-      "note": "1089 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1089mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1089mm”); replaces estimate 108.9"
     },
     "openingHeight": {
       "value": 85.6,
@@ -62,6 +62,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rav4-25-hybrid-executive-4x4-5dr-saloon-2016",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Toyota RAV4",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210916214604/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-rav-4-life-4x2-20-d-4d-91kw-124-ps-5dr-4x4",
+      "read": "2026-12-13"
     }
   ]
 }

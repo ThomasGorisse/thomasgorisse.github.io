@@ -21,10 +21,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 118,
-      "estimated": true,
-      "src": 1,
-      "note": "Comparator reports 1180 mm for the Prado 150 swing-door aperture. Exact trim and location of the width measurement are unspecified."
+      "value": 117.5,
+      "estimated": false,
+      "src": 3,
+      "note": "1175mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1175mm”); replaces estimate 118"
     },
     "openingHeight": {
       "value": 88,
@@ -79,6 +79,12 @@
       "kind": "comparator",
       "url": "https://86prado.com/prado-trunk/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC (archived) – Toyota Land Cruiser",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20230307215347/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-land-cruiser-executive-30d-4d-5dr-4x4-2010",
+      "read": "2026-12-13"
     }
   ]
 }

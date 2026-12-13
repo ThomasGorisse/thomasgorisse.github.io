@@ -16,10 +16,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 102.1,
-      "estimated": true,
-      "src": 0,
-      "note": "Estimated opening width from 40.2 in wheelhouse width × 2.54. Aperture unmeasured; verify taper/trim on vehicle."
+      "value": 109.7,
+      "estimated": false,
+      "src": 2,
+      "note": "43.2 in on the page (quote re-checked 2026-12-13: “Tail Gate Opening Width (in)        43.2”); replaces estimate 102.1"
     },
     "openingHeight": {
       "value": 75.2,
@@ -75,6 +75,12 @@
       "kind": "manufacturer",
       "url": "https://news.mazdausa.com/download/2017-Mazda-CX-9-Press-Kit_FINAL.pdf#page=29",
       "read": "2026-12-12"
+    },
+    {
+      "name": "news.mazdausa.com – Mazda CX-9",
+      "kind": "press-kit",
+      "url": "https://news.mazdausa.com/download/2017-Mazda-CX-9-Press-Kit-Spec-Deck.pdf",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -22,10 +22,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 110.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 112.0,
+      "estimated": false,
+      "src": 2,
+      "note": "1120mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1120mm”); replaces estimate 110.0"
     },
     "openingHeight": {
       "value": 73.7,
@@ -70,6 +70,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/mercedes-benz/e-2016-w213-s213-c238-a238",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC (archived) – Mercedes-Benz E-Class Estate",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220815045149/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/e-220-d-5dr-estate-2017",
+      "read": "2026-12-13"
     }
   ]
 }

@@ -27,7 +27,10 @@
       "note": "NAF measured hatch opening width (109 cm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 69.0,
+      "estimated": false,
+      "src": 1,
+      "note": "69cm on the page (quote re-checked 2026-12-13: “而在后备箱数据上，焕新版极氪 7X 的后备箱纵深为 101.5~164cm，宽度为 122cm，开口高度为 69cm。”)"
     },
     "floorLengthSeatsUp": {
       "value": 102,
@@ -62,6 +65,12 @@
       "kind": "comparator",
       "url": "https://www.naf.no/bilguiden/bilmodell/zeekr-7x?tab=test",
       "read": "2026-12-12"
+    },
+    {
+      "name": "xchuxing.com – Zeekr 7X",
+      "kind": "comparator",
+      "url": "https://www.xchuxing.com/article/160737",
+      "read": "2026-12-13"
     }
   ]
 }

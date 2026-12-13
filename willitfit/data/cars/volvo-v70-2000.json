@@ -41,10 +41,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 121.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from AutoCentrum.pl narrowest boot width (1210 mm)"
+      "value": 120.5,
+      "estimated": false,
+      "src": 2,
+      "note": "1205mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1205mm”); replaces estimate 121.0"
     },
     "openingHeight": {
       "value": 77,
@@ -94,6 +94,12 @@
       "kind": "comparator",
       "url": "https://www.theaa.com/staticdocs/pdf/carreports/AA_REPORTS/VOLVO_V70_CROSS-COUNTRY_FIRST_DRIVEJAN01.PDF#page=1",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC (archived) – Volvo V70",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220808041624/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volvo-v70-t5-24-5dr-estate",
+      "read": "2026-12-13"
     }
   ]
 }

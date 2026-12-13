@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 95.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
+      "value": 107.5,
+      "estimated": false,
+      "src": 2,
+      "note": "1,075 mm on the page (quote re-checked 2026-12-13: “Boot opening (H/W) 795/1,075mm”); replaces estimate 95.0"
     },
     "openingHeight": {
       "value": 78,
@@ -81,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.naf.no/bilguiden/bilmodell/bmw-ix3?tab=test",
       "read": "2026-12-12"
+    },
+    {
+      "name": "autoexpress.co.uk – BMW iX3",
+      "kind": "press-kit",
+      "url": "https://www.autoexpress.co.uk/car-group-tests/369200/premium-electric-suv-supertest-bmw-ix3-vs-tesla-model-y-audi-sq6-alpine-a390",
+      "read": "2026-12-13"
     }
   ]
 }

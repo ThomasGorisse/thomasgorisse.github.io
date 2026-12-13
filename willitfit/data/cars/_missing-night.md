@@ -1208,3 +1208,10 @@ RiDC measures vertically from the boot floor to the top of the opening. The reco
 - `mazda-3-sedan-2013` · `openingHeight` · km77 measured a 37.0 cm minimum, below the checker’s 40 cm minimum. Its 43 cm figure is the maximum across the same opening. Mazda’s launch press kit leaves the sedan height blank. [km77](https://www.km77.com/coches/mazda/mazda3/2017/sportsedan/mediciones-propias/detalle), [Mazda press kit](https://www.ausmotive.com/downloads/Mazda/Mazda3-press-kit-July2013.pdf#page=44)
 - `polestar-5-2025` · `openingHeight` · Polestar’s German specifications give 315 mm (31.5 cm) for dimension F, below the checker’s 40 cm minimum. [Polestar](https://www.polestar.com/de/polestar-5/specifications/)
 - `zeekr-7x-2024` · `openingHeight` · BabyDrive’s Australian test loads bags and prams. Nybiltester measures from the cargo floor to the roof, and the 700 mm Dongchedi search result could not be verified on a readable public test page. Xchuxing’s 69 cm measurement covers the updated Chinese-market 7X. [BabyDrive](https://babydrive.com.au/reviews/suvs/2026-zeekr-7x-long-range-rwd-review/), [Nybiltester](https://nybiltester.no/biltest/provekjoring-av-zeekr-7x/), [Dongchedi test](https://www.dongchedi.com/test/9778), [Xchuxing](https://www.xchuxing.com/article/161321)
+
+## Gemini check
+
+- `ford-mustang-2015` · `openingHeight` · RiDC gives 454 mm less a 205 mm sill = 249 mm, below the 30 cm plausibility floor; not used (night Gemini check).
+- `audi-a6-sedan-2011` · `openingHeight` · RiDC clear height 36.9 cm (491 mm less a 122 mm sill) is under the checker's 40 cm floor for opening heights; not used until the schema allows low saloon apertures.
+- `dacia-logan-2021` · `openingHeight` · Dacia dimension sheet gives 35.7 cm, under the checker's 40 cm floor; not used.
+- `polestar-5-2025` · `openingHeight` · Polestar specifications give 31.5 cm, under the checker's 40 cm floor; not used.

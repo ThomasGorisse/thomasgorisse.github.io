@@ -47,7 +47,10 @@
       "note": "Minimum cargo opening width for the first-generation Sportback (916 mm converted to cm); replaces the 98 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 57.9,
+      "estimated": false,
+      "src": 2,
+      "note": "Clear opening height at the sill (692 mm floor-to-opening-top less 113 mm floor-to-sill = 579 mm). RiDC quote re-checked 2026-12-13."
     },
     "floorLengthSeatsUp": {
       "value": 113.0,
@@ -88,6 +91,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/a7-2010-4g",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC (archived) – Audi A7 Sportback",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220522232313/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a7-sportback-quattro-30-tdi-5dr-saloon-2010",
+      "read": "2026-12-13"
     }
   ]
 }

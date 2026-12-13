@@ -31,10 +31,10 @@
   },
   "cm": {
     "openingWidth": {
-      "value": 135.0,
-      "estimated": true,
-      "src": 0,
-      "note": "estimated from width between wheel arches (1350 mm); rear door opening width not separately listed"
+      "value": 155.5,
+      "estimated": false,
+      "src": 2,
+      "note": "1555 mm on the page (quote re-checked 2026-12-13: “Maximum Width of Rear Opening (mm) 1555”); replaces estimate 135.0"
     },
     "openingHeight": {
       "value": 184.6,
@@ -80,6 +80,12 @@
       "kind": "brochure",
       "url": "https://s3.amazonaws.com/di-mbca-enrollment/required-pages/vans/MB_Sprinter_Brochure_2019.pdf#page=19",
       "read": "2026-12-12"
+    },
+    {
+      "name": "vansdirect.co.uk – Mercedes-Benz Sprinter Van",
+      "kind": "comparator",
+      "url": "https://www.vansdirect.co.uk/load-sizing-guide/mercedes-benz-sprinter-dimensions/",
+      "read": "2026-12-13"
     }
   ]
 }

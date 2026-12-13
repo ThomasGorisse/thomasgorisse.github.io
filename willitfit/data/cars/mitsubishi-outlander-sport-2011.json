@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 102.2,
-      "estimated": true,
-      "src": 0,
-      "note": "1022 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Mitsubishi ASX Instyle 4WD 2.2 DI-D 5dr 4x4 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1022mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1022mm”); replaces estimate 102.2"
     },
     "openingHeight": {
       "value": 74.3,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-asx-instyle-4wd-22-di-d-5dr-4x4-2013",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Mitsubishi Outlander Sport",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220125045114/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-asx-instyle-4wd-18-di-d-5dr-4x4-2010",
+      "read": "2026-12-13"
     }
   ]
 }

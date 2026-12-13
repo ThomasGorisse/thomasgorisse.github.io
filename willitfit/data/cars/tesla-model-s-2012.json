@@ -17,9 +17,9 @@
   "cm": {
     "openingWidth": {
       "value": 102.5,
-      "estimated": true,
-      "src": 0,
-      "note": "1025 mm ÷ 10; bottom aperture width. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "estimated": false,
+      "src": 1,
+      "note": "1025mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1025mm”); replaces estimate 102.5"
     },
     "openingHeight": {
       "value": 72.5,
@@ -59,6 +59,12 @@
       "kind": "ridc",
       "url": "https://ridc.org.uk/print/pdf/node/3609",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC (archived) – Tesla Model S",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220814033459/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tesla-model-s-performance-signature-e-motor-310kw",
+      "read": "2026-12-13"
     }
   ]
 }
