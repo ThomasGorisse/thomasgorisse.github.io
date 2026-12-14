@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 72.9,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 830 mm vertically from the boot floor to the top of the opening. The sill rises 101 mm above the floor in the same test. Clear height = 830 − 101 = 729 mm (72.9 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 83.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260216085942/https://www.km77.com/coches/suzuki/s-cross/2014/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Suzuki SX4 S-Cross 1.6 DDiS Comfort+ 4x4 (2013)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220810013108/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sx4-s-cross-16-ddis-comfort-4x4-5dr-hatch-2013",
+      "read": "2026-12-14"
     }
   ]
 }

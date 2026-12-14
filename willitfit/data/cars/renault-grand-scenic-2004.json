@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1105 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 86.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 865 mm vertically from the boot floor to the top of the opening. The sill rises 0 mm above the floor in the same test. Clear height = 865 − 0 = 865 mm (86.5 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 110.3,
@@ -84,6 +87,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/renault/grand-scenic/ii/grand-scenic/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Renault Grand Scénic VVT Dynamique 1.6 MPV (2007)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630190611/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/renault-grand-scenic-vvt-dynamique-16-5dr-mpv",
+      "read": "2026-12-14"
     }
   ]
 }

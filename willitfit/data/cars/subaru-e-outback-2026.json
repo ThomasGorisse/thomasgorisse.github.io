@@ -45,7 +45,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 76.7,
+      "estimated": true,
+      "src": 1,
+      "note": "Subaru Canada lists the liftgate opening height as 767 mm (76.7 cm) across all three trims. Estimated for the European E-Outback because the same electric wagon is sold in Canada as the Trailseeker."
     },
     "floorLengthSeatsUp": {
       "value": 106.0,
@@ -80,6 +83,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/subaru/e-outback/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Subaru Canada – 2026 Trailseeker cargo area specifications",
+      "kind": "manufacturer",
+      "url": "https://m.subaru.ca/WebPage.aspx?CarID=1600&ModelYear=2026&Range=Trailseeker&WebPageID=26038&WebSiteID=282",
+      "read": "2026-12-14"
     }
   ]
 }

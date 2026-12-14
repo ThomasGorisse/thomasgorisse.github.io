@@ -46,7 +46,10 @@
       "note": "Maximum width of the Octavia Combi II tailgate aperture (1061 mm). Replaces floor-width estimate 101.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 73.4,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measures 734 mm vertically from the boot floor to the top of the opening. The sill rises 0 mm above the floor in the same test. Clear height = 734 − 0 = 734 mm (73.4 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 106.4,
@@ -84,6 +87,12 @@
       "kind": "press-kit",
       "url": "https://www.skoda-media.de/model_text/genpdf/15250#page=2",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Škoda Octavia Elegance 1.4 TSI estate (2009)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210618053204/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-octavia-elegance-14-tsi-5dr-estate-2009",
+      "read": "2026-12-14"
     }
   ]
 }

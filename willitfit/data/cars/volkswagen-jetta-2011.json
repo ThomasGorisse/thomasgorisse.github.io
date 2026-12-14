@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 35.4,
+      "estimated": true,
+      "src": 1,
+      "note": "Volkswagen lists the luggage area opening height as 354 mm (35.4 cm) across the Australian range. Estimated for the same A6 saloon body in Europe and the US because market trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 109.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/jetta/2015/4-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen Australia – 2012 Jetta technical specifications (p. 38)",
+      "kind": "brochure",
+      "url": "https://xr793.com/wp-content/uploads/2023/07/2012-VW-Jetta-AUS.pdf#page=38",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 75.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 889 mm vertically from the boot floor to the top of the opening. The sill rises 133 mm above the floor in the same test. Clear height = 889 − 133 = 756 mm (75.6 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 73,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/volkswagen/golf/2014/sportsvan/edition/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Volkswagen Golf SV 1.4 TSI BMT Highline (2014)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210618044229/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-golf-sv-14-tsi-bmt-highline-5dr-mpv-2014",
+      "read": "2026-12-14"
     }
   ]
 }

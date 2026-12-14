@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 33.2,
+      "estimated": false,
+      "src": 1,
+      "note": "Volkswagen’s saloon diagram and table give 332 mm (33.2 cm) for the boot opening above the sill, separately from the 729 mm loading height."
     },
     "floorLengthSeatsUp": {
       "value": 114.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/passat/2011/berlina/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen – Passat 2011, Self-Study Programme 488 (p. 8)",
+      "kind": "manufacturer",
+      "url": "https://passatworld.ru/othr/b7/pps_488.pdf#page=8",
+      "read": "2026-12-14"
     }
   ]
 }

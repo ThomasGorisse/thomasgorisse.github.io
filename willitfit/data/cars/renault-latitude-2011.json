@@ -41,7 +41,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 36.4,
+      "estimated": false,
+      "src": 1,
+      "note": "Cataloge lists a boot opening height of 364 mm (36.4 cm) for all four L70 variants."
     },
     "floorLengthSeatsUp": {
       "value": 110.0,
@@ -76,6 +79,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/renault/latitude/2011/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Cataloge – Renault Latitude L70 boot dimensions",
+      "kind": "comparator",
+      "url": "https://www.cataloge.eu/renault/latitude-2010-l70",
+      "read": "2026-12-14"
     }
   ]
 }

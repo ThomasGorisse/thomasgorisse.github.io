@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 70.9,
+      "estimated": false,
+      "src": 2,
+      "note": "Renault lists 709 mm (70.9 cm) for the boot entry height and separately gives the unloaded sill height above ground as 767 mm."
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -71,6 +74,12 @@
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/v1598521963/ADAC-eV/KOR/Text/PDF/Renault_Kadjar_TCe_160_GPF_Bose_Edition_EDC_zncmjd.pdf",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Renault – Kadjar dimensions (p. 22)",
+      "kind": "brochure",
+      "url": "https://renault.rousseau-auto.com/wp-content/uploads/2021/04/Brochure-Renault-Kadjar.pdf#page=22",
+      "read": "2026-12-14"
     }
   ]
 }

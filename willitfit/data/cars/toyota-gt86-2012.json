@@ -47,7 +47,10 @@
       "note": "derived from Ausfahrt.TV measured narrowest boot width (102 cm) (loading sill 70 cm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 29.1,
+      "estimated": true,
+      "src": 1,
+      "note": "RiDC measures 382 mm vertically from the boot floor to the top of the opening. The sill rises 91 mm above the floor in the same test. Clear height = 382 − 91 = 291 mm (29.1 cm). Estimated from the first-generation Subaru BRZ, which shares the Toyota GT86’s coupé body and boot aperture. Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 80.0,
@@ -85,6 +88,12 @@
       "kind": "comparator",
       "url": "https://ausfahrt.tv/2020-toyota-gt86-pure/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Subaru BRZ 2.0i Sport two-door coupé (2014)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705111634/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/brz-20i-sport-2dr-coupe-2014",
+      "read": "2026-12-14"
     }
   ]
 }

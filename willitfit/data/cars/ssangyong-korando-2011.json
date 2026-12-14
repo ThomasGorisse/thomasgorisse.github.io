@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 77.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 780 mm vertically from the boot floor to the top of the opening. The sill rises 10 mm above the floor in the same test. Clear height = 780 − 10 = 770 mm (77.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 85.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ssangyong/korando/2014/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – SsangYong Korando Quartz 2WD e-XDi 200 (2011)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220707010644/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/ssangyong-korando-quartz-2wd-e-xdi-200-5dr-4x4-2011",
+      "read": "2026-12-14"
     }
   ]
 }

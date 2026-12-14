@@ -28,7 +28,10 @@
       "note": "Width of the liftback load opening (1082 mm). Replaces floor-width estimate 101.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 61.7,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measures 812 mm vertically from the boot floor to the top of the opening. The sill rises 195 mm above the floor in the same test. Clear height = 812 − 195 = 617 mm (61.7 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 111.0,
@@ -69,6 +72,12 @@
       "kind": "comparator",
       "url": "https://autoweb.cz/nova-skoda-superb-2015-prostornejsi-o-75-kg-lehci-a-s-vykony-az-do-280-koni/",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Škoda Superb 2.0 TDI SCR Style DSG five-door (2015)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630192753/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/superb-20-tdi-scr-style-dsg-5dr-saloon-2015",
+      "read": "2026-12-14"
     }
   ]
 }

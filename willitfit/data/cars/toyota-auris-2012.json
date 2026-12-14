@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 60.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 788 mm vertically from the boot floor to the top of the opening. The sill rises 182 mm above the floor in the same test. Clear height = 788 − 182 = 606 mm (60.6 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 80.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20250210034426/https://www.km77.com/coches/toyota/auris/2015/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Toyota Auris 1.8 five-door hatch (2013)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220517180624/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-auris-18-5dr-hatch-2013",
+      "read": "2026-12-14"
     }
   ]
 }

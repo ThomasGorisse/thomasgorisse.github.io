@@ -47,7 +47,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (965 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 30.0,
+      "estimated": false,
+      "src": 1,
+      "note": "Volkswagen gives a 937 × 300 mm boot opening (width × height), so the clear height is 30.0 cm. The long-wheelbase 3D saloon specified has the same 1158 mm floor length, 965 mm wheel-arch clearance and 471 mm interior height as this entry."
     },
     "floorLengthSeatsUp": {
       "value": 115.8,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/phaeton/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen – Phaeton 4.2 V8 4MOTION technical data, December 2014 (p. 10)",
+      "kind": "manufacturer",
+      "url": "https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=733259#page=10",
+      "read": "2026-12-14"
     }
   ]
 }
