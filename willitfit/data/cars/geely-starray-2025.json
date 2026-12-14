@@ -43,7 +43,7 @@
       "value": 74.0,
       "estimated": true,
       "src": 1,
-      "note": "What Car? lists a boot opening height of 740 mm ÷ 10 = 74.0 cm. It reports the two adjustable floor steps (15 or 120 mm) and sill height above ground (745 mm) separately. Estimated from the UK Starray 1.5 EM-i Pro with the same first-generation SUV body."
+      "note": "Upper bound: Motability Lifestyle (RiDC-style key measurements) lists a 740 mm boot opening height and a sill-to-floor step of 15 or 120 mm depending on the adjustable floor, without saying which floor setting the 740 mm was taken from. Clear height above the sill is therefore between 620 and 725 mm; 74.0 cm is kept as an upper bound. UK Starray 1.5 EM-i Pro, same first-generation SUV body."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,

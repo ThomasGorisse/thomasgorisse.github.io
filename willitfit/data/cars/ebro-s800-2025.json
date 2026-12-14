@@ -32,10 +32,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": 82.0,
+      "value": 80.5,
       "estimated": true,
       "src": 1,
-      "note": "What Car? lists the UK seven-seat Tiggo 8 PHEV boot opening at 820 mm ÷ 10 = 82.0 cm. It reports the 15 mm floor step and 800 mm sill above ground separately. Estimated for the Spanish s800 because Euro NCAP identifies it as the Tiggo 8 twin in its 2025 assessment. Trim may differ."
+      "note": "Motability Lifestyle (RiDC-style key measurements) lists the UK seven-seat Tiggo 8 PHEV boot opening at 820 mm from the boot floor, with a 15 mm sill-to-floor step. Clear height above the sill = 820 − 15 = 805 mm = 80.5 cm. Estimated for the Spanish S800 because Euro NCAP identifies it as the Tiggo 8 twin in its 2025 assessment. Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,

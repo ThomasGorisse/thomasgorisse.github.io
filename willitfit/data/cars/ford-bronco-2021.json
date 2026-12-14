@@ -36,10 +36,7 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": 83.0,
-      "estimated": false,
-      "src": 1,
-      "note": "Ford lists rear opening height separately from lift-in and cargo heights. The four-door Outer Banks measures 830 mm ÷ 10 = 83.0 cm and the Badlands 922 mm ÷ 10 = 92.2 cm. This entry uses the smaller opening across the two trims."
+      "value": null
     },
     "floorLengthSeatsUp": {
       "value": 87.0,
@@ -74,12 +71,6 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ford/bronco/2021/estandar/mediciones-propias",
       "read": "2026-12-12"
-    },
-    {
-      "name": "Ford Europe – 2025 Bronco Four-Door technical specifications, p. 6",
-      "kind": "manufacturer",
-      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025_BRONCO_TechSpecs_EU.pdf#page=6",
-      "read": "2026-12-14"
     }
   ]
 }
