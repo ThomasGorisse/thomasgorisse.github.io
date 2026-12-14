@@ -190,11 +190,11 @@
     if (v.fits && v.diagonal) {
       var deg = Math.round(v.angleDeg);
       // Turned on the floor, it is neither across nor lengthwise: only how it stands is named.
-      return { status: 'tight', margin: v.marginCm, carry: label.split(',')[0] + ' (angled ' + deg + '°)', note: 'Angled load (' + deg + '°)' };
+      return { status: 'tight', margin: v.marginCm, limit: v.limit, carry: label.split(',')[0] + ' (angled ' + deg + '°)', note: 'Angled load (' + deg + '°)' };
     }
-    if (v.fits) return { status: v.isTight ? 'tight' : 'ok', margin: v.marginCm, carry: label, note: '' };
+    if (v.fits) return { status: v.isTight ? 'tight' : 'ok', margin: v.marginCm, limit: v.limit, carry: label, note: '' };
     var limit = v.limit === 'LENGTH' ? 'too long' : (v.limit === 'OPENING_HEIGHT' || v.limit === 'HEIGHT') ? 'too tall' : 'too wide';
-    return { status: 'no', margin: v.marginCm, carry: label, note: limit };
+    return { status: 'no', margin: v.marginCm, limit: v.limit, carry: label, note: limit };
   }
 
   // flat: the item is a flat-pack box or a mattress (isFlatPack), given by the caller when item is
@@ -231,6 +231,7 @@
       var out = {
         status: best.res.status,
         margin: best.res.margin,
+        limit: best.res.limit,
         carry: best.res.carry,
         packedDimensions: best.res === rStack ? stacked : sideBySide,
         note: best.res.status === 'no' ? best.res.note : (best.res.note ? best.pack + ' · ' + best.res.note : best.pack + ' · ' + best.res.carry)
@@ -357,7 +358,7 @@
   function carRowsHtml(car, seatsDown, unit) {
     return CAR_CHECK_ITEMS.map(function (item) {
       var v = checkBoxInCar(item, car, seatsDown, true);
-      var sources = car.pageDefined ? ' · <a href="/willitfit/fit-matrix.js">Typical app package</a>' : '';
+      var sources = car.pageDefined ? ' · Typical app package' : '';
       return '<tr><td><strong>' + item.label + '</strong></td><td>' + fmtItemDims(item, unit) + sources + '</td><td>' + pillHtml(v, unit) + (car.provenanceHtml || '') + '</td><td><button type="button" class="load-3d-btn" data-load-item="' + item.id + '">Load in 3D</button></td></tr>';
     }).join('');
   }

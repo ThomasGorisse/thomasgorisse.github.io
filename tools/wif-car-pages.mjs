@@ -3,12 +3,12 @@ import { existsSync, readFileSync, readdirSync, mkdirSync, writeFileSync } from 
 import { createRequire } from 'node:module';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { comparisons, questions, summary } from './wif-car-copy.mjs';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const fm = require('../willitfit/fit-matrix.js');
 const core = require('../willitfit/fit-core.js');
 const ORIGIN = 'https://thomasgorisse.github.io';
-const APP_SOURCE = `${ORIGIN}/willitfit/fit-core.js`;
 export const FIELDS = {
   openingWidth: ['Opening width', 'ow', 'openingWidthCm'],
   openingHeight: ['Opening height', 'oh', 'openingHeightCm'],
@@ -23,7 +23,8 @@ const link = (url, label) => `<a href="${escape(url)}">${escape(label)}</a>`;
 const label = c => `${c.make} ${c.model}`;
 const years = c => Array.isArray(c.years) ? c.years.join('–') : String(c.years);
 const path = c => `/willitfit/cars/${c.id}/`;
-const slug = x => x.toLowerCase().replace(/volkswagen/g, 'vw').replace(/[^a-z0-9]/g, '');
+const fold = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const slug = x => fold(x).replace(/volkswagen/g, 'vw').replace(/[^a-z0-9]/g, '');
 // Match the existing vehicle identity rather than collector-specific ids/generation suffixes.
 const HANDMADE = [
   ['Honda CR-V', 'honda-crv'], ['Toyota RAV4', 'toyota-rav4'], ['Tesla Model Y', 'tesla-model-y'],
@@ -84,8 +85,8 @@ export function prepare(c) {
     // Generic van has no folded extension: retain its seats-up length, as boot3d does.
     car[short] = missing ? (fb.boot[appKey] ?? fb.boot.lengthCm) : d.value;
     car.estimated ||= missing || d.estimated;
-    const s = missing ? { url: APP_SOURCE, name: `App generic ${fb.id} preset` } : source(c, d.src);
-    inputs.push(`<li data-input="${key}">${escape(title)}: <strong>${car[short]} cm${missing || d.estimated ? ' (estimated)' : ''}</strong> — ${link(s.url, s.name)}${missing ? '; fallback for missing measurement, not a measurement of this car' : ''}</li>`);
+    const s = missing ? null : source(c, d.src);
+    inputs.push(`<li data-input="${key}">${escape(title)}: <strong>${car[short]} cm${missing || d.estimated ? ' (estimated)' : ''}</strong> — ${missing ? `App generic ${fb.id} preset (fallback for missing measurement)` : link(s.url, s.name)}</li>`);
   }
   car.provenanceHtml = `${car.estimated ? ' · estimated inputs' : ''} · <a href="#calculation-inputs">Calculation sources</a>`;
   car.readout = 'See sourced dimensions and calculation inputs above. Rear seats folded by default.';
@@ -106,7 +107,7 @@ function measured(c) {
   }
   return entries.join('\n');
 }
-export function renderCar(c, cars, template) {
+export function renderCar(c, cars, template, stats = comparisons(cars)) {
   const { car, inputs } = prepare(c);
   const word = /^(US|CA)(-|$)/i.test(c.markets[0]) ? 'trunk' : 'boot';
   const duplicate = cars.filter(x => label(x) === label(c) && years(x) === years(c)).length > 1;
@@ -116,11 +117,7 @@ export function renderCar(c, cars, template) {
   const description = `${label(c)} (${years(c)}) ${word}: ${figures.join('; ') || 'measurements not reported'}. Compare TVs, IKEA boxes and appliances using sourced fit estimates.${variant}`;
   const url = ORIGIN + path(c);
   const canonical = ORIGIN + canonicalPath(c);
-  const faq = [
-    [`How do I check an item in the ${label(c)} ${word}?`, 'Use the sourced opening, floor and interior measurements above. The table checks common packages with the rear seats folded; switch to rear seats up or enter your exact item in the simulator.'],
-    ['What if a measurement is missing?', 'Not reported means the source does not supply that dimension. The calculation uses an explicitly estimated generic app preset for each missing value. Confirm those inputs on your own vehicle before relying on the verdict.'],
-    ['Does cargo volume tell me what fits?', 'Volume alone does not describe the opening or the narrowest floor width. The fit estimate checks a rectangular load and a floor diagonal; trim, seat backs and the loading path can still prevent a fit.']
-  ];
+  const faq = questions(c, car, word);
   // Neighbours in the sorted list, both sides and wrapping round, so every car is linked from its
   // siblings (same make, then same body) instead of every page pointing at the same first few.
   const around = (group, n) => {
@@ -131,7 +128,7 @@ export function renderCar(c, cars, template) {
     return out;
   };
   const relatedCars = [...new Set([...around(cars.filter(x => x.make === c.make), 4), ...around(cars.filter(x => x.body === c.body), 8)])].slice(0, 8);
-  const values = { title, description, canonical, url, name: label(c), years: years(c), generation: c.generation || c.body, word, id: c.id };
+  const values = { summary: summary(c, stats), title, description, canonical, url, name: label(c), years: years(c), generation: c.generation || c.body, word, id: c.id };
   const raw = {
     specs: measured(c), inputs,
     readout: escape(car.readout), rows: fm.carRowsHtml(car, true, 'cm'),
@@ -140,7 +137,7 @@ export function renderCar(c, cars, template) {
     breadcrumbJson: json({'@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[['Will It Fit','/willitfit/'], ['All cars','/willitfit/cars/'], [label(c),path(c)]].map(([name,p],i) => ({'@type':'ListItem',position:i+1,name,item:ORIGIN+p}))}),
     faqJson: json({'@context':'https://schema.org', '@type':'FAQPage', mainEntity:faq.map(([name,text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}),
     faq: faq.map(([q,a]) => `<h3>${escape(q)}</h3><p>${escape(a)}</p>`).join('\n'),
-    related: [...relatedCars.map(x => `<li>${link(path(x), `${label(x)} (${years(x)})`)}</li>`), ...guides.map(g => `<li>${link(`/willitfit/${g}-in-car/`, `${g.toUpperCase()} in car guide`)}</li>`), '<li><a href="/willitfit/cars/">Browse all cars</a></li>'].join('\n')
+    related: [...relatedCars.map(x => `<li>${link(canonicalPath(x), `${label(x)} (${years(x)})`)}</li>`), ...guides.map(g => `<li>${link(`/willitfit/${g}-in-car/`, `${g.toUpperCase()} in car guide`)}</li>`), '<li><a href="/willitfit/cars/">Browse all cars</a></li>'].join('\n')
   };
   return template.replace(/{{(\w+)}}/g, (_, key) => {
     if (key in raw) return raw[key];
@@ -156,7 +153,7 @@ function block(html, content, before) {
   if (!html.includes(before)) throw Error(`Missing insertion point ${before}`);
   return html.replace(before, `${region}\n${before}`);
 }
-const slugId = x => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slugId = x => fold(x).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const BODY_LABELS = { suv: 'SUV', mpv: 'MPV', hatchback: 'Hatchback', sedan: 'Sedan', estate: 'Wagon / Estate', van: 'Van', crossover: 'Crossover', pickup: 'Pickup' };
 const bodyLabel = b => BODY_LABELS[String(b || '').toLowerCase()] || String(b || '');
 const bodyKind = b => {
@@ -187,13 +184,20 @@ const DIRECTORY_SCRIPT = `  <script>
     const count = document.getElementById('cars-count');
     const empty = document.getElementById('cars-empty');
     if (!q || !cards.length) return;
+    const fold = ${fold};
+    const search = cards.map(card => fold([
+      card.querySelector('.car-card__title').textContent,
+      card.querySelector('.car-card__years').textContent,
+      card.dataset.generation,
+      card.querySelector('.car-card__badge').textContent
+    ].join(' ')));
     let body = 'all';
     const apply = () => {
-      const needle = q.value.trim().toLowerCase();
+      const needle = fold(q.value.trim());
       let shown = 0;
-      for (const card of cards) {
+      for (const [i, card] of cards.entries()) {
         const matchBody = body === 'all' || card.dataset.body === body;
-        const matchText = !needle || card.dataset.search.includes(needle);
+        const matchText = !needle || search[i].includes(needle);
         const ok = matchBody && matchText;
         card.hidden = !ok;
         if (ok) shown++;
@@ -210,28 +214,35 @@ const DIRECTORY_SCRIPT = `  <script>
     });
   })();
   </script>`;
-export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'), template = readFileSync(join(ROOT, 'willitfit/cars/_template.html'), 'utf8')} = {}) {
+export function build({root = ROOT, today = new Date().toISOString().slice(0, 10), dataDir = join(root, 'willitfit/data/cars'), template = readFileSync(join(ROOT, 'willitfit/cars/_template.html'), 'utf8')} = {}) {
   const cars = readCars(dataDir);
   const out = new Map();
-  for (const c of cars) out.set(join(root, 'willitfit', path(c).slice('/willitfit/'.length), 'index.html'), renderCar(c, cars, template));
+  const stats = comparisons(cars);
+  for (const c of cars) out.set(join(root, 'willitfit', path(c).slice('/willitfit/'.length), 'index.html'), renderCar(c, cars, template, stats));
   // Reuse the same editable shell for the directory, replacing only the car-specific main content.
   const sample = cars[0] || { id:'directory', make:'All', model:'cars', years:'directory', body:'compact', markets:['UK'], cm:Object.fromEntries(Object.keys(FIELDS).map(k => [k,{value:null,estimated:false,src:0}])), sources:[] };
-  let hub = renderCar(sample, cars, template);
+  let hub = renderCar(sample, cars, template, stats);
   const mainStart = hub.indexOf('    <!-- car-content:start -->');
   const mainEnd = hub.indexOf('    <!-- car-content:end -->');
   if (mainStart < 0 || mainEnd < 0) throw Error('Template must retain car-content markers');
-  const makes = [...new Set(cars.map(c => c.make))];
-  const brandNav = makes.length ? `<nav class="brand-nav" aria-label="Jump to brand">${makes.map(make => {
-    const n = cars.filter(c => c.make === make).length;
-    return `<a class="brand-pill" href="#make-${slugId(make)}">${escape(make)} <span>(${n})</span></a>`;
+  const groups = new Map();
+  for (const c of cars) {
+    const id = slugId(c.make);
+    if (!groups.has(id)) groups.set(id, []);
+    groups.get(id).push(c);
+  }
+  const makes = [...groups.values()];
+  const brandNav = makes.length ? `<nav class="brand-nav" aria-label="Jump to brand">${makes.map(group => {
+    const make = group[0].make;
+    return `<a class="brand-pill" href="#make-${slugId(make)}">${escape(make)} <span>(${group.length})</span></a>`;
   }).join('')}</nav>` : '';
   const bodyFilters = [
     ['all', 'All'], ['suv', 'SUV'], ['hatchback', 'Hatchback'], ['sedan', 'Sedan'], ['estate', 'Wagon / Estate'], ['van', 'Minivan / Van']
   ].filter(([k]) => k === 'all' || cars.some(c => bodyKind(c.body) === k));
   const toolbar = cars.length ? `<section class="panel cars-toolbar" aria-label="Filter cars"><label for="car-search" class="eyebrow" style="margin:0">Search by make, model, or year</label><input id="car-search" class="cars-search" type="search" placeholder="e.g. Honda CR-V, Subaru, 2024…" autocomplete="off"><div class="cars-filter-row"><div class="chips" role="group" aria-label="Body type">${bodyFilters.map(([k, lbl], i) => `<button type="button" class="chip" data-body-filter="${k}" aria-pressed="${i === 0}">${lbl}</button>`).join('')}</div><p class="cars-count" id="cars-count" aria-live="polite">Showing ${cars.length} of ${cars.length} vehicles</p></div></section>` : '';
-  const listing = makes.map(make => {
-    const groupCars = cars.filter(c => c.make === make);
-    const cards = groupCars.map(c => `<a class="car-card" href="${escape(path(c))}" data-body="${bodyKind(c.body)}" data-search="${escape(`${c.make} ${c.model} ${years(c)} ${c.generation || ''} ${bodyLabel(c.body)}`.toLowerCase())}"><div class="car-card__head"><div><span class="car-card__title">${escape(label(c))}</span><span class="car-card__years">${escape(years(c))}</span></div><span class="car-card__badge">${escape(bodyLabel(c.body))}</span></div><p class="car-card__dims">${escape(cardDims(c))}</p></a>`).join('\n');
+  const listing = makes.map(groupCars => {
+    const make = groupCars[0].make;
+    const cards = groupCars.map(c => `<a class="car-card" href="${escape(canonicalPath(c))}" data-body="${bodyKind(c.body)}" data-generation="${escape(c.generation)}"><div class="car-card__head"><div><span class="car-card__title">${escape(label(c))}</span><span class="car-card__years">${escape(years(c))}</span></div><span class="car-card__badge">${escape(bodyLabel(c.body))}</span></div><p class="car-card__dims">${escape(cardDims(c))}</p></a>`).join('\n');
     return `<section class="panel make-group" id="make-${slugId(make)}"><h2>${escape(make)} <span>(${groupCars.length})</span></h2><div class="cars-grid">${cards}</div></section>`;
   }).join('\n');
   hub = hub.slice(0, mainStart) + `<p class="eyebrow">Will It Fit · Vehicle database</p><h1>Car trunk and boot dimensions</h1><p class="sub">Browse ${cars.length} vehicles with sourced opening widths, floor lengths, and instant 3D cargo fit estimates.</p>${toolbar}${brandNav}${listing || '<p class="panel">New car measurements will appear here as they are collected.</p>'}<p class="panel cars-empty" id="cars-empty" hidden>No matching cars found. Clear your search or switch body filter to see all ${cars.length} vehicles.</p><section class="related-section" aria-labelledby="existing-guides-title"><h2 id="existing-guides-title">Curated popular guides</h2><ul class="related-grid">${[...handmade].map(([name,p]) => `<li>${link(p, handmadeName.get(p) || p)}</li>`).join('')}</ul></section><div class="ctas"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.willitfit&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dcars" data-ios="Measure in iPhone AR">Measure in Android AR</a></div>\n` + hub.slice(mainEnd);
@@ -251,18 +262,30 @@ export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'),
     const p = join(root, 'willitfit', d, 'index.html');
     out.set(p, block(readFileSync(p,'utf8'), `<p><a href="/willitfit/cars/">See all ${cars.length} cars</a></p>`, '<footer'));
   }
+  for (const [model, url] of handmade) {
+    const file = join(root, url, 'index.html');
+    if (!existsSync(file)) continue;
+    const siblings = cars.filter(c => slug(label(c)) === model && canonicalPath(c) !== url);
+    const links = siblings.map(c => link(canonicalPath(c), `${label(c)} (${years(c)})`));
+    links.push(link('/willitfit/cars/', 'Browse all cars'));
+    out.set(file, block(readFileSync(file, 'utf8'), links.map(a => `        <li>${a}</li>`).join('\n'), '      </ul>'));
+  }
+
   const sitemap = join(root, 'sitemap.xml');
-  // lastmod = the newest day a source was read for that car, so Google can tell fresh pages apart.
-  const read = c => (c.sources || []).map(s => s.read || '').filter(r => /^\d{4}-\d{2}-\d{2}$/.test(r)).sort().pop();
-  const newest = cars.map(read).filter(Boolean).sort().pop();
-  const entry = (p, day) => `  <url><loc>${ORIGIN}${p}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}</url>`;
-  out.set(sitemap, block(readFileSync(sitemap,'utf8'), [entry('/willitfit/cars/', newest), ...cars.map(c => entry(path(c), read(c)))].join('\n'), '</urlset>'));
-  // Search Console never read /sitemap.xml (« Couldn't fetch », 12–14/12). The car pages also get a
-  // sitemap of their own, canonical URLs only, and an index that lists both; each is submitted apart.
+  const xml = readFileSync(sitemap, 'utf8');
+  // Keep the published date across rebuilds and fresh checkouts. A source read
+  // alone doesn't change the page, while a template or peer comparison can.
+  const dates = new Map();
+  const updated = xml.replace(/(<loc>([^<]+)<\/loc>\s*<lastmod>)([\d-]+)/g, (_, prefix, url, date) => {
+    const file = join(root, new URL(url).pathname, 'index.html');
+    const changed = out.has(file) && (!existsSync(file) || readFileSync(file, 'utf8') !== out.get(file));
+    dates.set(url, changed ? today : date);
+    return prefix + dates.get(url);
+  });
+  const entry = p => `  <url><loc>${ORIGIN}${p}</loc><lastmod>${dates.get(ORIGIN + p) || today}</lastmod></url>`;
   const own = cars.filter(c => canonicalPath(c) === path(c));
-  out.set(join(root, 'sitemap-cars.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[entry('/willitfit/cars/', newest), ...own.map(c => entry(path(c), read(c)))].join('\n')}\n</urlset>\n`);
-  const map = (p, day) => `  <sitemap><loc>${ORIGIN}${p}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}</sitemap>`;
-  out.set(join(root, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[map('/sitemap.xml'), map('/sitemap-cars.xml', newest)].join('\n')}\n</sitemapindex>\n`);
+  const entries = [entry('/willitfit/cars/'), ...own.map(c => entry(path(c)))];
+  out.set(sitemap, block(updated, entries.join('\n'), '</urlset>'));
   return out;
 }
 export function generate(options = {}, write = false) {
