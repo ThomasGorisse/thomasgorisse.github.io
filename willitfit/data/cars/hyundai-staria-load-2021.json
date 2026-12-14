@@ -27,7 +27,10 @@
       "note": "Rear aperture width estimated from the width between wheel arches (1235 mm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 132.0,
+      "estimated": false,
+      "src": 3,
+      "note": "GoAuto reports a 1300 mm wide by 1320 mm high rear aperture on the Australian Staria Load with the top-hinged liftback. Opening height = 1320 mm ÷ 10 = 132.0 cm. The review does not give a height for twin swing doors."
     },
     "floorLengthSeatsUp": {
       "value": 260.7,
@@ -74,6 +77,12 @@
       "kind": "press-kit",
       "url": "https://www.hyundai.co.nz/about/media/pr/hyundai-staria-lands-in-new-zealand",
       "read": "2026-12-12"
+    },
+    {
+      "name": "GoAuto – Hyundai Staria Load two-seat van review, 12 October 2021",
+      "kind": "comparator",
+      "url": "https://www.goauto.com.au/car-reviews/hyundai/staria/load/2021-10-12/86091.html",
+      "read": "2026-12-14"
     }
   ]
 }

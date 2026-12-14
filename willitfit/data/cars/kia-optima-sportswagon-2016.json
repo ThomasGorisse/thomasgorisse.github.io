@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 71.0,
+      "estimated": true,
+      "src": 1,
+      "note": "Auto.cz measures 710 mm to the roof at the entry opening. TechMagazín (May 2017, p. 57) confirms the sill is level with the load floor on the same 1.7 CRDi 7DCT GT Line. (710 − 0) mm ÷ 10 = 71.0 cm. Estimated for other markets from the Czech JF estate with this floor configuration."
     },
     "floorLengthSeatsUp": {
       "value": 106.0,
@@ -81,6 +84,18 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/optima/2016/sportswagon/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Auto.cz – Kia Optima SW 1.7 CRDi 7DCT GT Line boot measurements",
+      "kind": "comparator",
+      "url": "https://www.auto.cz/test-kia-optima-sw-1-7-crdi-7dct-gt-line-uz-bylo-na-case-99871",
+      "read": "2026-12-14"
+    },
+    {
+      "name": "TechMagazín – Kia Optima SW GT Line test, May 2017, p. 57",
+      "kind": "comparator",
+      "url": "https://www.techmagazin.cz/ke_stazeni/archiv/techmagazin2017_05.pdf#page=57",
+      "read": "2026-12-14"
     }
   ]
 }
