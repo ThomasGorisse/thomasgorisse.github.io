@@ -257,6 +257,12 @@ export function build({root = ROOT, dataDir = join(root, 'willitfit/data/cars'),
   const newest = cars.map(read).filter(Boolean).sort().pop();
   const entry = (p, day) => `  <url><loc>${ORIGIN}${p}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}</url>`;
   out.set(sitemap, block(readFileSync(sitemap,'utf8'), [entry('/willitfit/cars/', newest), ...cars.map(c => entry(path(c), read(c)))].join('\n'), '</urlset>'));
+  // Search Console never read /sitemap.xml (« Couldn't fetch », 12–14/12). The car pages also get a
+  // sitemap of their own, canonical URLs only, and an index that lists both; each is submitted apart.
+  const own = cars.filter(c => canonicalPath(c) === path(c));
+  out.set(join(root, 'sitemap-cars.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[entry('/willitfit/cars/', newest), ...own.map(c => entry(path(c), read(c)))].join('\n')}\n</urlset>\n`);
+  const map = (p, day) => `  <sitemap><loc>${ORIGIN}${p}</loc>${day ? `<lastmod>${day}</lastmod>` : ''}</sitemap>`;
+  out.set(join(root, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[map('/sitemap.xml'), map('/sitemap-cars.xml', newest)].join('\n')}\n</sitemapindex>\n`);
   return out;
 }
 export function generate(options = {}, write = false) {
