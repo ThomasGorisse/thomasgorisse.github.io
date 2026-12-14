@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.4,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 760 mm and the sill above that floor at 26 mm. Clear height = 760 − 26 = 734 mm (73.4 cm). The 128 PS ISG Edition 7 estate is the JD Sportswagon introduced in September 2012."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/cee-d/2012/sportswagon/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Kia cee’d 1.6 CRDi 128 ISG Edition 7 estate, 2012 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220519154514/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/kia-ceed-sporty-wagon-isg-edition-7-16-crdi-128-5dr",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -40,7 +40,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 24.5,
+      "estimated": true,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 466 mm and the sill above that floor at 221 mm. Clear height = 466 − 221 = 245 mm (24.5 cm). Estimated for the European Lancia Thema because RiDC lists the same LX four-door body and Executive diesel trim under Chrysler."
     },
     "floorLengthSeatsUp": {
       "value": 96.0,
@@ -75,6 +78,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/lancia/thema/2012/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Chrysler Thema Executive 3.0 V6 CRD 24v saloon, 2012 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220707014006/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/chrysler-thema-executive-automatic-30-v6-crd-24v",
+      "read": "2026-12-14"
     }
   ]
 }

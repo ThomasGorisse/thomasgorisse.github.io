@@ -27,7 +27,10 @@
       "note": "Estimated from measured narrowest boot floor width; km77 did not publish the separate aperture width"
     },
     "openingHeight": {
-      "value": null
+      "value": 25.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 4 labels the vertical distance from the sill to the top of the opening as 255 mm ÷ 10 = 25.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 100,
@@ -61,6 +64,12 @@
       "url": "https://www.km77.com/coches/mercedes/clase-c/2021/berlina/mediciones-propias/detalle",
       "kind": "comparator",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Mercedes-Benz C 200 Avantgarde saloon (W206)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6158-mercedes-benz-c-200-avantgarde-9g-tronic/mercedes-benz-c-200-avantgarde-9g-tronic.pdf#page=4",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 33.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 560 mm and the sill above that floor at 224 mm. Clear height = 560 − 224 = 336 mm (33.6 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 103.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/hyundai/i40/2015/sedan/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Hyundai i40 Premium 1.7 CRDi saloon, 2013 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630193918/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-i40-premium-17-crdi-100kw-5dr-saloon-2013",
+      "read": "2026-12-14"
     }
   ]
 }

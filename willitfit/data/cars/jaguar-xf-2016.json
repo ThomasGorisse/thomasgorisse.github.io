@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 38.4,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 508 mm and the sill above that floor at 124 mm. Clear height = 508 − 124 = 384 mm (38.4 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 113.0,
@@ -72,6 +75,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jaguar/xf/2016/berlina/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Jaguar XF 20d Prestige saloon, 2016 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706231905/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/xf-20d-prestige-automatik-4dr-saloon-2016",
+      "read": "2026-12-14"
     }
   ]
 }

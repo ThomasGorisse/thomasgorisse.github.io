@@ -22,7 +22,10 @@
       "note": "Estimated aperture proxy using the published wheelhouse floor width (41.3 in × 2.54). Opening itself is unmeasured; taper/trim can reduce clearance. Measure before loading."
     },
     "openingHeight": {
-      "value": null
+      "value": 73.6,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 756 mm and the sill above that floor at 20 mm. Clear height = 756 − 20 = 736 mm (73.6 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 100.6,
@@ -60,6 +63,12 @@
       "kind": "comparator",
       "url": "https://www.caranddriver.com/jaguar/f-pace/specs/2025/jaguar_f-pace_jaguar-f-pace_2025",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Jaguar F-Pace 20d Prestige AWD, 2017 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706115108/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/f-pace-20d-prestige-awd-automatik-5dr-saloon-2017",
+      "read": "2026-12-14"
     }
   ]
 }

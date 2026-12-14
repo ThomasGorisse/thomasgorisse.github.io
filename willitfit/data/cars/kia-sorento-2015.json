@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 76.4,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 774 mm and the sill above that floor at 10 mm. Clear height = 774 − 10 = 764 mm (76.4 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 33.0,
@@ -68,6 +71,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251211214300/https://www.km77.com/coches/kia/sorento/2015/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Kia Sorento 2.2, 2018 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20250705213830/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/sorento-22-5dr-saloon-2018",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -47,7 +47,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1221 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 81.7,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 817 mm and the sill above that floor at 0 mm. Clear height = 817 − 0 = 817 mm (81.7 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 99.1,
@@ -85,6 +88,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/land-rover/range-rover-sport/i/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Range Rover Sport HSE TDV8 3.6, 2007 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220809200820/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/land-rover-range-rover-sport-hse-tdv8-hs-36-5dr-4x4",
+      "read": "2026-12-14"
     }
   ]
 }

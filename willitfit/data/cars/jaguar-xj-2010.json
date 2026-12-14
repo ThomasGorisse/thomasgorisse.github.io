@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 32.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 467 mm and the sill above that floor at 147 mm. Clear height = 467 − 147 = 320 mm (32.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 93.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jaguar/xj/2015/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Jaguar XJ Luxury 3.0 V6 diesel saloon, 2010 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20251215034603/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/jaguar-xj-luxury-30-v6-diesel-4dr-saloon-2010",
+      "read": "2026-12-14"
     }
   ]
 }
