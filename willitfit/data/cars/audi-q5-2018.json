@@ -25,10 +25,10 @@
       "note": "Minimum cargo opening width for the FY SUV (1133 mm converted to cm); replaces the 112.5 cm estimate"
     },
     "openingHeight": {
-      "value": 78.7,
+      "value": 80.0,
       "estimated": true,
-      "src": 0,
-      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 787 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "src": 2,
+      "note": "Golf Digest measured the second-generation Audi Q5 2.0 TFSI quattro Sport opening at 80 cm and listed 78 cm from the ground to the load area separately. Estimated from the Japanese model for the same-generation US and UK body. Trim and floor settings may differ."
     },
     "floorLengthSeatsUp": {
       "value": 95.3,
@@ -68,6 +68,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/q5-2020-fy-80a",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Golf Digest Japan – Audi Q5 2.0 TFSI quattro Sport, SUV Fair 2018",
+      "kind": "comparator",
+      "url": "https://golfdigest-play.jp/_ct/17224427",
+      "read": "2026-12-14"
     }
   ]
 }

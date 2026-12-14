@@ -27,7 +27,10 @@
       "note": "ADAC cargo diagram, p. 4, opening width; direct measurement replaces the 101 cm floor-width proxy, converted from 920 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 35.0,
+      "estimated": true,
+      "src": 2,
+      "note": "ADAC’s rear-view photo on page 4 shows 350 mm from the sill to the top of the opening. 350 mm ÷ 10 = 35.0 cm. Estimated from the German test car for the same body and generation in other markets. Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 102.0,
@@ -71,6 +74,12 @@
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6432-byd-seal-design/byd-seal-design.pdf",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – BYD Seal Design, rear view (p. 4)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6432-byd-seal-design/byd-seal-design.pdf#page=4",
+      "read": "2026-12-14"
     }
   ]
 }

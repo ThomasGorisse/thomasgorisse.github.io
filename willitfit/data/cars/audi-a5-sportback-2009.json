@@ -46,7 +46,10 @@
       "note": "Minimum cargo opening width for the 8T Sportback liftback (941 mm converted to cm); replaces the 100 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 54.4,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measured 705 mm vertically from the boot floor to the top of the opening and 161 mm from the floor to the sill. (705 − 161) ÷ 10 = 54.4 cm."
     },
     "floorLengthSeatsUp": {
       "value": 106.1,
@@ -84,6 +87,12 @@
       "kind": "comparator",
       "url": "https://www.cataloge.eu/audi/a5-2011-8t",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Audi A5 Sportback 3.0 TDI quattro, 2010 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220525002444/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/audi-a5-sportsback-30-tdi-quattro-5dr-hatch-2010",
+      "read": "2026-12-14"
     }
   ]
 }

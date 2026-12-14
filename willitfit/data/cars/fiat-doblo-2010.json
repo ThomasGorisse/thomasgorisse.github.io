@@ -36,7 +36,10 @@
       "note": "RiDC boot opening width at bottom, converted from 1231 mm"
     },
     "openingHeight": {
-      "value": null
+      "value": 116.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured 1170 mm vertically from the boot floor to the top of the opening and 10 mm from the floor to the sill. (1170 − 10) ÷ 10 = 116.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 100.4,
@@ -70,6 +73,12 @@
       "kind": "ridc",
       "url": "http://web.archive.org/web/20201020091356/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/fiat-doblo-multijet-16-jtd-5dr-estate-2010",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Fiat Doblò 1.4 five-door, 2016 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706013200/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/doblo-14-5dr-saloon-2016",
+      "read": "2026-12-14"
     }
   ]
 }

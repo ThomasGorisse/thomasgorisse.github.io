@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 30.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured 485 mm vertically from the boot floor to the top of the opening and 180 mm from the floor to the sill. (485 − 180) ÷ 10 = 30.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/serie-7/2012/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – BMW 730d BluePerformance saloon, 2011 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220815042747/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/bmw-730d-blueperformance-4dr-saloon-2011",
+      "read": "2026-12-14"
     }
   ]
 }

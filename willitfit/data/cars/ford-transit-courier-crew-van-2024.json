@@ -26,7 +26,10 @@
       "note": "Rear aperture width estimated from the wheel-arch clearance. The NZ crew-van brochure does not specify rear aperture width (1220 mm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 112.0,
+      "estimated": true,
+      "src": 1,
+      "note": "Ford gives 1120 mm for the rear door opening in the Kombi Trend column. 1120 mm ÷ 10 = 112.0 cm. Estimated for the NZ five-seat crew van from the Spanish V769 Kombi with matching 935 mm and 1429 mm load lengths and 1216 mm interior height."
     },
     "floorLengthSeatsUp": {
       "value": 93.5,
@@ -64,6 +67,12 @@
       "kind": "brochure",
       "url": "https://www.ford.co.nz/content/dam/Ford/nz/nameplate/transit-courier/overview/brochure/for4819-transit-custom-tourneo-4pp-web-fa.pdf#page=2",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Ford España – Transit Courier, Kombi Trend dimensions (p. 9)",
+      "kind": "brochure",
+      "url": "https://www.ford.es/content/dam/guxeu/es/documents/brochures/commercial-vehicles/new-transit-courier/BRO-nueva_transit_courier.pdf#page=9",
+      "read": "2026-12-14"
     }
   ]
 }

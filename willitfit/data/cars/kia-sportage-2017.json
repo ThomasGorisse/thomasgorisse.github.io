@@ -25,10 +25,10 @@
       "note": "90 cm, minimum boot aperture width in the Kia Sportage 1.7 CRDi x-Tech 4x2 (QL) column. Replaces opening-width estimate 103.9 cm."
     },
     "openingHeight": {
-      "value": 80.5,
+      "value": 78.0,
       "estimated": true,
-      "src": 0,
-      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 805 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "src": 2,
+      "note": "km77 reports a minimum boot opening height (Vano. Altura min.) of 78 cm for the Kia Sportage 1.7 CRDi x-Tech 4x2 (QL). Estimated for the US model from the same European body and generation. US trim and floor fitment may differ."
     },
     "floorLengthSeatsUp": {
       "value": 87.0,
@@ -68,6 +68,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/kia/sportage/2016/estandar/x-tech/sportage-17-crdi-x-tech-4x2-115-cv/mediciones-propias/detalle",
       "read": "2026-12-13"
+    },
+    {
+      "name": "km77 – Kia Sportage 1.7 CRDi x-Tech 4x2 (QL) boot opening",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/kia/sportage/2016/estandar/x-tech/sportage-17-crdi-x-tech-4x2-115-cv/mediciones-propias/detalle",
+      "read": "2026-12-14"
     }
   ]
 }
