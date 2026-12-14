@@ -32,7 +32,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 80.5,
+      "estimated": true,
+      "src": 1,
+      "note": "Motability Lifestyle (RiDC-style key measurements) lists the UK seven-seat Tiggo 8 PHEV boot opening at 820 mm from the boot floor, with a 15 mm sill-to-floor step. Clear height above the sill = 820 − 15 = 805 mm = 80.5 cm. Estimated for the Spanish S800 because Euro NCAP identifies it as the Tiggo 8 twin in its 2025 assessment. Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -66,6 +69,18 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ebro/s800/2025/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "What Car? for Motability Lifestyle – Chery Tiggo 8, May 2026, Key Measurements",
+      "kind": "comparator",
+      "url": "https://www.motabilitylifestyle.com/magazine/may-2026/drive/chery-tiggo-8",
+      "read": "2026-12-14"
+    },
+    {
+      "name": "Euro NCAP – 2025 EBRO s800 and Chery Tiggo 8 model equivalence",
+      "kind": "comparator",
+      "url": "https://www.euroncap.com/assessments/ebro/s800/1197/",
+      "read": "2026-12-14"
     }
   ]
 }

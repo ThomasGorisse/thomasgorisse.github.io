@@ -40,7 +40,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 74.0,
+      "estimated": true,
+      "src": 1,
+      "note": "Upper bound: Motability Lifestyle (RiDC-style key measurements) lists a 740 mm boot opening height and a sill-to-floor step of 15 or 120 mm depending on the adjustable floor, without saying which floor setting the 740 mm was taken from. Clear height above the sill is therefore between 620 and 725 mm; 74.0 cm is kept as an upper bound. UK Starray 1.5 EM-i Pro, same first-generation SUV body."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -75,6 +78,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/geely/starray/2025/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "What Car? for Motability Lifestyle – Geely Starray, May 2026, Key Measurements",
+      "kind": "comparator",
+      "url": "https://www.motabilitylifestyle.com/magazine/may-2026/drive/geely-starray",
+      "read": "2026-12-14"
     }
   ]
 }
