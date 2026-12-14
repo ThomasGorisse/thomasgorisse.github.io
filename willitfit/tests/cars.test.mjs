@@ -40,6 +40,9 @@ test('fixture compilation, SEO, citations, canonical choice and deterministic ch
       assert.ok(!descriptions.has(description)); descriptions.add(description);
       assert.match(title, /\(2024–2026\) (trunk|boot) dimensions: what fits\?/);
       assert.ok(sitemap.includes(`${origin}/willitfit/cars/${c.id}/`));
+      const carsMap = before.get(join(root, 'sitemap-cars.xml'));
+      assert.equal(carsMap.includes(`<loc>${origin}/willitfit/cars/${c.id}/</loc>`), c.make !== 'Honda', `${c.id}: sitemap-cars lists canonical car pages only`);
+      assert.ok(before.get(join(root, 'sitemap-index.xml')).includes(`<loc>${origin}/sitemap-cars.xml</loc>`));
       const canonical = html.match(/rel="canonical" href="([^"]*)"/)[1];
       assert.equal(canonical, origin + (c.make === 'Honda' ? '/willitfit/will-it-fit-in-honda-crv/' : `/willitfit/cars/${c.id}/`));
       assert.ok(html.includes(`referrer=utm_source%3Dweb_seo%26utm_medium%3Dcar_${c.id}`));
