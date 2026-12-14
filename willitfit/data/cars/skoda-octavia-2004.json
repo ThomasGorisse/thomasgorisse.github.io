@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1010 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 62.5,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 850 mm vertically from the boot floor to the top of the opening. The sill rises 225 mm above the floor in the same test. Clear height = 850 − 225 = 625 mm (62.5 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 106.4,
@@ -78,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/skoda/octavia/ii/hatchback/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Škoda Octavia Elegance 1.6 TDI five-door hatch (2010)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220814145549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-octavia-elegance-16-tdi-dpf-5dr-hatch-2010",
+      "read": "2026-12-14"
     }
   ]
 }

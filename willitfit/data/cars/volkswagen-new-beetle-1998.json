@@ -47,7 +47,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1007 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 62.8,
+      "estimated": false,
+      "src": 1,
+      "note": "The side view defines the loading height vertically from the sill to the top of the aperture. The corresponding New Beetle 1998 column gives 628 mm (62.8 cm). The illustrated 672 mm is for the 2012 Beetle."
     },
     "floorLengthSeatsUp": {
       "value": 70.1,
@@ -85,6 +88,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/new-beetle/hatchback/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen – Self-Study Programme 496, Beetle and New Beetle comparison (p. 9)",
+      "kind": "manufacturer",
+      "url": "https://files.samantaz.fr/useful_knowledge/car_repair_manuals/VW/SSP%20496%20La%20Beetle%202012.pdf#page=9",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (1120 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 102.2,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 1030 mm vertically from the boot floor to the top of the opening. The sill rises 8 mm above the floor in the same test. Clear height = 1030 − 8 = 1022 mm (102.2 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 36.2,
@@ -84,6 +87,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/volkswagen/sharan/i/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Volkswagen Sharan TDI SE 1.9 MPV (2007)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220817014449/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/volkswagen-sharan-tdi-se-19-5dr-mpv",
+      "read": "2026-12-14"
     }
   ]
 }

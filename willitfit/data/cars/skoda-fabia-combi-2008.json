@@ -46,7 +46,10 @@
       "note": "estimated from AutoCentrum.pl narrowest boot width (958 mm)"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.2,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 893 mm vertically from the boot floor to the top of the opening. The sill rises 161 mm above the floor in the same test. Clear height = 893 − 161 = 732 mm (73.2 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 95.9,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.autocentrum.pl/dane-techniczne/skoda/fabia/ii/kombi/",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Škoda Fabia Kombi Elegance 1.4 16V (2008)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210419032327/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-fabia-kombi-elegance-14-16v-5dr-estate-2008",
+      "read": "2026-12-14"
     }
   ]
 }

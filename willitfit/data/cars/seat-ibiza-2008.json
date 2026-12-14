@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 61.1,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 836 mm vertically from the boot floor to the top of the opening. The sill rises 225 mm above the floor in the same test. Clear height = 836 − 225 = 611 mm (61.1 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 66.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20210228043557/https://www.km77.com/coches/seat/ibiza/2015/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – SEAT Ibiza Ecomotive 1.4 TDI five-door (2009)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210511134821/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/seat-ibiza-ecomotive-14-tdi-5dr-2009",
+      "read": "2026-12-14"
     }
   ]
 }

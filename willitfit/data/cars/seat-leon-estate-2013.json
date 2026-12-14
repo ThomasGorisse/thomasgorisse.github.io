@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 52.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 660 mm vertically from the boot floor to the top of the opening. The sill rises 140 mm above the floor in the same test. Clear height = 660 − 140 = 520 mm (52.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260314054531/https://www.km77.com/coches/seat/leon/2014/st/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – SEAT Leon ST 1.8 TSI FR estate (2014)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210124052817/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/seat-leon-st-18-tsi-start-stop-fr-5dr-estate-2014",
+      "read": "2026-12-14"
     }
   ]
 }

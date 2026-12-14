@@ -35,7 +35,10 @@
       "note": "Published lower saloon boot opening width, dimension Y1 (1038 mm). The upper entry measures 1050 mm. It replaces the floor-width estimate of 110.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 33.5,
+      "estimated": false,
+      "src": 2,
+      "note": "Renault gives the rear opening height (Z) as 335 mm (33.5 cm) in the saloon column. The 736 mm figure applies to the Grandtour."
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -76,6 +79,12 @@
       "kind": "brochure",
       "url": "https://blog.le-parnass.com/catalogue_pdf/renault_talisman_initiale_paris201603_f.pdf#page=54",
       "read": "2026-12-13"
+    },
+    {
+      "name": "Renault – Talisman and Talisman Grandtour dimensions (p. 26)",
+      "kind": "brochure",
+      "url": "https://www.renault-richter.de/wp-content/uploads/2018/06/Brosch_Talisman.pdf#page=26",
+      "read": "2026-12-14"
     }
   ]
 }

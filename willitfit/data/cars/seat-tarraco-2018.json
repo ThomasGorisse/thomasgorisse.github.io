@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 71.9,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measures 719 mm vertically from the boot floor to the top of the opening. The sill rises 0 mm above the floor in the same test. Clear height = 719 − 0 = 719 mm (71.9 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 102,
@@ -69,6 +72,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/seat/tarraco/2019/estandar/estandar/tarraco-15-tsi-110-kw-150-cv-style-edition-7-plazas/mediciones-propias/detalle",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – SEAT Tarraco 2.0 five-door (2019)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705110101/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tarraco-20-5dr-saloon-2019",
+      "read": "2026-12-14"
     }
   ]
 }

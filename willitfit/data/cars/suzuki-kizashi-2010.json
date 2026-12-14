@@ -43,7 +43,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 41.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measures 570 mm vertically from the boot floor to the top of the opening. The sill rises 160 mm above the floor in the same test. Clear height = 570 − 160 = 410 mm (41.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -78,6 +81,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/suzuki/kizashi/2010/4-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Suzuki Kizashi Sport 2.4 saloon (2010)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210417062416/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/suzuki-kizashi-sport-24-4dr-saloon-2010",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -47,7 +47,10 @@
       "note": "Owner tape measurement posted in a forum, not a published measurement: kept as an estimate. Narrowest opening width, measured at the bottom (60 cm, 80 cm at the widest point). Replaces floor-width estimate 103.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 36.0,
+      "estimated": true,
+      "src": 2,
+      "note": "The owner measured a 36 cm gap at the GR86 boot opening and described the boot lip and interior height separately. Estimated from the owner’s measurement."
     },
     "floorLengthSeatsUp": {
       "value": 79.0,
@@ -91,6 +94,12 @@
       "kind": "comparator",
       "url": "https://www.gr-zoo.com/threads/gr86-boot-dimensions.2567/",
       "read": "2026-12-13"
+    },
+    {
+      "name": "GR Zoo – GR86 boot opening, measured by a GR86 driver (post 1)",
+      "kind": "comparator",
+      "url": "https://www.gr-zoo.com/threads/gr86-boot-dimensions.2567/#post-40244",
+      "read": "2026-12-14"
     }
   ]
 }

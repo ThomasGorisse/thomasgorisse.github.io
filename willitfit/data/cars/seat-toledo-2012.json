@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 61.8,
+      "estimated": true,
+      "src": 1,
+      "note": "RiDC measures 842 mm vertically from the boot floor to the top of the opening. The sill rises 224 mm above the floor in the same test. Clear height = 842 − 224 = 618 mm (61.8 cm). Estimated for the Toledo IV from the 2012 Rapid liftback. Euro NCAP confirms the shared body structure and interior fittings."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -71,6 +74,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Škoda Rapid Elegance 1.2 TSI five-door liftback (2012)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220820013109/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/skoda-rapid-elegance-12-tsi-77kw-5dr-saloon-2012",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 80.4,
+      "estimated": false,
+      "src": 1,
+      "note": "The Volkswagen 7P specification lists the boot opening as 1189 × 804 mm (width × height). The vertical clearance is 804 mm (80.4 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 94.0,
@@ -79,6 +82,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/volkswagen/touareg/2015/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Volkswagen – Touareg V6 TDI BlueMotion Technology technical data, August 2014 (p. 9)",
+      "kind": "manufacturer",
+      "url": "https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=730522#page=9",
+      "read": "2026-12-14"
     }
   ]
 }

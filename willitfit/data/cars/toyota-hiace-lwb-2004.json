@@ -27,7 +27,10 @@
       "note": "Rear aperture width estimated from the measured wheel-arch clearance (1120 mm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 127.0,
+      "estimated": true,
+      "src": 1,
+      "note": "Toyota shows 1270 mm (127.0 cm) from the rear sill to the top of the opening. Estimated from the Japanese standard-roof H200 van, which matches the Australian LWB body (4695 × 1695 × 1980 mm, 2570 mm wheelbase). Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 293,
@@ -62,6 +65,12 @@
       "kind": "brochure",
       "url": "https://xr793.com/wp-content/uploads/2023/10/2006-Toyota-Hiace-AUS.pdf#page=6",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Toyota Japan – 2019 HiAce Van, standard body rear opening (p. 9)",
+      "kind": "brochure",
+      "url": "https://kurumacatalog.com/wp-content/uploads/2022/11/2019_Toyota_Hiace_catalog.pdf#page=9",
+      "read": "2026-12-14"
     }
   ]
 }
