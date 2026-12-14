@@ -28,7 +28,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 64.0,
+      "estimated": true,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 4 shows 640 mm from the sill to the top of the opening. 640 mm ÷ 10 = 64.0 cm. Estimated from the German test car for the same body and generation in other markets. Trim may differ."
     },
     "floorLengthSeatsUp": {
       "value": 54.0,
@@ -63,6 +66,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20251122210953/https://www.km77.com/coches/fiat/500/2021/3-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Fiat 500e (23.8 kWh) RED hatchback, rear view (p. 4)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6353-fiat-500e-238-kwh-red/fiat-500e-238-kwh-red.pdf#page=4",
+      "read": "2026-12-14"
     }
   ]
 }

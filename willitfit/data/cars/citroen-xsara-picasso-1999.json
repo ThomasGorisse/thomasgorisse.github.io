@@ -46,7 +46,10 @@
       "note": "Measured opening width, bottom span (1100 mm), replaces floor-width estimate 116.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 91.4,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measured 938 mm vertically from the boot floor to the top of the opening and 24 mm from the floor to the sill. (938 − 24) ÷ 10 = 91.4 cm."
     },
     "floorLengthSeatsUp": {
       "value": 82.0,
@@ -90,6 +93,12 @@
       "kind": "ridc",
       "url": "https://web.archive.org/web/20220630193454/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-picasso-xsara-desire-16-5dr-mpv",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Citroën Xsara Picasso Desire 1.6 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630193454/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/citroen-picasso-xsara-desire-16-5dr-mpv",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -22,10 +22,10 @@
       "note": "1025mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 1025mm”); replaces estimate 102.5"
     },
     "openingHeight": {
-      "value": 72.5,
+      "value": 57.0,
       "estimated": true,
-      "src": 0,
-      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 725 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Tesla Model S Performance Signature E-Motor 310kW 422 PS 5dr hatch 2013; US floor, drivetrain, seat and trim equivalence unverified."
+      "src": 2,
+      "note": "RiDC measured 725 mm vertically from the boot floor to the top of the opening and 155 mm from the floor to the sill. (725 − 155) ÷ 10 = 57.0 cm. Estimated for the US model from the same European body and generation. US trim and floor fitment may differ."
     },
     "floorLengthSeatsUp": {
       "value": 113.5,
@@ -65,6 +65,12 @@
       "kind": "ridc",
       "url": "https://web.archive.org/web/20220814033459/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tesla-model-s-performance-signature-e-motor-310kw",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Tesla Model S Performance Signature, 2013 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220814033459/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tesla-model-s-performance-signature-e-motor-310kw",
+      "read": "2026-12-14"
     }
   ]
 }

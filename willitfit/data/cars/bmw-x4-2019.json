@@ -22,7 +22,10 @@
       "note": "km77 minimum measured width of the boot opening; direct measurement replaces the 109 cm floor-width proxy"
     },
     "openingHeight": {
-      "value": null
+      "value": 69.0,
+      "estimated": true,
+      "src": 2,
+      "note": "Golf Digest measured the second-generation BMW X4 M40i opening at 69 cm and listed 83 cm from the ground to the load area separately. Estimated from the Japanese model for the same-generation US body. Trim and floor settings may differ."
     },
     "floorLengthSeatsUp": {
       "value": 98,
@@ -65,6 +68,12 @@
       "name": "Mediciones hechas por km77 - BMW X4 2018 - km77.com",
       "url": "https://www.km77.com/coches/bmw/x4/2018/mediciones-propias/detalle",
       "read": "2026-12-12"
+    },
+    {
+      "name": "Golf Digest Japan – BMW X4 M40i, SUV Fair 2018",
+      "kind": "comparator",
+      "url": "https://golfdigest-play.jp/_ct/17220967",
+      "read": "2026-12-14"
     }
   ]
 }

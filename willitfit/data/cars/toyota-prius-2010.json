@@ -22,10 +22,10 @@
       "note": "994mm on the page (quote re-checked 2026-12-13: “Width of boot opening - bottom 994mm”); replaces estimate 87.0"
     },
     "openingHeight": {
-      "value": 63.8,
+      "value": 59.2,
       "estimated": true,
-      "src": 0,
-      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 638 mm ÷ 10; vertical aperture height. Estimated US transfer from RiDC European Toyota Prius 1.8 Hybrid 5dr Hatchback 2009; US floor, drivetrain, seat and trim equivalence unverified."
+      "src": 2,
+      "note": "RiDC measured 597 mm vertically from the boot floor to the top of the opening and 5 mm from the floor to the sill. (597 − 5) ÷ 10 = 59.2 cm. Estimated for the US model from the same European body and generation. US trim and floor fitment may differ."
     },
     "floorLengthSeatsUp": {
       "value": 88.3,
@@ -65,6 +65,12 @@
       "kind": "ridc",
       "url": "https://web.archive.org/web/20210925030338/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatch-2012",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Toyota Prius 1.8 Hybrid, 2012 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210925030338/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/toyota-prius-18-hybrid-5dr-hatch-2012",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -47,7 +47,10 @@
       "note": "Minimum measured boot opening width; replaces the 96 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 24.0,
+      "estimated": false,
+      "src": 2,
+      "note": "km77 reports a minimum boot opening height (Vano. Altura min.) of 24 cm for the BMW Z4 Roadster (G29)."
     },
     "floorLengthSeatsUp": {
       "value": 76.0,
@@ -88,6 +91,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/bmw/z4/2019/roadster/mediciones-propias/detalle",
       "read": "2026-12-12"
+    },
+    {
+      "name": "km77 – BMW Z4 Roadster (G29) boot opening",
+      "kind": "comparator",
+      "url": "https://www.km77.com/coches/bmw/z4/2019/roadster/mediciones-propias/detalle",
+      "read": "2026-12-14"
     }
   ]
 }

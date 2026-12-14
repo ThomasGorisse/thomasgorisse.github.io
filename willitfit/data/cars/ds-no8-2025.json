@@ -36,7 +36,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 62.7,
+      "estimated": true,
+      "src": 1,
+      "note": "The side view labels the opening above the sill as 627 mm and the sill above ground as 768 mm. 627 mm ÷ 10 = 62.7 cm. Estimated from the Dutch specification for the same N°8 body in other markets."
     },
     "floorLengthSeatsUp": {
       "value": 106.0,
@@ -70,6 +73,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/ds/n8/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "DS Automobiles – Dutch N°8 price list, luggage diagram (p. 39)",
+      "kind": "brochure",
+      "url": "https://www.zeeuw.nl/content/uploads/2024/05/Prijslijst-No8.pdf#page=39",
+      "read": "2026-12-14"
     }
   ]
 }

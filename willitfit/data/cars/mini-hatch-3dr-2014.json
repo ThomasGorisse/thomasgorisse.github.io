@@ -27,10 +27,10 @@
       "note": "RiDC boot opening width at bottom, converted from 860 mm"
     },
     "openingHeight": {
-      "value": 64.0,
-      "estimated": true,
-      "src": 0,
-      "note": "RiDC vertical height of boot opening 640 mm, measured from the boot floor. Upper bound only: this RiDC page lists 772 mm sill-to-floor and 223 mm sill-to-ground, apparently swapped, so the step above the boot floor cannot be subtracted."
+      "value": 62.8,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured 704 mm vertically from the boot floor to the top of the opening and 76 mm from the floor to the sill. (704 − 76) ÷ 10 = 62.8 cm."
     },
     "floorLengthSeatsUp": {
       "value": 58.5,
@@ -64,6 +64,12 @@
       "kind": "ridc",
       "url": "http://web.archive.org/web/20210918133216/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/3-turer-cooper-xl-3dr-hatch-2020",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – MINI Cooper three-door hatch, 2014 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210417152225/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mini-cooper-3dr-hatch-2014",
+      "read": "2026-12-14"
     }
   ]
 }

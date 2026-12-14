@@ -25,10 +25,10 @@
       "note": "1063 mm ÷ 10, bottom aperture width measured on the European TL AWD test car. European test variant. Replaces opening-width estimate 107.0 cm."
     },
     "openingHeight": {
-      "value": 87.0,
+      "value": 74.9,
       "estimated": true,
-      "src": 0,
-      "note": "Upper bound: RiDC vertical height from the boot floor, sill step unknown. 870 mm ÷ 10. UK-tested variant; transferred to same-generation US body as an estimate. US trim/powertrain/floor differences unverified."
+      "src": 2,
+      "note": "RiDC measured 824 mm vertically from the boot floor to the top of the opening and 75 mm from the floor to the sill. (824 − 75) ÷ 10 = 74.9 cm. Estimated for the US model from the same European body and generation. US trim and floor fitment may differ."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -68,6 +68,12 @@
       "kind": "ridc",
       "url": "https://web.archive.org/web/20201204045549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-16-turbo-premium-allrad-5dr-saloon-2016",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Hyundai Tucson 1.6 Turbo Premium AWD, 2016 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201204045549/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/tucson-16-turbo-premium-allrad-5dr-saloon-2016",
+      "read": "2026-12-14"
     }
   ]
 }

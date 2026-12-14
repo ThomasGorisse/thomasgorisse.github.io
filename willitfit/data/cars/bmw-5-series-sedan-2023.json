@@ -37,7 +37,10 @@
       "note": "Horizontal boot aperture span in the ADAC rear-view photograph of the 520d test car (860 mm converted to cm); replaces the 81 cm estimate"
     },
     "openingHeight": {
-      "value": null
+      "value": 28.5,
+      "estimated": false,
+      "src": 2,
+      "note": "ADAC’s rear-view photo on page 4 shows 285 mm from the sill to the top of the opening. 285 mm ÷ 10 = 28.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 110.0,
@@ -77,6 +80,12 @@
       "kind": "comparator",
       "url": "https://assets.adac.de/image/upload/v1769495895/ADAC-eV/KOR/Text/PDF/bmw-520d-steptronic_bsxsyn.pdf#page=4",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – BMW 520d Steptronic (G60), rear view (p. 4)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/v1769495895/ADAC-eV/KOR/Text/PDF/bmw-520d-steptronic_bsxsyn.pdf#page=4",
+      "read": "2026-12-14"
     }
   ]
 }
