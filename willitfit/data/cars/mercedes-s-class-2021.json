@@ -37,7 +37,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 32.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 4 labels the vertical distance from the sill to the top of the opening as 325 mm ÷ 10 = 32.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 109.0,
@@ -72,6 +75,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/clase-s/2026/berlina/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Mercedes-Benz S 500 4MATIC saloon (W223)",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6100-mercedes-benz-s-500-4matic-9g-tronic/mercedes-benz-s-500-4matic-9g-tronic.pdf#page=4",
+      "read": "2026-12-14"
     }
   ]
 }

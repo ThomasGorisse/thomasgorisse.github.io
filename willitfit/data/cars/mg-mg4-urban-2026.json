@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 52.0,
+      "estimated": false,
+      "src": 1,
+      "note": "The rear-view photo on page 5 shows a vertical arrow from the sill to the top of the opening measuring 520 mm ÷ 10 = 52.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 61.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mg/mg4-urban/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – MG MG4 EV Urban 54 kWh Premium",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6659-mg-mg4-ev-urban-54-kwh-premium/mg-mg4-ev-urban-54-kwh-premium.pdf#page=5",
+      "read": "2026-12-14"
     }
   ]
 }

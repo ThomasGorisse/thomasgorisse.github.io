@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 73.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 748 mm and the sill above that floor at 18 mm. Clear height = 748 − 18 = 730 mm (73.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 92.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/hyundai/i30/2015/cw/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Hyundai i30 Combi 1.6 CRDi blue Trend estate, 2014 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210730205150/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/i30-combi-16-crdi-blue-trend-5dr-estate-2014",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 58.0,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 765 mm and the sill above that floor at 185 mm. Clear height = 765 − 185 = 580 mm (58.0 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 57.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260421170737/https://www.km77.com/coches/kia/rio/2017/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Kia Rio 1.0 5-door hatch, 2021 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705111503/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/rio-10-5dr-hatch-2021",
+      "read": "2026-12-14"
     }
   ]
 }

@@ -45,7 +45,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 69.8,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 715 mm and the sill above that floor at 17 mm. Clear height = 715 − 17 = 698 mm (69.8 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 56.0,
@@ -79,6 +82,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mitsubishi/i-miev/2011/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Mitsubishi i-MiEV electric 5-door hatch, 2013 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220705114349/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-i-miev-electric-49kw-67ps-5dr-hatch-2013",
+      "read": "2026-12-14"
     }
   ]
 }

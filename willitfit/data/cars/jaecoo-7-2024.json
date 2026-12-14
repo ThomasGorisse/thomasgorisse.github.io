@@ -35,7 +35,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 64.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 5 labels the vertical distance from the sill to the top of the opening as 645 mm ÷ 10 = 64.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 80.0,
@@ -70,6 +73,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/jaecoo/7/2024/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Jaecoo 7 1.5 TGDI PHEV Exclusive DHT",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6643-jaecoo-7-15-tgdi-phev-exclusive-dht/jaecoo-7-15-tgdi-phev-exclusive-dht.pdf#page=5",
+      "read": "2026-12-14"
     }
   ]
 }

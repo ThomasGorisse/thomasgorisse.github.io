@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 31.9,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 449 mm and the sill above that floor at 130 mm. Clear height = 449 − 130 = 319 mm (31.9 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 112.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mercedes/clase-e/2013/berlina/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Mercedes-Benz E250 CDI saloon, 2010 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20210303143621/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mercedes-benz-e250-cdi-4dr-saloon-2010",
+      "read": "2026-12-14"
     }
   ]
 }

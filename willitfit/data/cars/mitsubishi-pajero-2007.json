@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 101.3,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 1013 mm and the sill above that floor at 0 mm. Clear height = 1013 − 0 = 1013 mm (101.3 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 100.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mitsubishi/montero/2015/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Mitsubishi Pajero 3.2 DI-D 5-door, 2008 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20250208164507/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/mitsubishi-pajero-32di-d-5dr-4x4-2008",
+      "read": "2026-12-14"
     }
   ]
 }

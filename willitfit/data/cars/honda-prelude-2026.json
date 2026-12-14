@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 35.5,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 5 labels the vertical distance from the sill to the top of the opening as 355 mm ÷ 10 = 35.5 cm."
     },
     "floorLengthSeatsUp": {
       "value": 90.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/honda/prelude/2026/estandar/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "ADAC Autotest – Honda Prelude 2.0 e:HEV Advance S+ Shift",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6607-honda-prelude-20-i-mmd-ehev-advance-splus-shift/honda-prelude-20-i-mmd-ehev-advance-splus-shift.pdf#page=5",
+      "read": "2026-12-14"
     }
   ]
 }

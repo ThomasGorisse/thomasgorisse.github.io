@@ -47,7 +47,10 @@
       "note": "Rear hatch opening width (dimension 5), 1010 mm; replaces floor-width estimate 112.0"
     },
     "openingHeight": {
-      "value": null
+      "value": 50.6,
+      "estimated": false,
+      "src": 2,
+      "note": "RiDC measured the boot opening from the floor at 818 mm and the sill above that floor at 312 mm. Clear height = 818 − 312 = 506 mm (50.6 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 71.0,
@@ -88,6 +91,12 @@
       "kind": "brochure",
       "url": "https://hyundai.simemotors.my/Download/eBrochure/brochure_veloster.pdf#page=10",
       "read": "2026-12-13"
+    },
+    {
+      "name": "RiDC – Hyundai Veloster 1.6, 2011 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630185352/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-veloster-16-4dr-coupe-2011",
+      "read": "2026-12-14"
     }
   ]
 }

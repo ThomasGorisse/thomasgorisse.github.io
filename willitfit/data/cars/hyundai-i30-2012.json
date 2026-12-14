@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 56.3,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 720 mm and the sill above that floor at 157 mm. Clear height = 720 − 157 = 563 mm (56.3 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 72.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20240617044746/https://www.km77.com/coches/hyundai/i30/2015/5-puertas/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "RiDC – Hyundai i30 blue Trend 1.6 CRDi 5-door hatch, 2012 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220630201102/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/hyundai-i30-blue-trend-16-crdi-5dr-hatch-2012",
+      "read": "2026-12-14"
     }
   ]
 }

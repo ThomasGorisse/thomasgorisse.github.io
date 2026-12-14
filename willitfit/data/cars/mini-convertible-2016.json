@@ -47,7 +47,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 26.2,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 495 mm and the sill above that floor at 233 mm. Clear height = 495 − 233 = 262 mm (26.2 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 40.0,
@@ -82,6 +85,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/mini/mini/2016/cabrio/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – MINI Cooper S convertible, 2016 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20201025113758/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/cooper-s-2dr-convertible-2016",
+      "read": "2026-12-14"
     }
   ]
 }

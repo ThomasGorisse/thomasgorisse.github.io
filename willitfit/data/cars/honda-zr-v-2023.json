@@ -27,7 +27,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 70.0,
+      "estimated": false,
+      "src": 1,
+      "note": "ADAC’s rear-view photo on page 3 labels the vertical distance from the sill to the top of the opening as 700 mm ÷ 10 = 70.0 cm."
     },
     "floorLengthSeatsUp": {
       "value": 84.0,
@@ -62,6 +65,12 @@
       "kind": "archive",
       "url": "http://web.archive.org/web/20260215112416/https://www.km77.com/coches/honda/zr-v/2023/estandar/mediciones-propias",
       "read": "2026-12-11"
+    },
+    {
+      "name": "ADAC Autotest – Honda ZR-V 2.0 e:HEV Advance",
+      "kind": "comparator",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6374-honda-zr-v-20-i-mmd-ehev-advance-e-cvt/honda-zr-v-20-i-mmd-ehev-advance-e-cvt.pdf#page=3",
+      "read": "2026-12-14"
     }
   ]
 }

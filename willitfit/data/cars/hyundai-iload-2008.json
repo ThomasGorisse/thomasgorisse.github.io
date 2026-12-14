@@ -27,7 +27,10 @@
       "note": "Rear aperture width estimated from the width between wheel arches (1272 mm)."
     },
     "openingHeight": {
-      "value": null
+      "value": 121.0,
+      "estimated": false,
+      "src": 1,
+      "note": "The Australian panel van with a top-hinged tailgate has a measured rear door aperture height of 1210 mm ÷ 10 = 121.0 cm. The table lists the 1340 mm cargo bay height separately."
     },
     "floorLengthSeatsUp": {
       "value": 237.5,
@@ -62,6 +65,12 @@
       "kind": "brochure",
       "url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/iload/docs/Hyundai_iLoad_Specifications_Sheet.pdf#page=2",
       "read": "2026-12-12"
+    },
+    {
+      "name": "trucksales Australia – 2014 medium van comparison, as-tested dimensions",
+      "kind": "comparator",
+      "url": "https://www.trucksales.com.au/editorial/details/review-medium-lcv-2014-comparison-44980/",
+      "read": "2026-12-14"
     }
   ]
 }

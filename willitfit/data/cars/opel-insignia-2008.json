@@ -46,7 +46,10 @@
       "note": "estimated from km77 minimum boot width between wheel arches; tailgate opening width not separately published"
     },
     "openingHeight": {
-      "value": null
+      "value": 58.7,
+      "estimated": false,
+      "src": 1,
+      "note": "RiDC measured the boot opening from the floor at 777 mm and the sill above that floor at 190 mm. Clear height = 777 − 190 = 587 mm (58.7 cm)."
     },
     "floorLengthSeatsUp": {
       "value": 98.0,
@@ -81,6 +84,12 @@
       "kind": "comparator",
       "url": "https://www.km77.com/coches/opel/insignia/2014/5-puertas/mediciones-propias",
       "read": "2026-12-12"
+    },
+    {
+      "name": "RiDC – Vauxhall Insignia 2.0 CDTi ecoFLEX 5-door hatch, 2013 (archived)",
+      "kind": "ridc",
+      "url": "https://web.archive.org/web/20220706232152/https://www.ridc.org.uk/features-reviews/out-and-about/choosing-car/car/vauxhall-insignia-20-cdti-ecoflex-5dr-hatch-2013",
+      "read": "2026-12-14"
     }
   ]
 }

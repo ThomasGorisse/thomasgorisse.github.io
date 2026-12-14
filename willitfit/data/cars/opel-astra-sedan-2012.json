@@ -41,7 +41,10 @@
       "note": "Published minimum boot opening width for the four-door saloon (871 mm from an 871–1049 mm range). It replaces the floor-width estimate of 98.0 cm."
     },
     "openingHeight": {
-      "value": null
+      "value": 34.2,
+      "estimated": false,
+      "src": 2,
+      "note": "Page 35 lists Öffnungshöhe in the four-door Limousine column as 342 mm ÷ 10 = 34.2 cm. The 756 mm figure is the sill height above ground."
     },
     "floorLengthSeatsUp": {
       "value": 104.0,
@@ -82,6 +85,12 @@
       "kind": "brochure",
       "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-J-2012-11-19_alle.pdf#page=35",
       "read": "2026-12-13"
+    },
+    {
+      "name": "Opel Astra J – November 2012 technical data, saloon opening height",
+      "kind": "brochure",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-J-2012-11-19_alle.pdf#page=35",
+      "read": "2026-12-14"
     }
   ]
 }
