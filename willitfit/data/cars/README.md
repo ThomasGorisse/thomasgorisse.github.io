@@ -65,7 +65,7 @@ IDs are lowercase kebab-case `make-model-generation`, with a body qualifier wher
   "volume": { "litresSeatsUp": 1113, "cuFtSeatsUp": 39.3, "src": 0 },
   "sources": [
     { "name": "Honda News – 2025 CR-V specifications", "kind": "manufacturer", "url": "https://…", "read": "2026-12-11" },
-    { "name": "Wayback copy of …", "kind": "archive", "url": "http://web.archive.org/web/2025…/https://…", "read": "2026-12-11" }
+    { "name": "Wayback copy of …", "kind": "archive", "url": "https://web.archive.org/web/2025…/https://…", "read": "2026-12-11" }
   ]
 }
 ```

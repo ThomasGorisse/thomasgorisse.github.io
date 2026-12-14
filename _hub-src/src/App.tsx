@@ -337,7 +337,7 @@ export function App() {
         <section aria-labelledby="tools-title" className="hub-section">
           <div className="hub-section-head">
             <h2 id="tools-title">Free browser tools</h2>
-            <p>Local-first calculators and 3D inspectors that run in your browser with no account and no file upload.</p>
+            <p>Browse <a href="/willitfit/cars/">car trunk dimensions</a> or try the calculators and 3D inspectors. No account or file upload needed.</p>
           </div>
           <div className="hub-tools">
             {BROWSER_TOOLS.map((tool) => (
@@ -365,7 +365,7 @@ export function App() {
           <a href="https://sceneview.dev/">SceneView</a>
           <a href="/arcamera/">3D AR Viewer</a>
           <a href="/willitfit/">Will It Fit</a>
-          <a href="/willitfit/cars/">413 car trunk sizes</a>
+          <a href="/willitfit/cars/">Car trunk dimensions</a>
           <a href="https://sceneview.dev/shopify/">SceneView 3D for Shopify</a>
           <a href="/arcamera/privacy/">Privacy</a>
         </nav>

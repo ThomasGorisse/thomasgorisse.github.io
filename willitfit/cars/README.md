@@ -10,7 +10,7 @@ node tools/check-coherence.mjs
 node --test willitfit/tests/*.test.mjs arcamera/tests/*.test.mjs assets/eco/*.test.mjs
 ```
 
-The compiler has no dependencies. Without `--write`, it reports stale/missing output and exits 1. It reads only non-underscore `.json` files; an absent data directory is an empty collection. Invalid measured values or missing source references fail before any writes. Only fixture data is included in this implementation branch. After merging the collectors, run `--write` and commit the resulting pages, directory, guide counts and sitemap together.
+The compiler has no dependencies. Without `--write`, it reports stale/missing output and exits 1. It reads only non-underscore `.json` files; an absent data directory is an empty collection. Invalid measured values or missing source references fail before any writes. Run `--write` and commit the resulting pages, directory, guide links and sitemap together.
 
 ## Restyling
 
@@ -20,13 +20,15 @@ The compiler has no dependencies. Without `--write`, it reports stale/missing ou
 
 The cards preserve `null` as “Not reported”. Each reported dimension links to its indexed source and carries its `estimated` flag and optional note. Volumes, when supplied, also link to their source; volume is never converted into linear dimensions.
 
-For calculations only, missing fields use the app's documented generic presets in `fit-core.js`: city, compact (default), generic estate, SUV (including crossover/pickup), or van (including MPV). A van without a folded length keeps its seats-up length, as in the existing simulator. These are category estimates, not measurements of the named vehicle. Every resolved input is shown separately with its source and estimate label. Each affected verdict carries “estimated inputs” and a link to this list; package dimensions link to the shared app package catalogue. The simulator uses exactly these resolved values. Its car readout links to the same inputs.
+For calculations only, missing fields use the app's documented generic presets in `fit-core.js`: city, compact (default), generic estate, SUV (including crossover/pickup), or van (including MPV). A van without a folded length keeps its seats-up length, as in the existing simulator. These are category estimates, not measurements of the named vehicle. Every resolved input is shown separately with its source and estimate label. Each affected verdict carries “estimated inputs” and a link to this list. The package label and fallback preset names are plain text. The simulator uses exactly these resolved values. Its car readout links to the same inputs.
 
 The table is rendered through the shared `carRowsHtml` / `checkBoxInCar` engine in `fit-matrix.js`, backed by `fit-core.js`. It ships all common-package rows in the HTML and keeps source annotations when switching units or seat positions. Existing curated guides and their short tables remain intact.
 
+The summary uses the median of non-null values for each dimension in the same body category and compares the nearest earlier start year for that make and model. The FAQ uses the same questions and answers for HTML and JSON-LD. It shows examples near the fit threshold with seats folded, or with seats up when the folded length is missing. Where inputs are incomplete it checks only the known floor and, if available, opening dimensions for a TV box lying flat lengthwise.
+
 ## Canonicals and discovery
 
-Every collected id gets `/willitfit/cars/<id>/`. If its make/model and year range include the existing manual guide's reference year, its canonical points to that manual URL. Other generations self-canonicalize. Existing URLs and sitemap entries stay intact. The directory is linked from the home page and each generated guide; each object guide gets “See all N cars”. Related links prioritize the same make, then body type, plus four object guides.
+Every collected id gets `/willitfit/cars/<id>/`. If its make/model and year range include the existing manual guide's reference year, its canonical points to that manual URL. Other generations self-canonicalize. Cards, related links and the single root sitemap use the canonical URL. Manual guides link back to the directory and other generations. The home page and object guides link to the directory. The generator preserves each existing sitemap date unless it writes a change to the page HTML. Update dates for manually edited pages alongside those edits. Related links prioritize the same make, then body type, plus four object guides.
 
 The first market selects `trunk` for US/CA and `boot` otherwise. Titles include make, model and years; duplicate model/year entries also include generation/id so they remain unique. File ids must match the JSON id and contain only lowercase letters, digits and hyphens.
 

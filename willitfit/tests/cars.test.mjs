@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, readdirSync, writeFileSync, cpSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -29,6 +29,7 @@ test('fixture compilation, SEO, citations, canonical choice and deterministic ch
     const before = build({root});
     const sitemap = before.get(join(root, 'sitemap.xml'));
     assert.ok(sitemap.includes(`${origin}/existing/`));
+    assert.deepEqual([...before.keys()].filter(p => p.endsWith('.xml')), [join(root, 'sitemap.xml')]);
     const titles = new Set(), descriptions = new Set();
     for (const c of cars) {
       const p = join(root, 'willitfit/cars', c.id, 'index.html');
@@ -39,10 +40,7 @@ test('fixture compilation, SEO, citations, canonical choice and deterministic ch
       assert.ok(!titles.has(title)); titles.add(title);
       assert.ok(!descriptions.has(description)); descriptions.add(description);
       assert.match(title, /\(2024–2026\) (trunk|boot) dimensions: what fits\?/);
-      assert.ok(sitemap.includes(`${origin}/willitfit/cars/${c.id}/`));
-      const carsMap = before.get(join(root, 'sitemap-cars.xml'));
-      assert.equal(carsMap.includes(`<loc>${origin}/willitfit/cars/${c.id}/</loc>`), c.make !== 'Honda', `${c.id}: sitemap-cars lists canonical car pages only`);
-      assert.ok(before.get(join(root, 'sitemap-index.xml')).includes(`<loc>${origin}/sitemap-cars.xml</loc>`));
+      assert.equal(sitemap.includes(`<loc>${origin}/willitfit/cars/${c.id}/</loc>`), c.make !== 'Honda');
       const canonical = html.match(/rel="canonical" href="([^"]*)"/)[1];
       assert.equal(canonical, origin + (c.make === 'Honda' ? '/willitfit/will-it-fit-in-honda-crv/' : `/willitfit/cars/${c.id}/`));
       assert.ok(html.includes(`referrer=utm_source%3Dweb_seo%26utm_medium%3Dcar_${c.id}`));
@@ -53,11 +51,15 @@ test('fixture compilation, SEO, citations, canonical choice and deterministic ch
         if (d?.value === null) { assert.match(m[2], /Not reported/); assert.doesNotMatch(m[2], /\d/); }
         else { assert.match(m[2], /href="https:\/\/example.com\//); if (d?.estimated) assert.match(m[2], /estimated/); }
       }
-      for (const [, input] of html.matchAll(/<li data-input="[^"]+">([\s\S]*?)<\/li>/g)) assert.match(input, /<a href="https:\/\//);
+      for (const [, key, input] of html.matchAll(/<li data-input="([^"]+)">([\s\S]*?)<\/li>/g)) {
+        if (c.cm[key].value == null) assert.match(input, /App generic .* preset/);
+        else assert.match(input, /<a href="https:\/\/example.com\//);
+      }
+      assert.doesNotMatch(html, /<a [^>]*href="[^"]*\.js"/);
       const {car} = prepare(c);
       assert.ok(html.includes(fm.carRowsHtml(car, true, 'cm')));
       for (const row of html.match(/<tbody data-matrix-rows>([\s\S]*?)<\/tbody>/)[1].matchAll(/<tr>(.*?)<\/tr>/g)) {
-        assert.match(row[1], /Typical app package<\/a>/);
+        assert.match(row[1], /Typical app package<\/td>/);
         assert.match(row[1], /href="#calculation-inputs"/);
         if (car.estimated) assert.match(row[1], /estimated inputs/);
       }
@@ -67,7 +69,8 @@ test('fixture compilation, SEO, citations, canonical choice and deterministic ch
       assert.doesNotMatch(html, /undefined|NaN|{{\w+}}/);
     }
     const hub = before.get(join(root, 'willitfit/cars/index.html'));
-    for (const c of cars) assert.ok(hub.includes(`/willitfit/cars/${c.id}/`));
+    for (const c of cars) assert.equal(hub.includes(`/willitfit/cars/${c.id}/`), c.make !== 'Honda');
+    assert.ok(hub.includes('class="car-card" href="/willitfit/will-it-fit-in-honda-crv/"'));
     const guide = before.get(join(root, 'willitfit/tv-in-car/index.html'));
     assert.ok(guide.includes('<table>Curated rows</table>'));
     assert.match(guide, /See all 3 cars/);
@@ -115,3 +118,116 @@ test('browser matrix loads page dimensions and keeps citations on seat/unit chan
   units[1].click(); assert.equal(rows.innerHTML, fm.carRowsHtml(car,false,'in'));
 });
 test('committed generated output is current', () => assert.deepEqual(generate(), []));
+
+test('lastmod follows the rendered page, including edits with no new source date', () => {
+  const root = sandbox();
+  try {
+    generate({root, today:'2026-12-11'}, true);
+    const file = join(root, 'willitfit/data/cars/example-estate.json');
+    const car = JSON.parse(readFileSync(file, 'utf8'));
+    car.sources[0].read = '2026-12-12';
+    writeFileSync(file, JSON.stringify(car));
+    assert.deepEqual(generate({root, today:'2026-12-12'}), []);
+    car.cm.floorWidth.note = 'Measured between the wheel arches.';
+    writeFileSync(file, JSON.stringify(car));
+    generate({root, today:'2026-12-13'}, true);
+    const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
+    assert.ok(sitemap.includes('example-estate/</loc><lastmod>2026-12-13</lastmod>'));
+    assert.ok(sitemap.includes('example-hatch/</loc><lastmod>2026-12-11</lastmod>'));
+    assert.ok(sitemap.includes('/cars/</loc><lastmod>2026-12-11</lastmod>'));
+    assert.deepEqual(generate({root, today:'2026-12-14'}), []);
+  } finally { rmSync(root, {recursive:true, force:true}); }
+});
+
+const site = new URL('../../', import.meta.url).pathname;
+const read = p => readFileSync(join(site, p), 'utf8');
+const directory = read('willitfit/cars/index.html');
+const catalogue = readCars(join(site, 'willitfit/data/cars'));
+
+test('one sitemap lists every canonical once and directory cards follow it', () => {
+  assert.deepEqual(readdirSync(site).filter(f => /^sitemap.*\.xml$/.test(f)), ['sitemap.xml']);
+  assert.deepEqual(read('robots.txt').match(/^Sitemap:.*$/gmi), [`Sitemap: ${origin}/sitemap.xml`]);
+  const urls = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+  const listed = new Set(urls);
+  assert.equal(listed.size, urls.length);
+  for (const url of urls) {
+    assert.ok(url.startsWith(origin + '/'));
+    assert.ok(read(new URL(url).pathname + 'index.html').includes(`rel="canonical" href="${url}"`), url);
+  }
+  const cards = [...directory.matchAll(/class="car-card" href="([^"]+)"/g)].map(m => origin + m[1]);
+  const targets = catalogue.map(c => {
+    const path = `/willitfit/cars/${c.id}/`;
+    const html = read(path + 'index.html');
+    const url = html.match(/rel="canonical" href="([^"]+)"/)[1];
+    assert.ok(listed.has(url), c.id);
+    if (url !== origin + path) {
+      assert.ok(!listed.has(origin + path));
+      const guide = read(new URL(url).pathname + 'index.html');
+      assert.ok(guide.includes('href="/willitfit/cars/"'));
+      for (const peer of catalogue.filter(x => x.make === c.make && x.model === c.model && x.id !== c.id))
+        assert.ok(guide.includes(`href="/willitfit/cars/${peer.id}/"`), peer.id);
+    }
+    return url;
+  });
+  assert.equal(targets.filter(url => url.includes('/will-it-fit-in-')).length, 9);
+  assert.deepEqual(cards.sort(), targets.sort());
+});
+
+test('directory anchors are unique, accent-free and point to existing groups', () => {
+  const ids = [...directory.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  for (const id of ['make-smart', 'make-citroen', 'make-skoda']) assert.ok(ids.includes(id));
+  for (const [,id] of directory.matchAll(/href="#(make-[^"]+)"/g)) {
+    assert.match(id, /^make-[a-z0-9-]+$/);
+    assert.ok(ids.includes(id));
+  }
+});
+
+test('generated pages keep scripts out of anchors and visible questions match JSON-LD', () => {
+  const faqs = new Set();
+  for (const c of catalogue) {
+    const html = read(`willitfit/cars/${c.id}/index.html`);
+    assert.doesNotMatch(html, /<a\b[^>]*\bhref=["'][^"']*\.js(?:[?#"'])/i, c.id);
+    for (const script of ['fit-core', 'fit-matrix']) assert.ok(html.includes(`<script src="/willitfit/${script}.js"`));
+    const faq = html.match(/<h2 id="faq-title">.*?<\/h2>([\s\S]*?)<\/section>/)[1];
+    const schema = [...html.matchAll(/type="application\/ld\+json">(.*?)<\/script>/g)]
+      .map(m => JSON.parse(m[1])).find(x => x['@type'] === 'FAQPage');
+    const unescape = s => s.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&#39;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+    const visible = [...faq.matchAll(/<h3>(.*?)<\/h3><p>(.*?)<\/p>/g)].map(([,q,a]) => [unescape(q), unescape(a)]);
+    assert.deepEqual(visible, schema.mainEntity.map(q => [q.name, q.acceptedAnswer.text]), c.id);
+    assert.ok(visible.length > 0);
+    faqs.add(faq);
+  }
+  assert.equal(faqs.size, catalogue.length);
+});
+
+test('FAQ uses reported dimensions, never generic inputs, and compares actual matrix limits', () => {
+  const faq = c => renderCar(c, cars, template).match(/<section class="faq-section"([\s\S]*?)<\/section>/)[1];
+  const hatch = faq(cars.find(c => c.id === 'example-hatch'));
+  assert.doesNotMatch(hatch, /boot opening|seats folded|likely fits/);
+  assert.match(hatch, /65 cm with the rear seats up/);
+  const partial = structuredClone(cars.find(c => c.id === 'example-estate'));
+  partial.cm.openingWidth.value = 88;
+  const clearance = faq(partial);
+  assert.match(clearance, /55″ box clears the opening and floor with 4 cm to spare on opening width/);
+  assert.match(clearance, /65″ box exceeds the opening width by 8 cm/);
+  assert.match(clearance, /Check interior height separately/);
+  assert.doesNotMatch(clearance, /likely fits/);
+  const honda = faq(cars.find(c => c.make === 'Honda'));
+  assert.notEqual(hatch, honda);
+  assert.match(honda, /111.3 cm wide and 83 cm high/);
+  assert.match(honda, /88 cm with the rear seats up and 186 cm with them folded/);
+  assert.match(honda, /75″ TV Box exceeds the floor width by 11.5 cm/);
+});
+
+test('summary uses the body median without missing values and the nearest earlier model', () => {
+  const current = cars.find(c => c.make === 'Honda');
+  const previous = structuredClone(current);
+  previous.id = 'previous';
+  previous.years = '2019–2023';
+  previous.cm.openingWidth.value = 100;
+  const older = {...previous, id:'older', years:'2015–2018', body:'estate'};
+  const html = renderCar(current, [current, previous, older, ...cars.filter(c => c !== current)], template);
+  assert.match(html, /catalogue median for SUV models, the opening is 5.65 cm wider/);
+  assert.match(html, /2019–2023 Honda CR-V, the opening is 11.3 cm wider/);
+});
