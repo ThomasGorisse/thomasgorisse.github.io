@@ -112,12 +112,12 @@ const cartonSource = 'https://itemsizes.com/tv/box-dimensions/';
 const tvQuestions = {
   'honda-cr-v-2023': {
     question: 'Will a 65-inch TV in its box fit in a Honda CR-V?',
-    vehicle: 'US CR-V (2023–2026, AWD, lower floor)',
+    vehicle: c => `US CR-V (${years(c)}, AWD, lower floor)`,
     boxes: [[62, 36, 6], [65, 39, 9]]
   },
   'toyota-prius-prime-2023': {
     question: 'Will a 75-inch TV fit in the trunk of a Prius Prime?',
-    vehicle: 'Prius Prime SE',
+    vehicle: c => `Prius Prime SE (${years(c)})`,
     boxes: [[70, 41, 6], [73, 44, 9]]
   }
 };
@@ -125,6 +125,7 @@ const tvQuestions = {
 function tvQuestion(c, car) {
   const tv = tvQuestions[c.id];
   if (!tv) return;
+  const vehicle = tv.vehicle(c);
   const results = tv.boxes.map(box => {
     const [w, h, d] = box.map(inches => inches * 2.54);
     const item = {w, h, d};
@@ -162,13 +163,13 @@ function tvQuestion(c, car) {
   if (opening.length) dimensions.push(`The opening is ${opening.join(' by ')}.`);
   if (floorLengthSeatsUp.value !== null) dimensions.push(`With the seats up, the floor is ${dim(floorLengthSeatsUp)} long.`);
   const paragraphs = [
-    `For the ${tv.vehicle}, our model estimates that ${verdict}, assuming ${floor}.`,
+    `For the ${vehicle}, our model estimates that ${verdict}, assuming ${floor}.`,
     dimensions.join(' '),
     `ItemSizes puts typical boxes at ${range} (width × height × depth). The smaller box ${small.detail}. The larger box ${large.detail}. Measure your own box and follow the manufacturer’s transport instructions.`
   ].filter(Boolean);
   const refs = `${link('#calculation-inputs', car.estimated ? 'Calculation sources and estimated inputs' : 'Calculation sources')} · ${link(cartonSource, 'ItemSizes TV box ranges')}`;
   const html = `      <section aria-labelledby="tv-question"><h2 id="tv-question">${escape(tv.question)}</h2>${paragraphs.map(p => `<p>${escape(p)}</p>`).join('')}<p class="spec-source">${refs}</p></section>\n`;
-  return { html, faq: [tv.question, paragraphs.join(' ')] };
+  return { html, vehicle, faq: [tv.question, paragraphs.join(' ')] };
 }
 
 const faqEntity = ([name, text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}});
@@ -230,7 +231,7 @@ function curatedTv(html, c) {
     const { car, inputs } = prepare(c);
     tv = tvQuestion(c, car);
     const content = `    <section class="panel">
-${tv.html}      <h3 id="calculation-inputs">TV calculation inputs for the ${escape(tvQuestions[c.id].vehicle)}</h3>
+${tv.html}      <h3 id="calculation-inputs">TV calculation inputs for the ${escape(tv.vehicle)}</h3>
       ${inputs}
     </section>`;
     html = block(html, content, '    <section class="faq-section"', 'wif-tv');

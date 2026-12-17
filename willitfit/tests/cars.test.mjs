@@ -210,19 +210,26 @@ test('generated pages keep scripts out of anchors and visible questions match JS
 const crvPath = 'willitfit/will-it-fit-in-honda-crv/index.html';
 const tvSection = html => html.match(/<h2 id="tv-question">(.*?)<\/section>/)[1];
 
+function assertTvAnswer(html, scope) {
+  const section = tvSection(html);
+  const schema = [...html.matchAll(/type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map(m => JSON.parse(m[1])).find(x => x['@type'] === 'FAQPage');
+  const question = section.split('</h2>')[0];
+  const answer = [...section.matchAll(/<p>(.*?)<\/p>/g)].map(m => m[1]).join(' ');
+  assert.ok(answer.startsWith(`For the ${scope},`), answer);
+  assert.deepEqual(schema.mainEntity.filter(q => q.name === question).map(q => q.acceptedAnswer.text), [answer]);
+}
+
 test('only the canonical guides carry the TV answers and matching FAQ markup', () => {
   const honda = read(crvPath);
   const prime = read('willitfit/cars/toyota-prius-prime-2023/index.html');
   assert.doesNotMatch(read('willitfit/cars/honda-cr-v-2023/index.html'), /Will a 65-inch TV in its box fit|ItemSizes/);
+  assertTvAnswer(honda, 'US CR-V (2023–2026, AWD, lower floor)');
+  assertTvAnswer(prime, 'Prius Prime SE (2023–2026)');
   for (const html of [honda, prime]) {
     const section = tvSection(html);
     assert.match(section, /href="#calculation-inputs">Calculation sources and estimated inputs/);
     assert.equal(html.match(/id="calculation-inputs"/g).length, 1);
-    const schema = [...html.matchAll(/type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
-      .map(m => JSON.parse(m[1])).find(x => x['@type'] === 'FAQPage');
-    const question = section.split('</h2>')[0];
-    const answer = [...section.matchAll(/<p>(.*?)<\/p>/g)].map(m => m[1]).join(' ');
-    assert.deepEqual(schema.mainEntity.filter(q => q.name === question).map(q => q.acceptedAnswer.text), [answer]);
   }
   const crv = tvSection(honda);
   assert.match(crv, /US CR-V.*model estimates.*flat but not upright.*rear seats folded.*175 cm folded floor .*generic SUV fallback/);
@@ -233,10 +240,12 @@ test('only the canonical guides carry the TV answers and matching FAQ markup', (
 
 test('missing TV inputs stay unreported and other dimensions retain their own sources', () => {
   const c = structuredClone(catalogue.find(c => c.id === 'toyota-prius-prime-2023'));
+  c.years = [2024, 2025];
   c.cm.openingWidth = {value: null};
   c.cm.floorLengthSeatsUp = {value: null};
   c.cm.openingHeight.src = c.sources.push({name:'Other source', url:'https://example.com/height'}) - 1;
   const html = renderCar(c, [c], template);
+  assertTvAnswer(html, 'Prius Prime SE (2024–2025)');
   assert.match(tvSection(html), /opening is an estimated 48\.3 cm high/);
   assert.doesNotMatch(tvSection(html), /cm wide|seats up|PriusChat|undefined/);
   for (const key of ['openingWidth', 'floorLengthSeatsUp']) {
@@ -268,7 +277,8 @@ test('curated TV estimates follow collector updates and canonical changes', () =
     writeFileSync(data, JSON.stringify(honda));
     const out = build({root});
     assert.doesNotMatch(out.get(file), /tv-question|Will a 65-inch TV in its box fit/);
-    assert.match(out.get(join(root, 'willitfit/cars', honda.id, 'index.html')), /id="tv-question"/);
+    const moved = out.get(join(root, 'willitfit/cars', honda.id, 'index.html'));
+    assertTvAnswer(moved, 'US CR-V (2025–2026, AWD, lower floor)');
   } finally { rmSync(root, {recursive:true, force:true}); }
 });
 
