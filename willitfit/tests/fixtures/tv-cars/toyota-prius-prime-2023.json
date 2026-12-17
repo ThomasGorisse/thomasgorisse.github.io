@@ -1,0 +1,52 @@
+{
+  "id": "toyota-prius-prime-2023",
+  "make": "Toyota",
+  "model": "Prius Prime",
+  "generation": "5th generation XW60 plug-in hybrid, North American Prime SE",
+  "years": "2023–2026",
+  "body": "hatchback",
+  "markets": [
+    "US",
+    "CA"
+  ],
+  "cm": {
+    "openingWidth": {
+      "value": 87.6,
+      "estimated": false,
+      "src": 0
+    },
+    "openingHeight": {
+      "value": 48.3,
+      "estimated": true,
+      "src": 0
+    },
+    "floorLengthSeatsUp": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0
+    },
+    "floorWidth": {
+      "value": 94,
+      "estimated": false,
+      "src": 0
+    },
+    "height": {
+      "value": 57.2,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsDown": {
+      "value": 144.8,
+      "estimated": false,
+      "src": 0
+    }
+  },
+  "sources": [
+    {
+      "name": "Fixture measurements",
+      "url": "https://example.com/floor",
+      "kind": "measurement",
+      "read": "2026-12-11"
+    }
+  ]
+}

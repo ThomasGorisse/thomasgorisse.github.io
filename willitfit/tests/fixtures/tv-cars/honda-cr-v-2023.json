@@ -1,0 +1,49 @@
+{
+  "id": "honda-cr-v-2023",
+  "make": "Honda",
+  "model": "CR-V",
+  "generation": "6th generation (2023–)",
+  "years": "2023–2026",
+  "body": "suv",
+  "markets": [
+    "US"
+  ],
+  "cm": {
+    "openingWidth": {
+      "value": 106.7,
+      "estimated": false,
+      "src": 0
+    },
+    "openingHeight": {
+      "value": 81.3,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsUp": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0
+    },
+    "floorWidth": {
+      "value": 104.1,
+      "estimated": false,
+      "src": 0
+    },
+    "height": {
+      "value": 85.1,
+      "estimated": false,
+      "src": 0
+    },
+    "floorLengthSeatsDown": {
+      "value": null
+    }
+  },
+  "sources": [
+    {
+      "name": "Fixture measurements",
+      "url": "https://example.com/floor",
+      "kind": "measurement",
+      "read": "2026-12-11"
+    }
+  ]
+}
