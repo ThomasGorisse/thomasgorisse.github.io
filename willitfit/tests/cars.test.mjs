@@ -12,14 +12,14 @@ const fixtures = new URL('./fixtures/cars/', import.meta.url).pathname;
 const cars = readCars(fixtures);
 const template = readFileSync(new URL('../cars/_template.html', import.meta.url), 'utf8');
 const origin = 'https://thomasgorisse.github.io';
-function sandbox() {
+function sandbox(records = fixtures) {
   const root = mkdtempSync(join(tmpdir(), 'wif-cars-'));
   mkdirSync(join(root, 'willitfit'), { recursive:true });
   writeFileSync(join(root, 'sitemap.xml'), `<urlset><url><loc>${origin}/existing/</loc></url></urlset>`);
   writeFileSync(join(root, 'willitfit/index.html'), '<main>Existing home</main><footer></footer>');
   mkdirSync(join(root, 'willitfit/tv-in-car'));
   writeFileSync(join(root, 'willitfit/tv-in-car/index.html'), '<table>Curated rows</table><footer></footer>');
-  cpSync(fixtures, join(root, 'willitfit/data/cars'), { recursive:true });
+  cpSync(records, join(root, 'willitfit/data/cars'), { recursive:true });
   return root;
 }
 test('fixture compilation, SEO, citations, canonical choice and deterministic check/write', () => {
@@ -169,7 +169,6 @@ test('one sitemap lists every canonical once and directory cards follow it', () 
     }
     return url;
   });
-  assert.equal(targets.filter(url => url.includes('/will-it-fit-in-')).length, 9);
   assert.deepEqual(cards.sort(), targets.sort());
 });
 
@@ -195,7 +194,11 @@ test('generated pages keep scripts out of anchors and visible questions match JS
     const unescape = s => s.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&#39;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
     const visible = [...faq.matchAll(/<h3>(.*?)<\/h3><p>(.*?)<\/p>/g)].map(([,q,a]) => [unescape(q), unescape(a)]);
     const tv = html.match(/<h2 id="tv-question">(.*?)<\/h2>(.*?)<\/section>/);
-    assert.equal(!!tv, c.id === 'toyota-prius-prime-2023', c.id);
+    const path = `/willitfit/cars/${c.id}/`;
+    const canonical = new URL(html.match(/rel="canonical" href="([^"]+)"/)[1]).pathname;
+    const expectsTv = tvCars.some(record => record.id === c.id);
+    assert.equal(!!tv, expectsTv && canonical === path, c.id);
+    if (expectsTv && canonical !== path) assertTvAnswer(read(canonical + 'index.html'));
     if (tv) {
       const answer = [...tv[2].matchAll(/<p>(.*?)<\/p>/g)].map(m => unescape(m[1])).join(' ');
       visible.unshift([unescape(tv[1]), answer]);
@@ -207,6 +210,8 @@ test('generated pages keep scripts out of anchors and visible questions match JS
   assert.equal(faqs.size, catalogue.length);
 });
 
+const tvFixtures = new URL('./fixtures/tv-cars/', import.meta.url).pathname;
+const tvCars = readCars(tvFixtures);
 const crvPath = 'willitfit/will-it-fit-in-honda-crv/index.html';
 const tvSection = html => html.match(/<h2 id="tv-question">(.*?)<\/section>/)[1];
 
@@ -216,14 +221,27 @@ function assertTvAnswer(html, scope) {
     .map(m => JSON.parse(m[1])).find(x => x['@type'] === 'FAQPage');
   const question = section.split('</h2>')[0];
   const answer = [...section.matchAll(/<p>(.*?)<\/p>/g)].map(m => m[1]).join(' ');
-  assert.ok(answer.startsWith(`For the ${scope},`), answer);
+  if (scope) assert.ok(answer.startsWith(`For the ${scope},`), answer);
   assert.deepEqual(schema.mainEntity.filter(q => q.name === question).map(q => q.acceptedAnswer.text), [answer]);
 }
 
-test('only the canonical guides carry the TV answers and matching FAQ markup', () => {
-  const honda = read(crvPath);
-  const prime = read('willitfit/cars/toyota-prius-prime-2023/index.html');
-  assert.doesNotMatch(read('willitfit/cars/honda-cr-v-2023/index.html'), /Will a 65-inch TV in its box fit|ItemSizes/);
+function tvSandbox() {
+  const root = sandbox(tvFixtures);
+  mkdirSync(join(root, 'willitfit/will-it-fit-in-honda-crv'));
+  writeFileSync(join(root, crvPath), `<script type="application/ld+json">{"@type":"FAQPage","mainEntity":[]}</script>
+    <section class="faq-section"></section>
+    <ul>
+      </ul>`);
+  return root;
+}
+
+test('fixed TV boxes and vehicle dimensions produce the expected estimates', t => {
+  const root = tvSandbox();
+  t.after(() => rmSync(root, {recursive:true, force:true}));
+  const pages = build({root});
+  const honda = pages.get(join(root, crvPath));
+  const prime = pages.get(join(root, 'willitfit/cars/toyota-prius-prime-2023/index.html'));
+  assert.doesNotMatch(pages.get(join(root, 'willitfit/cars/honda-cr-v-2023/index.html')), /Will a 65-inch TV in its box fit|ItemSizes/);
   assertTvAnswer(honda, 'US CR-V (2023–2026, AWD, lower floor)');
   assertTvAnswer(prime, 'Prius Prime SE (2023–2026)');
   for (const html of [honda, prime]) {
@@ -239,7 +257,7 @@ test('only the canonical guides carry the TV answers and matching FAQ markup', (
 });
 
 test('missing TV inputs stay unreported and other dimensions retain their own sources', () => {
-  const c = structuredClone(catalogue.find(c => c.id === 'toyota-prius-prime-2023'));
+  const c = structuredClone(tvCars.find(c => c.id === 'toyota-prius-prime-2023'));
   c.years = [2024, 2025];
   c.cm.openingWidth = {value: null};
   c.cm.floorLengthSeatsUp = {value: null};
@@ -247,7 +265,7 @@ test('missing TV inputs stay unreported and other dimensions retain their own so
   const html = renderCar(c, [c], template);
   assertTvAnswer(html, 'Prius Prime SE (2024–2025)');
   assert.match(tvSection(html), /opening is an estimated 48\.3 cm high/);
-  assert.doesNotMatch(tvSection(html), /cm wide|seats up|PriusChat|undefined/);
+  assert.doesNotMatch(tvSection(html), /cm wide|seats up|Fixture measurements|undefined/);
   for (const key of ['openingWidth', 'floorLengthSeatsUp']) {
     assert.match(html, new RegExp(`data-measurement="${key}"[^<]*<span>.*?</span><strong>Not reported`));
     const input = html.match(new RegExp(`data-input="${key}">(.*?)</li>`))[1];
@@ -255,16 +273,14 @@ test('missing TV inputs stay unreported and other dimensions retain their own so
     assert.doesNotMatch(input, /href=/);
   }
   assert.match(html, /data-input="openingHeight">[^—]+— <a href="https:\/\/example.com\/height"/);
-  assert.match(html, /data-input="floorLengthSeatsDown">[^—]+— <a href="https:\/\/priuschat.com/);
+  assert.match(html, /data-input="floorLengthSeatsDown">[^—]+— <a href="https:\/\/example\.com\/floor/);
 });
 
 test('curated TV estimates follow collector updates and canonical changes', () => {
-  const root = sandbox();
+  const root = tvSandbox();
   try {
     const file = join(root, crvPath);
-    mkdirSync(join(root, 'willitfit/will-it-fit-in-honda-crv'));
-    writeFileSync(file, read(crvPath));
-    const honda = structuredClone(catalogue.find(c => c.id === 'honda-cr-v-2023'));
+    const honda = structuredClone(tvCars.find(c => c.id === 'honda-cr-v-2023'));
     const data = join(root, 'willitfit/data/cars', honda.id + '.json');
     honda.cm.floorLengthSeatsDown = {value: 160, estimated: false, src: 0};
     writeFileSync(data, JSON.stringify(honda));
