@@ -18,7 +18,7 @@ export const FIELDS = {
   floorLengthSeatsDown: ['Floor length (seats folded)', 'lDown', 'seatsDownLengthCm']
 };
 export const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
-const json = x => JSON.stringify(x).replace(/</g, '\\u003c').replace(/&/g, '\\u0026');
+const json = (x, indent) => JSON.stringify(x, null, indent).replace(/</g, '\\u003c').replace(/&/g, '\\u0026');
 const link = (url, label) => `<a href="${escape(url)}">${escape(label)}</a>`;
 const label = c => `${c.make} ${c.model}`;
 const years = c => Array.isArray(c.years) ? c.years.join('–') : String(c.years);
@@ -112,10 +112,12 @@ const cartonSource = 'https://itemsizes.com/tv/box-dimensions/';
 const tvQuestions = {
   'honda-cr-v-2023': {
     question: 'Will a 65-inch TV in its box fit in a Honda CR-V?',
+    vehicle: 'US CR-V (2023–2026, AWD, lower floor)',
     boxes: [[62, 36, 6], [65, 39, 9]]
   },
   'toyota-prius-prime-2023': {
     question: 'Will a 75-inch TV fit in the trunk of a Prius Prime?',
+    vehicle: 'Prius Prime SE',
     boxes: [[70, 41, 6], [73, 44, 9]]
   }
 };
@@ -131,31 +133,45 @@ function tvQuestion(c, car) {
     const folded = up.status === 'no';
     const best = folded ? down : up;
     const margin = fm.fmtMargin(best.margin, 'cm');
-    if (best.status === 'no') return { verdict: 'No. It won’t fit even diagonally with the seats folded.', detail: `is ${margin} ${best.note}` };
-    const seats = folded ? 'Only with the rear seats folded' : 'Yes, with the rear seats up';
-    const verdict = best.carry === 'Flat, lengthwise' && fm.checkBoxInCar(item, car, folded, false).status === 'no'
-      ? `${seats} and the box flat. It won’t fit upright.`
-      : `${seats} (${best.carry.toLowerCase()}).`;
+    if (best.status === 'no') return {
+      verdict: 'doesn’t fit even when rotated on the cargo floor',
+      missed: true,
+      detail: `is ${margin} ${best.note} in the best straight position`
+    };
+    const seats = folded ? 'with the rear seats folded' : 'with the rear seats up';
+    const flatOnly = best.carry === 'Flat, lengthwise' && fm.checkBoxInCar(item, car, folded, false).status === 'no';
     const fit = best.status === 'tight' ? 'is a tight fit' : 'likely fits';
+    const verdict = flatOnly ? `${fit} flat but not upright ${seats}` : `${fit} ${seats} (${best.carry.toLowerCase()})`;
     return { verdict, detail: `${fit} with ${margin} to spare` };
   });
   const [small, large] = results;
-  const verdict = small.verdict === large.verdict ? small.verdict : `Smaller box: ${small.verdict} Larger box: ${large.verdict}`;
+  const verdict = small.missed && large.missed ? 'neither box fits even when rotated on the cargo floor'
+    : small.verdict === large.verdict ? `each box ${small.verdict}`
+    : `the smaller box ${small.verdict} and the larger box ${large.verdict}`;
   const range = tv.boxes.map(box => box.join(' × ') + ' in').join(' to ');
-  const dim = key => `${c.cm[key].estimated ? 'an estimated ' : ''}${car[FIELDS[key][1]]} cm`;
-  const folded = c.cm.floorLengthSeatsDown.value == null
-    ? `${car.lDown} cm folded (app’s generic ${fallback(c).id.toUpperCase()} estimate)`
-    : `${dim('floorLengthSeatsDown')} folded`;
-  const vehicle = source(c, c.cm.openingWidth.src);
+  // Only quote reported fields here. The linked inputs carry each field’s own source.
+  const dim = d => `${d.estimated ? 'an estimated ' : ''}${d.value} cm`;
+  const { openingWidth, openingHeight, floorLengthSeatsUp, floorLengthSeatsDown } = c.cm;
+  const floor = floorLengthSeatsDown.value === null
+    ? `a ${car.lDown} cm folded floor (generic ${fallback(c).id.toUpperCase()} fallback, no measurement reported)`
+    : `${dim(floorLengthSeatsDown)} of floor length with the rear seats folded`;
+  const opening = [];
+  if (openingWidth.value !== null) opening.push(`${dim(openingWidth)} wide`);
+  if (openingHeight.value !== null) opening.push(`${dim(openingHeight)} high`);
+  const dimensions = [];
+  if (opening.length) dimensions.push(`The opening is ${opening.join(' by ')}.`);
+  if (floorLengthSeatsUp.value !== null) dimensions.push(`With the seats up, the floor is ${dim(floorLengthSeatsUp)} long.`);
   const paragraphs = [
-    verdict,
-    `${vehicle.name.split(' – ')[0]} reports an opening ${dim('openingWidth')} wide by ${dim('openingHeight')} high. Floor length is ${dim('floorLengthSeatsUp')} with seats up and ${folded}.`,
+    `For the ${tv.vehicle}, our model estimates that ${verdict}, assuming ${floor}.`,
+    dimensions.join(' '),
     `ItemSizes puts typical boxes at ${range} (width × height × depth). The smaller box ${small.detail}. The larger box ${large.detail}. Measure your own box and follow the manufacturer’s transport instructions.`
-  ];
-  const refs = `${link(vehicle.url, 'Trunk measurements')} · ${link(cartonSource, 'ItemSizes TV box ranges')}`;
+  ].filter(Boolean);
+  const refs = `${link('#calculation-inputs', car.estimated ? 'Calculation sources and estimated inputs' : 'Calculation sources')} · ${link(cartonSource, 'ItemSizes TV box ranges')}`;
   const html = `      <section aria-labelledby="tv-question"><h2 id="tv-question">${escape(tv.question)}</h2>${paragraphs.map(p => `<p>${escape(p)}</p>`).join('')}<p class="spec-source">${refs}</p></section>\n`;
   return { html, faq: [tv.question, paragraphs.join(' ')] };
 }
+
+const faqEntity = ([name, text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}});
 
 export function renderCar(c, cars, template, stats = comparisons(cars)) {
   const { car, inputs } = prepare(c);
@@ -168,7 +184,7 @@ export function renderCar(c, cars, template, stats = comparisons(cars)) {
   const url = ORIGIN + path(c);
   const canonical = ORIGIN + canonicalPath(c);
   const faq = questions(c, car, word);
-  const tv = tvQuestion(c, car);
+  const tv = canonical === url && tvQuestion(c, car);
   const allQuestions = tv ? [tv.faq, ...faq] : faq;
   // Neighbours in the sorted list, both sides and wrapping round, so every car is linked from its
   // siblings (same make, then same body) instead of every page pointing at the same first few.
@@ -188,7 +204,7 @@ export function renderCar(c, cars, template, stats = comparisons(cars)) {
     applicationJson: json({'@context':'https://schema.org', '@type':'WebApplication', name:title, description, url, applicationCategory:'UtilitiesApplication', operatingSystem:'Web', isAccessibleForFree:true}),
     breadcrumbJson: json({'@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[['Will It Fit','/willitfit/'], ['All cars','/willitfit/cars/'], [label(c),path(c)]].map(([name,p],i) => ({'@type':'ListItem',position:i+1,name,item:ORIGIN+p}))}),
     tvQuestion: tv?.html || '',
-    faqJson: json({'@context':'https://schema.org', '@type':'FAQPage', mainEntity:allQuestions.map(([name,text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}),
+    faqJson: json({'@context':'https://schema.org', '@type':'FAQPage', mainEntity:allQuestions.map(faqEntity)}),
     faq: faq.map(([q,a]) => `<h3>${escape(q)}</h3><p>${escape(a)}</p>`).join('\n'),
     related: [...relatedCars.map(x => `<li>${link(canonicalPath(x), `${label(x)} (${years(x)})`)}</li>`), ...guides.map(g => `<li>${link(`/willitfit/${g}-in-car/`, `${g.toUpperCase()} in car guide`)}</li>`), '<li><a href="/willitfit/cars/">Browse all cars</a></li>'].join('\n')
   };
@@ -198,13 +214,40 @@ export function renderCar(c, cars, template, stats = comparisons(cars)) {
     return escape(values[key]);
   });
 }
-const START = '<!-- wif-car-pages:start -->';
-const END = '<!-- wif-car-pages:end -->';
-function block(html, content, before) {
+function block(html, content, before, tag = 'wif-car-pages') {
+  const START = `<!-- ${tag}:start -->`;
+  const END = `<!-- ${tag}:end -->`;
   const region = `${START}\n${content}\n${END}`;
   if (html.includes(START)) return html.replace(new RegExp(`${START}[\\s\\S]*?${END}`), () => region);
   if (!html.includes(before)) throw Error(`Missing insertion point ${before}`);
   return html.replace(before, `${region}\n${before}`);
+}
+// Keep the collector vehicle separate from the curated guide’s reference trim and table.
+function curatedTv(html, c) {
+  if (!c && !html.includes('<!-- wif-tv:start -->')) return html;
+  let tv;
+  if (c) {
+    const { car, inputs } = prepare(c);
+    tv = tvQuestion(c, car);
+    const content = `    <section class="panel">
+${tv.html}      <h3 id="calculation-inputs">TV calculation inputs for the ${escape(tvQuestions[c.id].vehicle)}</h3>
+      ${inputs}
+    </section>`;
+    html = block(html, content, '    <section class="faq-section"', 'wif-tv');
+  } else {
+    html = html.replace(/<!-- wif-tv:start -->[\s\S]*?<!-- wif-tv:end -->\n/, '');
+  }
+  let updated = false;
+  html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (script, raw) => {
+    const schema = JSON.parse(raw);
+    if (schema['@type'] !== 'FAQPage') return script;
+    schema.mainEntity = schema.mainEntity.filter(q => q['@id'] !== '#tv-question');
+    if (tv) schema.mainEntity.unshift({ '@id': '#tv-question', ...faqEntity(tv.faq) });
+    updated = true;
+    return script.replace(raw, () => `\n${json(schema, 2)}\n  `);
+  });
+  if (!updated) throw Error(`${c?.id || 'TV guide'}: missing curated FAQPage`);
+  return html;
 }
 const slugId = x => fold(x).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const BODY_LABELS = { suv: 'SUV', mpv: 'MPV', hatchback: 'Hatchback', sedan: 'Sedan', estate: 'Wagon / Estate', van: 'Van', crossover: 'Crossover', pickup: 'Pickup' };
@@ -321,7 +364,9 @@ export function build({root = ROOT, today = new Date().toISOString().slice(0, 10
     const siblings = cars.filter(c => slug(label(c)) === model && canonicalPath(c) !== url);
     const links = siblings.map(c => link(canonicalPath(c), `${label(c)} (${years(c)})`));
     links.push(link('/willitfit/cars/', 'Browse all cars'));
-    out.set(file, block(readFileSync(file, 'utf8'), links.map(a => `        <li>${a}</li>`).join('\n'), '      </ul>'));
+    const html = block(readFileSync(file, 'utf8'), links.map(a => `        <li>${a}</li>`).join('\n'), '      </ul>');
+    const signal = cars.find(c => tvQuestions[c.id] && canonicalPath(c) === url);
+    out.set(file, curatedTv(html, signal));
   }
 
   const sitemap = join(root, 'sitemap.xml');

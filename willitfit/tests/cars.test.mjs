@@ -195,7 +195,7 @@ test('generated pages keep scripts out of anchors and visible questions match JS
     const unescape = s => s.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&#39;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
     const visible = [...faq.matchAll(/<h3>(.*?)<\/h3><p>(.*?)<\/p>/g)].map(([,q,a]) => [unescape(q), unescape(a)]);
     const tv = html.match(/<h2 id="tv-question">(.*?)<\/h2>(.*?)<\/section>/);
-    assert.equal(!!tv, ['honda-cr-v-2023', 'toyota-prius-prime-2023'].includes(c.id), c.id);
+    assert.equal(!!tv, c.id === 'toyota-prius-prime-2023', c.id);
     if (tv) {
       const answer = [...tv[2].matchAll(/<p>(.*?)<\/p>/g)].map(m => unescape(m[1])).join(' ');
       visible.unshift([unescape(tv[1]), answer]);
@@ -207,21 +207,69 @@ test('generated pages keep scripts out of anchors and visible questions match JS
   assert.equal(faqs.size, catalogue.length);
 });
 
-test('TV answers check both carton sizes against the resolved car dimensions', () => {
-  const section = c => renderCar(c, catalogue, template).match(/<h2 id="tv-question">(.*?)<\/section>/)[1];
-  const honda = structuredClone(catalogue.find(c => c.id === 'honda-cr-v-2023'));
-  const crv = section(honda);
-  assert.match(crv, /Only with the rear seats folded and the box flat/);
-  assert.match(crv, /175 cm folded .*generic SUV estimate/);
+const crvPath = 'willitfit/will-it-fit-in-honda-crv/index.html';
+const tvSection = html => html.match(/<h2 id="tv-question">(.*?)<\/section>/)[1];
+
+test('only the canonical guides carry the TV answers and matching FAQ markup', () => {
+  const honda = read(crvPath);
+  const prime = read('willitfit/cars/toyota-prius-prime-2023/index.html');
+  assert.doesNotMatch(read('willitfit/cars/honda-cr-v-2023/index.html'), /Will a 65-inch TV in its box fit|ItemSizes/);
+  for (const html of [honda, prime]) {
+    const section = tvSection(html);
+    assert.match(section, /href="#calculation-inputs">Calculation sources and estimated inputs/);
+    assert.equal(html.match(/id="calculation-inputs"/g).length, 1);
+    const schema = [...html.matchAll(/type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(m => JSON.parse(m[1])).find(x => x['@type'] === 'FAQPage');
+    const question = section.split('</h2>')[0];
+    const answer = [...section.matchAll(/<p>(.*?)<\/p>/g)].map(m => m[1]).join(' ');
+    assert.deepEqual(schema.mainEntity.filter(q => q.name === question).map(q => q.acceptedAnswer.text), [answer]);
+  }
+  const crv = tvSection(honda);
+  assert.match(crv, /US CR-V.*model estimates.*flat but not upright.*rear seats folded.*175 cm folded floor .*generic SUV fallback/);
   assert.match(crv, /62 × 36 × 6 in to 65 × 39 × 9 in.*12\.7 cm to spare.*5 cm to spare/);
-  const prime = section(catalogue.find(c => c.id === 'toyota-prius-prime-2023'));
-  assert.match(prime, /No\. .*even diagonally.*estimated 48\.3 cm/);
-  assert.match(prime, /70 × 41 × 6 in to 73 × 44 × 9 in.*33 cm too long.*40\.6 cm too long/);
-  // A measured length between the two cartons must override the SUV fallback.
-  honda.cm.floorLengthSeatsDown = {value: 160, estimated: false, src: 0};
-  const split = section(honda);
-  assert.doesNotMatch(split, /generic SUV/);
-  assert.match(split, /smaller box likely fits with 2\.5 cm to spare.*larger box is 5\.1 cm too long/);
+  assert.match(tvSection(prime), /model estimates.*neither box fits.*rotated on the cargo floor.*144\.8 cm.*estimated 48\.3 cm/);
+  assert.match(tvSection(prime), /70 × 41 × 6 in to 73 × 44 × 9 in.*33 cm too long.*40\.6 cm too long/);
+});
+
+test('missing TV inputs stay unreported and other dimensions retain their own sources', () => {
+  const c = structuredClone(catalogue.find(c => c.id === 'toyota-prius-prime-2023'));
+  c.cm.openingWidth = {value: null};
+  c.cm.floorLengthSeatsUp = {value: null};
+  c.cm.openingHeight.src = c.sources.push({name:'Other source', url:'https://example.com/height'}) - 1;
+  const html = renderCar(c, [c], template);
+  assert.match(tvSection(html), /opening is an estimated 48\.3 cm high/);
+  assert.doesNotMatch(tvSection(html), /cm wide|seats up|PriusChat|undefined/);
+  for (const key of ['openingWidth', 'floorLengthSeatsUp']) {
+    assert.match(html, new RegExp(`data-measurement="${key}"[^<]*<span>.*?</span><strong>Not reported`));
+    const input = html.match(new RegExp(`data-input="${key}">(.*?)</li>`))[1];
+    assert.match(input, /estimated.*App generic compact preset/);
+    assert.doesNotMatch(input, /href=/);
+  }
+  assert.match(html, /data-input="openingHeight">[^—]+— <a href="https:\/\/example.com\/height"/);
+  assert.match(html, /data-input="floorLengthSeatsDown">[^—]+— <a href="https:\/\/priuschat.com/);
+});
+
+test('curated TV estimates follow collector updates and canonical changes', () => {
+  const root = sandbox();
+  try {
+    const file = join(root, crvPath);
+    mkdirSync(join(root, 'willitfit/will-it-fit-in-honda-crv'));
+    writeFileSync(file, read(crvPath));
+    const honda = structuredClone(catalogue.find(c => c.id === 'honda-cr-v-2023'));
+    const data = join(root, 'willitfit/data/cars', honda.id + '.json');
+    honda.cm.floorLengthSeatsDown = {value: 160, estimated: false, src: 0};
+    writeFileSync(data, JSON.stringify(honda));
+    generate({root}, true);
+    const html = readFileSync(file, 'utf8');
+    assert.doesNotMatch(html, /generic SUV|175 cm folded floor/);
+    assert.match(tvSection(html), /smaller box likely fits with 2\.5 cm to spare.*larger box is 5\.1 cm too long/);
+    assert.deepEqual(generate({root}), []);
+    honda.years = '2025–2026';
+    writeFileSync(data, JSON.stringify(honda));
+    const out = build({root});
+    assert.doesNotMatch(out.get(file), /tv-question|Will a 65-inch TV in its box fit/);
+    assert.match(out.get(join(root, 'willitfit/cars', honda.id, 'index.html')), /id="tv-question"/);
+  } finally { rmSync(root, {recursive:true, force:true}); }
 });
 
 test('FAQ uses reported dimensions, never generic inputs, and compares actual matrix limits', () => {
