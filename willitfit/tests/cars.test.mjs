@@ -261,12 +261,16 @@ test('missing TV inputs stay unreported and other dimensions retain their own so
   c.years = [2024, 2025];
   c.cm.openingWidth = {value: null};
   c.cm.floorLengthSeatsUp = {value: null};
+  c.cm.floorWidth = {value: null};
+  c.cm.height.estimated = true;
   c.cm.openingHeight.src = c.sources.push({name:'Other source', url:'https://example.com/height'}) - 1;
   const html = renderCar(c, [c], template);
   assertTvAnswer(html, 'Prius Prime SE (2024–2025)');
   assert.match(tvSection(html), /opening is an estimated 48\.3 cm high/);
-  assert.doesNotMatch(tvSection(html), /cm wide|seats up|Fixture measurements|undefined/);
-  for (const key of ['openingWidth', 'floorLengthSeatsUp']) {
+  assert.doesNotMatch(tvSection(html), /cm wide|Fixture measurements|undefined/);
+  assert.match(tvSection(html), /generic compact preset.*opening width.*floor length \(seats up\).*narrowest floor width/);
+  assert.match(tvSection(html), /usable interior height.*estimated 57\.2 cm/);
+  for (const key of ['openingWidth', 'floorLengthSeatsUp', 'floorWidth']) {
     assert.match(html, new RegExp(`data-measurement="${key}"[^<]*<span>.*?</span><strong>Not reported`));
     const input = html.match(new RegExp(`data-input="${key}">(.*?)</li>`))[1];
     assert.match(input, /estimated.*App generic compact preset/);
@@ -282,10 +286,12 @@ test('curated TV estimates follow collector updates and canonical changes', () =
     const file = join(root, crvPath);
     const honda = structuredClone(tvCars.find(c => c.id === 'honda-cr-v-2023'));
     const data = join(root, 'willitfit/data/cars', honda.id + '.json');
+    honda.sources[0].url = 'https://example.com/?price=$&trim=awd';
     honda.cm.floorLengthSeatsDown = {value: 160, estimated: false, src: 0};
     writeFileSync(data, JSON.stringify(honda));
     generate({root}, true);
     const html = readFileSync(file, 'utf8');
+    assert.ok(html.includes('href="https://example.com/?price=$&amp;trim=awd"'));
     assert.doesNotMatch(html, /generic SUV|175 cm folded floor/);
     assert.match(tvSection(html), /smaller box likely fits with 2\.5 cm to spare.*larger box is 5\.1 cm too long/);
     assert.deepEqual(generate({root}), []);

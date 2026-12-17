@@ -150,7 +150,6 @@ function tvQuestion(c, car) {
     : small.verdict === large.verdict ? `each box ${small.verdict}`
     : `the smaller box ${small.verdict} and the larger box ${large.verdict}`;
   const range = tv.boxes.map(box => box.join(' × ') + ' in').join(' to ');
-  // Only quote reported fields here. The linked inputs carry each field’s own source.
   const dim = d => `${d.estimated ? 'an estimated ' : ''}${d.value} cm`;
   const { openingWidth, openingHeight, floorLengthSeatsUp, floorLengthSeatsDown } = c.cm;
   const floor = floorLengthSeatsDown.value === null
@@ -162,6 +161,16 @@ function tvQuestion(c, car) {
   const dimensions = [];
   if (opening.length) dimensions.push(`The opening is ${opening.join(' by ')}.`);
   if (floorLengthSeatsUp.value !== null) dimensions.push(`With the seats up, the floor is ${dim(floorLengthSeatsUp)} long.`);
+  const missing = [];
+  for (const [key, [title, short]] of Object.entries(FIELDS)) {
+    if (key === 'floorLengthSeatsDown') continue; // Already disclosed in the verdict.
+    const d = c.cm[key];
+    if (d.value === null) missing.push(`${title.toLowerCase()} (${car[short]} cm)`);
+    else if (d.estimated && (key === 'floorWidth' || key === 'height')) {
+      dimensions.push(`The ${title.toLowerCase()} is ${dim(d)}.`);
+    }
+  }
+  if (missing.length) dimensions.push(`For unreported dimensions, the model uses the generic ${fallback(c).id} preset to estimate ${missing.join(', ')}.`);
   const paragraphs = [
     `For the ${vehicle}, our model estimates that ${verdict}, assuming ${floor}.`,
     dimensions.join(' '),
@@ -221,7 +230,7 @@ function block(html, content, before, tag = 'wif-car-pages') {
   const region = `${START}\n${content}\n${END}`;
   if (html.includes(START)) return html.replace(new RegExp(`${START}[\\s\\S]*?${END}`), () => region);
   if (!html.includes(before)) throw Error(`Missing insertion point ${before}`);
-  return html.replace(before, `${region}\n${before}`);
+  return html.replace(before, () => `${region}\n${before}`);
 }
 // Keep the collector vehicle separate from the curated guide’s reference trim and table.
 function curatedTv(html, c) {
