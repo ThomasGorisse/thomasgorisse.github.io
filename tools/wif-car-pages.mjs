@@ -107,6 +107,56 @@ function measured(c) {
   }
   return entries.join('\n');
 }
+// ItemSizes typical carton allowances, width × height × depth in inches.
+const cartonSource = 'https://itemsizes.com/tv/box-dimensions/';
+const tvQuestions = {
+  'honda-cr-v-2023': {
+    question: 'Will a 65-inch TV in its box fit in a Honda CR-V?',
+    boxes: [[62, 36, 6], [65, 39, 9]]
+  },
+  'toyota-prius-prime-2023': {
+    question: 'Will a 75-inch TV fit in the trunk of a Prius Prime?',
+    boxes: [[70, 41, 6], [73, 44, 9]]
+  }
+};
+
+function tvQuestion(c, car) {
+  const tv = tvQuestions[c.id];
+  if (!tv) return;
+  const results = tv.boxes.map(box => {
+    const [w, h, d] = box.map(inches => inches * 2.54);
+    const item = {w, h, d};
+    const up = fm.checkBoxInCar(item, car, false, true);
+    const down = fm.checkBoxInCar(item, car, true, true);
+    const folded = up.status === 'no';
+    const best = folded ? down : up;
+    const margin = fm.fmtMargin(best.margin, 'cm');
+    if (best.status === 'no') return { verdict: 'No. It won’t fit even diagonally with the seats folded.', detail: `is ${margin} ${best.note}` };
+    const seats = folded ? 'Only with the rear seats folded' : 'Yes, with the rear seats up';
+    const verdict = best.carry === 'Flat, lengthwise' && fm.checkBoxInCar(item, car, folded, false).status === 'no'
+      ? `${seats} and the box flat. It won’t fit upright.`
+      : `${seats} (${best.carry.toLowerCase()}).`;
+    const fit = best.status === 'tight' ? 'is a tight fit' : 'likely fits';
+    return { verdict, detail: `${fit} with ${margin} to spare` };
+  });
+  const [small, large] = results;
+  const verdict = small.verdict === large.verdict ? small.verdict : `Smaller box: ${small.verdict} Larger box: ${large.verdict}`;
+  const range = tv.boxes.map(box => box.join(' × ') + ' in').join(' to ');
+  const dim = key => `${c.cm[key].estimated ? 'an estimated ' : ''}${car[FIELDS[key][1]]} cm`;
+  const folded = c.cm.floorLengthSeatsDown.value == null
+    ? `${car.lDown} cm folded (app’s generic ${fallback(c).id.toUpperCase()} estimate)`
+    : `${dim('floorLengthSeatsDown')} folded`;
+  const vehicle = source(c, c.cm.openingWidth.src);
+  const paragraphs = [
+    verdict,
+    `${vehicle.name.split(' – ')[0]} reports an opening ${dim('openingWidth')} wide by ${dim('openingHeight')} high. Floor length is ${dim('floorLengthSeatsUp')} with seats up and ${folded}.`,
+    `ItemSizes puts typical boxes at ${range} (width × height × depth). The smaller box ${small.detail}. The larger box ${large.detail}. Measure your own box and follow the manufacturer’s transport instructions.`
+  ];
+  const refs = `${link(vehicle.url, 'Trunk measurements')} · ${link(cartonSource, 'ItemSizes TV box ranges')}`;
+  const html = `      <section aria-labelledby="tv-question"><h2 id="tv-question">${escape(tv.question)}</h2>${paragraphs.map(p => `<p>${escape(p)}</p>`).join('')}<p class="spec-source">${refs}</p></section>\n`;
+  return { html, faq: [tv.question, paragraphs.join(' ')] };
+}
+
 export function renderCar(c, cars, template, stats = comparisons(cars)) {
   const { car, inputs } = prepare(c);
   const word = /^(US|CA)(-|$)/i.test(c.markets[0]) ? 'trunk' : 'boot';
@@ -118,6 +168,8 @@ export function renderCar(c, cars, template, stats = comparisons(cars)) {
   const url = ORIGIN + path(c);
   const canonical = ORIGIN + canonicalPath(c);
   const faq = questions(c, car, word);
+  const tv = tvQuestion(c, car);
+  const allQuestions = tv ? [tv.faq, ...faq] : faq;
   // Neighbours in the sorted list, both sides and wrapping round, so every car is linked from its
   // siblings (same make, then same body) instead of every page pointing at the same first few.
   const around = (group, n) => {
@@ -135,7 +187,8 @@ export function renderCar(c, cars, template, stats = comparisons(cars)) {
     carJson: json(car),
     applicationJson: json({'@context':'https://schema.org', '@type':'WebApplication', name:title, description, url, applicationCategory:'UtilitiesApplication', operatingSystem:'Web', isAccessibleForFree:true}),
     breadcrumbJson: json({'@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[['Will It Fit','/willitfit/'], ['All cars','/willitfit/cars/'], [label(c),path(c)]].map(([name,p],i) => ({'@type':'ListItem',position:i+1,name,item:ORIGIN+p}))}),
-    faqJson: json({'@context':'https://schema.org', '@type':'FAQPage', mainEntity:faq.map(([name,text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}),
+    tvQuestion: tv?.html || '',
+    faqJson: json({'@context':'https://schema.org', '@type':'FAQPage', mainEntity:allQuestions.map(([name,text]) => ({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}),
     faq: faq.map(([q,a]) => `<h3>${escape(q)}</h3><p>${escape(a)}</p>`).join('\n'),
     related: [...relatedCars.map(x => `<li>${link(canonicalPath(x), `${label(x)} (${years(x)})`)}</li>`), ...guides.map(g => `<li>${link(`/willitfit/${g}-in-car/`, `${g.toUpperCase()} in car guide`)}</li>`), '<li><a href="/willitfit/cars/">Browse all cars</a></li>'].join('\n')
   };
