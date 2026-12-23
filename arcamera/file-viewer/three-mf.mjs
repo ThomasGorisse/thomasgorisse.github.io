@@ -235,7 +235,8 @@ export async function parse3MF(zip) {
       doc.palettes.get(Number(object.pid))?.[Number(object.pindex)] ||
       colors.get(rootId + '/' + ref.id) ||
       inherited ||
-      colors.get(rootId);
+      colors.get(rootId) ||
+      colors.filaments[0]; // sliced with the first filament unless told otherwise
     for (const [index, component] of object.components.entries()) {
       // Flush parts of a multicolour object: the last one wins, as when sliced.
       if (!ancestry.length) {
