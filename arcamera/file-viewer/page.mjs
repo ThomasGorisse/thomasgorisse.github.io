@@ -577,6 +577,8 @@ async function save(formatName) {
 }
 
 /* Wire up UI controls */
+// Android knows no type for .stl or .3mf: with a filter, its picker greys them out.
+if (/Android/i.test(navigator.userAgent)) fileInput.removeAttribute('accept');
 fileInput.onchange = (e) => {
   const picked = e.target.files?.[0];
   e.target.value = '';
