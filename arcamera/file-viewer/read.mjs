@@ -2,6 +2,7 @@ import { MAX_FILE, MiB, check, extension, ViewerError } from './model.mjs';
 import { Zip } from './zip.mjs';
 
 const formats = new Set(['stl', 'obj', 'ply', '3mf', 'glb', 'gltf']);
+const isModel = (name) => /^3D\/[^/]+\.model$/i.test(name);
 export async function openSource(file) {
   check(file.size <= MAX_FILE, 'limit');
   check(file.size > 0, 'empty');
@@ -16,6 +17,9 @@ export async function openSource(file) {
         !name.startsWith('__MACOSX/') &&
         !name.split('/').at(-1).startsWith('.'),
     );
+    // A 3MF is a ZIP, and some apps rename it that way.
+    if (!choices.length && [...zip.entries.keys()].some(isModel))
+      return { bytes, name: file.name.replace(/\.zip$/i, '.3mf') };
     check(choices.length, 'empty');
     return { zip, choices };
   }
@@ -26,6 +30,7 @@ export async function readSource(source, choice) {
   if (source.choices) {
     name = choice ?? source.choices[0];
     check(source.choices.includes(name));
+    zip.expanded = 0; // the quota is for one model, not for a visit
     bytes = await zip.read(name);
   }
   const ext = extension(name);
@@ -54,6 +59,15 @@ export async function readFile(file, choice) {
 
 // Check compressed image headers before browser decoding. Limit total decoded
 // pixels, including textures embedded in otherwise very small files.
+// What the file is, whatever its name says.
+const imageType = (b) =>
+  b[0] === 0x89 && b[1] === 0x50
+    ? 'image/png'
+    : b[0] === 0xff && b[1] === 0xd8
+      ? 'image/jpeg'
+      : b[0] === 0x52 && b[8] === 0x57
+        ? 'image/webp'
+        : null;
 function imageSize({ bytes, mime }) {
   const d = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   if (mime === 'image/png') {
@@ -102,14 +116,17 @@ async function validateImages(model) {
   check(model.images.length <= 128, 'limit');
   for (const image of model.images) {
     check((bytes += image.bytes.length) <= 64 * MiB, 'limit');
+    image.mime = imageType(image.bytes) || image.mime;
     const [w, h] = imageSize(image);
     check(
       w > 0 &&
         h > 0 &&
         w <= 8192 &&
         h <= 8192 &&
-        (pixels += w * h) <= 48_000_000,
+        (pixels += w * h) <= 300_000_000,
       'limit',
     );
+    image.width = w;
+    image.height = h;
   }
 }

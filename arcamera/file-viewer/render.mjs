@@ -6,6 +6,7 @@ const wrap = {
   10497: THREE.RepeatWrapping,
 };
 
+const MAX_PIXELS = 40_000_000;
 export class ModelRenderer {
   constructor(canvas, onFrame, onNotice, onError) {
     this.canvas = canvas;
@@ -120,19 +121,34 @@ export class ModelRenderer {
   async setModel(data) {
     this.clear();
     const generation = this.generation;
+    const pixels = data.images.reduce((n, i) => n + i.width * i.height, 0);
+    // Several 4K textures would not fit in a phone's memory: draw them smaller.
+    const shrink = Math.min(1, Math.sqrt(MAX_PIXELS / (pixels || 1)));
+    let queue = Promise.resolve();
     const bitmaps = await Promise.all(
       data.images.map(async (image) => {
+        const turn = queue;
+        let done;
+        if (shrink < 1) queue = new Promise((resolve) => (done = resolve));
         try {
+          await turn;
           return await createImageBitmap(
             new Blob([image.bytes], { type: image.mime }),
             {
               imageOrientation: 'none',
               colorSpaceConversion: 'none',
               premultiplyAlpha: 'none',
+              ...(shrink < 1 && {
+                resizeWidth: Math.max(1, Math.round(image.width * shrink)),
+                resizeHeight: Math.max(1, Math.round(image.height * shrink)),
+                resizeQuality: 'high',
+              }),
             },
           );
         } catch {
           return null;
+        } finally {
+          done?.();
         }
       }),
     );
@@ -203,7 +219,7 @@ export class ModelRenderer {
         c = Math.cos(spec.rotation || 0),
         s = Math.sin(spec.rotation || 0);
       t.matrixAutoUpdate = false;
-      t.matrix.set(sx * c, -sy * s, x, sx * s, sy * c, y, 0, 0, 1);
+      t.matrix.set(sx * c, sy * s, x, -sx * s, sy * c, y, 0, 0, 1);
     }
     t.needsUpdate = true;
     this.textures.set(key, t);
@@ -309,7 +325,10 @@ export class ModelRenderer {
   }
   reset() {
     this.yaw = 0.75;
-    this.pitch = 0.42;
+    // A flat piece is looked at from higher, or its face would not show.
+    const size = this.data?.max.map((v, i) => v - this.data.min[i]) || [1, 1, 1];
+    const ratio = size[1] / (Math.max(size[0], size[2]) || 1);
+    this.pitch = 0.42 + 0.46 * Math.max(0, Math.min(1, (0.4 - ratio) / 0.25));
     this.zoomFactor = 1;
     this.invalidate();
   }

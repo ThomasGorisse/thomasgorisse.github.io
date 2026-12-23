@@ -1389,3 +1389,9 @@ html[data-brand] canvas#cv:active {
     animation: none;
   }
 }
+
+/* Building-sized models: the whole number stays readable. */
+.dim-cell b.is-long {
+  font-size: 0.78rem;
+  letter-spacing: -0.02em;
+}

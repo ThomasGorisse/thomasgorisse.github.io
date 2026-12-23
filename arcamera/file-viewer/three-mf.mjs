@@ -147,11 +147,8 @@ async function bambuColors(zip) {
   const result = new Map();
   result.filaments = await filaments(zip);
   result.helpers = new Set();
-  if (
-    !zip.entries.has('Metadata/project_settings.config') ||
-    !zip.entries.has('Metadata/model_settings.config')
-  )
-    return result;
+  result.volumes = await prusaVolumes(zip, result.filaments);
+  if (!zip.entries.has('Metadata/model_settings.config')) return result;
   try {
     let object, part;
     xml(
@@ -178,6 +175,46 @@ async function bambuColors(zip) {
     /* Optional slicer metadata may use another schema. */
   }
   return result;
+}
+
+// PrusaSlicer keeps the parts of an object in one mesh, as ranges of triangles.
+async function prusaVolumes(zip, filaments) {
+  const objects = new Map();
+  const path = [...zip.entries.keys()].find((name) =>
+    /^Metadata\/(Slic3r|Prusa|SuperSlicer)\w*_model\.config$/i.test(name),
+  );
+  if (!path) return objects;
+  try {
+    let object, volume;
+    xml(
+      await zip.read(path, 4 * MiB),
+      (name, a) => {
+        if (name === 'object') {
+          object = { volumes: [] };
+          objects.set(a.id, object);
+        } else if (name === 'volume' && object) {
+          volume = { first: Number(a.firstid), last: Number(a.lastid) };
+          object.volumes.push(volume);
+        } else if (name === 'metadata' && object) {
+          const target = volume || object;
+          if (a.key === 'extruder')
+            target.color = filaments[Number(a.value) - 1] || target.color;
+          // Modifiers, negative volumes and support painting are never printed.
+          if (volume && a.key === 'volume_type')
+            volume.helper = a.value !== 'ModelPart';
+          if (volume && a.key === 'modifier' && a.value === '1')
+            volume.helper = true;
+        }
+      },
+      (name) => {
+        if (name === 'volume') volume = null;
+        if (name === 'object') object = null;
+      },
+    );
+  } catch {
+    /* Optional slicer metadata may use another schema. */
+  }
+  return objects;
 }
 
 export async function parse3MF(zip) {
@@ -231,11 +268,13 @@ export async function parse3MF(zip) {
       .clone()
       .multiply(ref.matrix)
       .multiply(new Matrix4().makeScale(scale, scale, scale));
-    const fallback =
+    const sliced = colors.volumes.get(ref.id);
+    let fallback =
       doc.palettes.get(Number(object.pid))?.[Number(object.pindex)] ||
       colors.get(rootId + '/' + ref.id) ||
       inherited ||
       colors.get(rootId) ||
+      sliced?.color ||
       colors.filaments[0]; // sliced with the first filament unless told otherwise
     for (const [index, component] of object.components.entries()) {
       // Flush parts of a multicolour object: the last one wins, as when sliced.
@@ -266,7 +305,22 @@ export async function parse3MF(zip) {
     const t = object.triangles.array;
     const objectPid = Number(object.pid ?? -1),
       objectIndex = Number(object.pindex ?? -1);
+    const base = fallback;
+    let volume;
     for (let i = 0; i < count; i += 8) {
+      if (sliced) {
+        const at = i / 8;
+        if (!volume || at < volume.first || at > volume.last) {
+          const index = sliced.volumes.findIndex(
+            (v) => at >= v.first && at <= v.last,
+          );
+          volume = sliced.volumes[index];
+          fallback = volume?.color || base;
+          model.part = Math.max(0, Math.min(index, 12));
+          if (look) look.part = model.part;
+        }
+        if (volume?.helper) continue;
+      }
       const pid = t[i + 3] >= 0 ? t[i + 3] : objectPid;
       const palette = doc.palettes.get(pid);
       let colored = 0;

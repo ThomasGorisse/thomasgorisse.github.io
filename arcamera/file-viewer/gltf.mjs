@@ -215,7 +215,8 @@ export async function parseGLTF(bytes, zip, path = '') {
   if ((j.extensionsUsed || []).some((x) => !supported.has(x)))
     model.notices.add('unsupported-material');
   check(
-    (j.extensionsRequired || []).every((x) => supported.has(x)),
+    (j.extensionsRequired || []).every((x) => supported.has(x) || /^KHR_(materials_|lights_|xmp)/.test(x),
+    ),
     'unsupported',
   );
   check(
@@ -373,7 +374,16 @@ export async function parseGLTF(bytes, zip, path = '') {
     };
   }
   for (const m of j.materials || []) {
-    const p = m.pbrMetallicRoughness || {};
+    const old = m.extensions?.KHR_materials_pbrSpecularGlossiness;
+    const p =
+      m.pbrMetallicRoughness ||
+      (old && {
+        baseColorFactor: old.diffuseFactor,
+        baseColorTexture: old.diffuseTexture,
+        metallicFactor: 0,
+        roughnessFactor: 1 - (old.glossinessFactor ?? 1),
+      }) ||
+      {};
     model.material({
       color: p.baseColorFactor || [1, 1, 1, 1],
       metalness: p.metallicFactor ?? 1,

@@ -134,14 +134,28 @@ function displayDimensions() {
   if (!viewer) return;
   const d = viewer.dimensions(displayUnit);
   if (!d) return;
-  $('dim-x').textContent = formatMeasure(d.width, displayUnit);
-  $('dim-z').textContent = formatMeasure(d.depth, displayUnit);
-  $('dim-y').textContent = formatMeasure(d.height, displayUnit);
+  for (const [id, value] of [
+    ['dim-x', d.width],
+    ['dim-z', d.depth],
+    ['dim-y', d.height],
+  ]) {
+    const label = formatMeasure(value, displayUnit);
+    $(id).textContent = label;
+    $(id).classList.toggle('is-long', label.length > 8);
+  }
   renderOverlay();
+}
+
+function lockSource(locked) {
+  $('archive-choices').disabled = locked;
+  document.querySelectorAll('[data-source-unit]').forEach((b) => {
+    b.disabled = locked;
+  });
 }
 
 function resetInspector() {
   setControlsDisabled(true);
+  lockSource(false); // a save may have been under way
   $('notices').replaceChildren();
   $('archive-bar').hidden = true;
   $('unit-row').hidden = true;
@@ -330,6 +344,7 @@ function openArchiveChoice(entryPath) {
 async function openSample(key = 'bearing') {
   const sample = SAMPLES[key] || SAMPLES.bearing;
   const id = ++requestId;
+  viewer?.cancel(); // or the file being read would appear as the sample
   isSample = true;
   activeSampleKey = key in SAMPLES ? key : 'bearing';
   displayName = sample.name;
@@ -534,10 +549,7 @@ function renderOverlay() {
 async function save(formatName) {
   if (!viewer) return;
   setControlsDisabled(true);
-  $('archive-choices').disabled = true;
-  document.querySelectorAll('[data-source-unit]').forEach((b) => {
-    b.disabled = true;
-  });
+  lockSource(true);
 
   const id = requestId;
   $('status').textContent =
@@ -568,10 +580,7 @@ async function save(formatName) {
   } finally {
     if (id === requestId && viewer?.worker) {
       setControlsDisabled(false);
-      $('archive-choices').disabled = false;
-      document.querySelectorAll('[data-source-unit]').forEach((b) => {
-        b.disabled = false;
-      });
+      lockSource(false);
     }
   }
 }

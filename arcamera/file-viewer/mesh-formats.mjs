@@ -11,12 +11,15 @@ import {
   extension,
 } from './model.mjs';
 import { resolvePath } from './zip.mjs';
+import { ShapeUtils, Vector2 } from './vendor/three.core.min.mjs';
 
 export function parseSTL(bytes) {
   const model = new Model('STL');
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   const declared = bytes.length >= 84 ? view.getUint32(80, true) : 0;
-  const available = Math.max(0, Math.floor((bytes.length - 84) / 50));
+  const complete = Math.max(0, Math.floor((bytes.length - 84) / 50));
+  // Bytes after the announced triangles are padding or a signature, not a mesh.
+  const available = declared && declared < complete ? declared : complete;
   const header = text(bytes.subarray(0, 256));
   const binary =
     bytes.length >= 84 &&
@@ -222,11 +225,14 @@ async function mtlLibrary(model, zip, path, materials) {
 export async function parseOBJ(bytes, zip, path = '') {
   check(bytes.length <= 80 * MiB, 'limit');
   const model = new Model('OBJ');
-  const source = text(bytes),
-    materials = new Map();
+  let source = text(bytes);
+  if (/\\\r?\n/.test(source)) source = source.replace(/\\\r?\n/g, ' ');
+  const materials = new Map();
   const vertices = new Numbers(),
     normals = new Numbers(Float32Array),
-    texcoords = new Numbers(Float32Array);
+    texcoords = new Numbers(Float32Array),
+    colors = new Numbers(Float32Array);
+  let white;
   for (const line of lines(source)) {
     if (!/^mtllib\s/.test(line)) continue;
     if (!zip) {
@@ -234,12 +240,12 @@ export async function parseOBJ(bytes, zip, path = '') {
       continue;
     }
     const names = line.slice(6).trim();
-    const library = resolvePath(path, names);
+    const library = locate(zip, path, names);
     if (zip.entries.has(library))
       await mtlLibrary(model, zip, library, materials);
     else {
       for (const name of names.split(/\s+/)) {
-        const candidate = resolvePath(path, name);
+        const candidate = locate(zip, path, name);
         if (zip.entries.has(candidate))
           await mtlLibrary(model, zip, candidate, materials);
         else model.notices.add('missing-texture');
@@ -254,7 +260,16 @@ export async function parseOBJ(bytes, zip, path = '') {
     if (command === 'v' || command === 'vn' || command === 'vt') {
       const size = command === 'vt' ? 2 : 3;
       const values = args.slice(0, size).map(Number);
-      check(values.length === size && finite(values));
+      check(values.length === size);
+      if (command === 'v') {
+        check(finite(values));
+        const rgb = args.length >= 6 ? args.slice(3, 6).map(Number) : [];
+        if (rgb.length && finite(rgb)) {
+          // Colours may start late: the vertices before are white.
+          while (colors.length < vertices.length) colors.push(1, 1, 1);
+          colors.push(...rgb.map((v) => srgb(Math.max(0, Math.min(1, v)))));
+        } else if (colors.length) colors.push(1, 1, 1);
+      } else if (!finite(values)) values.fill(0); // no usable direction
       (command === 'v'
         ? vertices
         : command === 'vn'
@@ -270,21 +285,49 @@ export async function parseOBJ(bytes, zip, path = '') {
         p: vertices.get(objIndex(v, vertices.length / 3), 3),
         n: n ? normals.get(objIndex(n, normals.length / 3), 3) : null,
         uv: t ? texcoords.get(objIndex(t, texcoords.length / 2), 2) : null,
+        c: colors.length
+          ? colors.get(objIndex(v, vertices.length / 3), 3)
+          : null,
       }));
       for (const face of triangulate(corners)) {
         const p = face.flatMap((v) => [...v.p]);
-        const n = face.every((v) => v.n)
+        const n = face.every((v) => v.n && direction(v.n))
           ? face.flatMap((v) => [...v.n])
           : undefined;
         // glTF texture convention (origin top-left).
         const uv = face.every((v) => v.uv)
           ? face.flatMap((v) => [v.uv[0], 1 - v.uv[1]])
           : undefined;
-        model.triangle(p, material, n, undefined, uv);
+        if (!material && face.every((v) => v.c)) {
+          white ??= model.material({
+            color: [1, 1, 1, 1],
+            roughness: 0.8,
+            metalness: 0,
+          });
+          model.triangle(p, white, n, face.flatMap((v) => [...v.c]), uv);
+        } else model.triangle(p, material, n, undefined, uv);
       }
     }
   }
   return model.finish();
+}
+
+const direction = (n) => n[0] || n[1] || n[2];
+
+// A library written as an absolute or parent path is usually beside the model.
+function locate(zip, path, name) {
+  let found;
+  try {
+    found = resolvePath(path, name);
+  } catch {
+    /* Outside the archive. */
+  }
+  if (found && zip.entries.has(found)) return found;
+  try {
+    return resolvePath(path, name.split(/[\\/]/).at(-1));
+  } catch {
+    return '';
+  }
 }
 
 // Ear clipping on the dominant plane. Fast path for triangles, convex polygons
@@ -326,33 +369,12 @@ function* triangulate(corners) {
       yield [polygon[0], polygon[i], polygon[i + 1]];
     return;
   }
-  check(polygon.length <= 512, 'limit');
-  while (polygon.length > 3) {
-    const index = polygon.findIndex((b, i) => {
-      const a = polygon[(i + polygon.length - 1) % polygon.length],
-        c = polygon[(i + 1) % polygon.length];
-      return (
-        cross(a, b, c) * sign > 0 &&
-        !polygon.some(
-          (p) =>
-            p !== a &&
-            p !== b &&
-            p !== c &&
-            cross(a, b, p) * sign >= 0 &&
-            cross(b, c, p) * sign >= 0 &&
-            cross(c, a, p) * sign >= 0,
-        )
-      );
-    });
-    check(index >= 0);
-    yield [
-      polygon[(index + polygon.length - 1) % polygon.length],
-      polygon[index],
-      polygon[(index + 1) % polygon.length],
-    ];
-    polygon.splice(index, 1);
+  // Concave, or with a hole joined to its outline by a bridge.
+  const outline = polygon.map((v) => new Vector2(v.p[x], v.p[y]));
+  for (const [a, b, c] of ShapeUtils.triangulateShape(outline, [])) {
+    const face = [polygon[a], polygon[b], polygon[c]];
+    yield cross(...face) * sign < 0 ? [face[0], face[2], face[1]] : face;
   }
-  yield polygon;
 }
 
 const PLY_TYPES = {
@@ -412,11 +434,18 @@ export function parsePLY(bytes) {
   const tokens = ascii ? text(bytes.subarray(offset)).matchAll(/\S+/g) : null;
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   let cursor = offset;
+  function token() {
+    const { value } = tokens.next();
+    check(value);
+    return Number(value[0]);
+  }
   function read(type) {
     const value = ascii
-      ? Number(tokens.next().value?.[0])
+      ? token()
       : view['get' + type[0]](cursor, little);
     if (!ascii) cursor += type[1];
+    // Exporters write nan for a normal they cannot compute.
+    if (type[0].startsWith('Float') && !Number.isFinite(value)) return NaN;
     check(Number.isFinite(value));
     return value;
   }
@@ -452,8 +481,12 @@ export function parsePLY(bytes) {
       if (element.name === 'vertex') {
         check(finite([row.x, row.y, row.z]));
         vertices.push(row.x, row.y, row.z);
-        if (finite([row.nx, row.ny, row.nz]))
-          normals.push(row.nx, row.ny, row.nz);
+        if ('nx' in row && 'ny' in row && 'nz' in row)
+          normals.push(
+            ...(finite([row.nx, row.ny, row.nz])
+              ? [row.nx, row.ny, row.nz]
+              : [0, 0, 0]),
+          );
         if (finite([row.red, row.green, row.blue]))
           colors.push(
             ...[row.red, row.green, row.blue].map((v) =>
@@ -472,7 +505,9 @@ export function parsePLY(bytes) {
           model.triangle(
             face.flatMap((v) => [...v.p]),
             colors.length ? colorMaterial : 0,
-            normals.length ? face.flatMap((v) => [...v.n]) : undefined,
+            normals.length && face.every((v) => direction(v.n))
+              ? face.flatMap((v) => [...v.n])
+              : undefined,
             colors.length ? face.flatMap((v) => [...v.c]) : undefined,
           );
       }

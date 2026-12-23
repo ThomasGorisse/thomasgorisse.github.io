@@ -82,7 +82,7 @@ test('binary STL wrong count in either direction and a partial final triangle', 
   for (const declared of [1, 10]) {
     const bytes = stl(3, declared).subarray(0, 84 + 2 * 50 + 20);
     const model = await readFile(file('broken.stl', bytes));
-    assert.equal(model.triangles, 2);
+    assert.equal(model.triangles, Math.min(declared, 2));
     assert.ok(model.notices.has('partial-stl'));
   }
 });
@@ -404,7 +404,7 @@ test('dimension and count formatting always uses English dot decimals and clean 
   assert.equal(formatMeasure(72, 'mm'), '72 mm');
   assert.equal(formatMeasure(23.8, 'mm'), '23.8 mm');
   assert.equal(formatMeasure(2.8346, 'in'), '2.83 in');
-  assert.equal(formatMeasure(1250.44, 'mm'), '1,250.4 mm');
+  assert.equal(formatMeasure(1250.44, 'mm'), '1,250 mm');
   assert.equal(formatDimension(0.1254), '0.125');
   assert.equal(formatDimension(0), '0');
   assert.equal(formatCount(12450), '12,450');
@@ -638,4 +638,126 @@ test('Bambu painted triangles: whole, by later filaments, and split; modifiers s
   assert.equal(glb.triangles, 4);
   const back = await readFile(file('painted.stl', binarySTL(split)));
   assert.equal(back.triangles, 1);
+});
+
+test('PrusaSlicer parts: modifiers stay hidden, each part has its filament', async () => {
+  const tri = (z) => [
+    `<vertex x="0" y="0" z="${z}"/><vertex x="8" y="0" z="${z}"/><vertex x="0" y="8" z="${z}"/>`,
+  ];
+  const model = await readFile(
+    file(
+      'prusa.3mf',
+      zip({
+        '3D/3dmodel.model': xml(
+          `<resources><object id="1"><mesh><vertices>${tri(0)}${tri(5)}${tri(90)}</vertices><triangles><triangle v1="0" v2="1" v3="2"/><triangle v1="3" v2="4" v3="5"/><triangle v1="6" v2="7" v3="8"/></triangles></mesh></object></resources><build><item objectid="1"/></build>`,
+        ),
+        'Metadata/Slic3r_PE.config':
+          '; extruder_colour = #FF0000;#00FF00;#0000FF\n',
+        'Metadata/Slic3r_PE_model.config':
+          '<config><object id="1"><metadata type="object" key="extruder" value="3"/><volume firstid="0" lastid="0"><metadata type="volume" key="volume_type" value="ModelPart"/></volume><volume firstid="1" lastid="1"><metadata type="volume" key="volume_type" value="ModelPart"/><metadata type="volume" key="extruder" value="2"/></volume><volume firstid="2" lastid="2"><metadata type="volume" key="volume_type" value="ParameterModifier"/></volume></object></config>',
+      }),
+    ),
+  );
+  close(dimensions(model), [8, 5, 8]);
+  assert.deepEqual(
+    facets(model).map((f) => f.color),
+    ['0,0,1', '0,1,0'],
+  );
+});
+test('padding after a binary STL is not a mesh', async () => {
+  const bytes = new Uint8Array(84 + 3 * 50 + 512);
+  bytes.set(stl(3));
+  for (let i = 84 + 150; i < bytes.length; i++) bytes[i] = 7;
+  const model = await readFile(file('padded.stl', bytes));
+  assert.equal(model.triangles, 3);
+  assert.deepEqual(dimensions(model), [10, 30, 20]);
+});
+test('archives: odd names, a renamed 3MF, and parts opened many times', async () => {
+  const source = await openSource(
+    file('odd.zip', zip({ 'Vase: tall.stl': stl(1), 'Vase_ tall.stl': stl(2) })),
+  );
+  assert.deepEqual(source.choices, ['Vase_ tall.stl', 'Vase_ tall (2).stl']);
+  assert.equal((await readSource(source, source.choices[1])).triangles, 2);
+  source.zip.expanded = 400 * 1024 * 1024;
+  assert.equal((await readSource(source, source.choices[0])).triangles, 1);
+  const renamed = await readFile(
+    file(
+      'part.zip',
+      zip({
+        '3D/3dmodel.model': xml(
+          `<resources><object id="1">${triangleMesh()}</object></resources><build><item objectid="1"/></build>`,
+        ),
+      }),
+    ),
+  );
+  assert.equal(renamed.format, '3MF');
+});
+test('OBJ as programs write it: nan normals, far libraries, continued lines, colours, holes', async () => {
+  const model = await readFile(
+    file(
+      'a.zip',
+      zip({
+        'a.obj':
+          'mtllib C:\\work\\a.mtl\nv 0 0 0\nv 10 0 0\nv 0 10 0\nvn nan nan nan\nusemtl red\nf 1//1 \\\n 2//1 3//1\n',
+        'a.mtl': 'newmtl red\nKd 1 0 0\n',
+      }),
+    ),
+  );
+  assert.equal(model.triangles, 1);
+  assert.deepEqual(model.materials[model.chunks[0].material].color, [1, 0, 0, 1]);
+  const colored = await readFile(
+    file('c.obj', 'v 0 0 0 1 0 0\nv 1 0 0 1 0 0\nv 0 1 0 1 0 0\nf 1 2 3\n'),
+  );
+  assert.deepEqual([...colored.chunks[0].c.subarray(0, 3)], [1, 0, 0]);
+  // A 10 mm square with a 4 mm hole, joined by a bridge walked both ways.
+  const ring = [
+    [0, 0], [10, 0], [10, 10], [0, 10], [0, 0],
+    [3, 3], [3, 7], [7, 7], [7, 3], [3, 3],
+  ];
+  for (const points of [ring, [...ring].reverse()]) {
+    const pierced = await readFile(
+      file(
+        'h.obj',
+        points.map(([x, y]) => `v ${x} ${y} 0\n`).join('') +
+          `f ${points.map((_, i) => i + 1).join(' ')}\n`,
+      ),
+    );
+    let signed = 0;
+    for (const { p } of pierced.chunks.flatMap(({ p, count }) =>
+      Array.from({ length: count }, (_, i) => ({ p: p.subarray(i * 9, i * 9 + 9) })),
+    ))
+      signed += ((p[3] - p[0]) * (p[7] - p[1]) - (p[4] - p[1]) * (p[6] - p[0])) / 2;
+    assert.equal(Math.round(signed), points === ring ? 84 : -84);
+  }
+});
+test('PLY with nan normals; GLB that requires a material extension', async () => {
+  const ply = await readFile(
+    file(
+      'n.ply',
+      'ply\nformat ascii 1.0\nelement vertex 3\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 1\nproperty list uchar int vertex_indices\nend_header\n0 0 0 nan nan nan\n1 0 0 0 0 1\n0 1 0 0 0 1\n3 0 1 2\n',
+    ),
+  );
+  assert.equal(ply.triangles, 1);
+  const positions = Buffer.from(new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]).buffer);
+  const gltf = await readFile(
+    file(
+      'old.gltf',
+      JSON.stringify({
+        asset: { version: '2.0' },
+        extensionsUsed: ['KHR_materials_pbrSpecularGlossiness'],
+        extensionsRequired: ['KHR_materials_pbrSpecularGlossiness'],
+        materials: [
+          { extensions: { KHR_materials_pbrSpecularGlossiness: { diffuseFactor: [0, 1, 0, 1] } } },
+        ],
+        buffers: [{ byteLength: 36, uri: 'data:application/octet-stream;base64,' + positions.toString('base64') }],
+        bufferViews: [{ buffer: 0, byteLength: 36 }],
+        accessors: [{ bufferView: 0, componentType: 5126, count: 3, type: 'VEC3' }],
+        meshes: [{ primitives: [{ attributes: { POSITION: 0 }, material: 0 }] }],
+        nodes: [{ mesh: 0 }],
+        scenes: [{ nodes: [0] }],
+      }),
+    ),
+  );
+  assert.deepEqual(gltf.materials[1].color, [0, 1, 0, 1]);
+  assert.ok(gltf.notices.has('unsupported-material'));
 });

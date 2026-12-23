@@ -89,8 +89,14 @@ export class Zip {
         'archive',
       );
       if (name.endsWith('/')) continue;
-      const path = resolvePath('', name);
-      check(path && !this.entries.has(path), 'archive');
+      let path = resolvePath('', name.replace(/[:\0]/g, '_'));
+      check(path, 'archive');
+      // Names in an old encoding may read alike: keep both files.
+      for (let n = 2; this.entries.has(path); n++)
+        path = resolvePath('', name.replace(/[:\0]/g, '_')).replace(
+          /(\.[^./]*)?$/,
+          ` (${n})$1`,
+        );
       this.entries.set(path, { start, compressed, length, method, crc });
     }
     check(cursor === offset + size, 'archive');
