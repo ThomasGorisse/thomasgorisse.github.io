@@ -195,6 +195,13 @@ test('malicious zip entry rejected before inflation and invalid paths rejected',
     central = wrong.readUInt32LE(end + 16);
   wrong.writeUInt32LE(1, central + 24);
   await assert.rejects(readFile(file('wrong.zip', wrong)), { code: 'archive' });
+  // A damaged download: same length, wrong checksum.
+  const damaged = zip({ 'bad.stl': stl(1) }, { compressed: true });
+  const directory = damaged.readUInt32LE(damaged.length - 6);
+  damaged.writeUInt32LE(1234, directory + 16);
+  await assert.rejects(readFile(file('damaged.zip', damaged)), {
+    code: 'archive',
+  });
 });
 test('STL to GLB dimensions round trip uses meters and Y up; STL export uses mm', async () => {
   const model = await readFile(file('source.stl', stl(4)));
