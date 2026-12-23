@@ -1,4 +1,5 @@
 import { ERROR_CODES, UNIT_MM } from './model.mjs';
+import { selectDimensionLines } from './dimensions.mjs';
 export { ERROR_CODES };
 
 export class FileViewer extends EventTarget {
@@ -156,18 +157,14 @@ export class FileViewer extends EventTarget {
   }
   dimensionLines(displayUnit = 'mm') {
     if (!this.info) return [];
-    const { min, max } = this.info,
-      d = this.dimensions(displayUnit);
-    return ['width', 'height', 'depth'].map((axis, i) => {
-      const end = [...min];
-      end[i] = max[i];
-      return {
-        axis,
-        start: this.project(min),
-        end: this.project(end),
-        value: d[axis],
-        unit: displayUnit,
-      };
+    const { min, max } = this.info;
+    return selectDimensionLines({
+      min,
+      max,
+      values: this.dimensions(displayUnit),
+      unit: displayUnit,
+      cameraDir: this.renderer?.cameraDirection(),
+      project: (point) => this.project(point),
     });
   }
   reset() {

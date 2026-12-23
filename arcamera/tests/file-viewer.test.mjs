@@ -389,3 +389,97 @@ test('worker retains the full mesh after transferring a preview and allows anoth
     await worker.terminate();
   }
 });
+
+test('dimension and count formatting always uses English dot decimals and clean precision', async () => {
+  const { formatDimension, formatMeasure, formatCount, formatFileSize } =
+    await import('../file-viewer/format.mjs');
+  assert.equal(formatMeasure(77.427, 'mm'), '77.43 mm');
+  assert.equal(formatMeasure(72, 'mm'), '72 mm');
+  assert.equal(formatMeasure(23.8, 'mm'), '23.8 mm');
+  assert.equal(formatMeasure(2.8346, 'in'), '2.83 in');
+  assert.equal(formatMeasure(1250.44, 'mm'), '1,250.4 mm');
+  assert.equal(formatDimension(0.1254), '0.125');
+  assert.equal(formatDimension(0), '0');
+  assert.equal(formatCount(12450), '12,450');
+  assert.equal(formatFileSize(178200), '178.2 KB');
+  assert.equal(formatFileSize(2450000), '2.45 MB');
+});
+
+test('selectDimensionLines chooses exterior silhouette edges and outward normals across camera angles', async () => {
+  const { selectDimensionLines } = await import('../file-viewer/dimensions.mjs');
+  const min = [-36, 0, -14];
+  const max = [36, 46, 14];
+  const center = [0, 23, 0];
+  const values = { width: 72, height: 46, depth: 28 };
+
+  // Simple orthographic-like projection helper for arbitrary yaw/pitch around center.
+  function makeProjector(yaw, pitch) {
+    const cy = Math.cos(yaw),
+      sy = Math.sin(yaw),
+      cp = Math.cos(pitch),
+      sp = Math.sin(pitch);
+    const cam = [sy * cp, sp, cy * cp];
+    // Right vector in world space: (cos(yaw), 0, -sin(yaw))
+    const right = [cy, 0, -sy];
+    // Up vector in screen space: (-sin(yaw)*sin(pitch), cos(pitch), -cos(yaw)*sin(pitch))
+    const up = [-sy * sp, cp, -cy * sp];
+    const project = (p) => {
+      const dx = p[0] - center[0],
+        dy = p[1] - center[1],
+        dz = p[2] - center[2];
+      return {
+        x: 300 + (dx * right[0] + dy * right[1] + dz * right[2]) * 3,
+        y: 200 - (dx * up[0] + dy * up[1] + dz * up[2]) * 3,
+        visible: true,
+      };
+    };
+    return { cam, project };
+  }
+
+  for (const [yaw, pitch] of [
+    [0.75, 0.42],
+    [-0.85, 0.35],
+    [2.35, 0.4],
+    [-2.2, -0.35],
+  ]) {
+    const { cam, project } = makeProjector(yaw, pitch);
+    const lines = selectDimensionLines({
+      min,
+      max,
+      values,
+      unit: 'mm',
+      cameraDir: cam,
+      project,
+    });
+    assert.equal(lines.length, 3);
+    const center2d = project(center);
+    for (const line of lines) {
+      const mx = (line.start.x + line.end.x) / 2;
+      const my = (line.start.y + line.end.y) / 2;
+      const dot =
+        line.outward.x * (mx - center2d.x) + line.outward.y * (my - center2d.y);
+      assert.ok(
+        dot >= -1e-6,
+        `axis ${line.axis} outward vector must point away from model center (dot=${dot})`,
+      );
+    }
+    // Height edge must sit on the outer horizontal silhouette, never near the horizontal center.
+    const heightLine = lines.find((l) => l.axis === 'height');
+    const heightX = Math.abs(heightLine.start.x - center2d.x);
+    assert.ok(
+      heightX > 80,
+      `height line should sit on outer silhouette, got offset ${heightX}`,
+    );
+  }
+});
+
+test('bundled bearing-mount-608.stl sample parses with expected 72 x 28 x 46 mm dimensions', async () => {
+  const { readFileSync } = await import('node:fs');
+  const bytes = readFileSync(
+    new URL('../glb-obj-stl-viewer/bearing-mount-608.stl', import.meta.url),
+  );
+  const model = await readFile(file('bearing-mount-608.stl', bytes));
+  assert.equal(model.format, 'STL');
+  assert.equal(model.unitKnown, false);
+  close(dimensions(model), [72, 46, 28]);
+});

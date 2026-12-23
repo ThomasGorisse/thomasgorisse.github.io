@@ -341,7 +341,7 @@ export class ModelRenderer {
     const fit =
       (this.radius /
         Math.sin(Math.min(half, Math.atan((Math.tan(half) * w) / h)))) *
-      1.13;
+      1.24;
     const d = fit * this.zoomFactor,
       cp = Math.cos(this.pitch);
     this.camera.position.set(
@@ -354,6 +354,9 @@ export class ModelRenderer {
     this.camera.updateMatrixWorld();
     this.renderer.render(this.scene, this.camera);
     this.onFrame();
+  }
+  cameraDirection() {
+    return [this.camera.position.x, this.camera.position.y, this.camera.position.z];
   }
   project(point) {
     if (!this.data) return null;
