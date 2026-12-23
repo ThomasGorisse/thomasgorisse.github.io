@@ -32,6 +32,7 @@ export class Zip {
   constructor(bytes) {
     this.bytes = bytes;
     this.entries = new Map();
+    this.expanded = 0;
     const d = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
     const u16 = (i) => d.getUint16(i, true),
       u32 = (i) => d.getUint32(i, true);
@@ -53,8 +54,7 @@ export class Zip {
         offset + size <= end,
       'archive',
     );
-    let cursor = offset,
-      expanded = 0;
+    let cursor = offset;
     for (let i = 0; i < count; i++) {
       check(cursor + 46 <= end && u32(cursor) === 0x02014b50, 'archive');
       const flag = u16(cursor + 8),
@@ -76,8 +76,6 @@ export class Zip {
         !(flag & 1) && (method === 0 || method === 8) && local + 30 <= offset,
         'archive',
       );
-      check(length <= MAX_FILE && (expanded += length) <= 240 * MiB, 'limit');
-      check(length <= Math.max(4 * MiB, compressed * 1000), 'limit');
       check(
         u32(local) === 0x04034b50 &&
           u16(local + 8) === method &&
@@ -99,7 +97,10 @@ export class Zip {
   async read(name, max = MAX_FILE) {
     const e = this.entries.get(name);
     check(e, 'missing-resource');
+    // Quotas apply to what is read: a sliced project carries G-code we never open.
     check(e.length <= max, 'limit');
+    check(e.length <= Math.max(4 * MiB, e.compressed * 1000), 'limit');
+    check((this.expanded += e.length) <= 400 * MiB, 'limit');
     const input = this.bytes.subarray(e.start, e.start + e.compressed);
     if (e.method === 0) {
       check(crc32(input) === e.crc, 'archive');

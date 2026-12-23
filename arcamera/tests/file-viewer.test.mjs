@@ -175,9 +175,9 @@ test('two STL archive choices and one automatic choice', async () => {
     1,
   );
 });
-test('malicious zip archive rejected before inflation and invalid paths rejected', async () => {
+test('malicious zip entry rejected before inflation and invalid paths rejected', async () => {
   await assert.rejects(
-    openSource(
+    readFile(
       file(
         'bomb.zip',
         zip({ 'bomb.stl': stl(1) }, { compressed: true, bomb: true }),
@@ -388,4 +388,84 @@ test('worker retains the full mesh after transferring a preview and allows anoth
   } finally {
     await worker.terminate();
   }
+});
+
+test('3MF mesh lists: any XML spelling a writer may choose', async () => {
+  const model = await readFile(
+    file(
+      'spelling.3mf',
+      zip({
+        '3D/3dmodel.model':
+          `<?xml version="1.0"?><!-- <vertices> in a comment --><c:model xmlns:c="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" unit='millimeter'><c:resources><c:object id="1"><c:mesh><c:vertices >
+          <!-- > first --><c:vertex z='0' y = "0" x="0"/><c:vertex x="1e1" y="+0.0" z="-0"></c:vertex>
+          <c:vertex x="0" y="20.5000000000000000" z="0" /><c:vertex x="0" y="0" z="30"/></c:vertices>
+          <c:triangles><c:triangle v1="0" v2="1" v3="2" paint_color="1C2C>4C"/><c:triangle v3="3" v2="1" v1="0"/></c:triangles></c:mesh></c:object></c:resources><c:build><c:item objectid="1"/></c:build></c:model>`,
+      }),
+    ),
+  );
+  assert.equal(model.triangles, 2);
+  close(dimensions(model), [10, 30, 20.5]);
+  for (const mesh of [
+    '<vertices><vertex x="a" y="0" z="0"/></vertices><triangles><triangle v1="0" v2="0" v3="0"/></triangles>',
+    '<vertices><vertex x="1" y="0"/></vertices><triangles><triangle v1="0" v2="0" v3="0"/></triangles>',
+    '<vertices><vertex x="1" y="0" z="0"/></vertices><triangles><triangle v1="0" v2="0" v3="7"/></triangles>',
+    '<vertices><vertex x="1" y="0" z="0"/>',
+  ])
+    await assert.rejects(
+      readFile(
+        file(
+          'broken.3mf',
+          zip({
+            '3D/3dmodel.model': `<model unit="millimeter"><resources><object id="1"><mesh>${mesh}</mesh></object></resources><build><item objectid="1"/></build></model>`,
+          }),
+        ),
+      ),
+      { code: 'invalid' },
+    );
+});
+
+// A closed torus, coloured, as a 3MF writer would list it.
+function torus(rings, sides) {
+  const vertices = [],
+    triangles = [];
+  for (let i = 0; i < rings; i++)
+    for (let j = 0; j < sides; j++) {
+      const a = (i / rings) * 2 * Math.PI,
+        b = (j / sides) * 2 * Math.PI,
+        r = 40 + 15 * Math.cos(b);
+      vertices.push(
+        `<vertex x="${(r * Math.cos(a)).toFixed(5)}" y="${(r * Math.sin(a)).toFixed(5)}" z="${(15 * Math.sin(b)).toFixed(5)}"/>`,
+      );
+      const at = (x, y) => (x % rings) * sides + (y % sides);
+      triangles.push(
+        `<triangle v1="${at(i, j)}" v2="${at(i + 1, j)}" v3="${at(i + 1, j + 1)}"/><triangle v1="${at(i, j)}" v2="${at(i + 1, j + 1)}" v3="${at(i, j + 1)}"/>`,
+      );
+    }
+  return `<model unit="millimeter"><resources><basematerials id="9"><base name="red" displaycolor="#FF0000"/></basematerials><object id="1" pid="9" pindex="0"><mesh><vertices>${vertices.join('')}</vertices><triangles>${triangles.join('')}</triangles></mesh></object></resources><build><item objectid="1"/></build></model>`;
+}
+test('a dense 3MF is drawn lighter without holes, in its colours, at its size', async () => {
+  const model = await readFile(
+    file('torus.3mf', zip({ '3D/3dmodel.model': torus(1200, 200) }, { compressed: true })),
+  );
+  assert.equal(model.triangles, 480000);
+  const preview = model.preview(60000);
+  assert.ok(preview.drawn > 10000 && preview.drawn <= 60000, `${preview.drawn}`);
+  const edges = new Map();
+  for (const { p, c, count } of preview.chunks)
+    for (let t = 0; t < count; t++) {
+      assert.deepEqual([...c.subarray(t * 9, t * 9 + 3)], [1, 0, 0]);
+      const corner = (k) =>
+        [0, 1, 2].map((j) => p[t * 9 + (k % 3) * 3 + j].toFixed(5)).join(',');
+      for (let k = 0; k < 3; k++) {
+        const edge = corner(k) + '|' + corner(k + 1);
+        edges.set(edge, (edges.get(edge) || 0) + 1);
+      }
+    }
+  let open = 0;
+  for (const [edge, n] of edges) {
+    const [a, b] = edge.split('|');
+    if (edges.get(b + '|' + a) !== n) open++;
+  }
+  assert.ok(open / edges.size < 0.001, `${open} open edges of ${edges.size}`);
+  close(dimensions(preview).map((v) => Math.round(v)), [110, 30, 110]);
 });
