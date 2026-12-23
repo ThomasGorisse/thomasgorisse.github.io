@@ -338,18 +338,20 @@ export class ModelRenderer {
     }
     this.camera.aspect = w / h;
     const half = THREE.MathUtils.degToRad(this.camera.fov / 2);
+    const margin = w < 480 ? 1.44 : 1.3;
     const fit =
       (this.radius /
         Math.sin(Math.min(half, Math.atan((Math.tan(half) * w) / h)))) *
-      1.24;
+      margin;
     const d = fit * this.zoomFactor,
       cp = Math.cos(this.pitch);
+    const targetY = w < 480 ? -0.055 : -0.03;
     this.camera.position.set(
       d * Math.sin(this.yaw) * cp,
-      d * Math.sin(this.pitch),
+      d * Math.sin(this.pitch) + targetY,
       d * Math.cos(this.yaw) * cp,
     );
-    this.camera.lookAt(0, 0, 0);
+    this.camera.lookAt(0, targetY, 0);
     this.camera.updateProjectionMatrix();
     this.camera.updateMatrixWorld();
     this.renderer.render(this.scene, this.camera);

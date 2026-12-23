@@ -4,24 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6790808866">
-  <title>Online STL, 3MF, OBJ, GLB &amp; PLY viewer with dimensions | 3D AR Viewer</title>
-  <meta name="description" content="Open STL, 3MF, OBJ, GLB, glTF and PLY files on your phone or desktop. See shaded models, colors and dimensions, and convert to STL or GLB locally.">
+  <title>STL &amp; 3MF Viewer with Dimensions (OBJ, GLB, PLY) | 3D AR Viewer</title>
+  <meta name="description" content="Open STL, Bambu 3MF with color, OBJ, GLB, PLY or Printables ZIP files on your phone or computer. Read dimensions, fix STL units, and save as STL or GLB locally.">
   <link rel="canonical" href="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Online 3D file viewer with dimensions">
-  <meta property="og:description" content="See your 3D model with its colors and dimensions. Convert 3MF to STL or GLB in your browser.">
+  <meta property="og:title" content="STL &amp; 3MF Viewer with Dimensions — Local in Your Browser">
+  <meta property="og:description" content="Inspect STL, Bambu 3MF with filament colors, OBJ, GLB, PLY or ZIP models on your phone. Read exact dimensions and convert 3MF to STL or GLB without uploading.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/">
+  <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/og-viewer.png">
+  <meta property="og:image:alt" content="608 bearing mount STL opened in the local 3D file viewer showing 72 mm by 28 mm by 46 mm dimensions">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="STL &amp; 3MF Viewer with Dimensions — Local in Your Browser">
+  <meta name="twitter:description" content="View STL, Bambu 3MF with color, OBJ, GLB, PLY or ZIP on your phone. Check real dimensions and convert to STL or GLB locally.">
+  <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/og-viewer.png">
+  <meta name="twitter:image:alt" content="608 bearing mount STL opened in the local 3D file viewer showing 72 mm by 28 mm by 46 mm dimensions">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Online 3D file viewer with dimensions",
+    "name": "STL & 3MF Viewer with Dimensions",
     "url": "https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/",
     "applicationCategory": "DesignApplication",
     "operatingSystem": "Web, Android, iOS",
     "isAccessibleForFree": true,
-    "description": "Open STL, 3MF, OBJ, GLB, glTF and PLY files locally, inspect their dimensions, and convert to STL or GLB.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "screenshot": "https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/og-viewer.png",
+    "description": "Open STL, Bambu 3MF with colors, OBJ, GLB, glTF, PLY and ZIP files locally in your browser, read exact dimensions, fix STL units, and save as STL or GLB.",
+    "featureList": [
+      "View STL, 3MF, OBJ, GLB, glTF, PLY and ZIP archives locally",
+      "Read width, depth and height in millimeters or inches",
+      "Render Bambu Studio and OrcaSlicer 3MF filament colors",
+      "Switch STL source units between mm, cm, m and in",
+      "Convert 3MF and other meshes to binary STL or GLB locally"
+    ]
   }
   </script>
   <script type="application/ld+json">
@@ -31,61 +47,54 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can I view a 3MF file with colors?",
+        "name": "How do I open an STL or Bambu 3MF file on Android or iPhone?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. The viewer reads standard base materials and color groups, along with simple Bambu Studio and Orca filament color assignments."
+          "text": "Neither Android nor iPhone previews STL or 3MF files natively. Save the attachment from WhatsApp, Mail, or your browser to your phone's Files or Downloads folder, then tap Open a 3D file on this page. It reads standard 3MF materials, color groups, and per-object or per-part Bambu Studio and OrcaSlicer filament colors directly in your mobile browser."
         }
       },
       {
         "@type": "Question",
-        "name": "How do I convert 3MF to STL?",
+        "name": "Why does an STL show the wrong dimensions, and how do I fix it?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Open the 3MF, then select Save STL. The converted mesh uses millimeters. Save GLB to retain supported colors and materials."
+          "text": "The STL format stores triangle coordinates as plain numbers with no unit. Because most 3D printers expect millimeters, this viewer starts in mm. If your part was exported in inches, centimeters, or meters, tap the matching File unit button below the model to update the dimensions and exports immediately. By contrast, 3MF files declare their unit inside the file, and GLB files use meters."
         }
       },
       {
         "@type": "Question",
-        "name": "Why does my STL or OBJ show huge or tiny measurements?",
+        "name": "How do I save a 3MF file as STL (or keep its colors)?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "STL, OBJ and PLY have no standard unit. Select the source units used by your CAD or slicer. GLB uses meters and 3MF declares its own units."
+          "text": "Open the 3MF file, check the geometry and size, and tap Save STL to download a binary STL in millimeters (Z-up) for your slicer. Standard STL files do not store colors; tap Save GLB instead if you want to keep supported filament colors or open the part at 1:1 scale in 3D AR Viewer."
         }
       },
       {
         "@type": "Question",
-        "name": "Can I open a downloaded ZIP archive?",
+        "name": "Can I open a ZIP archive downloaded from Printables or MakerWorld?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Choose a model if the archive contains several. OBJ textures and material files are read from the same ZIP."
+          "text": "Yes. Pick the ZIP file directly without extracting it first. If the archive holds several 3D files, you can tap the part you want to inspect and switch between parts at any time. For OBJ archives, matching MTL materials and textures inside the same ZIP are read automatically."
         }
       },
       {
         "@type": "Question",
-        "name": "How can I see my model at 1:1 scale in augmented reality?",
+        "name": "What happens to my 3D file? Is anything uploaded?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Save as GLB and open the file in 3D AR Viewer on Android or iOS. You can also use the 3D model scale converter."
+          "text": "Nothing is uploaded to any server. Reading, parsing, rendering, measuring, and converting to STL or GLB all run locally in your browser on your device. Large files are simplified only for the interactive preview; dimensions and exported files always use the complete mesh."
         }
       }
     ]
   }
   </script>
-  <link rel="stylesheet" href="/arcamera/file-viewer/page.css">
-  <meta property="og:image" content="https://thomasgorisse.github.io/og-atelier.png">
-  <meta property="og:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://thomasgorisse.github.io/og-atelier.png">
-  <meta name="twitter:image:alt" content="Thomas Gorisse — Mobile SDKs and the AI agent pipeline behind them · Creator of SceneView, open-source 3D &amp; AR">
   <link rel="icon" href="/arcamera/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/arcamera/apple-touch-icon.png">
-  <meta name="theme-color" content="#EEEBE5">
+  <meta name="theme-color" content="#03050C">
   <link rel="stylesheet" href="/assets/design-tokens.css">
   <link rel="stylesheet" href="/assets/eco/fonts.css">
   <link rel="stylesheet" href="/assets/eco/eco.css">
+  <link rel="stylesheet" href="/arcamera/file-viewer/page.css">
   <script src="/assets/eco/eco.js"></script>
 </head>
 <body>
@@ -110,98 +119,269 @@
         </button>
       </div>
     </header>
-    <div class="eco-context"><span class="badge">Runs locally in your browser</span></div>
 
-    <h1>Online 3D file viewer</h1>
-    <p class="sub">Open STL, 3MF, OBJ, GLB, glTF, PLY or a ZIP archive on your phone or computer. See your model in 3D with its real dimensions, and save it as STL or GLB. Files stay on your device.</p>
+    <main id="viewer-app" class="viewer-app" data-state="idle">
+      <!-- Single shared file input used by idle drop zone and active Open button -->
+      <input type="file" id="file" accept=".stl,.3mf,.obj,.glb,.gltf,.ply,.zip" class="eco-file-input" aria-label="Choose a 3D file">
 
-    <div class="grid">
-      <section class="panel">
-        <label class="drop" id="drop">
-          <input type="file" id="file" accept=".stl,.3mf,.obj,.glb,.gltf,.ply,.zip" class="eco-file-input">
-          <strong>Choose a 3D file</strong>
-          <span>or drop it here</span>
-        </label>
-        <div class="samples" aria-label="Sample models">
-          <button type="button" data-sample="sheen-chair">Sheen chair</button>
-          <button type="button" data-sample="small-desk">Desk</button>
-          <button type="button" data-sample="potted-succulent">Potted succulent</button>
-        </div>
-        <div id="choice-row" hidden>
-          <label for="choices">Choose a model from the archive</label>
-          <select id="choices"></select>
-          <button id="open-choice" type="button">Open model</button>
-        </div>
-        <p id="status" role="status">Choose a model to start.</p>
-        <div class="canvas-wrap">
-          <canvas id="cv" width="640" height="400" aria-label="Interactive shaded 3D model"></canvas>
-          <svg id="dimensions-overlay" aria-hidden="true"></svg>
-        </div>
-        <div class="canvas-bar">
-          <span>Drag to orbit · pinch to zoom · double tap to reframe</span>
-          <div class="samples">
-            <button type="button" id="zoom-in" disabled aria-label="Zoom in">+</button>
-            <button type="button" id="zoom-out" disabled aria-label="Zoom out">−</button>
-            <button type="button" id="reset-btn" disabled>Reset view</button>
-            <label><input id="show-overlay" type="checkbox" checked> Dimensions</label>
+      <!-- IDLE VIEW: First screen on phone (375x812) without scrolling, zero 3D loaded -->
+      <section class="idle-view" aria-label="Open a 3D file">
+        <div class="idle-grid">
+          <div class="idle-copy">
+            <span class="idle-eyebrow">Runs locally · Nothing uploaded</span>
+            <h1>STL &amp; 3MF viewer with dimensions</h1>
+            <p class="idle-lead">Open an STL, Bambu 3MF with colors, OBJ, GLB, PLY or Printables ZIP right on your phone or computer. Read exact dimensions, fix STL units, and save as STL or GLB.</p>
+
+            <label class="open-drop" id="drop" for="file">
+              <span class="open-drop-cta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                Open a 3D file
+              </span>
+              <span class="open-drop-meta">Tap to pick from Files or Downloads, or drop here</span>
+              <span class="open-drop-formats">STL · 3MF · OBJ · GLB · glTF · PLY · ZIP</span>
+            </label>
+          </div>
+
+          <div class="sample-card">
+            <button type="button" class="sample-stage-btn" data-open-sample aria-label="Open interactive 3D sample: 608 bearing mount, 72 by 28 by 46 mm">
+              <div class="sample-stage-media">
+                <div class="sample-dim-chips" aria-hidden="true">
+                  <span class="sample-chip">72 × 28 × 46 mm</span>
+                  <span class="sample-chip">22 mm bore</span>
+                </div>
+                <img src="/arcamera/glb-obj-stl-viewer/sample-bearing.webp" width="640" height="440" decoding="sync" alt="Shaded 3D preview of a 608 bearing mount STL part measuring 72 by 28 by 46 mm">
+              </div>
+            </button>
+            <div class="sample-foot">
+              <div class="sample-title">
+                <strong>608 bearing mount (STL)</strong>
+                <span>Tap to orbit · no file needed</span>
+              </div>
+              <button type="button" class="sample-trigger" data-open-sample>Try in 3D</button>
+            </div>
           </div>
         </div>
       </section>
-      <section class="panel">
-        <h2 id="model-name">Model details</h2>
-        <div id="unit-row" hidden>
-          <label for="source-unit">Source units</label>
-          <select id="source-unit">
-            <option value="mm">mm</option><option value="cm">cm</option>
-            <option value="m">m</option><option value="in">in</option>
-          </select>
-          <p>These file formats do not specify units. Choose the units used when exporting your model.</p>
+
+      <!-- ACTIVE VIEW: Once a file or sample opens, the 3D model takes over the top of the screen -->
+      <section class="active-view" aria-label="Interactive 3D viewer">
+        <div class="workspace-bar">
+          <div class="workspace-file">
+            <span class="file-format-tag" id="file-format">STL</span>
+            <p class="file-name" id="model-name">Model</p>
+          </div>
+          <div class="workspace-actions">
+            <button type="button" class="bar-btn" id="open-another">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              Open file
+            </button>
+          </div>
         </div>
-        <p id="known-unit"></p>
-        <div class="dims" aria-live="polite">
-          <div class="kpi"><small>Width</small><b id="dim-x">—</b></div>
-          <div class="kpi"><small>Depth</small><b id="dim-z">—</b></div>
-          <div class="kpi"><small>Height</small><b id="dim-y">—</b></div>
+
+        <div class="archive-bar" id="archive-bar" hidden>
+          <label for="archive-choices">Archive part</label>
+          <select id="archive-choices"></select>
         </div>
-        <div class="dims stats">
-          <div class="kpi"><small>Triangles</small><b id="triangles">—</b></div>
-          <div class="kpi"><small>File size</small><b id="size">—</b></div>
+
+        <!-- Multi-part ZIP picker -->
+        <div class="panel choice-panel" id="choice-panel">
+          <h2 id="choice-title">Choose a model from the archive</h2>
+          <p id="choice-subtitle">Select a part to inspect its 3D shape and dimensions.</p>
+          <div class="choice-list" id="choice-list"></div>
         </div>
-        <ul id="notices" role="status"></ul>
-        <div class="samples">
-          <button type="button" id="save-stl" disabled>Save STL</button>
-          <button type="button" id="save-glb" disabled>Save GLB</button>
+
+        <!-- Error recovery panel -->
+        <div class="panel error-panel" id="error-panel" role="alert">
+          <span class="error-badge">Could not load model</span>
+          <h2 id="error-title">Could not open this file</h2>
+          <p id="error-message">The file could not be read.</p>
+          <div class="error-actions">
+            <button type="button" class="btn" id="error-open-another">Choose another file</button>
+            <button type="button" class="btn btn--sec" data-open-sample>Try 608 bearing mount sample</button>
+          </div>
         </div>
-        <div class="ctas">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dar_readiness%26utm_campaign%3D3d_makers">Get 3D AR Viewer on Google Play</a>
-          <a class="btn btn--sec" href="https://apps.apple.com/app/id6790808866">Get 3D AR Viewer on the App Store</a>
-          <a class="btn btn--sec" href="/arcamera/stl-filament-calculator/">Check STL filament weight</a>
+
+        <!-- Main 3D Stage + Inspector -->
+        <div class="workspace-grid">
+          <div class="stage-card" id="stage-card">
+            <div class="canvas-wrap">
+              <canvas id="cv" width="640" height="440" aria-label="Interactive shaded 3D model"></canvas>
+              <svg id="dimensions-overlay" aria-hidden="true"></svg>
+
+              <div class="stage-loading" id="stage-loading" hidden>
+                <div class="stage-loading-pill" role="status">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span id="stage-loading-text">Reading file locally…</span>
+                </div>
+              </div>
+
+              <div class="stage-hud-top">
+                <button type="button" class="hud-pill-btn" id="toggle-overlay" aria-pressed="true">
+                  <span class="hud-dot" aria-hidden="true"></span>
+                  Dimensions
+                </button>
+              </div>
+
+              <div class="stage-hud-bottom">
+                <span class="hud-hint" aria-hidden="true">
+                  <span class="hud-hint-short">Drag · Pinch · Double-tap</span>
+                  <span class="hud-hint-long">Drag to orbit · Pinch to zoom · Double-tap to reframe</span>
+                </span>
+                <div class="hud-group" role="group" aria-label="Camera controls">
+                  <button type="button" class="hud-icon-btn" id="zoom-out" disabled aria-label="Zoom out">−</button>
+                  <button type="button" class="hud-icon-btn" id="zoom-in" disabled aria-label="Zoom in">+</button>
+                  <button type="button" class="hud-icon-btn" id="reset-btn" disabled aria-label="Reset view">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="inspector" aria-label="Model dimensions and export">
+            <div class="inspector-card">
+              <div class="dims-header">
+                <span class="dims-label">Dimensions</span>
+                <div class="display-unit-toggle" role="group" aria-label="Display units">
+                  <button type="button" data-display-unit="mm" aria-pressed="true">mm</button>
+                  <button type="button" data-display-unit="in" aria-pressed="false">in</button>
+                </div>
+              </div>
+
+              <div class="dims-grid" aria-live="polite">
+                <div class="dim-cell"><small>Width</small><b id="dim-x">—</b></div>
+                <div class="dim-cell"><small>Depth</small><b id="dim-z">—</b></div>
+                <div class="dim-cell"><small>Height</small><b id="dim-y">—</b></div>
+              </div>
+
+              <div class="unit-box" id="unit-row" hidden>
+                <div class="unit-box-head">
+                  <strong>File unit</strong>
+                  <span id="unit-row-hint">STL stores numbers without units — tap if exported in cm or in.</span>
+                </div>
+                <div class="unit-seg" role="group" aria-label="Source file units">
+                  <button type="button" data-source-unit="mm" aria-pressed="true">mm</button>
+                  <button type="button" data-source-unit="cm" aria-pressed="false">cm</button>
+                  <button type="button" data-source-unit="m" aria-pressed="false">m</button>
+                  <button type="button" data-source-unit="in" aria-pressed="false">in</button>
+                </div>
+              </div>
+
+              <p class="known-unit-note" id="known-unit" hidden></p>
+
+              <div class="export-row">
+                <button type="button" class="export-btn" id="save-glb" disabled>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Save GLB
+                </button>
+                <button type="button" class="export-btn" id="save-stl" disabled>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Save STL
+                </button>
+              </div>
+
+              <div class="meta-strip">
+                <span>Triangles: <b id="triangles">—</b></span>
+                <span>File size: <b id="size">—</b></span>
+              </div>
+
+              <p class="status-line" id="status" role="status"></p>
+              <ul class="notice-list" id="notices" role="status"></ul>
+            </div>
+
+            <!-- Honest 3-step AR handoff shown once a file is open -->
+            <div class="ar-handoff" aria-label="Place this model at real size with 3D AR Viewer">
+              <div class="ar-handoff-head">
+                <span class="ar-handoff-tag">3D AR Viewer app</span>
+                <h2>See it on your desk at real size</h2>
+                <p class="ar-handoff-intro">Open models straight from WhatsApp, Files or Drive, keep them in an offline library, and place this part on your workbench at 1:1 scale.</p>
+              </div>
+              <ol class="ar-steps">
+                <li>
+                  <span class="ar-step-num">1</span>
+                  <span><strong>Save this part as GLB here.</strong> It exports at the exact size above with supported colors — the store app does not yet open every raw STL, OBJ or 3MF directly, whereas a GLB saved here opens at true scale.</span>
+                </li>
+                <li>
+                  <span class="ar-step-num">2</span>
+                  <span><strong>Install 3D AR Viewer</strong> on Android or iPhone.</span>
+                </li>
+                <li>
+                  <span class="ar-step-num">3</span>
+                  <span><strong>Open that GLB in the app</strong> to view it offline and place it on your desk at real size.</span>
+                </li>
+              </ol>
+              <div class="ar-handoff-actions">
+                <button type="button" class="btn" id="ar-save-glb" disabled>Save GLB for 3D AR Viewer</button>
+                <div class="ar-store-row">
+                  <a class="btn btn--sec" href="https://play.google.com/store/apps/details?id=com.gorisse.thomas.arcamera&amp;referrer=utm_source%3Dweb_seo%26utm_medium%3Dar_readiness%26utm_campaign%3D3d_makers">Google Play</a>
+                  <a class="btn btn--sec" href="https://apps.apple.com/app/id6790808866">App Store</a>
+                </div>
+              </div>
+            </div>
+          </aside>
         </div>
       </section>
+
+      <!-- SHORT, TRUE ANSWERS BELOW THE VIEWER -->
+      <section class="guide-section" aria-labelledby="guide-heading">
+        <div class="guide-head">
+          <h2 id="guide-heading">Quick answers for 3D files on your phone</h2>
+          <p>How STL, Bambu 3MF and Printables ZIP files work in a mobile browser — and what stays on your device.</p>
+        </div>
+
+        <div class="qa-grid">
+          <article class="qa-card">
+            <h3>How do I open an STL or Bambu 3MF on Android or iPhone?</h3>
+            <p>Neither Android nor iPhone previews <code>.stl</code> or <code>.3mf</code> files natively. Save the attachment from WhatsApp, Mail, or your browser to your phone's Files or Downloads folder, then tap <strong>Open a 3D file</strong> above.</p>
+            <p>This viewer reads standard 3MF materials, color groups, and per-object or per-part Bambu Studio and OrcaSlicer filament colors. (Per-face slicer paint and proprietary modifiers have limited support.)</p>
+          </article>
+
+          <article class="qa-card">
+            <h3>Why does an STL have no unit — and how do I fix wrong dimensions?</h3>
+            <p>The STL format stores triangle coordinates as plain numbers with no unit. Because most 3D printers expect millimeters, this viewer starts in <code>mm</code>.</p>
+            <p>If your CAD program exported in inches, centimeters, or meters, tap the matching <strong>File unit</strong> button below the 3D view. Both the displayed dimensions and exported files update immediately. By contrast, <code>.3mf</code> files declare their own unit and <code>.glb</code> files use meters.</p>
+          </article>
+
+          <article class="qa-card">
+            <h3>How do I save a 3MF as STL (or keep its colors)?</h3>
+            <p>Open the <code>.3mf</code> file, verify the shape and dimensions, then tap <strong>Save STL</strong> to download a binary STL in millimeters (Z-up) ready for your slicer.</p>
+            <p>Standard STL files cannot store colors. Tap <strong>Save GLB</strong> instead to keep supported filament colors or to open the part at 1:1 scale in <strong>3D AR Viewer</strong>.</p>
+          </article>
+
+          <article class="qa-card">
+            <h3>Can I open a ZIP from Printables or MakerWorld?</h3>
+            <p>Yes — pick the <code>.zip</code> directly without extracting it first. When an archive contains multiple 3D files, you can tap the part you want to inspect and switch between parts at any time. For <code>.obj</code> archives, matching <code>.mtl</code> materials and textures inside the same ZIP load automatically.</p>
+          </article>
+
+          <article class="qa-card qa-card--wide">
+            <h3>What happens to my file? Is anything uploaded?</h3>
+            <p>Nothing is uploaded to any server. Reading, parsing, rendering, measuring, and converting to STL or GLB all run locally in your browser on your device. Very dense meshes are simplified only for smooth orbiting in the preview; the three dimensions and every exported STL or GLB always use the complete geometry.</p>
+          </article>
+        </div>
+
+        <div class="tools-strip">
+          <p class="tools-strip-title">More local tools &amp; app</p>
+          <div class="tools-links">
+            <a class="tool-card-link" href="/arcamera/stl-filament-calculator/">
+              <strong>STL filament weight &amp; bed fit</strong>
+              <span>Estimate PLA, PETG or ABS weight and check build plate fit locally.</span>
+            </a>
+            <a class="tool-card-link" href="/arcamera/3d-model-scale-converter/">
+              <strong>3D model scale converter</strong>
+              <span>Check and fix mm, cm, m and inch scaling before importing into AR.</span>
+            </a>
+            <a class="tool-card-link" href="/arcamera/">
+              <strong>3D AR Viewer for Android &amp; iOS</strong>
+              <span>Keep GLB models in an offline library and place them at 1:1 scale on your desk.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="window-drop-veil" id="window-drop-veil" hidden aria-hidden="true">
+      <span>Drop 3D file to open locally</span>
     </div>
-    <section class="panel">
-      <h2>Frequently asked questions</h2>
-      <details>
-        <summary>Can I view a 3MF file with colors?</summary>
-        <p>Yes. The viewer reads standard base materials and color groups, along with simple Bambu Studio and Orca filament color assignments.</p>
-      </details>
-      <details>
-        <summary>How do I convert 3MF to STL?</summary>
-        <p>Open the 3MF, then select Save STL. The converted mesh uses millimeters. Save GLB to retain supported colors and materials.</p>
-      </details>
-      <details>
-        <summary>Why does my STL or OBJ show huge or tiny measurements?</summary>
-        <p>STL, OBJ and PLY have no standard unit. Select the source units used by your CAD or slicer. GLB uses meters and 3MF declares its own units.</p>
-      </details>
-      <details>
-        <summary>Can I open a downloaded ZIP archive?</summary>
-        <p>Yes. Choose a model if the archive contains several. OBJ textures and material files are read from the same ZIP.</p>
-      </details>
-      <details>
-        <summary>How can I see my model at 1:1 scale in augmented reality?</summary>
-        <p>Save as GLB and open the file in <strong>3D AR Viewer</strong> on Android or iOS. You can also use the <a href="/arcamera/3d-model-scale-converter/">3D model scale converter</a>.</p>
-      </details>
-    </section>
 
     <footer class="eco-footer">
       <a class="eco-footer-brand" href="/">
