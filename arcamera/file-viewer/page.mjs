@@ -54,12 +54,25 @@ const stages = {
   export: 'Preparing file…',
 };
 
-const SAMPLE_URL = '/arcamera/glb-obj-stl-viewer/bearing-mount-608.stl';
-const SAMPLE_NAME = 'bearing-mount-608.stl';
+const SAMPLES = {
+  cactus: {
+    url: '/arcamera/glb-obj-stl-viewer/sample-cactus.3mf',
+    name: 'sample-cactus.3mf',
+    format: '3MF',
+    loading: 'Loading three-color cactus 3MF…',
+  },
+  bearing: {
+    url: '/arcamera/glb-obj-stl-viewer/bearing-mount-608.stl',
+    name: 'bearing-mount-608.stl',
+    format: 'STL',
+    loading: 'Loading 608 bearing mount STL…',
+  },
+};
 
 let viewer = null;
 let viewerPromise = null;
 let isSample = false;
+let activeSampleKey = '';
 let countSave = null;
 let fileSize = 0;
 let requestId = 0;
@@ -242,8 +255,7 @@ function bindViewerEvents(instance) {
     } else {
       $('unit-row').hidden = false;
       $('known-unit').hidden = true;
-      $('unit-row-hint').textContent =
-        info.format + ' stores numbers without units — tap if exported in cm or in.';
+      $('unit-row-hint').textContent = info.format + ' has no built-in unit';
       updateSourceUnitButtons(info.unit || 'mm');
     }
 
@@ -252,6 +264,17 @@ function bindViewerEvents(instance) {
       $('archive-choices').value = info.name;
     } else {
       $('archive-bar').hidden = true;
+    }
+
+    const switchRow = $('sample-switch-row');
+    if (switchRow) {
+      switchRow.hidden = !isSample;
+      switchRow.querySelectorAll('[data-open-sample]').forEach((btn) => {
+        btn.setAttribute(
+          'aria-pressed',
+          String(btn.dataset.openSample === activeSampleKey),
+        );
+      });
     }
 
     $('status').textContent = 'Opened locally in your browser.';
@@ -268,6 +291,7 @@ async function openFile(file) {
   if (!file) return;
   const id = ++requestId;
   isSample = false;
+  activeSampleKey = '';
   fileSize = file.size;
   displayName = file.name;
   archiveName = file.name;
@@ -303,28 +327,30 @@ function openArchiveChoice(entryPath) {
   viewer.choose(entryPath);
 }
 
-async function openSample() {
+async function openSample(key = 'bearing') {
+  const sample = SAMPLES[key] || SAMPLES.bearing;
   const id = ++requestId;
   isSample = true;
-  displayName = SAMPLE_NAME;
-  archiveName = SAMPLE_NAME;
+  activeSampleKey = key in SAMPLES ? key : 'bearing';
+  displayName = sample.name;
+  archiveName = sample.name;
   stageCard.classList.remove('has-interacted');
   resetInspector();
-  $('model-name').textContent = SAMPLE_NAME;
-  $('file-format').textContent = 'STL';
-  stageLoadingText.textContent = 'Loading 608 bearing mount sample…';
+  $('model-name').textContent = sample.name;
+  $('file-format').textContent = sample.format;
+  stageLoadingText.textContent = sample.loading;
   setState('loading');
 
   try {
     const [instance, response] = await Promise.all([
       ensureViewer(),
-      fetch(SAMPLE_URL),
+      fetch(sample.url),
     ]);
     if (!response.ok) throw new Error('sample');
     const blob = await response.blob();
     if (id !== requestId) return;
     fileSize = blob.size;
-    instance.open(new File([blob], SAMPLE_NAME));
+    instance.open(new File([blob], sample.name));
   } catch {
     if (id !== requestId) return;
     $('error-title').textContent = 'Sample could not be loaded';
@@ -563,7 +589,7 @@ for (const id of ['open-another', 'error-open-another']) {
 }
 
 for (const btn of document.querySelectorAll('[data-open-sample]')) {
-  btn.onclick = () => openSample();
+  btn.onclick = () => openSample(btn.dataset.openSample || 'bearing');
 }
 
 $('archive-choices').onchange = (e) => {

@@ -76,8 +76,8 @@ export class Numbers {
   }
 }
 export const DEFAULT_MATERIAL = {
-  color: [0.58, 0.62, 0.68, 1],
-  roughness: 0.8,
+  color: [0.36, 0.4, 0.46, 1],
+  roughness: 0.78,
   metalness: 0,
 };
 const CHUNK = 8192;

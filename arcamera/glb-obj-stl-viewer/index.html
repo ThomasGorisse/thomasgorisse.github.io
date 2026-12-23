@@ -12,14 +12,14 @@
   <meta property="og:description" content="Inspect STL, Bambu 3MF with filament colors, OBJ, GLB, PLY or ZIP models on your phone. Read exact dimensions and convert 3MF to STL or GLB without uploading.">
   <meta property="og:url" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/">
   <meta property="og:image" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/og-viewer.png">
-  <meta property="og:image:alt" content="608 bearing mount STL opened in the local 3D file viewer showing 72 mm by 28 mm by 46 mm dimensions">
+  <meta property="og:image:alt" content="Three-color 3MF cactus opened in the local 3D file viewer showing filament colors and 45.1 by 44 by 76 mm dimensions">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="STL &amp; 3MF Viewer with Dimensions — Local in Your Browser">
   <meta name="twitter:description" content="View STL, Bambu 3MF with color, OBJ, GLB, PLY or ZIP on your phone. Check real dimensions and convert to STL or GLB locally.">
   <meta name="twitter:image" content="https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/og-viewer.png">
-  <meta name="twitter:image:alt" content="608 bearing mount STL opened in the local 3D file viewer showing 72 mm by 28 mm by 46 mm dimensions">
+  <meta name="twitter:image:alt" content="Three-color 3MF cactus opened in the local 3D file viewer showing filament colors and 45.1 by 44 by 76 mm dimensions">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
     "featureList": [
       "View STL, 3MF, OBJ, GLB, glTF, PLY and ZIP archives locally",
       "Read width, depth and height in millimeters or inches",
-      "Render Bambu Studio and OrcaSlicer 3MF filament colors",
+      "Render Bambu Studio, OrcaSlicer and PrusaSlicer 3MF filament colors, including painted models",
       "Switch STL source units between mm, cm, m and in",
       "Convert 3MF and other meshes to binary STL or GLB locally"
     ]
@@ -142,22 +142,36 @@
             </label>
           </div>
 
-          <div class="sample-card">
-            <button type="button" class="sample-stage-btn" data-open-sample aria-label="Open interactive 3D sample: 608 bearing mount, 72 by 28 by 46 mm">
-              <div class="sample-stage-media">
-                <div class="sample-dim-chips" aria-hidden="true">
-                  <span class="sample-chip">72 × 28 × 46 mm</span>
-                  <span class="sample-chip">22 mm bore</span>
+          <div class="samples-panel" aria-label="Interactive 3D samples">
+            <div class="samples-head">
+              <span>Try a sample</span>
+              <span>Loads on tap</span>
+            </div>
+            <div class="samples-duo">
+              <button type="button" class="sample-tile" data-open-sample="cactus" aria-label="Open interactive 3MF color sample: cactus in pot, 45 by 44 by 76 mm">
+                <div class="sample-tile-stage">
+                  <span class="sample-chip sample-chip--color">
+                    <span class="swatch-dots" aria-hidden="true"><i class="sw-terra"></i><i class="sw-green"></i><i class="sw-pink"></i></span>
+                    3MF · Color
+                  </span>
+                  <img src="/arcamera/glb-obj-stl-viewer/sample-cactus.webp" width="520" height="420" decoding="sync" alt="Three-filament cactus in terracotta pot 3MF model measuring 45 by 44 by 76 mm">
                 </div>
-                <img src="/arcamera/glb-obj-stl-viewer/sample-bearing.webp" width="640" height="440" decoding="sync" alt="Shaded 3D preview of a 608 bearing mount STL part measuring 72 by 28 by 46 mm">
-              </div>
-            </button>
-            <div class="sample-foot">
-              <div class="sample-title">
-                <strong>608 bearing mount (STL)</strong>
-                <span>Tap to orbit · no file needed</span>
-              </div>
-              <button type="button" class="sample-trigger" data-open-sample>Try in 3D</button>
+                <div class="sample-tile-foot">
+                  <strong>Cactus in pot</strong>
+                  <span>45 × 44 × 76 mm</span>
+                </div>
+              </button>
+
+              <button type="button" class="sample-tile" data-open-sample="bearing" aria-label="Open interactive STL dimensions sample: 608 bearing mount, 72 by 28 by 46 mm">
+                <div class="sample-tile-stage">
+                  <span class="sample-chip">STL · Size</span>
+                  <img src="/arcamera/glb-obj-stl-viewer/sample-bearing.webp" width="520" height="420" decoding="sync" alt="608 bearing mount STL part measuring 72 by 28 by 46 mm with 22 mm bore">
+                </div>
+                <div class="sample-tile-foot">
+                  <strong>608 bearing mount</strong>
+                  <span>72 × 28 × 46 mm</span>
+                </div>
+              </button>
             </div>
           </div>
         </div>
@@ -197,7 +211,8 @@
           <p id="error-message">The file could not be read.</p>
           <div class="error-actions">
             <button type="button" class="btn" id="error-open-another">Choose another file</button>
-            <button type="button" class="btn btn--sec" data-open-sample>Try 608 bearing mount sample</button>
+            <button type="button" class="btn btn--sec" data-open-sample="cactus">Try 3MF color sample</button>
+            <button type="button" class="btn btn--sec" data-open-sample="bearing">Try STL sample</button>
           </div>
         </div>
 
@@ -257,7 +272,7 @@
               <div class="unit-box" id="unit-row" hidden>
                 <div class="unit-box-head">
                   <strong>File unit</strong>
-                  <span id="unit-row-hint">STL stores numbers without units — tap if exported in cm or in.</span>
+                  <span id="unit-row-hint">STL has no built-in unit</span>
                 </div>
                 <div class="unit-seg" role="group" aria-label="Source file units">
                   <button type="button" data-source-unit="mm" aria-pressed="true">mm</button>
@@ -270,7 +285,7 @@
               <p class="known-unit-note" id="known-unit" hidden></p>
 
               <div class="export-row">
-                <button type="button" class="export-btn" id="save-glb" disabled>
+                <button type="button" class="export-btn export-btn--primary" id="save-glb" disabled>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                   Save GLB
                 </button>
@@ -287,6 +302,11 @@
 
               <p class="status-line" id="status" role="status"></p>
               <ul class="notice-list" id="notices" role="status"></ul>
+              <div class="sample-switch-row" id="sample-switch-row" hidden>
+                <span>Samples:</span>
+                <button type="button" class="sample-switch-link" data-open-sample="cactus">Cactus (3MF color)</button>
+                <button type="button" class="sample-switch-link" data-open-sample="bearing">608 mount (STL)</button>
+              </div>
             </div>
 
             <!-- Honest 3-step AR handoff shown once a file is open -->

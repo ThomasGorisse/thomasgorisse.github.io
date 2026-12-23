@@ -23,14 +23,15 @@ export class ModelRenderer {
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.shadowMap.autoUpdate = false;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
-    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMapping = THREE.NeutralToneMapping;
+    this.renderer.toneMappingExposure = 1.0;
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(36, 1, 0.005, 100);
     this.group = new THREE.Group();
     this.scene.add(this.group);
-    this.scene.add(new THREE.HemisphereLight(0xfff8eb, 0x8292ae, 2.1));
-    const key = new THREE.DirectionalLight(0xfff0df, 3.2);
-    key.position.set(3, 5, 4);
+    this.scene.add(new THREE.HemisphereLight(0xfffaf2, 0x627086, 0.72));
+    const key = new THREE.DirectionalLight(0xfff6eb, 1.75);
+    key.position.set(3.2, 5.2, 4);
     key.castShadow = true;
     key.shadow.mapSize.set(1024, 1024);
     Object.assign(key.shadow.camera, {
@@ -46,12 +47,12 @@ export class ModelRenderer {
     key.shadow.normalBias = 0.002;
     key.shadow.radius = 3;
     this.scene.add(key, key.target);
-    const fill = new THREE.DirectionalLight(0xe4efff, 1.8);
-    fill.position.set(-4, 2, -3);
+    const fill = new THREE.DirectionalLight(0xdce8ff, 0.55);
+    fill.position.set(-4, 2.2, -2.8);
     this.scene.add(fill);
     const floor = new THREE.Mesh(
       new THREE.PlaneGeometry(10, 10),
-      new THREE.ShadowMaterial({ opacity: 0.25, depthWrite: false }),
+      new THREE.ShadowMaterial({ opacity: 0.24, depthWrite: false }),
     );
     floor.rotation.x = -Math.PI / 2;
     floor.receiveShadow = true;
@@ -59,7 +60,7 @@ export class ModelRenderer {
     this.floor = floor;
     this.environment = this.makeEnvironment();
     this.scene.environment = this.environment.texture;
-    this.scene.environmentIntensity = 0.7;
+    this.scene.environmentIntensity = 0.32;
     this.textures = new Map();
     this.bitmaps = [];
     this.visible = true;
@@ -92,13 +93,13 @@ export class ModelRenderer {
     // A small generated studio environment supplies diffuse and specular light
     // for metallic glTF materials without any additional assets or requests.
     const room = new THREE.Scene();
-    room.background = new THREE.Color(0x9ca5b0);
+    room.background = new THREE.Color(0x6b7280);
     const geometry = new THREE.PlaneGeometry(4, 4);
     const lights = [];
     for (const [x, y, z, intensity] of [
-      [2, 3, 2, 5],
-      [-3, 1, -1, 2],
-      [0, 2, -3, 3],
+      [2, 3, 2, 2.4],
+      [-3, 1, -1, 1.0],
+      [0, 2, -3, 1.4],
     ]) {
       const material = new THREE.MeshBasicMaterial({
         color: new THREE.Color().setRGB(intensity, intensity, intensity),

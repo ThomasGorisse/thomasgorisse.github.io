@@ -491,6 +491,22 @@ test('bundled bearing-mount-608.stl sample parses with expected 72 x 28 x 46 mm 
   close(dimensions(model), [72, 46, 28]);
 });
 
+test('bundled sample-cactus.3mf parses with declared mm units, colors, and expected dimensions', async () => {
+  const { readFileSync } = await import('node:fs');
+  const bytes = readFileSync(
+    new URL('../glb-obj-stl-viewer/sample-cactus.3mf', import.meta.url),
+  );
+  const model = await readFile(file('sample-cactus.3mf', bytes));
+  assert.equal(model.format, '3MF');
+  assert.equal(model.unit, 'mm');
+  assert.equal(model.unitKnown, true);
+  assert.ok(model.chunks.some((c) => c.c && c.c.length > 0));
+  const dims = dimensions(model);
+  assert.ok(Math.abs(dims[0] - 45.1) < 0.2);
+  assert.ok(Math.abs(dims[1] - 76.0) < 0.2);
+  assert.ok(Math.abs(dims[2] - 44.0) < 0.2);
+});
+
 test('3MF mesh lists: any XML spelling a writer may choose', async () => {
   const model = await readFile(
     file(
