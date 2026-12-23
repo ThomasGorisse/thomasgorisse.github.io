@@ -53,6 +53,7 @@ export function binarySTL(model, unit) {
 }
 
 export async function binaryGLB(model, unit) {
+  model = model.look ?? model; // painted colours, cut along their edges
   const scale = scaleFor(model, unit) / 1000;
   const j = {
     asset: { version: '2.0', generator: '3D AR Viewer' },

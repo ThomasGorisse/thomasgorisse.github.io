@@ -175,9 +175,9 @@ test('two STL archive choices and one automatic choice', async () => {
     1,
   );
 });
-test('malicious zip archive rejected before inflation and invalid paths rejected', async () => {
+test('malicious zip entry rejected before inflation and invalid paths rejected', async () => {
   await assert.rejects(
-    openSource(
+    readFile(
       file(
         'bomb.zip',
         zip({ 'bomb.stl': stl(1) }, { compressed: true, bomb: true }),
@@ -195,6 +195,13 @@ test('malicious zip archive rejected before inflation and invalid paths rejected
     central = wrong.readUInt32LE(end + 16);
   wrong.writeUInt32LE(1, central + 24);
   await assert.rejects(readFile(file('wrong.zip', wrong)), { code: 'archive' });
+  // A damaged download: same length, wrong checksum.
+  const damaged = zip({ 'bad.stl': stl(1) }, { compressed: true });
+  const directory = damaged.readUInt32LE(damaged.length - 6);
+  damaged.writeUInt32LE(1234, directory + 16);
+  await assert.rejects(readFile(file('damaged.zip', damaged)), {
+    code: 'archive',
+  });
 });
 test('STL to GLB dimensions round trip uses meters and Y up; STL export uses mm', async () => {
   const model = await readFile(file('source.stl', stl(4)));
@@ -482,4 +489,137 @@ test('bundled bearing-mount-608.stl sample parses with expected 72 x 28 x 46 mm 
   assert.equal(model.format, 'STL');
   assert.equal(model.unitKnown, false);
   close(dimensions(model), [72, 46, 28]);
+});
+
+test('3MF mesh lists: any XML spelling a writer may choose', async () => {
+  const model = await readFile(
+    file(
+      'spelling.3mf',
+      zip({
+        '3D/3dmodel.model':
+          `<?xml version="1.0"?><!-- <vertices> in a comment --><c:model xmlns:c="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" unit='millimeter'><c:resources><c:object id="1"><c:mesh><c:vertices >
+          <!-- > first --><c:vertex z='0' y = "0" x="0"/><c:vertex x="1e1" y="+0.0" z="-0"></c:vertex>
+          <c:vertex x="0" y="20.5000000000000000" z="0" /><c:vertex x="0" y="0" z="30"/></c:vertices>
+          <c:triangles><c:triangle v1="0" v2="1" v3="2" paint_color="1C2C>4C"/><c:triangle v3="3" v2="1" v1="0"/></c:triangles></c:mesh></c:object></c:resources><c:build><c:item objectid="1"/></c:build></c:model>`,
+      }),
+    ),
+  );
+  assert.equal(model.triangles, 2);
+  close(dimensions(model), [10, 30, 20.5]);
+  for (const mesh of [
+    '<vertices><vertex x="a" y="0" z="0"/></vertices><triangles><triangle v1="0" v2="0" v3="0"/></triangles>',
+    '<vertices><vertex x="1" y="0"/></vertices><triangles><triangle v1="0" v2="0" v3="0"/></triangles>',
+    '<vertices><vertex x="1" y="0" z="0"/></vertices><triangles><triangle v1="0" v2="0" v3="7"/></triangles>',
+    '<vertices><vertex x="1" y="0" z="0"/>',
+  ])
+    await assert.rejects(
+      readFile(
+        file(
+          'broken.3mf',
+          zip({
+            '3D/3dmodel.model': `<model unit="millimeter"><resources><object id="1"><mesh>${mesh}</mesh></object></resources><build><item objectid="1"/></build></model>`,
+          }),
+        ),
+      ),
+      { code: 'invalid' },
+    );
+});
+
+// A closed torus, coloured, as a 3MF writer would list it.
+function torus(rings, sides) {
+  const vertices = [],
+    triangles = [];
+  for (let i = 0; i < rings; i++)
+    for (let j = 0; j < sides; j++) {
+      const a = (i / rings) * 2 * Math.PI,
+        b = (j / sides) * 2 * Math.PI,
+        r = 40 + 15 * Math.cos(b);
+      vertices.push(
+        `<vertex x="${(r * Math.cos(a)).toFixed(5)}" y="${(r * Math.sin(a)).toFixed(5)}" z="${(15 * Math.sin(b)).toFixed(5)}"/>`,
+      );
+      const at = (x, y) => (x % rings) * sides + (y % sides);
+      triangles.push(
+        `<triangle v1="${at(i, j)}" v2="${at(i + 1, j)}" v3="${at(i + 1, j + 1)}"/><triangle v1="${at(i, j)}" v2="${at(i + 1, j + 1)}" v3="${at(i, j + 1)}"/>`,
+      );
+    }
+  return `<model unit="millimeter"><resources><basematerials id="9"><base name="red" displaycolor="#FF0000"/></basematerials><object id="1" pid="9" pindex="0"><mesh><vertices>${vertices.join('')}</vertices><triangles>${triangles.join('')}</triangles></mesh></object></resources><build><item objectid="1"/></build></model>`;
+}
+test('a dense 3MF is drawn lighter without holes, in its colours, at its size', async () => {
+  const model = await readFile(
+    file('torus.3mf', zip({ '3D/3dmodel.model': torus(1200, 200) }, { compressed: true })),
+  );
+  assert.equal(model.triangles, 480000);
+  const preview = model.preview(60000);
+  assert.ok(preview.drawn > 10000 && preview.drawn <= 60000, `${preview.drawn}`);
+  const edges = new Map();
+  for (const { p, c, count } of preview.chunks)
+    for (let t = 0; t < count; t++) {
+      assert.deepEqual([...c.subarray(t * 9, t * 9 + 3)], [1, 0, 0]);
+      const corner = (k) =>
+        [0, 1, 2].map((j) => p[t * 9 + (k % 3) * 3 + j].toFixed(5)).join(',');
+      for (let k = 0; k < 3; k++) {
+        const edge = corner(k) + '|' + corner(k + 1);
+        edges.set(edge, (edges.get(edge) || 0) + 1);
+      }
+    }
+  let open = 0;
+  for (const [edge, n] of edges) {
+    const [a, b] = edge.split('|');
+    if (edges.get(b + '|' + a) !== n) open++;
+  }
+  assert.ok(open / edges.size < 0.001, `${open} open edges of ${edges.size}`);
+  close(dimensions(preview).map((v) => Math.round(v)), [110, 30, 110]);
+});
+
+const paintedProject = (codes) =>
+  file(
+    'painted.3mf',
+    zip({
+      '3D/3dmodel.model': xml(
+        `<resources><object id="1"><mesh><vertices><vertex x="0" y="0" z="0"/><vertex x="8" y="0" z="0"/><vertex x="0" y="8" z="0"/></vertices><triangles>${codes.map((code) => `<triangle v1="0" v2="1" v3="2"${code}/>`).join('')}</triangles></mesh></object><object id="2"><mesh><vertices><vertex x="0" y="0" z="90"/><vertex x="8" y="0" z="90"/><vertex x="0" y="8" z="90"/></vertices><triangles><triangle v1="0" v2="1" v3="2"/></triangles></mesh></object><object id="5"><components><component objectid="1"/><component objectid="2"/></components></object></resources><build><item objectid="5"/></build>`,
+      ),
+      'Metadata/project_settings.config': JSON.stringify({
+        filament_colour: ['#FF0000', '#00FF00', '#0000FF', '#FFFFFF'],
+      }),
+      'Metadata/model_settings.config':
+        '<config><object id="5"><metadata key="extruder" value="1"/><part id="1" subtype="normal_part"/><part id="2" subtype="modifier_part"/></object></config>',
+    }),
+  );
+const facets = (model) =>
+  model.chunks.flatMap(({ p, c, count }) =>
+    Array.from({ length: count }, (_, i) => ({
+      p: [...p.subarray(i * 9, i * 9 + 9)],
+      color: [...c.subarray(i * 9, i * 9 + 3)].join(),
+    })),
+  );
+test('Bambu painted triangles: whole, by later filaments, and split; modifiers stay hidden', async () => {
+  const whole = await readFile(
+    paintedProject(['', ' paint_color="8"', ' paint_color="0C"', ' paint_color="1C"']),
+  );
+  assert.equal(whole.look, undefined);
+  assert.deepEqual(
+    facets(whole).map((f) => f.color),
+    ['1,0,0', '0,1,0', '0,0,1', '1,1,1'],
+  );
+  close(dimensions(whole), [8, 0, 8]); // without the modifier at z = 90
+
+  // Read from the end: all three sides split, then centre, and the corners 2, 1, 0.
+  const split = await readFile(paintedProject([' paint_color="840C83"']));
+  assert.equal(split.triangles, 1); // the source mesh, for STL
+  const pieces = facets(split.look);
+  assert.equal(pieces.length, 4);
+  const at = (x, y) =>
+    pieces.find(
+      ({ p }) =>
+        Math.abs((p[0] + p[3] + p[6]) / 3 - x) < 1e-4 &&
+        Math.abs(-(p[2] + p[5] + p[8]) / 3 - y) < 1e-4,
+    )?.color;
+  assert.equal(at(8 / 3, 8 / 3), '0,1,0'); // centre: 8
+  assert.equal(at(4 / 3, 16 / 3), '0,0,1'); // corner 2: C then 0
+  assert.equal(at(16 / 3, 4 / 3), '1,0,0'); // corner 1: 4
+  assert.equal(at(4 / 3, 4 / 3), '0,1,0'); // corner 0: 8
+  const glb = await readFile(file('painted.glb', await binaryGLB(split)));
+  assert.equal(glb.triangles, 4);
+  const back = await readFile(file('painted.stl', binarySTL(split)));
+  assert.equal(back.triangles, 1);
 });

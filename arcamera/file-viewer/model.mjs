@@ -100,6 +100,7 @@ export class Model {
     this.active = new Map();
     this.allocated = 0;
     this.imageBytes = 0;
+    this.part = 0; // order of flush parts, see preparePreview
   }
   material(material) {
     check(this.materials.length < 512, 'limit');
@@ -125,7 +126,8 @@ export class Model {
     );
     const colorSize = c ? c.length / 3 : 0;
     check(!c || colorSize === 3 || colorSize === 4);
-    const key = material + '/' + !!n + '/' + colorSize + '/' + !!uv;
+    const key =
+      material + '/' + !!n + '/' + colorSize + '/' + !!uv + '/' + this.part;
     let chunk = this.active.get(key);
     if (!chunk || chunk.count === chunk.capacity) {
       const capacity = this.triangles < 1000 ? 256 : CHUNK;
@@ -135,6 +137,7 @@ export class Model {
       check(this.allocated <= 220 * MiB, 'limit');
       chunk = {
         material,
+        part: this.part,
         capacity,
         count: 0,
         p: new Float32Array(capacity * 9),
@@ -189,17 +192,18 @@ export class Model {
     };
   }
   preview(limit) {
+    if (this.look) return { ...this.look.preview(limit), ...this.info() };
     const stride = Math.max(1, Math.ceil(this.triangles / limit));
     const center = this.min.map((v, i) => (v + this.max[i]) / 2);
     const span = Math.max(...this.max.map((v, i) => v - this.min[i])) || 1;
-    if (stride > 1 && this.format === 'STL') {
-      const chunk = clusterSTL(this.chunks, this.min, this.max, span, limit);
-      if (chunk)
+    if (stride > 1) {
+      const chunks = cluster(this.chunks, this.min, center, span, limit);
+      if (chunks)
         return {
-          chunks: [chunk],
+          chunks,
           materials: this.materials,
           images: this.images,
-          drawn: chunk.count,
+          drawn: chunks.reduce((total, chunk) => total + chunk.count, 0),
           center,
           span,
           ...this.info(),
@@ -213,6 +217,7 @@ export class Model {
       const count = Math.ceil(source.count / stride);
       const chunk = {
         material: source.material,
+        part: source.part,
         count,
         colorSize: source.colorSize,
       };
@@ -246,54 +251,154 @@ export class Model {
   }
 }
 
-// Vertex clustering keeps a continuous coarse surface for dense printing
-// meshes. It is intentionally confined to the display copy. If a pathological
-// mesh exceeds the clustering budget, use the bounded per-part sample instead.
-function clusterSTL(chunks, min, max, span, limit) {
-  const cells = Math.min(200, Math.max(8, Math.floor(Math.sqrt(limit / 12))));
+// Vertex clustering keeps a continuous surface for dense meshes: vertices that
+// share a cell of a fine grid move to their mean, triangles that collapse go
+// away. It is confined to the display copy. If a mesh still exceeds the budget
+// on the coarsest grid, the caller falls back to a sample of its triangles.
+function cluster(chunks, min, center, span, limit) {
+  let cells = Math.min(256, Math.max(8, Math.floor(Math.sqrt(limit / 6))));
+  for (let pass = 0; pass < 4 && cells >= 8; pass++) {
+    const result = clusterAt(chunks, min, center, span, limit, cells);
+    if (result) return result;
+    cells = Math.floor(cells * 0.7);
+  }
+  return null;
+}
+function clusterAt(chunks, min, center, span, limit, cells) {
   const q = cells / span,
-    side = cells + 1,
-    plane = side * side;
+    side = cells + 2;
+  const grid = new Int32Array(side ** 3); // cell to its vertex, plus one
   const [mx, my, mz] = min;
-  const key = (x, y, z) =>
-    Math.round((x - mx) * q) +
-    Math.round((y - my) * q) * side +
-    Math.round((z - mz) * q) * plane;
-  const seen = new Set(),
-    out = new Float32Array(limit * 9);
-  let count = 0;
-  // Express the clustered vertices in the same centered preview space.
-  const extent = max.map((v, i) => (v - min[i]) / span / 2);
-  const put = (vertex, at) => {
-    const z = Math.floor(vertex / plane),
-      r = vertex - z * plane,
-      y = Math.floor(r / side),
-      x = r - y * side;
-    out[at] = x / cells - extent[0];
-    out[at + 1] = y / cells - extent[1];
-    out[at + 2] = z / cells - extent[2];
-  };
-  for (const { p } of chunks)
-    for (let i = 0; i < p.length; i += 9) {
-      const a = key(p[i], p[i + 1], p[i + 2]),
-        b = key(p[i + 3], p[i + 4], p[i + 5]),
-        c = key(p[i + 6], p[i + 7], p[i + 8]);
-      if (a === b || b === c || a === c) continue;
-      const id =
-        a < b && a < c
-          ? a + '/' + b + '/' + c
-          : b < c
-            ? b + '/' + c + '/' + a
-            : c + '/' + a + '/' + b;
-      if (seen.has(id)) continue;
-      if (count === limit) return null;
-      seen.add(id);
-      const at = count++ * 9;
-      put(a, at);
-      put(b, at + 3);
-      put(c, at + 6);
+  let sums = new Float64Array(1 << 16),
+    vertices = 0;
+  const vertexAt = (p, i) => {
+    const cell =
+      Math.round((p[i] - mx) * q) +
+      side *
+        (Math.round((p[i + 1] - my) * q) +
+          side * Math.round((p[i + 2] - mz) * q));
+    let v = grid[cell] - 1;
+    if (v < 0) {
+      v = vertices++;
+      grid[cell] = vertices;
+      if (vertices * 4 > sums.length) {
+        const next = new Float64Array(sums.length * 2);
+        next.set(sums);
+        sums = next;
+      }
     }
-  return count ? { material: 0, count, p: out.slice(0, count * 9) } : null;
+    return v;
+  };
+  // Triangles already kept, in an open-addressed table keyed by their corners.
+  const slots = 2 ** Math.ceil(Math.log2(limit * 2)),
+    table = new Int32Array(slots),
+    corners = new Int32Array(limit * 3),
+    origin = new Int32Array(limit);
+  let count = 0;
+  const kept = [];
+  for (const { p, count: total } of chunks) {
+    const first = count;
+    for (let t = 0; t < total; t++) {
+      const i = t * 9;
+      const a = vertexAt(p, i),
+        b = vertexAt(p, i + 3),
+        c = vertexAt(p, i + 6);
+      for (let k = 0; k < 3; k++) {
+        const s = (k === 0 ? a : k === 1 ? b : c) * 4,
+          j = i + k * 3;
+        sums[s] += p[j];
+        sums[s + 1] += p[j + 1];
+        sums[s + 2] += p[j + 2];
+        sums[s + 3]++;
+      }
+      if (a === b || b === c || a === c) continue;
+      const turn = a < b && a < c ? 0 : b < c ? 1 : 2; // same facet, any first corner
+      const x = turn === 0 ? a : turn === 1 ? b : c,
+        y = turn === 0 ? b : turn === 1 ? c : a,
+        z = turn === 0 ? c : turn === 1 ? a : b;
+      let slot =
+        (Math.imul(x, 73856093) ^
+          Math.imul(y, 19349663) ^
+          Math.imul(z, 83492791)) &
+        (slots - 1);
+      let known = false;
+      while (table[slot]) {
+        const at = (table[slot] - 1) * 3;
+        if (
+          corners[at] === x &&
+          corners[at + 1] === y &&
+          corners[at + 2] === z
+        ) {
+          known = true;
+          break;
+        }
+        slot = (slot + 1) & (slots - 1);
+      }
+      if (known) continue;
+      if (count === limit) return null;
+      corners[count * 3] = x;
+      corners[count * 3 + 1] = y;
+      corners[count * 3 + 2] = z;
+      origin[count] = t * 3 + turn;
+      table[slot] = ++count;
+    }
+    kept.push([first, count]);
+  }
+  if (!count) return null;
+  return chunks.flatMap((source, index) => {
+    const [first, last] = kept[index];
+    if (first === last) return [];
+    const chunk = {
+      material: source.material,
+      part: source.part,
+      count: last - first,
+      colorSize: source.colorSize,
+    };
+    for (const key of ['p', 'n', 'c', 'uv']) {
+      if (!source[key]) continue;
+      const size = attributeSize(source, key),
+        each = size / 3;
+      const out = new Float32Array(chunk.count * size);
+      for (let k = first; k < last; k++) {
+        const t = Math.floor(origin[k] / 3),
+          turn = origin[k] % 3;
+        for (let corner = 0; corner < 3; corner++) {
+          const at = (k - first) * size + corner * each;
+          if (key === 'p') {
+            const s = corners[k * 3 + ((corner - turn + 3) % 3)] * 4;
+            for (let j = 0; j < 3; j++)
+              out[at + j] = (sums[s + j] / sums[s + 3] - center[j]) / span;
+          } else
+            for (let j = 0; j < each; j++)
+              out[at + j] = source[key][t * size + corner * each + j];
+        }
+      }
+      chunk[key] = out;
+    }
+    return [chunk];
+  });
+}
+
+// Parts that share a face would flicker into each other. Raise each a hair above
+// the parts listed before it, on screen only.
+function lift(p, distance) {
+  for (let i = 0; i < p.length; i += 9) {
+    const n = facetNormal(p, i);
+    for (let j = 0; j < 9; j++) p[i + j] += n[j % 3] * distance;
+  }
+}
+function facetNormal(p, i) {
+  const ax = p[i + 3] - p[i],
+    ay = p[i + 4] - p[i + 1],
+    az = p[i + 5] - p[i + 2];
+  const bx = p[i + 6] - p[i],
+    by = p[i + 7] - p[i + 1],
+    bz = p[i + 8] - p[i + 2];
+  const x = ay * bz - az * by,
+    y = az * bx - ax * bz,
+    z = ax * by - ay * bx;
+  const length = Math.hypot(x, y, z) || 1;
+  return [x / length, y / length, z / length];
 }
 
 // Merge the display chunks in the worker and generate flat facet normals.
@@ -301,6 +406,7 @@ function clusterSTL(chunks, min, max, span, limit) {
 export function preparePreview(preview) {
   const groups = new Map();
   for (const chunk of preview.chunks) {
+    if (chunk.part) lift(chunk.p, chunk.part * 1.5e-4);
     const key = [chunk.material, !!chunk.n, chunk.colorSize, !!chunk.uv].join(
       '/',
     );
@@ -333,21 +439,8 @@ export function preparePreview(preview) {
       const p = group.p,
         n = new Float32Array(p.length);
       for (let i = 0; i < p.length; i += 9) {
-        const ax = p[i + 3] - p[i],
-          ay = p[i + 4] - p[i + 1],
-          az = p[i + 5] - p[i + 2];
-        const bx = p[i + 6] - p[i],
-          by = p[i + 7] - p[i + 1],
-          bz = p[i + 8] - p[i + 2];
-        const x = ay * bz - az * by,
-          y = az * bx - ax * bz,
-          z = ax * by - ay * bx;
-        const length = Math.hypot(x, y, z) || 1;
-        for (let j = 0; j < 9; j += 3) {
-          n[i + j] = x / length;
-          n[i + j + 1] = y / length;
-          n[i + j + 2] = z / length;
-        }
+        const normal = facetNormal(p, i);
+        for (let j = 0; j < 9; j++) n[i + j] = normal[j % 3];
       }
       group.n = n;
     }

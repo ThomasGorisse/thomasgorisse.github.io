@@ -108,9 +108,11 @@ or while the document is hidden.
 - Binary and ASCII STL, including complete facets recoverable from a
   truncated file or an incorrect count. STL shading is flat.
 - 3MF build items, nested/external components, transforms, units,
-  base materials, RGB color groups, and simple Bambu/Orca per-object or
-  per-part filament assignments. Per-face slicer painting, 3MF textures,
-  transparency groups and proprietary modifiers have limited support.
+  base materials, RGB color groups, and the filament colors of Bambu Studio,
+  Orca and PrusaSlicer projects: per object, per part, and painted on faces.
+  Painted faces are cut along their colors for the screen and for GLB; STL
+  keeps the source mesh. Modifiers and negative volumes are not shown. 3MF
+  textures and transparency groups have limited support.
 - OBJ polygon meshes, normals, UVs and simple MTL diffuse color/texture maps
   (PNG/JPEG/WebP) inside ZIP; PLY ASCII and binary mesh faces with normals and
   vertex RGB. OBJ and PLY point clouds are outside the mesh viewer scope.
@@ -119,18 +121,22 @@ or while the document is hidden.
   roughness, normal, emissive and occlusion textures, alpha modes, texture
   transforms and unlit materials. Advanced material extensions, secondary
   UV sets, morphing and skinning animation have limited support.
+- 3MF meshes up to 160 MiB of XML per part and 200 MiB in all (about two
+  million triangles). `mesh-xml.mjs` reads the vertex and triangle lists from
+  the bytes; SAX only sees the rest of the document.
 - ZIP archives using stored or deflate entries, with a choice when there are
   multiple supported models. Paths are resolved entirely in the archive.
 - File size limit 160 MiB (includes a 150 MB, three-million-triangle STL).
   Up to 3.2 million triangles and 220 MiB of full mesh attribute storage.
-  ZIP entries and expanded total are bounded at 160 MiB and 240 MiB
-  respectively, with a 2,048-entry limit, CRC checks, and bounded inflation.
+  ZIP entries that are read are bounded at 160 MiB each and 400 MiB in all
+  (a sliced project may hold more G-code than that: it is never opened), with a 2,048-entry limit, CRC checks, and bounded inflation.
   Text and XML have their own smaller limits. Encrypted and ZIP64 archives
   are unsupported. Texture dimensions, total pixels and bytes are bounded.
   A worker timeout cancels operations that exceed the time budget.
-- Large STL previews use vertex clustering. Other large meshes (or STL
-  where clustering exceeds its budget) use a distributed triangle sample.
-  The preview budgets are approximate. Every export uses the full mesh.
+- Previews above the budget merge neighbouring vertices, so the surface stays
+  continuous, with its colours. Only a mesh that exceeds the budget on the
+  coarsest grid falls back to a sample of its triangles. Every export uses the
+  full mesh.
 - STL exports are binary with millimeter positions, Z up. GLB exports use
   meter positions, Y up, with supported colors and materials. WebP textures
   are converted to PNG during browser export for core glTF compatibility.

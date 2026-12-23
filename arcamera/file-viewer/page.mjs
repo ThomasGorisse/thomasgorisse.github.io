@@ -59,6 +59,8 @@ const SAMPLE_NAME = 'bearing-mount-608.stl';
 
 let viewer = null;
 let viewerPromise = null;
+let isSample = false;
+let countSave = null;
 let fileSize = 0;
 let requestId = 0;
 let displayName = '';
@@ -75,8 +77,12 @@ function setState(next) {
 async function ensureViewer() {
   if (viewer) return viewer;
   if (!viewerPromise) {
-    viewerPromise = import('./index.mjs').then(({ FileViewer }) => {
+    viewerPromise = Promise.all([
+      import('./index.mjs'),
+      import('./count.mjs'),
+    ]).then(([{ FileViewer }, { countViewer }]) => {
       const instance = new FileViewer(canvas);
+      countSave = countViewer(instance, () => isSample);
       bindViewerEvents(instance);
       viewer = instance;
       return instance;
@@ -261,6 +267,7 @@ function bindViewerEvents(instance) {
 async function openFile(file) {
   if (!file) return;
   const id = ++requestId;
+  isSample = false;
   fileSize = file.size;
   displayName = file.name;
   archiveName = file.name;
@@ -298,6 +305,7 @@ function openArchiveChoice(entryPath) {
 
 async function openSample() {
   const id = ++requestId;
+  isSample = true;
   displayName = SAMPLE_NAME;
   archiveName = SAMPLE_NAME;
   stageCard.classList.remove('has-interacted');
@@ -514,6 +522,7 @@ async function save(formatName) {
   try {
     const blob = await viewer.save(formatName);
     if (id !== requestId) return;
+    countSave?.(formatName);
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;

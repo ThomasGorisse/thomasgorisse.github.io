@@ -1,4 +1,4 @@
-import { check, MiB, MAX_FILE, text } from './model.mjs';
+import { check, MiB, MAX_FILE, text, ViewerError } from './model.mjs';
 
 // Central directory first: enforce quotas before inflating anything. Never
 // resolve an entry against the network or the device filesystem.
@@ -25,13 +25,15 @@ const crcTable = Uint32Array.from({ length: 256 }, (_, n) => {
 });
 export function crc32(bytes) {
   let crc = 0xffffffff;
-  for (const b of bytes) crc = crcTable[(crc ^ b) & 255] ^ (crc >>> 8);
+  for (let i = 0; i < bytes.length; i++)
+    crc = crcTable[(crc ^ bytes[i]) & 255] ^ (crc >>> 8);
   return (crc ^ 0xffffffff) >>> 0;
 }
 export class Zip {
   constructor(bytes) {
     this.bytes = bytes;
     this.entries = new Map();
+    this.expanded = 0;
     const d = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
     const u16 = (i) => d.getUint16(i, true),
       u32 = (i) => d.getUint32(i, true);
@@ -53,8 +55,7 @@ export class Zip {
         offset + size <= end,
       'archive',
     );
-    let cursor = offset,
-      expanded = 0;
+    let cursor = offset;
     for (let i = 0; i < count; i++) {
       check(cursor + 46 <= end && u32(cursor) === 0x02014b50, 'archive');
       const flag = u16(cursor + 8),
@@ -76,8 +77,6 @@ export class Zip {
         !(flag & 1) && (method === 0 || method === 8) && local + 30 <= offset,
         'archive',
       );
-      check(length <= MAX_FILE && (expanded += length) <= 240 * MiB, 'limit');
-      check(length <= Math.max(4 * MiB, compressed * 1000), 'limit');
       check(
         u32(local) === 0x04034b50 &&
           u16(local + 8) === method &&
@@ -99,15 +98,23 @@ export class Zip {
   async read(name, max = MAX_FILE) {
     const e = this.entries.get(name);
     check(e, 'missing-resource');
+    // Quotas apply to what is read: a sliced project carries G-code we never open.
     check(e.length <= max, 'limit');
+    check(e.length <= Math.max(4 * MiB, e.compressed * 1000), 'limit');
+    check((this.expanded += e.length) <= 400 * MiB, 'limit');
     const input = this.bytes.subarray(e.start, e.start + e.compressed);
     if (e.method === 0) {
       check(crc32(input) === e.crc, 'archive');
       return input;
     }
-    const reader = new Blob([input])
+    // Presented as gzip, the entry has its checksum and length verified natively.
+    const trailer = new DataView(new ArrayBuffer(8));
+    trailer.setUint32(0, e.crc, true);
+    trailer.setUint32(4, e.length, true);
+    const header = new Uint8Array([31, 139, 8, 0, 0, 0, 0, 0, 0, 255]);
+    const reader = new Blob([header, input, trailer.buffer])
       .stream()
-      .pipeThrough(new DecompressionStream('deflate-raw'))
+      .pipeThrough(new DecompressionStream('gzip'))
       .getReader();
     const output = new Uint8Array(e.length);
     let pos = 0;
@@ -119,11 +126,11 @@ export class Zip {
         output.set(value, pos);
         pos += value.length;
       }
-      check(pos === e.length && crc32(output) === e.crc, 'archive');
+      check(pos === e.length, 'archive');
       return output;
     } catch (error) {
       await reader.cancel().catch(() => {});
-      throw error;
+      throw error instanceof ViewerError ? error : new ViewerError('archive');
     } finally {
       reader.releaseLock();
     }
