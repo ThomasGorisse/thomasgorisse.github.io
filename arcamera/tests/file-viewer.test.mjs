@@ -476,3 +476,56 @@ test('a dense 3MF is drawn lighter without holes, in its colours, at its size', 
   assert.ok(open / edges.size < 0.001, `${open} open edges of ${edges.size}`);
   close(dimensions(preview).map((v) => Math.round(v)), [110, 30, 110]);
 });
+
+const paintedProject = (codes) =>
+  file(
+    'painted.3mf',
+    zip({
+      '3D/3dmodel.model': xml(
+        `<resources><object id="1"><mesh><vertices><vertex x="0" y="0" z="0"/><vertex x="8" y="0" z="0"/><vertex x="0" y="8" z="0"/></vertices><triangles>${codes.map((code) => `<triangle v1="0" v2="1" v3="2"${code}/>`).join('')}</triangles></mesh></object><object id="2"><mesh><vertices><vertex x="0" y="0" z="90"/><vertex x="8" y="0" z="90"/><vertex x="0" y="8" z="90"/></vertices><triangles><triangle v1="0" v2="1" v3="2"/></triangles></mesh></object><object id="5"><components><component objectid="1"/><component objectid="2"/></components></object></resources><build><item objectid="5"/></build>`,
+      ),
+      'Metadata/project_settings.config': JSON.stringify({
+        filament_colour: ['#FF0000', '#00FF00', '#0000FF', '#FFFFFF'],
+      }),
+      'Metadata/model_settings.config':
+        '<config><object id="5"><metadata key="extruder" value="1"/><part id="1" subtype="normal_part"/><part id="2" subtype="modifier_part"/></object></config>',
+    }),
+  );
+const facets = (model) =>
+  model.chunks.flatMap(({ p, c, count }) =>
+    Array.from({ length: count }, (_, i) => ({
+      p: [...p.subarray(i * 9, i * 9 + 9)],
+      color: [...c.subarray(i * 9, i * 9 + 3)].join(),
+    })),
+  );
+test('Bambu painted triangles: whole, by later filaments, and split; modifiers stay hidden', async () => {
+  const whole = await readFile(
+    paintedProject(['', ' paint_color="8"', ' paint_color="0C"', ' paint_color="1C"']),
+  );
+  assert.equal(whole.look, undefined);
+  assert.deepEqual(
+    facets(whole).map((f) => f.color),
+    ['1,0,0', '0,1,0', '0,0,1', '1,1,1'],
+  );
+  close(dimensions(whole), [8, 0, 8]); // without the modifier at z = 90
+
+  // Read from the end: all three sides split, then centre, and the corners 2, 1, 0.
+  const split = await readFile(paintedProject([' paint_color="840C83"']));
+  assert.equal(split.triangles, 1); // the source mesh, for STL
+  const pieces = facets(split.look);
+  assert.equal(pieces.length, 4);
+  const at = (x, y) =>
+    pieces.find(
+      ({ p }) =>
+        Math.abs((p[0] + p[3] + p[6]) / 3 - x) < 1e-4 &&
+        Math.abs(-(p[2] + p[5] + p[8]) / 3 - y) < 1e-4,
+    )?.color;
+  assert.equal(at(8 / 3, 8 / 3), '0,1,0'); // centre: 8
+  assert.equal(at(4 / 3, 16 / 3), '0,0,1'); // corner 2: C then 0
+  assert.equal(at(16 / 3, 4 / 3), '1,0,0'); // corner 1: 4
+  assert.equal(at(4 / 3, 4 / 3), '0,1,0'); // corner 0: 8
+  const glb = await readFile(file('painted.glb', await binaryGLB(split)));
+  assert.equal(glb.triangles, 4);
+  const back = await readFile(file('painted.stl', binarySTL(split)));
+  assert.equal(back.triangles, 1);
+});

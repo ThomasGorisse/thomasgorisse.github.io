@@ -108,9 +108,11 @@ or while the document is hidden.
 - Binary and ASCII STL, including complete facets recoverable from a
   truncated file or an incorrect count. STL shading is flat.
 - 3MF build items, nested/external components, transforms, units,
-  base materials, RGB color groups, and simple Bambu/Orca per-object or
-  per-part filament assignments. Per-face slicer painting, 3MF textures,
-  transparency groups and proprietary modifiers have limited support.
+  base materials, RGB color groups, and the filament colors of Bambu Studio,
+  Orca and PrusaSlicer projects: per object, per part, and painted on faces.
+  Painted faces are cut along their colors for the screen and for GLB; STL
+  keeps the source mesh. Modifiers and negative volumes are not shown. 3MF
+  textures and transparency groups have limited support.
 - OBJ polygon meshes, normals, UVs and simple MTL diffuse color/texture maps
   (PNG/JPEG/WebP) inside ZIP; PLY ASCII and binary mesh faces with normals and
   vertex RGB. OBJ and PLY point clouds are outside the mesh viewer scope.

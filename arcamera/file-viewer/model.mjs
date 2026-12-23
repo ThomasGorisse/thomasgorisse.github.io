@@ -100,6 +100,7 @@ export class Model {
     this.active = new Map();
     this.allocated = 0;
     this.imageBytes = 0;
+    this.part = 0; // order of flush parts, see preparePreview
   }
   material(material) {
     check(this.materials.length < 512, 'limit');
@@ -125,7 +126,8 @@ export class Model {
     );
     const colorSize = c ? c.length / 3 : 0;
     check(!c || colorSize === 3 || colorSize === 4);
-    const key = material + '/' + !!n + '/' + colorSize + '/' + !!uv;
+    const key =
+      material + '/' + !!n + '/' + colorSize + '/' + !!uv + '/' + this.part;
     let chunk = this.active.get(key);
     if (!chunk || chunk.count === chunk.capacity) {
       const capacity = this.triangles < 1000 ? 256 : CHUNK;
@@ -135,6 +137,7 @@ export class Model {
       check(this.allocated <= 220 * MiB, 'limit');
       chunk = {
         material,
+        part: this.part,
         capacity,
         count: 0,
         p: new Float32Array(capacity * 9),
@@ -189,6 +192,7 @@ export class Model {
     };
   }
   preview(limit) {
+    if (this.look) return { ...this.look.preview(limit), ...this.info() };
     const stride = Math.max(1, Math.ceil(this.triangles / limit));
     const center = this.min.map((v, i) => (v + this.max[i]) / 2);
     const span = Math.max(...this.max.map((v, i) => v - this.min[i])) || 1;
@@ -213,6 +217,7 @@ export class Model {
       const count = Math.ceil(source.count / stride);
       const chunk = {
         material: source.material,
+        part: source.part,
         count,
         colorSize: source.colorSize,
       };
@@ -345,6 +350,7 @@ function clusterAt(chunks, min, center, span, limit, cells) {
     if (first === last) return [];
     const chunk = {
       material: source.material,
+      part: source.part,
       count: last - first,
       colorSize: source.colorSize,
     };
@@ -373,11 +379,34 @@ function clusterAt(chunks, min, center, span, limit, cells) {
   });
 }
 
+// Parts that share a face would flicker into each other. Raise each a hair above
+// the parts listed before it, on screen only.
+function lift(p, distance) {
+  for (let i = 0; i < p.length; i += 9) {
+    const n = facetNormal(p, i);
+    for (let j = 0; j < 9; j++) p[i + j] += n[j % 3] * distance;
+  }
+}
+function facetNormal(p, i) {
+  const ax = p[i + 3] - p[i],
+    ay = p[i + 4] - p[i + 1],
+    az = p[i + 5] - p[i + 2];
+  const bx = p[i + 6] - p[i],
+    by = p[i + 7] - p[i + 1],
+    bz = p[i + 8] - p[i + 2];
+  const x = ay * bz - az * by,
+    y = az * bx - ax * bz,
+    z = ax * by - ay * bx;
+  const length = Math.hypot(x, y, z) || 1;
+  return [x / length, y / length, z / length];
+}
+
 // Merge the display chunks in the worker and generate flat facet normals.
 // The renderer can upload typed arrays directly without CPU-heavy geometry work.
 export function preparePreview(preview) {
   const groups = new Map();
   for (const chunk of preview.chunks) {
+    if (chunk.part) lift(chunk.p, chunk.part * 1.5e-4);
     const key = [chunk.material, !!chunk.n, chunk.colorSize, !!chunk.uv].join(
       '/',
     );
@@ -410,21 +439,8 @@ export function preparePreview(preview) {
       const p = group.p,
         n = new Float32Array(p.length);
       for (let i = 0; i < p.length; i += 9) {
-        const ax = p[i + 3] - p[i],
-          ay = p[i + 4] - p[i + 1],
-          az = p[i + 5] - p[i + 2];
-        const bx = p[i + 6] - p[i],
-          by = p[i + 7] - p[i + 1],
-          bz = p[i + 8] - p[i + 2];
-        const x = ay * bz - az * by,
-          y = az * bx - ax * bz,
-          z = ax * by - ay * bx;
-        const length = Math.hypot(x, y, z) || 1;
-        for (let j = 0; j < 9; j += 3) {
-          n[i + j] = x / length;
-          n[i + j + 1] = y / length;
-          n[i + j + 2] = z / length;
-        }
+        const normal = facetNormal(p, i);
+        for (let j = 0; j < 9; j++) n[i + j] = normal[j % 3];
       }
       group.n = n;
     }

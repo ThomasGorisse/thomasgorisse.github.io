@@ -33,10 +33,11 @@ export function readMeshLists(bytes) {
   return { ranges, vertices, triangles };
 }
 
-// Vertices: x, y, z. Triangles: v1, v2, v3, pid, p1, p2, p3, with -1 when absent.
+// Vertices: x, y, z. Triangles: v1, v2, v3, pid, p1, p2, p3, then the byte where
+// the slicer's paint code starts; -1 when absent.
 class Growing {
   constructor(size) {
-    this.array = size === 3 ? new Float64Array(96) : new Int32Array(224);
+    this.array = size === 3 ? new Float64Array(96) : new Int32Array(256);
     this.length = 0;
   }
   reserve(size) {
@@ -67,7 +68,7 @@ const listKind = (bytes, start, end) =>
   same(bytes, start, end, 'vertices')
     ? 3
     : same(bytes, start, end, 'triangles')
-      ? 7
+      ? 8
       : 0;
 function tagEnd(bytes, i) {
   let quote = 0;
@@ -90,6 +91,66 @@ function skipSpecial(bytes, i) {
     i++;
   }
   check(false);
+}
+
+// Bambu Studio and Orca write paint_color, PrusaSlicer slic3rpe:mmu_segmentation.
+const isPaint = (bytes, start, length) =>
+  (length === 11 && same(bytes, start, start + length, 'paint_color')) ||
+  (length === 25 && same(bytes, start + 9, start + length, 'mmu_segmentation'));
+
+// A paint code is a tree, one hexadecimal digit per node, last digit first. The low
+// two bits say how many sides of the triangle are split, the high two which filament
+// a leaf uses, or which corner a split starts from. Returns [corners, slot] pairs,
+// as few as the colours need.
+export function paintedTriangles(bytes, start, corners) {
+  let at = start;
+  while (hexDigit(bytes[at]) >= 0) at++;
+  const next = () => (at > start ? hexDigit(bytes[--at]) : 0);
+  const middle = (a, b) => [
+    (a[0] + b[0]) / 2,
+    (a[1] + b[1]) / 2,
+    (a[2] + b[2]) / 2,
+  ];
+  let nodes = 0;
+  return (function walk(triangle, depth) {
+    check(depth < 24 && ++nodes <= 200000, 'limit');
+    const code = next(),
+      sides = code & 3,
+      high = code >> 2;
+    if (!sides) return [[triangle, high === 3 ? 3 + next() : high]];
+    const a = triangle[high % 3],
+      b = triangle[(high + 1) % 3],
+      c = triangle[(high + 2) % 3];
+    const ab = sides > 1 && middle(a, b),
+      bc = sides !== 2 && middle(b, c),
+      ca = sides > 1 && middle(c, a);
+    const children =
+      sides === 1
+        ? [
+            [a, b, bc],
+            [bc, c, a],
+          ]
+        : sides === 2
+          ? [
+              [a, ab, ca],
+              [ab, b, ca],
+              [b, c, ca],
+            ]
+          : [
+              [a, ab, ca],
+              [ab, b, bc],
+              [bc, c, ca],
+              [ab, bc, ca],
+            ];
+    const pieces = children.reverse().flatMap((child) => walk(child, depth + 1));
+    return pieces.length === children.length &&
+      pieces.every(([, slot]) => slot === pieces[0][1])
+      ? [[triangle, pieces[0][1]]]
+      : pieces;
+  })(corners, 0);
+}
+function hexDigit(c) {
+  return c >= 48 && c <= 57 ? c - 48 : c >= 65 && c <= 70 ? c - 55 : c >= 97 && c <= 102 ? c - 87 : -1;
 }
 
 let cursor = 0;
@@ -171,10 +232,11 @@ function readList(bytes, i, size, out) {
       else if (length === 2 && b >= 49 && b <= 51)
         at = a === 118 ? b - 49 : a === 112 ? b - 45 : -1;
       else if (length === 3 && a === 112 && b === 105) at = 3;
-      if (at >= 0 && at < size) {
+      if (at >= 0 && at < 7) {
         slot[at] = number(bytes, i, quote);
         i = cursor + 1;
       } else {
+        if (size === 8 && isPaint(bytes, name, length)) slot[7] = i;
         i = bytes.indexOf(quote, i) + 1;
         check(i > 0);
       }
