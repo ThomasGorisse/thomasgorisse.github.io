@@ -114,20 +114,20 @@
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
-      <p class="updated">Last updated: December 23, 2026</p>
+      <p class="updated">Last updated: December 25, 2026</p>
     </div>
 
     <div class="callout accent tldr">
       <strong>The short version</strong>
       <ul>
-        <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong> (it stays the same if you reinstall the App), in version 3 never by your name or email.</li>
+        <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong>. The device key can survive a reinstall. Starting with version 3.2 on iPhone, the install identifier can too, so you can recover your credits.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link; sharing an AR link of a file you opened uploads that file, public to anyone with the link, for 30 days) or use an AI feature.</li>
         <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance or Kuaishou's Kling, sometimes through their makers) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
         <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; Bring to Life videos, <strong>30 days</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
-        <li>Your IP address: mostly <strong>up to 48 hours</strong>; <strong>40 days</strong> with a creator code; hashed with a trial record, <strong>no set end date</strong>; with a content report, in server logs, not stored or <strong>at most 7 days</strong>.</li>
+        <li>We usually keep your IP address for <strong>up to 48 hours</strong>, or <strong>40 days</strong> with a creator code. We keep a hash of the address with trial records and a separately salted hash with content reports. These records have <strong>no set end date</strong>.</li>
         <li>Anonymous usage events are always sent. <strong>No ads, no analytics or crash-reporting SDK</strong> in version 3, and <strong>no location permission</strong> (we keep only the country, from the request). Traffic is encrypted (HTTPS).</li>
         <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
       </ul>
@@ -143,7 +143,9 @@
     <p>Models you download, files you import, photos and clips you capture, and your settings are stored
     <strong>locally on your device</strong>. If you uninstall the App, that local data is removed with it. Android's
     own backup may copy the App's settings, including the two identifiers below, to your Google account, as it
-    does for other apps. On iOS, the device key below stays in the iPhone's Keychain after you uninstall the App.</p>
+    does for other apps. On iPhone, the Keychain can retain the device key after you uninstall the App.
+    Starting with version 3.2, the App also saves the install identifier there. On reinstall, the App checks
+    the Keychain for this identifier to reconnect to your existing credit balance.</p>
     <p>The App has <strong>no sign-in and no account</strong>: we never ask for a name, an email address, a phone
     number, a postal address or a password. To keep your credits, your purchases and your free allowances working,
     our server links them to:</p>
@@ -151,9 +153,9 @@
       <li>a <strong>random install identifier</strong> created by the App the first time it runs;</li>
       <li>a <strong>device key</strong>: on Android, a one-way hash (SHA-256) of the system's Android ID, which is specific to the App and the phone, so the same key comes
       back if you reinstall the App on the same phone (a factory reset changes it); on iOS, a
-      random key kept in the iPhone's Keychain, which survives uninstalling and reinstalling the App. It lets a free trial be given once per device.</li>
+      random key kept in the iPhone's Keychain, which can retain it across reinstalls. It lets a free trial be given once per device.</li>
     </ul>
-    <p>Both are sent with the App's requests to our server (anonymous usage events carry neither). Neither tells us who you are. The records they point to are described in <a href="#info">section 2</a>, and how to have
+    <p>The App sends these identifiers to our server for your wallet and free allowances. Anonymous usage events and content reports carry neither. Neither identifier tells us who you are. The records they point to are described in <a href="#info">section 2</a>, and how to have
     them deleted in <a href="#deletion">section 5</a>.</p>
 
     <h2 id="info">2. Information handled when you use the App</h2>
@@ -301,10 +303,16 @@
       <li>when a creator code is redeemed, the address is kept with it for 40 days;</li>
       <li>when a free trial is granted, a <strong>hash of the address</strong> and the device key are kept with that
       trial record, with no set end date, so the same network or device cannot claim it again;</li>
-      <li>when you report a generated result as inappropriate, the report (its reference, the reason and any note you
-      write) is written to our server logs with the address.</li>
+      <li>when you report a generated result or a shared model, we use the address to limit repeated reports.
+      We store a hash of the address (the network prefix for IPv6) with the report. The server mixes in a random
+      value called a salt, which it keeps only in memory. The report record contains neither the salt nor the address.</li>
     </ul>
-    <p>Our server does not store its logs: they can be read live, and if log storage is switched on in Cloudflare, it keeps them for at most 7 days.</p>
+    <p>We keep a <strong>content report</strong> in our database with no set end date. It contains a report ID,
+    the reference of the reported content, the reason, the time and the hash described above. The server also
+    logs the report reference, content reference and reason and can alert us for review. Any note you provide
+    goes into the log and alert only. Neither includes your IP address or its hash.</p>
+    <p>Server logs can be read live. If log storage is switched on in Cloudflare, it keeps logs for at most 7 days.
+    This limit applies only to logs.</p>
 
     <h3>Purchases (Google Play and App Store)</h3>
     <p>Purchases are handled by <strong>Google Play's billing system</strong> on Android and by <strong>Apple's App
@@ -349,7 +357,7 @@
         <tr><th>Data</th><th>Why</th><th>Leaves device?</th><th>Who receives it</th><th>Kept by us</th></tr>
       </thead>
       <tbody>
-        <tr><td data-label="Data">Install identifier and device key</td><td data-label="Why">Keep your credits, purchases and free allowances</td><td data-label="Leaves device">Yes, with requests to our server (not with anonymous usage events)</td><td data-label="Who receives it">Us; Google, if Android backup is on</td><td data-label="Kept by us">As long as its credit record exists (uninstalling the App does not remove it); the device key also stays with a trial record, no set end date. On request (section 5), both are removed from the credit record and the trial record is deleted</td></tr>
+        <tr><td data-label="Data">Install identifier and device key</td><td data-label="Why">Keep your credits, purchases and free allowances</td><td data-label="Leaves device">Yes, for wallet and allowance requests. Anonymous usage events and reports carry neither</td><td data-label="Who receives it">Us and, if Android backup is on, Google</td><td data-label="Kept by us">As long as the credit record exists. Uninstalling the App does not remove that record. The device key also stays with a trial record, with no set end date. On request (section 5), both are removed from the credit record and the trial record is deleted</td></tr>
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
@@ -359,13 +367,13 @@
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
         <tr><td data-label="Data">Shared model link</td><td data-label="Why">Let people you share with view the model</td><td data-label="Leaves device">When you share it</td><td data-label="Who receives it">Anyone with the link; our server serves the page and counts its openings</td><td data-label="Kept by us">Opening counts, no visitor identity, 90 days</td></tr>
         <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
-        <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us; Sketchfab and Poly Haven for downloads and thumbnails; the site an <code>/open</code> link points to</td><td data-label="Kept by us">Mostly up to 48 hours; 40 days for creator codes; hashed with a trial, no set end date; server logs (content reports) not stored by default, at most 7 days</td></tr>
+        <tr><td data-label="Data">IP address</td><td data-label="Why">Free daily limits, abuse prevention</td><td data-label="Leaves device">Yes, with every request</td><td data-label="Who receives it">Us, Sketchfab and Poly Haven for downloads and thumbnails, and the site an <code>/open</code> link points to</td><td data-label="Kept by us">Usually up to 48 hours, or 40 days for creator codes. Trial records and content reports keep hashes with no set end date</td></tr>
         <tr><td data-label="Data">Purchase token or transaction ID</td><td data-label="Why">Verify the purchase</td><td data-label="Leaves device">After a purchase</td><td data-label="Who receives it">Us; Google or Apple, to confirm it</td><td data-label="Kept by us">With the verified purchase: accounting records, no set end date</td></tr>
         <tr><td data-label="Data">Credit balance, history and generation costs</td><td data-label="Why">Run credits, accounting</td><td data-label="Leaves device">— (kept by our server)</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Accounting records, no set end date</td></tr>
         <tr><td data-label="Data">Play Integrity token / App Attest key</td><td data-label="Why">Protect free trials</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us and Google (Android); us, with Apple's attestation (iOS)</td><td data-label="Kept by us">Play Integrity token: not kept; iOS public key: no set end date</td></tr>
         <tr><td data-label="Data">Dictation audio (Android)</td><td data-label="Why">Turn speech into text</td><td data-label="Leaves device">Only while dictating</td><td data-label="Who receives it">Your phone's speech service (usually Google)</td><td data-label="Kept by us">Never received by us</td></tr>
         <tr><td data-label="Data">Account or device identifier, AR performance (Android)</td><td data-label="Why">Collected by Google for ARCore, not by us</td><td data-label="Leaves device">Yes, while AR is used</td><td data-label="Who receives it">Google (Play Services for AR)</td><td data-label="Kept by us">—</td></tr>
-        <tr><td data-label="Data">Content report</td><td data-label="Why">Review a result you reported</td><td data-label="Leaves device">When you report</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Server logs, with the IP address: not stored by default, at most 7 days</td></tr>
+        <tr><td data-label="Data">Content report</td><td data-label="Why">Review a reported result or shared model</td><td data-label="Leaves device">When you report</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Report ID, content reference, reason, time and salted IP hash in the database with no set end date. Logs last at most 7 days. Any note goes only to logs and review alerts</td></tr>
         <tr><td data-label="Data">Google user ID, email and hashed session (older Android versions only)</td><td data-label="Why">The optional account those versions offered</td><td data-label="Leaves device">Only if you signed in</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Until the account is deleted; each session expires after 90 days</td></tr>
         <tr><td data-label="Data">Models, photos and clips you save</td><td data-label="Why">Core app features</td><td data-label="Leaves device">No — stays on device</td><td data-label="Who receives it">—</td><td data-label="Kept by us">—</td></tr>
         <tr><td data-label="Data">App settings (Android)</td><td data-label="Why">Restore your settings on a new phone</td><td data-label="Leaves device">Only through Android backup, if it is on</td><td data-label="Who receives it">Google (your backup)</td><td data-label="Kept by us">—</td></tr>
@@ -394,8 +402,8 @@
     purchases themselves are kept as <strong>financial and accounting records</strong> (for tax, audit, refunds and
     chargebacks), against an anonymous identifier we can no longer connect to you. The anonymous prompt and search lines cannot be deleted on request:
     nothing in them points to you, and they are deleted automatically after 90 and 180 days.</p>
-    <p>Uninstalling the App erases what it holds on the device, but not the credit record on our server. The device key
-    outlives it: on iOS it stays in the Keychain, and on Android the same key is computed again from the system's
+    <p>Uninstalling the App leaves the credit record on our server. On iPhone the device key and, from version 3.2,
+    the install identifier can stay in the Keychain. On Android the same device key is computed again from the system's
     Android ID. If Android backup is on, the App's settings and identifiers are also kept in your Google account.</p>
     <p><strong>Accounts from older Android versions.</strong> In those versions, open the <strong>Account</strong>
     section, tap <strong>Delete account</strong> and confirm; or email us from the address attached to the account.
@@ -411,8 +419,8 @@
       <li><strong>Search is optional.</strong> Browsing categories sends no search words; typing a search sends them.</li>
       <li><strong>Usage events</strong> have no setting in the App to turn them off; they carry nothing that identifies you.</li>
       <li><strong>Dictation is optional.</strong> Type instead, or refuse the microphone permission.</li>
-      <li><strong>App data is local.</strong> Uninstalling the App removes what it holds on the device, apart from what
-      is named above (the device key and, if it is on, the Android backup).</li>
+      <li><strong>Local data.</strong> Uninstalling the App removes its local files and settings. The iPhone Keychain
+      can retain the device key and, from version 3.2, the install identifier. Android backup can keep settings and identifiers if enabled.</li>
       <li><strong>AR data.</strong> You can limit Google-level data collection through your device's Google settings.</li>
       <li><strong>Any other request.</strong> For access, correction, portability or any privacy question, email us at
       the address below.</li>
@@ -426,6 +434,7 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>December 25, 2026</strong> &mdash; clarified how the iPhone Keychain preserves wallet access from version 3.2 and how long we keep content reports and their salted IP hashes.</li>
       <li><strong>December 23, 2026</strong> &mdash; the website's 3D file viewer counts files opened and saved, by format. Nothing changed in what the App collects.</li>
       <li><strong>December 11, 2026</strong> — added "This website": how the website counts page views. Nothing changed in what the App collects.</li>
       <li><strong>December 4, 2026</strong> — Bring to Life videos are now deleted automatically 30 days after they are made.</li>
