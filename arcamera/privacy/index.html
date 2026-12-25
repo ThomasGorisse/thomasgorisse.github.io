@@ -203,7 +203,8 @@
       the sky and ground textures and, for the hybrid style, <strong>Tripo3D</strong> builds the main model; our server
       builds the rest of the scene itself.</li>
       <li><strong>Bring to Life (Android):</strong> the still image described above, the model's name and the motion you pick or
-      type. <strong>Runware</strong> turns it into a 5-second video with <strong>ByteDance's Seedance</strong> model
+      type. <strong>OpenAI</strong> receives those words, never the image, to check them against our content rules.
+      <strong>Runware</strong> then turns the image and the words into a 5-second video with <strong>ByteDance's Seedance</strong> model
       (or Kuaishou's Kling, as a fallback); depending on the model, Runware may have it run by the model's maker,
       under Runware's own policy.</li>
     </ul>
@@ -361,7 +362,7 @@
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
-        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (ByteDance's Seedance, or Kuaishou's Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
+        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI (the words only); Runware (ByteDance's Seedance, or Kuaishou's Kling)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
         <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
@@ -434,6 +435,7 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>December 25, 2026</strong> &mdash; Bring to Life: OpenAI now reads the words of a video request, never its image, to apply our content rules.</li>
       <li><strong>December 25, 2026</strong> &mdash; clarified how the iPhone Keychain preserves wallet access in recent versions and how long we keep content reports and their salted IP hashes.</li>
       <li><strong>December 23, 2026</strong> &mdash; the website's 3D file viewer counts files opened and saved, by format. Nothing changed in what the App collects.</li>
       <li><strong>December 11, 2026</strong> — added "This website": how the website counts page views. Nothing changed in what the App collects.</li>
