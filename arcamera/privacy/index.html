@@ -122,7 +122,7 @@
       <ul>
         <li><strong>No account.</strong> Version 3 of the App (Android and iOS) has no sign-in. Our server knows your install by a <strong>random install identifier</strong> and a <strong>device key</strong>. The device key can survive a reinstall. In recent iPhone versions, the install identifier can too, so you can recover your credits.</li>
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link; sharing an AR link of a file you opened uploads that file, public to anyone with the link, for 30 days) or use an AI feature.</li>
-        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, Pruna's P-Video-2-Pro, ByteDance's Seedance or Kuaishou's Kling, and Google's Gemini, sometimes through their makers) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
+        <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance, Kuaishou's Kling or Pruna's P-Video-2-Pro, and Google's Gemini, sometimes through their makers) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link opening counts, <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
@@ -203,12 +203,12 @@
       the sky and ground textures and, for the hybrid style, <strong>Tripo3D</strong> builds the main model; our server
       builds the rest of the scene itself.</li>
       <li><strong>Bring to Life (Android):</strong> the still image described above, the model's name and the motion you pick or
-      type, a sentence to say included. <strong>OpenAI</strong> receives the words and the model's name, never the image, to apply our
-      content rules and find the sentence to say. <strong>Runware</strong> turns the image and the words into a 5 to 10-second video, with
-      its sound, using <strong>Pruna's P-Video-2-Pro</strong> model (or ByteDance's Seedance or Kuaishou's Kling, without sound, as a
-      fallback). Only when the object is asked to speak, <strong>Google's Gemini</strong>, run through Runware, first looks at the image, to refuse
-      to put words in a real person's mouth and to pick a voice that suits the object. Depending on the model, Runware may have it run
-      by the model's maker, under Runware's own policy.</li>
+      type. <strong>OpenAI</strong> receives those words, never the image, to check them against our content rules.
+      <strong>Runware</strong> then turns the image and the words into a 5-second silent video with <strong>ByteDance's Seedance</strong> model
+      (or Kuaishou's Kling, as a fallback). When you write a sentence for the object to say, the video has sound, lasts 5 to 10 seconds
+      and is made with <strong>Pruna's P-Video-2-Pro</strong> model instead; <strong>Google's Gemini</strong>, run by Runware, first looks at the image,
+      to refuse to put words in a real person's mouth and to choose a voice that suits the object. Depending on the model, Runware may
+      have it run by the model's maker, under Runware's own policy.</li>
     </ul>
     <p>Provider privacy policies:
     <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a> ·
@@ -220,7 +220,7 @@
     <a href="https://polyhaven.com/privacy" target="_blank" rel="noopener">Poly Haven</a> ·
     <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a>, which runs our server; and, not used with
     the current settings, <a href="https://fal.ai/legal/privacy-policy" target="_blank" rel="noopener">fal.ai</a>.
-    We do not send anything to Google Gemini ourselves; Runware uses it for the one check described under Bring to Life.
+    We send nothing to Google Gemini ourselves since November 3, 2026; Runware runs it for the one check described under Bring to Life.
     <strong>Nothing that identifies you is forwarded to these providers</strong> — no install identifier, no device
     key, no name or email. Each provider processes the input to return its result and keeps its own copy of the
     result for a while; that is governed by its own policy. Do not include personal or sensitive content in prompts
@@ -364,7 +364,7 @@
         <tr><td data-label="Data">Text prompt (text → 3D, previews, scenes)</td><td data-label="Why">Generate what you asked for; see what people want to create and improve what the App proposes</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI, Tripo3D, Runware; Anthropic for scenes (with the style you pick)</td><td data-label="Kept by us">Working copy linked to your install, up to 7 days; anonymous cleaned line, 90 days</td></tr>
         <tr><td data-label="Data">Previous image, when you edit a preview</td><td data-label="Why">Draw the edited preview</td><td data-label="Leaves device">— (already on our server)</td><td data-label="Who receives it">Us; OpenAI (or Tripo3D)</td><td data-label="Kept by us">Until the edit job ends (the new preview: up to 7 days)</td></tr>
         <tr><td data-label="Data">Photo (photo → 3D)</td><td data-label="Why">Generate the model you asked for</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us, in passing; Runware or Tripo3D</td><td data-label="Kept by us">Not kept</td></tr>
-        <tr><td data-label="Data">Scene image, model name and the motion you pick or type (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; Runware (Pruna's P-Video-2-Pro, ByteDance's Seedance or Kuaishou's Kling; Google's Gemini when the object speaks). OpenAI: the words and the model name only</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
+        <tr><td data-label="Data">Scene image, model name and the motion you pick or type, a sentence to say included (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI (the words only); Runware (ByteDance's Seedance or Kuaishou's Kling; for a sentence to say, Pruna's P-Video-2-Pro and Google's Gemini)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
         <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
@@ -437,8 +437,8 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
-      <li><strong>December 25, 2026</strong> &mdash; Bring to Life videos can have sound, and the object can say a sentence you write. Named who
-      takes part: Pruna's P-Video-2-Pro and Google's Gemini through Runware, and OpenAI, which reads the words to apply our content rules.</li>
+      <li><strong>December 25, 2026</strong> &mdash; Bring to Life: the object can say a sentence you write, aloud. Runware makes those videos with Pruna's P-Video-2-Pro, after Google's Gemini has looked at the image.</li>
+      <li><strong>December 25, 2026</strong> &mdash; Bring to Life: OpenAI now reads the words of a video request, never its image, to apply our content rules.</li>
       <li><strong>December 25, 2026</strong> &mdash; clarified how the iPhone Keychain preserves wallet access in recent versions and how long we keep content reports and their salted IP hashes.</li>
       <li><strong>December 23, 2026</strong> &mdash; the website's 3D file viewer counts files opened and saved, by format. Nothing changed in what the App collects.</li>
       <li><strong>December 11, 2026</strong> — added "This website": how the website counts page views. Nothing changed in what the App collects.</li>
