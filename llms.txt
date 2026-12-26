@@ -13,7 +13,9 @@ Contact: hello@sceneview.dev · GitHub: https://github.com/ThomasGorisse
 
 ## Free tools
 
-- [3D file viewer](https://thomasgorisse.github.io/arcamera/glb-obj-stl-viewer/): open an STL, a 3MF (Bambu Studio and Orca projects too), an OBJ, a PLY, a GLB or a ZIP of models on a phone or a computer, see its width, depth and height, save it as STL or GLB. The file is not uploaded
+- [3MF viewer](https://sceneview.dev/3mf-viewer/): open a Bambu Studio, OrcaSlicer or PrusaSlicer project on a phone or a computer, plate by plate and part by part, in its filament colors, with the size of each part, and save a part as STL or GLB. The file is not uploaded
+- [STL viewer and print checker](https://sceneview.dev/stl-viewer/): dimensions, volume, open edges and fit on the plate, in the browser
+- [3MF, STL and GLB converter](https://sceneview.dev/convert/)
 - [Real-size 3D inspector](https://thomasgorisse.github.io/arcamera/): STL, OBJ and GLB dimensions in the browser, next to everyday objects
 - [STL filament calculator](https://thomasgorisse.github.io/arcamera/stl-filament-calculator/)
 - [3D model scale converter](https://thomasgorisse.github.io/arcamera/3d-model-scale-converter/)

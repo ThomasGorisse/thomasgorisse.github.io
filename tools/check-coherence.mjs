@@ -63,6 +63,7 @@ const htmlFiles = allFiles.filter((f) => f.endsWith('.html') && !relative(ROOT, 
 const cssFiles = allFiles.filter((f) => f.endsWith('.css') && relative(ROOT, f) !== 'assets/design-tokens.css');
 
 const REDIRECT_ONLY = new Set([
+  'arcamera/glb-obj-stl-viewer/index.html',
   'SceneformMaintained/index.html',
   'sceneform-android-sdk/index.html',
   'app/index.html',
