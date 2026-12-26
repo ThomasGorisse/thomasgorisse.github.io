@@ -126,7 +126,7 @@
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
         <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link counts (openings, AR placements, installs that follow), <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
-        <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; Bring to Life videos, <strong>30 days</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
+        <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; the 3D models you paid for and Bring to Life videos, <strong>30 days</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>We usually keep your IP address for <strong>up to 48 hours</strong>, or <strong>40 days</strong> with a creator code. We keep a hash of the address with trial records and a separately salted hash with content reports. These records have <strong>no set end date</strong>.</li>
         <li>Anonymous usage events are always sent. <strong>No ads, no analytics or crash-reporting SDK</strong> in version 3, and <strong>no location permission</strong> (we keep only the country, from the request). Traffic is encrypted (HTTPS).</li>
         <li>Every item, with who receives it and for how long: <a href="#glance">section 3</a>. To have your install's records deleted, <strong>email us</strong> (<a href="#deletion">section 5</a>).</li>
@@ -236,6 +236,11 @@
       provider without being stored.
       The image for Bring to Life, and the previous image when you edit a preview, are stored only while that job
       runs, then deleted.</li>
+      <li><strong>3D models you paid for: up to 30 days.</strong> So that a lost connection or a full phone does not cost
+      you a model you paid for, we keep a copy of its 3D file in our private Cloudflare R2 storage. Only your install
+      can ask for it, through a link that expires after 10 minutes. The copy is deleted automatically 30 days after
+      the model was made, or earlier if you delete the model in the App or the App no longer needs our copy.
+      Free models are not copied. To have yours deleted sooner, email us (section 5).</li>
       <li><strong>Bring to Life videos: 30 days.</strong> The video you make is stored in our private Cloudflare R2
       storage, served only through links that expire after 15 minutes, and deleted automatically 30 days after it
       was made. The copy the App saved on your device stays there. A record that the
@@ -369,6 +374,7 @@
         <tr><td data-label="Data">Scene image, model name and the motion you pick or type, a sentence to say included (Bring to Life)</td><td data-label="Why">Make the video you asked for (Android)</td><td data-label="Leaves device">Only on that action</td><td data-label="Who receives it">Us; OpenAI (the words only); Runware (ByteDance's Seedance or Kuaishou's Kling; for a sentence to say, Pruna's P-Video-2-Pro and Google's Gemini)</td><td data-label="Kept by us">Image, model name and motion text: until the job ends. Video: 30 days, served only by links that expire after 15 minutes. Record that the job ran (status, cost, request fingerprint): no set end date</td></tr>
         <tr><td data-label="Data">Preview images</td><td data-label="Why">Show and build your result</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; the provider that drew the preview (OpenAI, Tripo3D or Runware) and the one that builds the 3D model from it (Runware or Tripo3D); anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
         <tr><td data-label="Data">Full scenes (plan and 3D file)</td><td data-label="Why">Build the scene you asked for</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; Anthropic writes the plan; OpenAI and, for the hybrid style, Tripo3D receive the parts of it they draw or build; anyone with its random link</td><td data-label="Kept by us">Linked to your install, up to 7 days</td></tr>
+        <tr><td data-label="Data">3D models you paid for</td><td data-label="Why">Give the model back after a lost download</td><td data-label="Leaves device">— (made on our side)</td><td data-label="Who receives it">Us; only your install can fetch it</td><td data-label="Kept by us">Linked to your install, up to 30 days</td></tr>
         <tr><td data-label="Data">Catalog search words</td><td data-label="Why">Return results; decide which models to add</td><td data-label="Leaves device">Yes, on each search</td><td data-label="Who receives it">Us; Sketchfab, Icosa Gallery</td><td data-label="Kept by us">Anonymous line, as typed (not cleaned), 180 days</td></tr>
         <tr><td data-label="Data">Shared model link</td><td data-label="Why">Let people you share with view the model</td><td data-label="Leaves device">When you share it</td><td data-label="Who receives it">Anyone with the link; our server serves the page and counts its openings, AR placements and the installs that follow</td><td data-label="Kept by us">Counts, no visitor identity, 90 days</td></tr>
         <tr><td data-label="Data">Anonymous usage events</td><td data-label="Why">Understand which features are used</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">90 days; anonymous daily totals, no set end date</td></tr>
@@ -401,7 +407,7 @@
     The App does not show its identifiers, and our records hold no name, email or device model: if you have made no
     purchase and no video, we may not be able to find your install's records. Tell us roughly when and on which
     platform you used the App, and we will delete what we can match with certainty; what we cannot match stays with
-    no name attached, under the durations of section 3. For the records we find, we delete your Bring to Life videos and their job records, your trial record and, on iOS, your device's App Attest key, and
+    no name attached, under the durations of section 3. For the records we find, we delete your Bring to Life videos and their job records, our copies of the models you paid for, your trial record and, on iOS, your device's App Attest key, and
     remove the install identifier and the device key from your credit record. Working copies expire on their own
     within 7 days. The credit history, balances and verified
     purchases themselves are kept as <strong>financial and accounting records</strong> (for tax, audit, refunds and
@@ -439,6 +445,7 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>December 26, 2026</strong> &mdash; We now keep a private copy of a 3D model you paid for, for up to 30 days, so that a failed download never loses it.</li>
       <li><strong>December 25, 2026</strong> &mdash; Bring to Life: the object can say a sentence you write, aloud. Runware makes those videos with Pruna's P-Video-2-Pro, after Google's Gemini has looked at the image.</li>
       <li><strong>December 25, 2026</strong> &mdash; Bring to Life: OpenAI now reads the words of a video request, never its image, to apply our content rules.</li>
       <li><strong>December 25, 2026</strong> &mdash; clarified how the iPhone Keychain preserves wallet access in recent versions and how long we keep content reports and their salted IP hashes.</li>
