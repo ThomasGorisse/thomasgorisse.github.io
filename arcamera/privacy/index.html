@@ -295,9 +295,11 @@
 
     <h3>Usage statistics</h3>
     <p>The App sends <strong>anonymous usage events</strong> to our server — an event name from a fixed list (for
-    example "model placed"), where it started from, the platform and App version, how long ago the App was
-    installed (on Android, the install date), and the country and European Economic Area flag derived from the
-    request. They contain <strong>no install identifier, device key, prompt, photo or IP address</strong>. They are
+    example "model placed"), one detail from a fixed list (where it started from, how it ended or, for a file that
+    does not open, why and its broad kind, such as photo, PDF or other 3D format, never its name or content), the
+    platform and App version, how long ago the App was installed (on Android, the install date), and the country and
+    European Economic Area flag derived from the request. Some events are sent only once per installation; the App
+    keeps a note of that on your phone. They contain <strong>no install identifier, device key, prompt, photo or IP address</strong>. They are
     kept for <strong>90 days</strong> in Cloudflare Analytics Engine; daily totals with no identifier at all are
     kept with no set end date. The App has no setting to turn them off.</p>
     <p><strong>Version 3 contains no Firebase, no analytics or crash-reporting SDK and no advertising SDK.</strong>
@@ -445,6 +447,7 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>DATE_DE_SORTIE</strong> &mdash; From version 3.7.1 on Android, the anonymous usage events say the broad kind of a file that does not open, and some are sent only once per installation.</li>
       <li><strong>December 26, 2026</strong> &mdash; We now keep a private copy of a 3D model you paid for, for up to 30 days, so that a failed download never loses it.</li>
       <li><strong>December 25, 2026</strong> &mdash; Bring to Life: the object can say a sentence you write, aloud. Runware makes those videos with Pruna's P-Video-2-Pro, after Google's Gemini has looked at the image.</li>
       <li><strong>December 25, 2026</strong> &mdash; Bring to Life: OpenAI now reads the words of a video request, never its image, to apply our content rules.</li>
