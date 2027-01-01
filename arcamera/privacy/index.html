@@ -114,7 +114,7 @@
       <div class="eyebrow">Privacy Policy</div>
       <h1>3D AR Viewer</h1>
       <p class="sub">3D &amp; AI model viewer for Android and iOS · <code>com.gorisse.thomas.arcamera</code></p>
-      <p class="updated">Last updated: December 27, 2026</p>
+      <p class="updated">Last updated: January 2027</p>
     </div>
 
     <div class="callout accent tldr">
@@ -124,7 +124,7 @@
         <li>Your models, photos and clips <strong>stay on your device</strong>, unless you share them (sharing a generated model adds a public link; sharing an AR link of a file you opened uploads that file, public to anyone with the link, for 30 days) or use an AI feature.</li>
         <li><strong>AI generation</strong>, <strong>Bring to Life</strong> (Android) and <strong>catalog search</strong> send what they need — your words, a photo, a camera image of your room — to our server, which runs on Cloudflare. It passes them on, with <strong>nothing that identifies you</strong>, to <strong>OpenAI, Tripo3D, Runware</strong> (which also runs the video models, ByteDance's Seedance, Kuaishou's Kling or Pruna's P-Video-2-Pro, and Google's Gemini, sometimes through their makers) or <strong>Anthropic</strong> for AI, and to <strong>Sketchfab</strong> or <strong>Icosa Gallery</strong> for search.</li>
         <li>Catalog downloads and thumbnails come straight from <strong>Sketchfab</strong> or <strong>Poly Haven</strong>, which see your IP address.</li>
-        <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
+        <li><strong>Google and Apple:</strong> on Android, AR runs on Google's ARCore, which sends Google an account or device identifier and diagnostics; cutting the subject out of a photo runs on your phone with Google's ML Kit, which sends Google a device identifier and diagnostics, <strong>never the photo</strong>; dictation uses your phone's speech service and, if backup is on, the system copies the App's settings and identifiers to your Google account. Purchases and device checks go through Google Play or Apple.</li>
         <li>Kept with no link to you: cleaned prompts, usage events and shared-link counts (openings, AR placements, installs that follow), <strong>90 days</strong>; searches as typed, <strong>180 days</strong>; daily totals, no set end date.</li>
         <li>Kept linked to your install: working copies of your prompts, previews and scenes, <strong>up to 7 days</strong>; the 3D models you paid for and Bring to Life videos, <strong>30 days</strong>; Bring to Life job records, credits, purchases, trial records and, on iOS, the App Attest key, <strong>no set end date</strong>.</li>
         <li>We usually keep your IP address for <strong>up to 48 hours</strong>, or <strong>40 days</strong> with a creator code. We keep a hash of the address with trial records and a separately salted hash with content reports. These records have <strong>no set end date</strong>.</li>
@@ -302,6 +302,10 @@
     keeps a note of that on your phone. They contain <strong>no install identifier, device key, prompt, photo or IP address</strong>. They are
     kept for <strong>90 days</strong> in Cloudflare Analytics Engine; daily totals with no identifier at all are
     kept with no set end date. The App has no setting to turn them off.</p>
+    <p>For a top-up on Google Play, these events say which amount was opened, the income group of the currency it is
+    priced in (never the currency), how it ended and, as one of four ranges, how long Google Play was open. If you close Google Play without
+    paying, the Android App can ask you why. Answering is optional: the App sends only the answer you tap, from a list of
+    four, as an anonymous usage event like the others.</p>
     <p><strong>Version 3 contains no Firebase, no analytics or crash-reporting SDK and no advertising SDK.</strong>
     Some older versions (Android 2.x, iOS 1.x) used Google Firebase Crashlytics and Analytics, with Google acting as our
     processor; if you still run one, that applies until you update.</p>
@@ -356,6 +360,17 @@
     Services for AR handles your data</a>. On iPhone, AR runs on Apple's ARKit, on the device.
     The Android App also uses Google Play's in-app review and in-app update prompts.</p>
 
+    <h3>Photo cutout on Android (Google ML Kit)</h3>
+    <p>The Android App can cut the subject out of a photo you choose, to show it in your room before you order a 3D
+    model. This is done <strong>on your phone</strong> by Google's <strong>ML Kit</strong>, through Google Play
+    services: neither the photo nor the cutout is sent to Google or to us for this. When it runs, ML Kit sends Google,
+    for diagnostics and usage analytics: a device identifier and an identifier of the installation; the phone's model
+    and system version; the App's name and version; and how the function ran (speed, image size and format, errors).
+    Google states that it encrypts this data in transit and does not transfer it to third parties. See
+    <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">what ML Kit
+    collects</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy
+    Policy</a>.</p>
+
     <h3 id="account">Accounts from older Android versions</h3>
     <p>Android versions 2.x offered an optional <strong>Sign in with Google</strong>; version 3 does not. If you signed
     in with an older version, we still hold your <strong>Google user ID</strong> and the <strong>email address</strong>
@@ -386,6 +401,7 @@
         <tr><td data-label="Data">Play Integrity token / App Attest key</td><td data-label="Why">Protect free trials</td><td data-label="Leaves device">Yes</td><td data-label="Who receives it">Us and Google (Android); us, with Apple's attestation (iOS)</td><td data-label="Kept by us">Play Integrity token: not kept; iOS public key: no set end date</td></tr>
         <tr><td data-label="Data">Dictation audio (Android)</td><td data-label="Why">Turn speech into text</td><td data-label="Leaves device">Only while dictating</td><td data-label="Who receives it">Your phone's speech service (usually Google)</td><td data-label="Kept by us">Never received by us</td></tr>
         <tr><td data-label="Data">Account or device identifier, AR performance (Android)</td><td data-label="Why">Collected by Google for ARCore, not by us</td><td data-label="Leaves device">Yes, while AR is used</td><td data-label="Who receives it">Google (Play Services for AR)</td><td data-label="Kept by us">—</td></tr>
+        <tr><td data-label="Data">Device and installation identifiers, photo cutout diagnostics (Android)</td><td data-label="Why">Collected by Google for ML Kit, not by us</td><td data-label="Leaves device">Yes, when a photo is cut out; never the photo</td><td data-label="Who receives it">Google (ML Kit)</td><td data-label="Kept by us">—</td></tr>
         <tr><td data-label="Data">Content report</td><td data-label="Why">Review a reported result or shared model</td><td data-label="Leaves device">When you report</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Report ID, content reference, reason, time and salted IP hash in the database with no set end date. Logs last at most 7 days. Any note goes only to logs and review alerts</td></tr>
         <tr><td data-label="Data">Google user ID, email and hashed session (older Android versions only)</td><td data-label="Why">The optional account those versions offered</td><td data-label="Leaves device">Only if you signed in</td><td data-label="Who receives it">Us only</td><td data-label="Kept by us">Until the account is deleted; each session expires after 90 days</td></tr>
         <tr><td data-label="Data">Models, photos and clips you save</td><td data-label="Why">Core app features</td><td data-label="Leaves device">No — stays on device</td><td data-label="Who receives it">—</td><td data-label="Kept by us">—</td></tr>
@@ -447,6 +463,8 @@
     <p>We may update this policy as the App evolves. Material changes will be reflected here with a new
     "Last updated" date.</p>
     <ul>
+      <li><strong>January 2027</strong> &mdash; From version 3.8.0 on Android, the App can cut the subject out of a photo on your phone with Google's ML Kit: what ML Kit sends Google, never the photo.</li>
+      <li><strong>January 2027</strong> &mdash; usage events: after you close Google Play without paying, the Android App can ask why, with four answers to choose from or ignore, and says in four ranges how long Google Play was open. Also said more precisely: what these events carry about a top-up.</li>
       <li><strong>December 27, 2026</strong> &mdash; From version 3.7.1 on Android, the anonymous usage events say the broad kind of a file that does not open, and some are sent only once per installation.</li>
       <li><strong>December 26, 2026</strong> &mdash; We now keep a private copy of a 3D model you paid for, for up to 30 days, so that a failed download never loses it.</li>
       <li><strong>December 25, 2026</strong> &mdash; Bring to Life: the object can say a sentence you write, aloud. Runware makes those videos with Pruna's P-Video-2-Pro, after Google's Gemini has looked at the image.</li>
